@@ -1,0 +1,592 @@
+{
+  "schema_version": 1,
+  "id": "plotly-dataanalyticsbench-43",
+  "family_id": "plotly-dataanalyticsbench",
+  "name": "Plotly DataAnalyticsBench",
+  "version": "2026-12-19 source snapshot",
+  "description": "Published exact number of questions passed on the43-question synthetic data-warehouse exam in Plotly Studio Embedded via OpenRouter. Four read-only tools: list datasets, SQL queries, charts, tables. One run per model; binary judge scoring with manual failure checks. Efforts are undisclosed and release dates are not evaluation dates.",
+  "category": "Multimodal and data analysis",
+  "homepage": "https://plotly.com/blog/introducing-dataanalyticsbench/",
+  "status": "collected",
+  "metric": {
+    "name": "Questions passed (out of43)",
+    "unit": "questions passed",
+    "higher_is_better": true,
+    "min": 0,
+    "max": 43
+  },
+  "activity": {
+    "date": "2026-12-18",
+    "evidence_url": "https://plotly.com/blog/introducing-dataanalyticsbench/",
+    "kind": "Explicit score-run or leaderboard-update date"
+  },
+  "sources": [
+    {
+      "id": "leaderboard",
+      "url": "https://plotly.com/blog/introducing-dataanalyticsbench/",
+      "retrieved_at": "2026-12-19T06:52:45.075644+00:00",
+      "license": "unknown",
+      "source_sha256": "2e44d5666490d96c483325c2b66c2de4865f7562cf5e16c94e2c14b538fa3025",
+      "retrieved_bytes": 634482,
+      "attribution": "Source: plotly.com"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "plotly-analytics-3cd78ee76374",
+        "name": "DeepSeek V4.1 Flash 1214",
+        "provider": "DeepSeek",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 39,
+      "source_id": "leaderboard",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Plotly Studio Embedded via OpenRouter",
+        "split": "43 fixed private questions; synthetic wind-energy warehouse19.9Mrows/44tables; one exam per model",
+        "tool_access": "Four read-only analytics tools: list datasets, SQL queries, draw charts, show tables",
+        "budget": "Source-native configuration; reasoning effort and output budget undisclosed"
+      },
+      "source_model_id": "DeepSeek V4.1 Flash 1214",
+      "source_row": [
+        "DeepSeek V4.1 Flash 1214†",
+        "Dec 14, 2026",
+        "39/43 (A-)",
+        "$0.31 ($0.005)",
+        "18.3M",
+        "26 s / 45 s",
+        "33 min"
+      ],
+      "source_row_release_date": "Dec 14, 2026",
+      "source_row_release_date_is_evaluation_date": false
+    },
+    {
+      "model": {
+        "id": "plotly-analytics-4fe5fea7b827",
+        "name": "GPT-6.3 Astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 39,
+      "source_id": "leaderboard",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Plotly Studio Embedded via OpenRouter",
+        "split": "43 fixed private questions; synthetic wind-energy warehouse19.9Mrows/44tables; one exam per model",
+        "tool_access": "Four read-only analytics tools: list datasets, SQL queries, draw charts, show tables",
+        "budget": "Source-native configuration; reasoning effort and output budget undisclosed"
+      },
+      "source_model_id": "GPT-6.3 Astra",
+      "source_row": [
+        "GPT-6.3 Astra",
+        "Dec 11, 2026",
+        "39/43 (A-)",
+        "$5.42 ($0.076)",
+        "5.4M",
+        "15 s / 23 s",
+        "18 min"
+      ],
+      "source_row_release_date": "Dec 11, 2026",
+      "source_row_release_date_is_evaluation_date": false
+    },
+    {
+      "model": {
+        "id": "plotly-analytics-2e5be3a8fe58",
+        "name": "Qwen4 35B A3B",
+        "provider": "Alibaba",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 34,
+      "source_id": "leaderboard",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Plotly Studio Embedded via OpenRouter",
+        "split": "43 fixed private questions; synthetic wind-energy warehouse19.9Mrows/44tables; one exam per model",
+        "tool_access": "Four read-only analytics tools: list datasets, SQL queries, draw charts, show tables",
+        "budget": "Source-native configuration; reasoning effort and output budget undisclosed"
+      },
+      "source_model_id": "Qwen4 35B A3B",
+      "source_row": [
+        "Qwen4 35B A3B†",
+        "Dec 4, 2026",
+        "34/43 (C+)",
+        "$0.15",
+        "14.2M",
+        "15 s / 29 s",
+        "22 min"
+      ],
+      "source_row_release_date": "Dec 4, 2026",
+      "source_row_release_date_is_evaluation_date": false
+    },
+    {
+      "model": {
+        "id": "plotly-analytics-ee4fcec2c0c8",
+        "name": "GLM 5.4‡",
+        "provider": "Z.ai",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 39,
+      "source_id": "leaderboard",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Plotly Studio Embedded via OpenRouter",
+        "split": "43 fixed private questions; synthetic wind-energy warehouse19.9Mrows/44tables; one exam per model",
+        "tool_access": "Four read-only analytics tools: list datasets, SQL queries, draw charts, show tables",
+        "budget": "Source-native configuration; reasoning effort and output budget undisclosed"
+      },
+      "source_model_id": "GLM 5.4‡",
+      "source_row": [
+        "GLM 5.4‡",
+        "Dec 2, 2026",
+        "39/43 (A-)",
+        "$6.40",
+        "15.9M",
+        "21 s / 30 s",
+        "23 min"
+      ],
+      "source_row_release_date": "Dec 2, 2026",
+      "source_row_release_date_is_evaluation_date": false
+    },
+    {
+      "model": {
+        "id": "plotly-analytics-95fb049b4f5c",
+        "name": "Gemini 4 Neon",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 43,
+      "source_id": "leaderboard",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Plotly Studio Embedded via OpenRouter",
+        "split": "43 fixed private questions; synthetic wind-energy warehouse19.9Mrows/44tables; one exam per model",
+        "tool_access": "Four read-only analytics tools: list datasets, SQL queries, draw charts, show tables",
+        "budget": "Source-native configuration; reasoning effort and output budget undisclosed"
+      },
+      "source_model_id": "Gemini 4 Neon",
+      "source_row": [
+        "Gemini 4 Neon",
+        "Nov 18, 2026",
+        "43/43 (A+)",
+        "$17.03 ($0.24)",
+        "20.1M",
+        "46 s / 81 s",
+        "1 h 2 min"
+      ],
+      "source_row_release_date": "Nov 18, 2026",
+      "source_row_release_date_is_evaluation_date": false
+    },
+    {
+      "model": {
+        "id": "plotly-analytics-e2f742f77199",
+        "name": "GPT-6.2 Astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 41,
+      "source_id": "leaderboard",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Plotly Studio Embedded via OpenRouter",
+        "split": "43 fixed private questions; synthetic wind-energy warehouse19.9Mrows/44tables; one exam per model",
+        "tool_access": "Four read-only analytics tools: list datasets, SQL queries, draw charts, show tables",
+        "budget": "Source-native configuration; reasoning effort and output budget undisclosed"
+      },
+      "source_model_id": "GPT-6.2 Astra",
+      "source_row": [
+        "GPT-6.2 Astra",
+        "Nov 17, 2026",
+        "41/43 (A)",
+        "$4.11 ($0.066)",
+        "4.5M",
+        "12 s / 15 s",
+        "13 min"
+      ],
+      "source_row_release_date": "Nov 17, 2026",
+      "source_row_release_date_is_evaluation_date": false
+    },
+    {
+      "model": {
+        "id": "plotly-analytics-280501d2a9ff",
+        "name": "GPT-6.2 Sol",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 40,
+      "source_id": "leaderboard",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Plotly Studio Embedded via OpenRouter",
+        "split": "43 fixed private questions; synthetic wind-energy warehouse19.9Mrows/44tables; one exam per model",
+        "tool_access": "Four read-only analytics tools: list datasets, SQL queries, draw charts, show tables",
+        "budget": "Source-native configuration; reasoning effort and output budget undisclosed"
+      },
+      "source_model_id": "GPT-6.2 Sol",
+      "source_row": [
+        "GPT-6.2 Sol",
+        "Nov 17, 2026",
+        "40/43 (A)",
+        "$1.22 ($0.017)",
+        "4.7M",
+        "10.5 s / 16 s",
+        "13 min"
+      ],
+      "source_row_release_date": "Nov 17, 2026",
+      "source_row_release_date_is_evaluation_date": false
+    },
+    {
+      "model": {
+        "id": "plotly-analytics-d8001f6b5d10",
+        "name": "Qwen4 Max",
+        "provider": "Alibaba",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 35,
+      "source_id": "leaderboard",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Plotly Studio Embedded via OpenRouter",
+        "split": "43 fixed private questions; synthetic wind-energy warehouse19.9Mrows/44tables; one exam per model",
+        "tool_access": "Four read-only analytics tools: list datasets, SQL queries, draw charts, show tables",
+        "budget": "Source-native configuration; reasoning effort and output budget undisclosed"
+      },
+      "source_model_id": "Qwen4 Max",
+      "source_row": [
+        "Qwen4 Max",
+        "Nov 16, 2026",
+        "35/43 (B-)",
+        "$2.29 ($0.031)",
+        "9.0M",
+        "40 s / 66 s",
+        "47 min"
+      ],
+      "source_row_release_date": "Nov 16, 2026",
+      "source_row_release_date_is_evaluation_date": false
+    },
+    {
+      "model": {
+        "id": "plotly-analytics-f41a0e3c0ada",
+        "name": "Gemini 4 Hydrogen",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 43,
+      "source_id": "leaderboard",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Plotly Studio Embedded via OpenRouter",
+        "split": "43 fixed private questions; synthetic wind-energy warehouse19.9Mrows/44tables; one exam per model",
+        "tool_access": "Four read-only analytics tools: list datasets, SQL queries, draw charts, show tables",
+        "budget": "Source-native configuration; reasoning effort and output budget undisclosed"
+      },
+      "source_model_id": "Gemini 4 Hydrogen",
+      "source_row": [
+        "Gemini 4 Hydrogen",
+        "Nov 12, 2026",
+        "43/43 (A+)",
+        "$6.36 ($0.097)",
+        "18.0M",
+        "32 s / 59 s",
+        "43 min"
+      ],
+      "source_row_release_date": "Nov 12, 2026",
+      "source_row_release_date_is_evaluation_date": false
+    },
+    {
+      "model": {
+        "id": "plotly-analytics-66224fe28d45",
+        "name": "Claude Fable 5.2",
+        "provider": "Anthropic",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 43,
+      "source_id": "leaderboard",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Plotly Studio Embedded via OpenRouter",
+        "split": "43 fixed private questions; synthetic wind-energy warehouse19.9Mrows/44tables; one exam per model",
+        "tool_access": "Four read-only analytics tools: list datasets, SQL queries, draw charts, show tables",
+        "budget": "Source-native configuration; reasoning effort and output budget undisclosed"
+      },
+      "source_model_id": "Claude Fable 5.2",
+      "source_row": [
+        "Claude Fable 5.2",
+        "Nov 9, 2026",
+        "43/43 (A+)",
+        "$35.74 ($0.59)",
+        "10.1M",
+        "40 s / 79 s",
+        "56 min"
+      ],
+      "source_row_release_date": "Nov 9, 2026",
+      "source_row_release_date_is_evaluation_date": false
+    },
+    {
+      "model": {
+        "id": "plotly-analytics-426e221eec2b",
+        "name": "Gemini 4 Carbon",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 42,
+      "source_id": "leaderboard",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Plotly Studio Embedded via OpenRouter",
+        "split": "43 fixed private questions; synthetic wind-energy warehouse19.9Mrows/44tables; one exam per model",
+        "tool_access": "Four read-only analytics tools: list datasets, SQL queries, draw charts, show tables",
+        "budget": "Source-native configuration; reasoning effort and output budget undisclosed"
+      },
+      "source_model_id": "Gemini 4 Carbon",
+      "source_row": [
+        "Gemini 4 Carbon",
+        "Nov 9, 2026",
+        "42/43 (A+)",
+        "$11.55 ($0.21)",
+        "29.5M",
+        "93 s / 2.5 min",
+        "1 h 48 min"
+      ],
+      "source_row_release_date": "Nov 9, 2026",
+      "source_row_release_date_is_evaluation_date": false
+    },
+    {
+      "model": {
+        "id": "plotly-analytics-853a81ae7a8f",
+        "name": "GPT-6.1 Terra",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 40,
+      "source_id": "leaderboard",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Plotly Studio Embedded via OpenRouter",
+        "split": "43 fixed private questions; synthetic wind-energy warehouse19.9Mrows/44tables; one exam per model",
+        "tool_access": "Four read-only analytics tools: list datasets, SQL queries, draw charts, show tables",
+        "budget": "Source-native configuration; reasoning effort and output budget undisclosed"
+      },
+      "source_model_id": "GPT-6.1 Terra",
+      "source_row": [
+        "GPT-6.1 Terra",
+        "Oct 26, 2026",
+        "40/43 (A)",
+        "$1.31 ($0.024)",
+        "6.7M",
+        "15 s / 24 s",
+        "17 min"
+      ],
+      "source_row_release_date": "Oct 26, 2026",
+      "source_row_release_date_is_evaluation_date": false
+    },
+    {
+      "model": {
+        "id": "plotly-analytics-a94250b15485",
+        "name": "Kimi K3.1 Pro",
+        "provider": "Moonshot AI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 42,
+      "source_id": "leaderboard",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Plotly Studio Embedded via OpenRouter",
+        "split": "43 fixed private questions; synthetic wind-energy warehouse19.9Mrows/44tables; one exam per model",
+        "tool_access": "Four read-only analytics tools: list datasets, SQL queries, draw charts, show tables",
+        "budget": "Source-native configuration; reasoning effort and output budget undisclosed"
+      },
+      "source_model_id": "Kimi K3.1 Pro",
+      "source_row": [
+        "Kimi K3.1 Pro†",
+        "Oct 23, 2026",
+        "42/43 (A+)",
+        "$13.47 ($0.14)",
+        "19.0M",
+        "2.5 min / 4.8 min",
+        "3 h 27 min"
+      ],
+      "source_row_release_date": "Oct 23, 2026",
+      "source_row_release_date_is_evaluation_date": false
+    },
+    {
+      "model": {
+        "id": "plotly-analytics-4ce5ae171975",
+        "name": "Gemini 4 Argon",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 41,
+      "source_id": "leaderboard",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Plotly Studio Embedded via OpenRouter",
+        "split": "43 fixed private questions; synthetic wind-energy warehouse19.9Mrows/44tables; one exam per model",
+        "tool_access": "Four read-only analytics tools: list datasets, SQL queries, draw charts, show tables",
+        "budget": "Source-native configuration; reasoning effort and output budget undisclosed"
+      },
+      "source_model_id": "Gemini 4 Argon",
+      "source_row": [
+        "Gemini 4 Argon",
+        "Oct 13, 2026",
+        "41/43 (A)",
+        "$13.47 ($0.17)",
+        "21.9M",
+        "23 s / 62 s",
+        "45 min"
+      ],
+      "source_row_release_date": "Oct 13, 2026",
+      "source_row_release_date_is_evaluation_date": false
+    },
+    {
+      "model": {
+        "id": "plotly-analytics-011da203aeec",
+        "name": "Claude Haiku 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 37,
+      "source_id": "leaderboard",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Plotly Studio Embedded via OpenRouter",
+        "split": "43 fixed private questions; synthetic wind-energy warehouse19.9Mrows/44tables; one exam per model",
+        "tool_access": "Four read-only analytics tools: list datasets, SQL queries, draw charts, show tables",
+        "budget": "Source-native configuration; reasoning effort and output budget undisclosed"
+      },
+      "source_model_id": "Claude Haiku 5.5",
+      "source_row": [
+        "Claude Haiku 5.5",
+        "Oct 7, 2026",
+        "37/43 (B)",
+        "$0.38 ($0.007)",
+        "7.8M",
+        "14 s / 21 s",
+        "15 min"
+      ],
+      "source_row_release_date": "Oct 7, 2026",
+      "source_row_release_date_is_evaluation_date": false
+    },
+    {
+      "model": {
+        "id": "plotly-analytics-21d97601528d",
+        "name": "Claude Sonnet 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 38,
+      "source_id": "leaderboard",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Plotly Studio Embedded via OpenRouter",
+        "split": "43 fixed private questions; synthetic wind-energy warehouse19.9Mrows/44tables; one exam per model",
+        "tool_access": "Four read-only analytics tools: list datasets, SQL queries, draw charts, show tables",
+        "budget": "Source-native configuration; reasoning effort and output budget undisclosed"
+      },
+      "source_model_id": "Claude Sonnet 5.5",
+      "source_row": [
+        "Claude Sonnet 5.5",
+        "Sep 28, 2026",
+        "38/43 (B+)",
+        "$7.30 ($0.14)",
+        "8.4M",
+        "18 s / 30 s",
+        "21 min"
+      ],
+      "source_row_release_date": "Sep 28, 2026",
+      "source_row_release_date_is_evaluation_date": false
+    },
+    {
+      "model": {
+        "id": "plotly-analytics-9243bbfe2cfe",
+        "name": "Claude Opus 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 41,
+      "source_id": "leaderboard",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Plotly Studio Embedded via OpenRouter",
+        "split": "43 fixed private questions; synthetic wind-energy warehouse19.9Mrows/44tables; one exam per model",
+        "tool_access": "Four read-only analytics tools: list datasets, SQL queries, draw charts, show tables",
+        "budget": "Source-native configuration; reasoning effort and output budget undisclosed"
+      },
+      "source_model_id": "Claude Opus 5.5",
+      "source_row": [
+        "Claude Opus 5.5",
+        "Sep 22, 2026",
+        "41/43 (A)",
+        "$13.31 ($0.27)",
+        "9.3M",
+        "27 s / 37 s",
+        "26 min"
+      ],
+      "source_row_release_date": "Sep 22, 2026",
+      "source_row_release_date_is_evaluation_date": false
+    },
+    {
+      "model": {
+        "id": "plotly-analytics-709ce6763184",
+        "name": "GPT-6 Luna",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 38,
+      "source_id": "leaderboard",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Plotly Studio Embedded via OpenRouter",
+        "split": "43 fixed private questions; synthetic wind-energy warehouse19.9Mrows/44tables; one exam per model",
+        "tool_access": "Four read-only analytics tools: list datasets, SQL queries, draw charts, show tables",
+        "budget": "Source-native configuration; reasoning effort and output budget undisclosed"
+      },
+      "source_model_id": "GPT-6 Luna",
+      "source_row": [
+        "GPT-6 Luna",
+        "Sep 22, 2026",
+        "38/43 (B+)",
+        "$0.13 ($0.002)",
+        "5.6M",
+        "18 s / 27 s",
+        "19 min"
+      ],
+      "source_row_release_date": "Sep 22, 2026",
+      "source_row_release_date_is_evaluation_date": false
+    },
+    {
+      "model": {
+        "id": "plotly-analytics-0848fce822d5",
+        "name": "Grok 4.7",
+        "provider": "xAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 42,
+      "source_id": "leaderboard",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Plotly Studio Embedded via OpenRouter",
+        "split": "43 fixed private questions; synthetic wind-energy warehouse19.9Mrows/44tables; one exam per model",
+        "tool_access": "Four read-only analytics tools: list datasets, SQL queries, draw charts, show tables",
+        "budget": "Source-native configuration; reasoning effort and output budget undisclosed"
+      },
+      "source_model_id": "Grok 4.7",
+      "source_row": [
+        "Grok 4.7",
+        "Sep 21, 2026",
+        "42/43 (A+)",
+        "$7.85 ($0.12)",
+        "10.0M",
+        "38 s / 63 s",
+        "45 min"
+      ],
+      "source_row_release_date": "Sep 21, 2026",
+      "source_row_release_date_is_evaluation_date": false
+    }
+  ],
+  "authors": [
+    "Chris Parmer",
+    "Plotly",
+    "Mila researchers"
+  ]
+}

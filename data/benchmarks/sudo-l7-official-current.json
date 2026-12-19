@@ -1,0 +1,462 @@
+{
+  "schema_version": 1,
+  "id": "sudo-l7-official-current",
+  "family_id": "sudo-l7",
+  "name": "sudo L7",
+  "version": "Live official board snapshot2026-12-19",
+  "description": "Staff-level software engineering tasks, evaluated on successful attempts meeting gating criteria.",
+  "category": "Coding / agents",
+  "homepage": "https://surgehq.ai/benchmarks/sudo-l7",
+  "status": "collected",
+  "metric": {
+    "name": "attempt_pass_rate",
+    "unit": "percent",
+    "higher_is_better": true,
+    "min": 0,
+    "max": 100
+  },
+  "activity": {
+    "date": null,
+    "evidence_url": null,
+    "kind": "dated_activity_not_verified"
+  },
+  "sources": [
+    {
+      "id": "sudo-l7-official-current-primary",
+      "url": "https://surgehq.ai/benchmarks/sudo-l7",
+      "retrieved_at": "2026-12-19T05:55:13.214311+00:00",
+      "license": "unknown; published score reuse terms require review",
+      "source_sha256": "a0dc39161d0f765b49201df18ac46a016168c5594fb5790be46f578e16231704",
+      "retrieved_bytes": 739188,
+      "attribution": "Source: surgehq.ai"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "native-claude-fable-5-2-max-claude-code",
+        "name": "Claude Fable 5.2",
+        "provider": "Anthropic",
+        "reasoning_effort": "max"
+      },
+      "value": 52.2,
+      "source_id": "sudo-l7-official-current-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Claude Code",
+        "split": "Official whole benchmark",
+        "tool_access": "Source native tools",
+        "budget": "60 tasks; three attempts each; five-hour limit; endpoint-only network",
+        "source_reasoning_setting": "Adaptive/Max",
+        "fallback_policy": "Source native; not asserted to equal AA Default Fallback"
+      },
+      "source_configuration": {
+        "checkpoint": "Claude Fable 5.2",
+        "reasoning_setting": "Adaptive/Max",
+        "serving_origin": "Native benchmark publisher",
+        "fallback_disclosed": false
+      }
+    },
+    {
+      "model": {
+        "id": "native-claude-sonnet-5-5-max-claude-code",
+        "name": "Claude Sonnet 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "max"
+      },
+      "value": 50.6,
+      "source_id": "sudo-l7-official-current-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Claude Code",
+        "split": "Official whole benchmark",
+        "tool_access": "Source native tools",
+        "budget": "60 tasks; three attempts each; five-hour limit; endpoint-only network",
+        "source_reasoning_setting": "Adaptive/Max",
+        "fallback_policy": "Source native; not asserted to equal AA Default Fallback"
+      },
+      "source_configuration": {
+        "checkpoint": "Claude Sonnet 5.5",
+        "reasoning_setting": "Adaptive/Max",
+        "serving_origin": "Native benchmark publisher",
+        "fallback_disclosed": false
+      }
+    },
+    {
+      "model": {
+        "id": "native-claude-opus-5-5-max-claude-code",
+        "name": "Claude Opus 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "max"
+      },
+      "value": 46.1,
+      "source_id": "sudo-l7-official-current-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Claude Code",
+        "split": "Official whole benchmark",
+        "tool_access": "Source native tools",
+        "budget": "60 tasks; three attempts each; five-hour limit; endpoint-only network",
+        "source_reasoning_setting": "Adaptive/Max",
+        "fallback_policy": "Source native; not asserted to equal AA Default Fallback"
+      },
+      "source_configuration": {
+        "checkpoint": "Claude Opus 5.5",
+        "reasoning_setting": "Adaptive/Max",
+        "serving_origin": "Native benchmark publisher",
+        "fallback_disclosed": false
+      }
+    },
+    {
+      "model": {
+        "id": "native-gpt-6-3-astra-max-codex",
+        "name": "GPT-6.3 Astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "value": 39.4,
+      "source_id": "sudo-l7-official-current-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Codex",
+        "split": "Official whole benchmark",
+        "tool_access": "Source native tools",
+        "budget": "60 tasks; three attempts each; five-hour limit; endpoint-only network",
+        "source_reasoning_setting": "Max reasoning",
+        "fallback_policy": "Source native; not asserted to equal AA Default Fallback"
+      },
+      "source_configuration": {
+        "checkpoint": "GPT-6.3 Astra",
+        "reasoning_setting": "Max reasoning",
+        "serving_origin": "Native benchmark publisher",
+        "fallback_disclosed": false
+      }
+    },
+    {
+      "model": {
+        "id": "native-gpt-6-2-astra-max-codex",
+        "name": "GPT-6.2 Astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "value": 38.3,
+      "source_id": "sudo-l7-official-current-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Codex",
+        "split": "Official whole benchmark",
+        "tool_access": "Source native tools",
+        "budget": "60 tasks; three attempts each; five-hour limit; endpoint-only network",
+        "source_reasoning_setting": "Max reasoning",
+        "fallback_policy": "Source native; not asserted to equal AA Default Fallback"
+      },
+      "source_configuration": {
+        "checkpoint": "GPT-6.2 Astra",
+        "reasoning_setting": "Max reasoning",
+        "serving_origin": "Native benchmark publisher",
+        "fallback_disclosed": false
+      }
+    },
+    {
+      "model": {
+        "id": "native-gemini-4-neon-high-per-row-harness-undisclosed-developer-native-or-opencode",
+        "name": "Gemini 4 Neon",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "value": 38.3,
+      "source_id": "sudo-l7-official-current-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Per-row harness undisclosed; developer-native or OpenCode",
+        "split": "Official whole benchmark",
+        "tool_access": "Source native tools",
+        "budget": "60 tasks; three attempts each; five-hour limit; endpoint-only network",
+        "source_reasoning_setting": "High reasoning",
+        "fallback_policy": "Source native; not asserted to equal AA Default Fallback"
+      },
+      "source_configuration": {
+        "checkpoint": "Gemini 4 Neon",
+        "reasoning_setting": "High reasoning",
+        "serving_origin": "Native benchmark publisher",
+        "fallback_disclosed": false
+      }
+    },
+    {
+      "model": {
+        "id": "native-gpt-6-2-sol-max-codex",
+        "name": "GPT-6.2 Sol",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "value": 36.1,
+      "source_id": "sudo-l7-official-current-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Codex",
+        "split": "Official whole benchmark",
+        "tool_access": "Source native tools",
+        "budget": "60 tasks; three attempts each; five-hour limit; endpoint-only network",
+        "source_reasoning_setting": "Max reasoning",
+        "fallback_policy": "Source native; not asserted to equal AA Default Fallback"
+      },
+      "source_configuration": {
+        "checkpoint": "GPT-6.2 Sol",
+        "reasoning_setting": "Max reasoning",
+        "serving_origin": "Native benchmark publisher",
+        "fallback_disclosed": false
+      }
+    },
+    {
+      "model": {
+        "id": "native-gemini-4-hydrogen-xhigh-per-row-harness-undisclosed-developer-native-or-opencode",
+        "name": "Gemini 4 Hydrogen",
+        "provider": "Google",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 31.7,
+      "source_id": "sudo-l7-official-current-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Per-row harness undisclosed; developer-native or OpenCode",
+        "split": "Official whole benchmark",
+        "tool_access": "Source native tools",
+        "budget": "60 tasks; three attempts each; five-hour limit; endpoint-only network",
+        "source_reasoning_setting": "xHigh reasoning",
+        "fallback_policy": "Source native; not asserted to equal AA Default Fallback"
+      },
+      "source_configuration": {
+        "checkpoint": "Gemini 4 Hydrogen",
+        "reasoning_setting": "xHigh reasoning",
+        "serving_origin": "Native benchmark publisher",
+        "fallback_disclosed": false
+      }
+    },
+    {
+      "model": {
+        "id": "native-gemini-4-carbon-high-per-row-harness-undisclosed-developer-native-or-opencode",
+        "name": "Gemini 4 Carbon",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "value": 30.6,
+      "source_id": "sudo-l7-official-current-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Per-row harness undisclosed; developer-native or OpenCode",
+        "split": "Official whole benchmark",
+        "tool_access": "Source native tools",
+        "budget": "60 tasks; three attempts each; five-hour limit; endpoint-only network",
+        "source_reasoning_setting": "High reasoning",
+        "fallback_policy": "Source native; not asserted to equal AA Default Fallback"
+      },
+      "source_configuration": {
+        "checkpoint": "Gemini 4 Carbon",
+        "reasoning_setting": "High reasoning",
+        "serving_origin": "Native benchmark publisher",
+        "fallback_disclosed": false
+      }
+    },
+    {
+      "model": {
+        "id": "native-qwen4-max-xhigh-per-row-harness-undisclosed-developer-native-or-opencode",
+        "name": "Qwen4 Max",
+        "provider": "Alibaba",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 22.8,
+      "source_id": "sudo-l7-official-current-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Per-row harness undisclosed; developer-native or OpenCode",
+        "split": "Official whole benchmark",
+        "tool_access": "Source native tools",
+        "budget": "60 tasks; three attempts each; five-hour limit; endpoint-only network",
+        "source_reasoning_setting": "xHigh reasoning",
+        "fallback_policy": "Source native; not asserted to equal AA Default Fallback"
+      },
+      "source_configuration": {
+        "checkpoint": "Qwen4 Max",
+        "reasoning_setting": "xHigh reasoning",
+        "serving_origin": "Native benchmark publisher",
+        "fallback_disclosed": false
+      }
+    },
+    {
+      "model": {
+        "id": "native-kimi-k3-1-pro-max-per-row-harness-undisclosed-developer-native-or-opencode",
+        "name": "Kimi K3.1 Pro",
+        "provider": "Kimi",
+        "reasoning_effort": "max"
+      },
+      "value": 16.7,
+      "source_id": "sudo-l7-official-current-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Per-row harness undisclosed; developer-native or OpenCode",
+        "split": "Official whole benchmark",
+        "tool_access": "Source native tools",
+        "budget": "60 tasks; three attempts each; five-hour limit; endpoint-only network",
+        "source_reasoning_setting": "Max reasoning",
+        "fallback_policy": "Source native; not asserted to equal AA Default Fallback"
+      },
+      "source_configuration": {
+        "checkpoint": "Kimi K3.1 Pro",
+        "reasoning_setting": "Max reasoning",
+        "serving_origin": "Native benchmark publisher",
+        "fallback_disclosed": false
+      }
+    },
+    {
+      "model": {
+        "id": "native-gemini-4-argon-high-per-row-harness-undisclosed-developer-native-or-opencode",
+        "name": "Gemini 4 Argon",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "value": 16.1,
+      "source_id": "sudo-l7-official-current-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Per-row harness undisclosed; developer-native or OpenCode",
+        "split": "Official whole benchmark",
+        "tool_access": "Source native tools",
+        "budget": "60 tasks; three attempts each; five-hour limit; endpoint-only network",
+        "source_reasoning_setting": "High reasoning",
+        "fallback_policy": "Source native; not asserted to equal AA Default Fallback"
+      },
+      "source_configuration": {
+        "checkpoint": "Gemini 4 Argon",
+        "reasoning_setting": "High reasoning",
+        "serving_origin": "Native benchmark publisher",
+        "fallback_disclosed": false
+      }
+    },
+    {
+      "model": {
+        "id": "native-inkling-2-small-xhigh-per-row-harness-undisclosed-developer-native-or-opencode",
+        "name": "Inkling 2 Small",
+        "provider": "Thinking Machines",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 14.1,
+      "source_id": "sudo-l7-official-current-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Per-row harness undisclosed; developer-native or OpenCode",
+        "split": "Official whole benchmark",
+        "tool_access": "Source native tools",
+        "budget": "60 tasks; three attempts each; five-hour limit; endpoint-only network",
+        "source_reasoning_setting": "xHigh reasoning",
+        "fallback_policy": "Source native; not asserted to equal AA Default Fallback"
+      },
+      "source_configuration": {
+        "checkpoint": "Inkling 2 Small",
+        "reasoning_setting": "xHigh reasoning",
+        "serving_origin": "Native benchmark publisher",
+        "fallback_disclosed": false
+      }
+    },
+    {
+      "model": {
+        "id": "native-mistral-large-4-high-per-row-harness-undisclosed-developer-native-or-opencode",
+        "name": "Mistral Large 4",
+        "provider": "Mistral AI",
+        "reasoning_effort": "high"
+      },
+      "value": 13.9,
+      "source_id": "sudo-l7-official-current-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Per-row harness undisclosed; developer-native or OpenCode",
+        "split": "Official whole benchmark",
+        "tool_access": "Source native tools",
+        "budget": "60 tasks; three attempts each; five-hour limit; endpoint-only network",
+        "source_reasoning_setting": "High reasoning",
+        "fallback_policy": "Source native; not asserted to equal AA Default Fallback"
+      },
+      "source_configuration": {
+        "checkpoint": "Mistral Large 4",
+        "reasoning_setting": "High reasoning",
+        "serving_origin": "Native benchmark publisher",
+        "fallback_disclosed": false
+      }
+    },
+    {
+      "model": {
+        "id": "native-grok-4-7-xhigh-per-row-harness-undisclosed-developer-native-or-opencode",
+        "name": "Grok 4.7",
+        "provider": "SpaceXAI",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 12.2,
+      "source_id": "sudo-l7-official-current-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Per-row harness undisclosed; developer-native or OpenCode",
+        "split": "Official whole benchmark",
+        "tool_access": "Source native tools",
+        "budget": "60 tasks; three attempts each; five-hour limit; endpoint-only network",
+        "source_reasoning_setting": "xHigh reasoning",
+        "fallback_policy": "Source native; not asserted to equal AA Default Fallback"
+      },
+      "source_configuration": {
+        "checkpoint": "Grok 4.7",
+        "reasoning_setting": "xHigh reasoning",
+        "serving_origin": "Native benchmark publisher",
+        "fallback_disclosed": false
+      }
+    },
+    {
+      "model": {
+        "id": "native-gemini-3-8-flash-high-per-row-harness-undisclosed-developer-native-or-opencode",
+        "name": "Gemini 3.8 Flash",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "value": 10.6,
+      "source_id": "sudo-l7-official-current-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Per-row harness undisclosed; developer-native or OpenCode",
+        "split": "Official whole benchmark",
+        "tool_access": "Source native tools",
+        "budget": "60 tasks; three attempts each; five-hour limit; endpoint-only network",
+        "source_reasoning_setting": "High reasoning",
+        "fallback_policy": "Source native; not asserted to equal AA Default Fallback"
+      },
+      "source_configuration": {
+        "checkpoint": "Gemini 3.8 Flash",
+        "reasoning_setting": "High reasoning",
+        "serving_origin": "Native benchmark publisher",
+        "fallback_disclosed": false
+      }
+    }
+  ],
+  "normalization_evidence": {
+    "url": "https://surgehq.ai/benchmarks/sudo-l7",
+    "definition": "A success percentage or bounded correctness-gated reward averaged over the full benchmark. Fixed bounds 0 to 100; no sample-min/max rescaling."
+  },
+  "coverage_audit": {
+    "exact_current_checkpoint_count": 7,
+    "strict_default_effort_and_variant_count": 4,
+    "covered": [
+      "Fable5.2",
+      "Opus5.5",
+      "Astra6.3",
+      "Neon4",
+      "Carbon4",
+      "Sol6.2",
+      "KimiK3.1Pro"
+    ],
+    "missing": [
+      "DS1214"
+    ]
+  },
+  "collection_notes": [
+    "Source-published settings retained, including varying effort and harness. Unknown effort is never guessed.",
+    "Older or ambiguous checkpoints remain distinct from current exact checkpoints.",
+    "One overall metric per real benchmark family; no composite index or domain-subtask duplication.",
+    "The live leaderboard includes current model additions beyond the19-model paper table."
+  ]
+}

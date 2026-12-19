@@ -1,0 +1,216 @@
+{
+  "schema_version": 1,
+  "id": "hospital-bench-native-mean-current",
+  "family_id": "hospital-bench",
+  "name": "Hospital-bench — mean operational score",
+  "version": "Current author leaderboard snapshot 2026-12-19",
+  "description": "Administrative hospital operations in a simulated health system. Uses the published 48-task mean score; pass@1 and skill subscores remain the same family. No medical diagnosis or real patient data. Only the eight default models' published figures are cited here, with credit; see the source for the full leaderboard.",
+  "category": "Professional work",
+  "homepage": "https://zavo.ai/hospital-bench",
+  "status": "collected",
+  "metric": {
+    "name": "mean operational task score",
+    "unit": "percent",
+    "higher_is_better": true,
+    "min": 0,
+    "max": 100
+  },
+  "activity": {
+    "date": "2026-11-12",
+    "evidence_url": "https://zavo.ai/hospital-bench",
+    "kind": "current_primary_benchmark_specific_table_verified"
+  },
+  "sources": [
+    {
+      "id": "hospital-bench-native-mean-current-primary",
+      "url": "https://zavo.ai/hospital-bench",
+      "retrieved_at": "2026-12-19T07:26:09.795394+00:00",
+      "license": "Quoted figures only. Terms allow short excerpts of published research with clear attribution and a link (§10).",
+      "source_sha256": "99424bdb40ca3ddb6493f50587663bd3ee3abd4ce078d663ea6c69d62421f2c2",
+      "retrieved_bytes": 3616,
+      "attribution": "Zavo (zavo.ai), quoted with attribution; full results at the linked source"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "hospital-bench-native-mean-current-gpt-6-3-astra-high",
+        "name": "GPT-6.3 Astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "high"
+      },
+      "value": 67.1,
+      "source_id": "hospital-bench-native-mean-current-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Zavo Hospital-bench publisher agent harness; 131 tools across 13 simulated administrative apps",
+        "split": "48 administrative tasks in a simulated 320-bed hospital, four clinics and ten payers; 13 apps and 131 tools",
+        "budget": "Each task ran once; all 24 models at high reasoning effort; clock and tools governed by publisher environment",
+        "source_native_protocol": true
+      },
+      "source_configuration": {
+        "checkpoint": "GPT-6.3 Astra",
+        "source_display_name": "GPT-6.3 Astra",
+        "effort": "high",
+        "origin": "Native benchmark publisher",
+        "source_native_protocol": true
+      },
+      "source_model_name": "GPT-6.3 Astra"
+    },
+    {
+      "model": {
+        "id": "hospital-bench-native-mean-current-claude-fable-5-2-high",
+        "name": "Claude Fable 5.2",
+        "provider": "Anthropic",
+        "reasoning_effort": "high"
+      },
+      "value": 60.3,
+      "source_id": "hospital-bench-native-mean-current-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Zavo Hospital-bench publisher agent harness; 131 tools across 13 simulated administrative apps",
+        "split": "48 administrative tasks in a simulated 320-bed hospital, four clinics and ten payers; 13 apps and 131 tools",
+        "budget": "Each task ran once; all 24 models at high reasoning effort; clock and tools governed by publisher environment",
+        "source_native_protocol": true
+      },
+      "source_configuration": {
+        "checkpoint": "Claude Fable 5.2",
+        "source_display_name": "Claude Fable 5.2",
+        "effort": "high",
+        "origin": "Native benchmark publisher",
+        "source_native_protocol": true
+      },
+      "source_model_name": "Claude Fable 5.2"
+    },
+    {
+      "model": {
+        "id": "hospital-bench-native-mean-current-gemini-4-neon-high",
+        "name": "Gemini 4 Neon",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "value": 59.8,
+      "source_id": "hospital-bench-native-mean-current-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Zavo Hospital-bench publisher agent harness; 131 tools across 13 simulated administrative apps",
+        "split": "48 administrative tasks in a simulated 320-bed hospital, four clinics and ten payers; 13 apps and 131 tools",
+        "budget": "Each task ran once; all 24 models at high reasoning effort; clock and tools governed by publisher environment",
+        "source_native_protocol": true
+      },
+      "source_configuration": {
+        "checkpoint": "Gemini 4 Neon",
+        "source_display_name": "Gemini 4 Neon",
+        "effort": "high",
+        "origin": "Native benchmark publisher",
+        "source_native_protocol": true
+      },
+      "source_model_name": "Gemini 4 Neon"
+    },
+    {
+      "model": {
+        "id": "hospital-bench-native-mean-current-gpt-6-2-sol-high",
+        "name": "GPT-6.2 Sol",
+        "provider": "OpenAI",
+        "reasoning_effort": "high"
+      },
+      "value": 57.6,
+      "source_id": "hospital-bench-native-mean-current-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Zavo Hospital-bench publisher agent harness; 131 tools across 13 simulated administrative apps",
+        "split": "48 administrative tasks in a simulated 320-bed hospital, four clinics and ten payers; 13 apps and 131 tools",
+        "budget": "Each task ran once; all 24 models at high reasoning effort; clock and tools governed by publisher environment",
+        "source_native_protocol": true
+      },
+      "source_configuration": {
+        "checkpoint": "GPT-6.2 Sol",
+        "source_display_name": "GPT-6.2 Sol",
+        "effort": "high",
+        "origin": "Native benchmark publisher",
+        "source_native_protocol": true
+      },
+      "source_model_name": "GPT-6.2 Sol"
+    },
+    {
+      "model": {
+        "id": "hospital-bench-native-mean-current-claude-opus-5-5-high",
+        "name": "Claude Opus 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "high"
+      },
+      "value": 55.6,
+      "source_id": "hospital-bench-native-mean-current-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Zavo Hospital-bench publisher agent harness; 131 tools across 13 simulated administrative apps",
+        "split": "48 administrative tasks in a simulated 320-bed hospital, four clinics and ten payers; 13 apps and 131 tools",
+        "budget": "Each task ran once; all 24 models at high reasoning effort; clock and tools governed by publisher environment",
+        "source_native_protocol": true
+      },
+      "source_configuration": {
+        "checkpoint": "Claude Opus 5.5",
+        "source_display_name": "Claude Opus 5.5",
+        "effort": "high",
+        "origin": "Native benchmark publisher",
+        "source_native_protocol": true
+      },
+      "source_model_name": "Claude Opus 5.5"
+    },
+    {
+      "model": {
+        "id": "hospital-bench-native-mean-current-gemini-4-carbon-high",
+        "name": "Gemini 4 Carbon",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "value": 43.5,
+      "source_id": "hospital-bench-native-mean-current-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Zavo Hospital-bench publisher agent harness; 131 tools across 13 simulated administrative apps",
+        "split": "48 administrative tasks in a simulated 320-bed hospital, four clinics and ten payers; 13 apps and 131 tools",
+        "budget": "Each task ran once; all 24 models at high reasoning effort; clock and tools governed by publisher environment",
+        "source_native_protocol": true
+      },
+      "source_configuration": {
+        "checkpoint": "Gemini 4 Carbon",
+        "source_display_name": "Gemini 4 Carbon",
+        "effort": "high",
+        "origin": "Native benchmark publisher",
+        "source_native_protocol": true
+      },
+      "source_model_name": "Gemini 4 Carbon"
+    },
+    {
+      "model": {
+        "id": "hospital-bench-native-mean-current-kimi-k3-1-pro-high",
+        "name": "Kimi K3.1 Pro",
+        "provider": "Kimi",
+        "reasoning_effort": "high"
+      },
+      "value": 38.0,
+      "source_id": "hospital-bench-native-mean-current-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Zavo Hospital-bench publisher agent harness; 131 tools across 13 simulated administrative apps",
+        "split": "48 administrative tasks in a simulated 320-bed hospital, four clinics and ten payers; 13 apps and 131 tools",
+        "budget": "Each task ran once; all 24 models at high reasoning effort; clock and tools governed by publisher environment",
+        "source_native_protocol": true
+      },
+      "source_configuration": {
+        "checkpoint": "Kimi K3.1 Pro",
+        "source_display_name": "Kimi K3.1 Pro",
+        "effort": "high",
+        "origin": "Native benchmark publisher",
+        "source_native_protocol": true
+      },
+      "source_model_name": "Kimi K3.1 Pro"
+    }
+  ],
+  "collection_notes": {
+    "coverage_policy": "At least six exact current default releases; older checkpoints remain excluded.",
+    "source_native_protocol": true,
+    "family_policy": "One independent benchmark family; metrics, subtasks, settings and sources do not create extra families."
+  }
+}

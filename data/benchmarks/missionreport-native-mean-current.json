@@ -1,0 +1,289 @@
+{
+  "schema_version": 1,
+  "id": "missionreport-native-mean-current",
+  "family_id": "missionreport",
+  "name": "MissionReport — Native mean score",
+  "version": "Native scoreboard updated 2026-12-18",
+  "description": "Government status-report writing from an expert assignment, working files and a Word template. Reward equals earned positive rubric points minus penalties, divided by positive available points, bounded 0–100; the headline averages task means over three reports. Current native mean-panel results are kept separate from Best@3 and the older nine-model narrative. No Kimi K3.1 Pro or DeepSeek 1214 result is present.",
+  "category": "Professional / government reporting",
+  "homepage": "https://www.micro1.ai/benchmarks/mission-report",
+  "status": "collected",
+  "metric": {
+    "name": "Mean report rubric reward",
+    "unit": "percent",
+    "higher_is_better": true,
+    "min": 0,
+    "max": 100
+  },
+  "activity": {
+    "date": "2026-12-18",
+    "evidence_url": "https://www.micro1.ai/benchmarks/mission-report",
+    "kind": "Explicit native scoreboard update"
+  },
+  "sources": [
+    {
+      "id": "publisher",
+      "url": "https://www.micro1.ai/benchmarks/mission-report",
+      "retrieved_at": "2026-12-19T07:28:19.571243+00:00",
+      "license": "unknown",
+      "source_sha256": "0014994a49dd51395787851f75876502ab4095c2d56676c9246a23bc921b1746",
+      "extraction": "Published aggregate results only; original full document hash retained in snapshot.",
+      "retrieved_bytes": 1782,
+      "attribution": "Source: micro1.ai"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "six-pro-664d116d9c9a842156",
+        "name": "Gemini 4 Neon",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 69.0,
+      "source_id": "publisher",
+      "evaluation_date": null,
+      "source_model_name": "Gemini 4 Neon",
+      "protocol": {
+        "harness": "micro1 MissionReport native sandbox and Word report evaluator",
+        "split": "20 expert-authored government status-report tasks; mean of three reports per task",
+        "tool_access": "Publisher source protocol; aggregate collection only, no model or benchmark execution",
+        "budget": "Three reports per task; newer per-model leaderboard rows do not disclose effort"
+      }
+    },
+    {
+      "model": {
+        "id": "six-pro-ee5eeaf4f88ec5d50f",
+        "name": "GPT-6.3 Astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 66.6,
+      "source_id": "publisher",
+      "evaluation_date": null,
+      "source_model_name": "GPT-6.3 Astra",
+      "protocol": {
+        "harness": "micro1 MissionReport native sandbox and Word report evaluator",
+        "split": "20 expert-authored government status-report tasks; mean of three reports per task",
+        "tool_access": "Publisher source protocol; aggregate collection only, no model or benchmark execution",
+        "budget": "Three reports per task; newer per-model leaderboard rows do not disclose effort"
+      }
+    },
+    {
+      "model": {
+        "id": "six-pro-4c90ebe761aa65d685",
+        "name": "GPT-6.2 Sol",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 65.0,
+      "source_id": "publisher",
+      "evaluation_date": null,
+      "source_model_name": "GPT-6.2 Sol",
+      "protocol": {
+        "harness": "micro1 MissionReport native sandbox and Word report evaluator",
+        "split": "20 expert-authored government status-report tasks; mean of three reports per task",
+        "tool_access": "Publisher source protocol; aggregate collection only, no model or benchmark execution",
+        "budget": "Three reports per task; newer per-model leaderboard rows do not disclose effort"
+      }
+    },
+    {
+      "model": {
+        "id": "six-pro-abe72d5164b3599152",
+        "name": "Gemini 4 Carbon",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 64.8,
+      "source_id": "publisher",
+      "evaluation_date": null,
+      "source_model_name": "Gemini 4 Carbon",
+      "protocol": {
+        "harness": "micro1 MissionReport native sandbox and Word report evaluator",
+        "split": "20 expert-authored government status-report tasks; mean of three reports per task",
+        "tool_access": "Publisher source protocol; aggregate collection only, no model or benchmark execution",
+        "budget": "Three reports per task; newer per-model leaderboard rows do not disclose effort"
+      }
+    },
+    {
+      "model": {
+        "id": "six-pro-78f59e07a5a845a685",
+        "name": "Gemini 4 Argon",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 64.1,
+      "source_id": "publisher",
+      "evaluation_date": null,
+      "source_model_name": "Gemini 4 Argon",
+      "protocol": {
+        "harness": "micro1 MissionReport native sandbox and Word report evaluator",
+        "split": "20 expert-authored government status-report tasks; mean of three reports per task",
+        "tool_access": "Publisher source protocol; aggregate collection only, no model or benchmark execution",
+        "budget": "Three reports per task; newer per-model leaderboard rows do not disclose effort"
+      }
+    },
+    {
+      "model": {
+        "id": "six-pro-a88a027961c589df0c",
+        "name": "Claude Sonnet 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 63.8,
+      "source_id": "publisher",
+      "evaluation_date": null,
+      "source_model_name": "Claude Sonnet 5.5",
+      "protocol": {
+        "harness": "micro1 MissionReport native sandbox and Word report evaluator",
+        "split": "20 expert-authored government status-report tasks; mean of three reports per task",
+        "tool_access": "Publisher source protocol; aggregate collection only, no model or benchmark execution",
+        "budget": "Three reports per task; newer per-model leaderboard rows do not disclose effort"
+      }
+    },
+    {
+      "model": {
+        "id": "six-pro-b0513aa1bb9618a51d",
+        "name": "Claude Fable 5.2",
+        "provider": "Anthropic",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 63.8,
+      "source_id": "publisher",
+      "evaluation_date": null,
+      "source_model_name": "Claude Fable 5.2",
+      "protocol": {
+        "harness": "micro1 MissionReport native sandbox and Word report evaluator",
+        "split": "20 expert-authored government status-report tasks; mean of three reports per task",
+        "tool_access": "Publisher source protocol; aggregate collection only, no model or benchmark execution",
+        "budget": "Three reports per task; newer per-model leaderboard rows do not disclose effort"
+      }
+    },
+    {
+      "model": {
+        "id": "six-pro-6fb3dc0b2e8dfa6e98",
+        "name": "GPT-6.2 Astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 63.6,
+      "source_id": "publisher",
+      "evaluation_date": null,
+      "source_model_name": "GPT-6.2 Astra",
+      "protocol": {
+        "harness": "micro1 MissionReport native sandbox and Word report evaluator",
+        "split": "20 expert-authored government status-report tasks; mean of three reports per task",
+        "tool_access": "Publisher source protocol; aggregate collection only, no model or benchmark execution",
+        "budget": "Three reports per task; newer per-model leaderboard rows do not disclose effort"
+      }
+    },
+    {
+      "model": {
+        "id": "six-pro-0f22d838354bb71c7f",
+        "name": "Claude Opus 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 63.5,
+      "source_id": "publisher",
+      "evaluation_date": null,
+      "source_model_name": "Claude Opus 5.5",
+      "protocol": {
+        "harness": "micro1 MissionReport native sandbox and Word report evaluator",
+        "split": "20 expert-authored government status-report tasks; mean of three reports per task",
+        "tool_access": "Publisher source protocol; aggregate collection only, no model or benchmark execution",
+        "budget": "Three reports per task; newer per-model leaderboard rows do not disclose effort"
+      }
+    },
+    {
+      "model": {
+        "id": "six-pro-6bf22e6ce4abc1d6e6",
+        "name": "Muse Wonder",
+        "provider": "Meta",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 62.1,
+      "source_id": "publisher",
+      "evaluation_date": null,
+      "source_model_name": "Muse Wonder",
+      "protocol": {
+        "harness": "micro1 MissionReport native sandbox and Word report evaluator",
+        "split": "20 expert-authored government status-report tasks; mean of three reports per task",
+        "tool_access": "Publisher source protocol; aggregate collection only, no model or benchmark execution",
+        "budget": "Three reports per task; newer per-model leaderboard rows do not disclose effort"
+      }
+    },
+    {
+      "model": {
+        "id": "six-pro-81f5387ac33291113b",
+        "name": "Gemini 4 Hydrogen",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 60.6,
+      "source_id": "publisher",
+      "evaluation_date": null,
+      "source_model_name": "Gemini 4 Hydrogen",
+      "protocol": {
+        "harness": "micro1 MissionReport native sandbox and Word report evaluator",
+        "split": "20 expert-authored government status-report tasks; mean of three reports per task",
+        "tool_access": "Publisher source protocol; aggregate collection only, no model or benchmark execution",
+        "budget": "Three reports per task; newer per-model leaderboard rows do not disclose effort"
+      }
+    },
+    {
+      "model": {
+        "id": "six-pro-c9dd492c52a8360d9d",
+        "name": "Grok 4.7",
+        "provider": "xAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 59.5,
+      "source_id": "publisher",
+      "evaluation_date": null,
+      "source_model_name": "Grok 4.7",
+      "protocol": {
+        "harness": "micro1 MissionReport native sandbox and Word report evaluator",
+        "split": "20 expert-authored government status-report tasks; mean of three reports per task",
+        "tool_access": "Publisher source protocol; aggregate collection only, no model or benchmark execution",
+        "budget": "Three reports per task; newer per-model leaderboard rows do not disclose effort"
+      }
+    },
+    {
+      "model": {
+        "id": "six-pro-3e1ac7d167001705d1",
+        "name": "GPT-6.1 Terra",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 55.8,
+      "source_id": "publisher",
+      "evaluation_date": null,
+      "source_model_name": "GPT-6.1 Terra",
+      "protocol": {
+        "harness": "micro1 MissionReport native sandbox and Word report evaluator",
+        "split": "20 expert-authored government status-report tasks; mean of three reports per task",
+        "tool_access": "Publisher source protocol; aggregate collection only, no model or benchmark execution",
+        "budget": "Three reports per task; newer per-model leaderboard rows do not disclose effort"
+      }
+    },
+    {
+      "model": {
+        "id": "six-pro-60bd8987424a71298a",
+        "name": "Gemini 3.8 Flash",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 54.3,
+      "source_id": "publisher",
+      "evaluation_date": null,
+      "source_model_name": "Gemini 3.8 Flash",
+      "protocol": {
+        "harness": "micro1 MissionReport native sandbox and Word report evaluator",
+        "split": "20 expert-authored government status-report tasks; mean of three reports per task",
+        "tool_access": "Publisher source protocol; aggregate collection only, no model or benchmark execution",
+        "budget": "Three reports per task; newer per-model leaderboard rows do not disclose effort"
+      }
+    }
+  ]
+}

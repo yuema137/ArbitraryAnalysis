@@ -1,0 +1,728 @@
+{
+  "schema_version": 1,
+  "id": "mysterymechanism-v1-vals",
+  "family_id": "mysterymechanism",
+  "name": "MysteryMechanism v1 (Vals)",
+  "version": "1 / official overall snapshot updated 2026-12-11",
+  "description": "Accuracy of functional recovery across 222 private mechanisms; the official overall leaderboard evaluates active experimental discovery. Source update date is not treated as an individual evaluation date. Exact effort differences are preserved.",
+  "category": "Science / research",
+  "homepage": "https://www.vals.ai/benchmarks/mysterymechanism",
+  "status": "collected",
+  "metric": {
+    "name": "functional_recovery_accuracy",
+    "unit": "percentage_points",
+    "higher_is_better": true,
+    "min": 0,
+    "max": 100
+  },
+  "activity": {
+    "date": "2026-12-11",
+    "evidence_url": "https://www.vals.ai/benchmarks/mysterymechanism",
+    "kind": "published_score_update"
+  },
+  "sources": [
+    {
+      "id": "vals-mysterymechanism-2026-12-11",
+      "url": "https://www.vals.ai/_astro/benchmark_view_mysterymechanism.ph5JPDF1.js?dpl=dpl_7eTECw6swbe3o56QbgHXtaY4pq3S",
+      "retrieved_at": "2026-12-19T04:52:55.478172+00:00",
+      "license": "unknown; official site footer states all rights reserved; result redistribution terms require review",
+      "source_sha256": "41c8cef2244027a813009dcd2a6ce5dc6865b574a99e496f5481cb6bf824535d",
+      "leaderboard_url": "https://www.vals.ai/benchmarks/mysterymechanism",
+      "retrieved_bytes": 25116,
+      "attribution": "Source: vals.ai"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "gpt-6-3-astra",
+        "name": "GPT-6.3 Astra (max)",
+        "provider": "OpenAI",
+        "reasoning_effort": "max",
+        "source_model_key": "openai/gpt-6.3-astra",
+        "source_effort_field": "reasoning_effort"
+      },
+      "value": 60.811,
+      "source_id": "vals-mysterymechanism-2026-12-11",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "undisclosed",
+        "split": "222 private mechanisms; official overall leaderboard",
+        "tool_access": "Persistent shell; no internet; active experimental queries",
+        "budget": "2d+1 experiments for d-dimensional mechanisms; max_output_tokens=128000"
+      },
+      "source_settings": {
+        "temperature": null,
+        "top_p": null,
+        "max_output_tokens": 128000,
+        "reasoning": null,
+        "reasoning_effort": "max",
+        "verbosity": null,
+        "compute_effort": null,
+        "harness": null
+      },
+      "uncertainty": {
+        "stderr": 3.284,
+        "unit": "percentage_points"
+      },
+      "source_updated_date": "2026-12-11"
+    },
+    {
+      "model": {
+        "id": "vals-openai-gpt-6-2-astra-reasoning-effort-max",
+        "name": "openai/gpt-6.2-astra (reasoning_effort=max)",
+        "provider": "OpenAI",
+        "reasoning_effort": "max",
+        "source_model_key": "openai/gpt-6.2-astra",
+        "source_effort_field": "reasoning_effort"
+      },
+      "value": 53.153,
+      "source_id": "vals-mysterymechanism-2026-12-11",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "undisclosed",
+        "split": "222 private mechanisms; official overall leaderboard",
+        "tool_access": "Persistent shell; no internet; active experimental queries",
+        "budget": "2d+1 experiments for d-dimensional mechanisms; max_output_tokens=128000"
+      },
+      "source_settings": {
+        "temperature": null,
+        "top_p": null,
+        "max_output_tokens": 128000,
+        "reasoning": null,
+        "reasoning_effort": "max",
+        "verbosity": null,
+        "compute_effort": null,
+        "harness": null
+      },
+      "uncertainty": {
+        "stderr": 3.357,
+        "unit": "percentage_points"
+      },
+      "source_updated_date": "2026-12-11"
+    },
+    {
+      "model": {
+        "id": "vals-anthropic-claude-fable-5-2-compute-effort-high",
+        "name": "anthropic/claude-fable-5-2 (compute_effort=high)",
+        "provider": "Anthropic",
+        "reasoning_effort": "high",
+        "source_model_key": "anthropic/claude-fable-5-2",
+        "source_effort_field": "compute_effort"
+      },
+      "value": 51.802,
+      "source_id": "vals-mysterymechanism-2026-12-11",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "undisclosed",
+        "split": "222 private mechanisms; official overall leaderboard",
+        "tool_access": "Persistent shell; no internet; active experimental queries",
+        "budget": "2d+1 experiments for d-dimensional mechanisms; max_output_tokens=128000"
+      },
+      "source_settings": {
+        "temperature": null,
+        "top_p": null,
+        "max_output_tokens": 128000,
+        "reasoning": null,
+        "reasoning_effort": null,
+        "verbosity": null,
+        "compute_effort": "high",
+        "harness": null
+      },
+      "uncertainty": {
+        "stderr": 3.361,
+        "unit": "percentage_points"
+      },
+      "source_updated_date": "2026-12-11"
+    },
+    {
+      "model": {
+        "id": "claude-opus-5-5",
+        "name": "Claude Opus 5.5 (max)",
+        "provider": "Anthropic",
+        "reasoning_effort": "max",
+        "source_model_key": "anthropic/claude-opus-5-5",
+        "source_effort_field": "compute_effort"
+      },
+      "value": 49.55,
+      "source_id": "vals-mysterymechanism-2026-12-11",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "undisclosed",
+        "split": "222 private mechanisms; official overall leaderboard",
+        "tool_access": "Persistent shell; no internet; active experimental queries",
+        "budget": "2d+1 experiments for d-dimensional mechanisms; max_output_tokens=128000"
+      },
+      "source_settings": {
+        "temperature": 1,
+        "top_p": null,
+        "max_output_tokens": 128000,
+        "reasoning": null,
+        "reasoning_effort": null,
+        "verbosity": null,
+        "compute_effort": "max",
+        "harness": null
+      },
+      "uncertainty": {
+        "stderr": 3.363,
+        "unit": "percentage_points"
+      },
+      "source_updated_date": "2026-12-11"
+    },
+    {
+      "model": {
+        "id": "claude-sonnet-5-5",
+        "name": "Claude Sonnet 5.5 (max)",
+        "provider": "Anthropic",
+        "reasoning_effort": "max",
+        "source_model_key": "anthropic/claude-sonnet-5-5",
+        "source_effort_field": "compute_effort"
+      },
+      "value": 49.099,
+      "source_id": "vals-mysterymechanism-2026-12-11",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "undisclosed",
+        "split": "222 private mechanisms; official overall leaderboard",
+        "tool_access": "Persistent shell; no internet; active experimental queries",
+        "budget": "2d+1 experiments for d-dimensional mechanisms; max_output_tokens=128000"
+      },
+      "source_settings": {
+        "temperature": 1,
+        "top_p": null,
+        "max_output_tokens": 128000,
+        "reasoning": null,
+        "reasoning_effort": null,
+        "verbosity": null,
+        "compute_effort": "max",
+        "harness": null
+      },
+      "uncertainty": {
+        "stderr": 3.363,
+        "unit": "percentage_points"
+      },
+      "source_updated_date": "2026-12-11"
+    },
+    {
+      "model": {
+        "id": "vals-google-gemini-4-argon-reasoning-effort-high",
+        "name": "google/gemini-4-argon (reasoning_effort=high)",
+        "provider": "Google",
+        "reasoning_effort": "high",
+        "source_model_key": "google/gemini-4-argon",
+        "source_effort_field": "reasoning_effort"
+      },
+      "value": 45.495,
+      "source_id": "vals-mysterymechanism-2026-12-11",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "undisclosed",
+        "split": "222 private mechanisms; official overall leaderboard",
+        "tool_access": "Persistent shell; no internet; active experimental queries",
+        "budget": "2d+1 experiments for d-dimensional mechanisms; max_output_tokens=262144"
+      },
+      "source_settings": {
+        "temperature": 1,
+        "top_p": null,
+        "max_output_tokens": 262144,
+        "reasoning": null,
+        "reasoning_effort": "high",
+        "verbosity": null,
+        "compute_effort": null,
+        "harness": null
+      },
+      "uncertainty": {
+        "stderr": 3.35,
+        "unit": "percentage_points"
+      },
+      "source_updated_date": "2026-12-11"
+    },
+    {
+      "model": {
+        "id": "gemini-4-neon",
+        "name": "Gemini 4 Neon (xhigh)",
+        "provider": "Google",
+        "reasoning_effort": "xhigh",
+        "source_model_key": "google/gemini-4-neon",
+        "source_effort_field": "reasoning_effort"
+      },
+      "value": 45.045,
+      "source_id": "vals-mysterymechanism-2026-12-11",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "undisclosed",
+        "split": "222 private mechanisms; official overall leaderboard",
+        "tool_access": "Persistent shell; no internet; active experimental queries",
+        "budget": "2d+1 experiments for d-dimensional mechanisms; max_output_tokens=1048576"
+      },
+      "source_settings": {
+        "temperature": null,
+        "top_p": null,
+        "max_output_tokens": 1048576,
+        "reasoning": null,
+        "reasoning_effort": "xhigh",
+        "verbosity": null,
+        "compute_effort": null,
+        "harness": null
+      },
+      "uncertainty": {
+        "stderr": 3.347,
+        "unit": "percentage_points"
+      },
+      "source_updated_date": "2026-12-11"
+    },
+    {
+      "model": {
+        "id": "gpt-6-2-sol",
+        "name": "GPT-6.2 Sol (max)",
+        "provider": "OpenAI",
+        "reasoning_effort": "max",
+        "source_model_key": "openai/gpt-6.2-sol",
+        "source_effort_field": "reasoning_effort"
+      },
+      "value": 36.937,
+      "source_id": "vals-mysterymechanism-2026-12-11",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "undisclosed",
+        "split": "222 private mechanisms; official overall leaderboard",
+        "tool_access": "Persistent shell; no internet; active experimental queries",
+        "budget": "2d+1 experiments for d-dimensional mechanisms; max_output_tokens=128000"
+      },
+      "source_settings": {
+        "temperature": null,
+        "top_p": null,
+        "max_output_tokens": 128000,
+        "reasoning": null,
+        "reasoning_effort": "max",
+        "verbosity": null,
+        "compute_effort": null,
+        "harness": null
+      },
+      "uncertainty": {
+        "stderr": 3.247,
+        "unit": "percentage_points"
+      },
+      "source_updated_date": "2026-12-11"
+    },
+    {
+      "model": {
+        "id": "vals-google-gemini-3-8-flash-reasoning-effort-high",
+        "name": "google/gemini-3.8-flash (reasoning_effort=high)",
+        "provider": "Google",
+        "reasoning_effort": "high",
+        "source_model_key": "google/gemini-3.8-flash",
+        "source_effort_field": "reasoning_effort"
+      },
+      "value": 36.486,
+      "source_id": "vals-mysterymechanism-2026-12-11",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "undisclosed",
+        "split": "222 private mechanisms; official overall leaderboard",
+        "tool_access": "Persistent shell; no internet; active experimental queries",
+        "budget": "2d+1 experiments for d-dimensional mechanisms; max_output_tokens=65536"
+      },
+      "source_settings": {
+        "temperature": 1,
+        "top_p": null,
+        "max_output_tokens": 65536,
+        "reasoning": null,
+        "reasoning_effort": "high",
+        "verbosity": null,
+        "compute_effort": null,
+        "harness": null
+      },
+      "uncertainty": {
+        "stderr": 3.238,
+        "unit": "percentage_points"
+      },
+      "source_updated_date": "2026-12-11"
+    },
+    {
+      "model": {
+        "id": "claude-haiku-5-5",
+        "name": "Claude Haiku 5.5 (max)",
+        "provider": "Anthropic",
+        "reasoning_effort": "max",
+        "source_model_key": "anthropic/claude-haiku-5-5",
+        "source_effort_field": "compute_effort"
+      },
+      "value": 35.135,
+      "source_id": "vals-mysterymechanism-2026-12-11",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "undisclosed",
+        "split": "222 private mechanisms; official overall leaderboard",
+        "tool_access": "Persistent shell; no internet; active experimental queries",
+        "budget": "2d+1 experiments for d-dimensional mechanisms; max_output_tokens=128000"
+      },
+      "source_settings": {
+        "temperature": null,
+        "top_p": null,
+        "max_output_tokens": 128000,
+        "reasoning": null,
+        "reasoning_effort": null,
+        "verbosity": null,
+        "compute_effort": "max",
+        "harness": null
+      },
+      "uncertainty": {
+        "stderr": 3.211,
+        "unit": "percentage_points"
+      },
+      "source_updated_date": "2026-12-11"
+    },
+    {
+      "model": {
+        "id": "muse-wonder",
+        "name": "Muse Wonder (max)",
+        "provider": "Meta",
+        "reasoning_effort": "max",
+        "source_model_key": "meta/muse-wonder",
+        "source_effort_field": "reasoning_effort"
+      },
+      "value": 27.477,
+      "source_id": "vals-mysterymechanism-2026-12-11",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "undisclosed",
+        "split": "222 private mechanisms; official overall leaderboard",
+        "tool_access": "Persistent shell; no internet; active experimental queries",
+        "budget": "2d+1 experiments for d-dimensional mechanisms; max_output_tokens=131072"
+      },
+      "source_settings": {
+        "temperature": 1,
+        "top_p": null,
+        "max_output_tokens": 131072,
+        "reasoning": null,
+        "reasoning_effort": "max",
+        "verbosity": null,
+        "compute_effort": null,
+        "harness": null
+      },
+      "uncertainty": {
+        "stderr": 3.003,
+        "unit": "percentage_points"
+      },
+      "source_updated_date": "2026-12-11"
+    },
+    {
+      "model": {
+        "id": "vals-kimi-kimi-k3-1-pro-reasoning-effort-max",
+        "name": "kimi/kimi-k3.1-pro (reasoning_effort=max)",
+        "provider": "Moonshot AI",
+        "reasoning_effort": "max",
+        "source_model_key": "kimi/kimi-k3.1-pro",
+        "source_effort_field": "reasoning_effort"
+      },
+      "value": 26.126,
+      "source_id": "vals-mysterymechanism-2026-12-11",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "undisclosed",
+        "split": "222 private mechanisms; official overall leaderboard",
+        "tool_access": "Persistent shell; no internet; active experimental queries",
+        "budget": "2d+1 experiments for d-dimensional mechanisms; max_output_tokens=262144"
+      },
+      "source_settings": {
+        "temperature": 1,
+        "top_p": 0.95,
+        "max_output_tokens": 262144,
+        "reasoning": null,
+        "reasoning_effort": "max",
+        "verbosity": null,
+        "compute_effort": null,
+        "harness": null
+      },
+      "uncertainty": {
+        "stderr": 2.955,
+        "unit": "percentage_points"
+      },
+      "source_updated_date": "2026-12-11"
+    },
+    {
+      "model": {
+        "id": "vals-thinkingmachines-inkling-2-small-reasoning-effort-0-99",
+        "name": "thinkingmachines/inkling-2-small (reasoning_effort=0.99)",
+        "provider": "Thinkingmachines",
+        "reasoning_effort": "0.99",
+        "source_model_key": "thinkingmachines/inkling-2-small",
+        "source_effort_field": "reasoning_effort"
+      },
+      "value": 25.225,
+      "source_id": "vals-mysterymechanism-2026-12-11",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "undisclosed",
+        "split": "222 private mechanisms; official overall leaderboard",
+        "tool_access": "Persistent shell; no internet; active experimental queries",
+        "budget": "2d+1 experiments for d-dimensional mechanisms; max_output_tokens=1024000"
+      },
+      "source_settings": {
+        "temperature": 1,
+        "top_p": 1,
+        "max_output_tokens": 1024000,
+        "reasoning": null,
+        "reasoning_effort": "0.99",
+        "verbosity": null,
+        "compute_effort": null,
+        "harness": null
+      },
+      "uncertainty": {
+        "stderr": 2.921,
+        "unit": "percentage_points"
+      },
+      "source_updated_date": "2026-12-11"
+    },
+    {
+      "model": {
+        "id": "grok-4-7",
+        "name": "Grok 4.7 (xhigh)",
+        "provider": "SpaceXAI",
+        "reasoning_effort": "xhigh",
+        "source_model_key": "grok/grok-4.7",
+        "source_effort_field": "reasoning_effort"
+      },
+      "value": 25.225,
+      "source_id": "vals-mysterymechanism-2026-12-11",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "undisclosed",
+        "split": "222 private mechanisms; official overall leaderboard",
+        "tool_access": "Persistent shell; no internet; active experimental queries",
+        "budget": "2d+1 experiments for d-dimensional mechanisms; max_output_tokens=None"
+      },
+      "source_settings": {
+        "temperature": 0.7,
+        "top_p": 0.95,
+        "max_output_tokens": null,
+        "reasoning": null,
+        "reasoning_effort": "xhigh",
+        "verbosity": null,
+        "compute_effort": null,
+        "harness": null
+      },
+      "uncertainty": {
+        "stderr": 2.921,
+        "unit": "percentage_points"
+      },
+      "source_updated_date": "2026-12-11"
+    },
+    {
+      "model": {
+        "id": "minimax-m4",
+        "name": "MiniMax-M4 (max)",
+        "provider": "MiniMax",
+        "reasoning_effort": "max",
+        "source_model_key": "minimax/MiniMax-M4",
+        "source_effort_field": "compute_effort"
+      },
+      "value": 22.072,
+      "source_id": "vals-mysterymechanism-2026-12-11",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "undisclosed",
+        "split": "222 private mechanisms; official overall leaderboard",
+        "tool_access": "Persistent shell; no internet; active experimental queries",
+        "budget": "2d+1 experiments for d-dimensional mechanisms; max_output_tokens=262144"
+      },
+      "source_settings": {
+        "temperature": 1,
+        "top_p": 0.95,
+        "max_output_tokens": 262144,
+        "reasoning": null,
+        "reasoning_effort": null,
+        "verbosity": null,
+        "compute_effort": "max",
+        "harness": null
+      },
+      "uncertainty": {
+        "stderr": 2.79,
+        "unit": "percentage_points"
+      },
+      "source_updated_date": "2026-12-11"
+    },
+    {
+      "model": {
+        "id": "gpt-6-luna",
+        "name": "GPT-6 Luna (max)",
+        "provider": "OpenAI",
+        "reasoning_effort": "max",
+        "source_model_key": "openai/gpt-6-luna",
+        "source_effort_field": "reasoning_effort"
+      },
+      "value": 19.369,
+      "source_id": "vals-mysterymechanism-2026-12-11",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "undisclosed",
+        "split": "222 private mechanisms; official overall leaderboard",
+        "tool_access": "Persistent shell; no internet; active experimental queries",
+        "budget": "2d+1 experiments for d-dimensional mechanisms; max_output_tokens=128000"
+      },
+      "source_settings": {
+        "temperature": null,
+        "top_p": null,
+        "max_output_tokens": 128000,
+        "reasoning": null,
+        "reasoning_effort": "max",
+        "verbosity": null,
+        "compute_effort": null,
+        "harness": null
+      },
+      "uncertainty": {
+        "stderr": 2.658,
+        "unit": "percentage_points"
+      },
+      "source_updated_date": "2026-12-11"
+    },
+    {
+      "model": {
+        "id": "vals-xiaomi-mimo-v2-6-pro-effort-undisclosed",
+        "name": "xiaomi/mimo-v2.6-pro (effort undisclosed)",
+        "provider": "Xiaomi",
+        "reasoning_effort": "undisclosed",
+        "source_model_key": "xiaomi/mimo-v2.6-pro",
+        "source_effort_field": null
+      },
+      "value": 15.315,
+      "source_id": "vals-mysterymechanism-2026-12-11",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "undisclosed",
+        "split": "222 private mechanisms; official overall leaderboard",
+        "tool_access": "Persistent shell; no internet; active experimental queries",
+        "budget": "2d+1 experiments for d-dimensional mechanisms; max_output_tokens=128000"
+      },
+      "source_settings": {
+        "temperature": 1,
+        "top_p": 0.95,
+        "max_output_tokens": 128000,
+        "reasoning": null,
+        "reasoning_effort": null,
+        "verbosity": null,
+        "compute_effort": null,
+        "harness": null
+      },
+      "uncertainty": {
+        "stderr": 2.423,
+        "unit": "percentage_points"
+      },
+      "source_updated_date": "2026-12-11"
+    },
+    {
+      "model": {
+        "id": "vals-mistralai-mistral-large-4-reasoning-effort-high",
+        "name": "mistralai/mistral-large-4 (reasoning_effort=high)",
+        "provider": "Mistral AI",
+        "reasoning_effort": "high",
+        "source_model_key": "mistralai/mistral-large-4",
+        "source_effort_field": "reasoning_effort"
+      },
+      "value": 12.162,
+      "source_id": "vals-mysterymechanism-2026-12-11",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "undisclosed",
+        "split": "222 private mechanisms; official overall leaderboard",
+        "tool_access": "Persistent shell; no internet; active experimental queries",
+        "budget": "2d+1 experiments for d-dimensional mechanisms; max_output_tokens=256000"
+      },
+      "source_settings": {
+        "temperature": 1,
+        "top_p": 0.95,
+        "max_output_tokens": 256000,
+        "reasoning": null,
+        "reasoning_effort": "high",
+        "verbosity": null,
+        "compute_effort": null,
+        "harness": null
+      },
+      "uncertainty": {
+        "stderr": 2.199,
+        "unit": "percentage_points"
+      },
+      "source_updated_date": "2026-12-11"
+    }
+  ],
+  "provenance": {
+    "collection_method": "Read official public website score-data module, parse its JSON.parse payload without executing code",
+    "reported_total_models": 39,
+    "source_update_date": "2026-12-11",
+    "base_model_mappings": [
+      {
+        "source_model_key": "openai/gpt-6.3-astra",
+        "base_model_id": "gpt-6-3-astra",
+        "confirmed_effort_field": "reasoning_effort",
+        "effort": "max"
+      },
+      {
+        "source_model_key": "anthropic/claude-opus-5-5",
+        "base_model_id": "claude-opus-5-5",
+        "confirmed_effort_field": "compute_effort",
+        "effort": "max"
+      },
+      {
+        "source_model_key": "anthropic/claude-sonnet-5-5",
+        "base_model_id": "claude-sonnet-5-5",
+        "confirmed_effort_field": "compute_effort",
+        "effort": "max"
+      },
+      {
+        "source_model_key": "google/gemini-4-neon",
+        "base_model_id": "gemini-4-neon",
+        "confirmed_effort_field": "reasoning_effort",
+        "effort": "xhigh"
+      },
+      {
+        "source_model_key": "openai/gpt-6.2-sol",
+        "base_model_id": "gpt-6-2-sol",
+        "confirmed_effort_field": "reasoning_effort",
+        "effort": "max"
+      },
+      {
+        "source_model_key": "anthropic/claude-haiku-5-5",
+        "base_model_id": "claude-haiku-5-5",
+        "confirmed_effort_field": "compute_effort",
+        "effort": "max"
+      },
+      {
+        "source_model_key": "meta/muse-wonder-full",
+        "base_model_id": "muse-wonder-full",
+        "confirmed_effort_field": "reasoning_effort",
+        "effort": "max"
+      },
+      {
+        "source_model_key": "meta/muse-wonder",
+        "base_model_id": "muse-wonder",
+        "confirmed_effort_field": "reasoning_effort",
+        "effort": "max"
+      },
+      {
+        "source_model_key": "grok/grok-4.7",
+        "base_model_id": "grok-4-7",
+        "confirmed_effort_field": "reasoning_effort",
+        "effort": "xhigh"
+      },
+      {
+        "source_model_key": "minimax/MiniMax-M4",
+        "base_model_id": "minimax-m4",
+        "confirmed_effort_field": "compute_effort",
+        "effort": "max"
+      },
+      {
+        "source_model_key": "openai/gpt-6-luna",
+        "base_model_id": "gpt-6-luna",
+        "confirmed_effort_field": "reasoning_effort",
+        "effort": "max"
+      }
+    ],
+    "mapping_policy": "Only normalized source model slug plus exact explicit reasoning_effort/compute_effort and matching provider maps to a base ID. Different or undisclosed efforts retain distinct Vals model IDs. Raw source keys/settings are preserved.",
+    "notes": [
+      "Anthropic Fable 5.2 is high compute effort here, not the max AA base configuration.",
+      "Kimi K3.1 Pro is explicit max here but undisclosed in the AA base; kept separate.",
+      "DeepSeek V4.1 Flash is high here without 1214 checkpoint identity; kept separate from AA max/1214."
+    ]
+  }
+}

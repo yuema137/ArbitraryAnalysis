@@ -1,0 +1,27 @@
+name: Feature request or bug
+description: Suggest an improvement or report something broken on the site or in the scripts.
+labels: ["triage"]
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Type
+      options:
+        - Bug
+        - Feature request
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: What happened or what you would like. For bugs, include steps to reproduce, the expected result and your browser.
+    validations:
+      required: true
+  - type: input
+    id: page
+    attributes:
+      label: Page or script
+      description: For example the index builder, Popular Indices, or scripts/validate_indices.cjs.
+    validations:
+      required: false

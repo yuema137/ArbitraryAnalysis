@@ -1,0 +1,312 @@
+{
+  "schema_version": 1,
+  "id": "discovery-next-agents-ceo-mean-cash-current",
+  "family_id": "ceo-bench",
+  "name": "CEO-Bench — Mean Final Cash",
+  "homepage": "https://ceobench.com/",
+  "version": "Current official published score table",
+  "description": "Operate a simulated startup over500 days. Native author-published mean final cash across 3 games, including bankrupt games as zero; not the best-run chart trajectory.",
+  "category": "Agents / long-horizon tasks",
+  "status": "collected",
+  "metric": {
+    "name": "Mean final cash across 3 games",
+    "unit": "USD",
+    "higher_is_better": true,
+    "min": null,
+    "max": null,
+    "normalization": {
+      "kind": "fixed_logistic",
+      "center": 0,
+      "scale": 1000000000
+    }
+  },
+  "sources": [
+    {
+      "id": "ceo-native-statistics",
+      "url": "https://ceobench.com/assets/model-statistics.json",
+      "retrieved_at": "2026-12-19T08:05:24.384848+00:00",
+      "license": "unknown",
+      "source_sha256": "2eb2e7086a0eae3aaaa1de387a9deee6724ffd67e7b232e4f460d56caba17ee9",
+      "retrieved_bytes": 11445,
+      "attribution": "Source: ceobench.com"
+    }
+  ],
+  "activity": {
+    "date": null,
+    "evidence_url": "https://ceobench.com/",
+    "kind": "official_current_score_table"
+  },
+  "scores": [
+    {
+      "model": {
+        "id": "discovery-next-agents-ceo-gpt-6-3-astra-xhigh",
+        "name": "GPT-6.3 Astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 1562477177.4303343,
+      "source_id": "ceo-native-statistics",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "CEO-Bench native simulator",
+        "split": "500-day simulation,3games per source model",
+        "tool_access": "Native programmable business interface",
+        "budget": "Initial cash1millionUSD; up to500simulateddays",
+        "reasoning_setting": "xhigh"
+      },
+      "source_configuration": {
+        "source_model": "GPT-6.3 Astra",
+        "source_effort": "xhigh",
+        "source_statistic": "mean",
+        "source_bankruptcy": "0/3",
+        "source_standard_deviation_usd": 191596207.331604,
+        "source_max_survival_days": 500
+      },
+      "source_caveat": "Source effort labels retained verbatim, including xhigh. Three-game mean and bankrupt zeros are publisher-defined, not imputed by this collector. Per-model run date undisclosed."
+    },
+    {
+      "model": {
+        "id": "discovery-next-agents-ceo-gemini-4-neon-high",
+        "name": "Gemini 4 Neon",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "value": 1268912017.8348942,
+      "source_id": "ceo-native-statistics",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "CEO-Bench native simulator",
+        "split": "500-day simulation,3games per source model",
+        "tool_access": "Native programmable business interface",
+        "budget": "Initial cash1millionUSD; up to500simulateddays",
+        "reasoning_setting": "high"
+      },
+      "source_configuration": {
+        "source_model": "Gemini 4 Neon",
+        "source_effort": "high",
+        "source_statistic": "mean",
+        "source_bankruptcy": "0/3",
+        "source_standard_deviation_usd": 287394374.6059783,
+        "source_max_survival_days": 500
+      },
+      "source_caveat": "Source effort labels retained verbatim, including xhigh. Three-game mean and bankrupt zeros are publisher-defined, not imputed by this collector. Per-model run date undisclosed."
+    },
+    {
+      "model": {
+        "id": "discovery-next-agents-ceo-claude-fable-5-2-xhigh",
+        "name": "Claude Fable 5.2",
+        "provider": "Anthropic",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 1313691253.8223755,
+      "source_id": "ceo-native-statistics",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "CEO-Bench native simulator",
+        "split": "500-day simulation,3games per source model",
+        "tool_access": "Native programmable business interface",
+        "budget": "Initial cash1millionUSD; up to500simulateddays",
+        "reasoning_setting": "xhigh"
+      },
+      "source_configuration": {
+        "source_model": "Claude Fable 5.2",
+        "source_effort": "xhigh",
+        "source_statistic": "mean",
+        "source_bankruptcy": "0/3",
+        "source_standard_deviation_usd": 181427130.97692034,
+        "source_max_survival_days": 500
+      },
+      "source_caveat": "Source effort labels retained verbatim, including xhigh. Three-game mean and bankrupt zeros are publisher-defined, not imputed by this collector. Per-model run date undisclosed."
+    },
+    {
+      "model": {
+        "id": "discovery-next-agents-ceo-gemini-4-carbon-high",
+        "name": "Gemini 4 Carbon",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "value": 843342790.3201119,
+      "source_id": "ceo-native-statistics",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "CEO-Bench native simulator",
+        "split": "500-day simulation,3games per source model",
+        "tool_access": "Native programmable business interface",
+        "budget": "Initial cash1millionUSD; up to500simulateddays",
+        "reasoning_setting": "high"
+      },
+      "source_configuration": {
+        "source_model": "Gemini 4 Carbon",
+        "source_effort": "high",
+        "source_statistic": "mean",
+        "source_bankruptcy": "0/3",
+        "source_standard_deviation_usd": 257234625.8669335,
+        "source_max_survival_days": 500
+      },
+      "source_caveat": "Source effort labels retained verbatim, including xhigh. Three-game mean and bankrupt zeros are publisher-defined, not imputed by this collector. Per-model run date undisclosed."
+    },
+    {
+      "model": {
+        "id": "discovery-next-agents-ceo-gpt-6-2-sol-xhigh",
+        "name": "GPT-6.2 Sol",
+        "provider": "OpenAI",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 365075090.80145836,
+      "source_id": "ceo-native-statistics",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "CEO-Bench native simulator",
+        "split": "500-day simulation,3games per source model",
+        "tool_access": "Native programmable business interface",
+        "budget": "Initial cash1millionUSD; up to500simulateddays",
+        "reasoning_setting": "xhigh"
+      },
+      "source_configuration": {
+        "source_model": "GPT-6.2 Sol",
+        "source_effort": "xhigh",
+        "source_statistic": "mean",
+        "source_bankruptcy": "0/3",
+        "source_standard_deviation_usd": 183420995.40964115,
+        "source_max_survival_days": 500
+      },
+      "source_caveat": "Source effort labels retained verbatim, including xhigh. Three-game mean and bankrupt zeros are publisher-defined, not imputed by this collector. Per-model run date undisclosed."
+    },
+    {
+      "model": {
+        "id": "discovery-next-agents-ceo-claude-opus-5-5-xhigh",
+        "name": "Claude Opus 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 84108035.1964265,
+      "source_id": "ceo-native-statistics",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "CEO-Bench native simulator",
+        "split": "500-day simulation,3games per source model",
+        "tool_access": "Native programmable business interface",
+        "budget": "Initial cash1millionUSD; up to500simulateddays",
+        "reasoning_setting": "xhigh"
+      },
+      "source_configuration": {
+        "source_model": "Claude Opus 5.5",
+        "source_effort": "xhigh",
+        "source_statistic": "mean",
+        "source_bankruptcy": "0/3",
+        "source_standard_deviation_usd": 21972523.687596332,
+        "source_max_survival_days": 500
+      },
+      "source_caveat": "Source effort labels retained verbatim, including xhigh. Three-game mean and bankrupt zeros are publisher-defined, not imputed by this collector. Per-model run date undisclosed."
+    },
+    {
+      "model": {
+        "id": "discovery-next-agents-ceo-kimi-k3-1-pro-max",
+        "name": "Kimi K3.1 Pro",
+        "provider": "Moonshot AI",
+        "reasoning_effort": "max"
+      },
+      "value": 0.0,
+      "source_id": "ceo-native-statistics",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "CEO-Bench native simulator",
+        "split": "500-day simulation,3games per source model",
+        "tool_access": "Native programmable business interface",
+        "budget": "Initial cash1millionUSD; up to500simulateddays",
+        "reasoning_setting": "max"
+      },
+      "source_configuration": {
+        "source_model": "Kimi K3.1 Pro",
+        "source_effort": "max",
+        "source_statistic": "mean",
+        "source_bankruptcy": "3/3",
+        "source_standard_deviation_usd": 0.0,
+        "source_max_survival_days": 145
+      },
+      "source_caveat": "Source effort labels retained verbatim, including xhigh. Three-game mean and bankrupt zeros are publisher-defined, not imputed by this collector. Per-model run date undisclosed."
+    },
+    {
+      "model": {
+        "id": "discovery-next-agents-ceo-qwen4-max-max",
+        "name": "Qwen4 Max",
+        "provider": "Alibaba",
+        "reasoning_effort": "max"
+      },
+      "value": 7201.244379709587,
+      "source_id": "ceo-native-statistics",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "CEO-Bench native simulator",
+        "split": "500-day simulation,3games per source model",
+        "tool_access": "Native programmable business interface",
+        "budget": "Initial cash1millionUSD; up to500simulateddays",
+        "reasoning_setting": "max"
+      },
+      "source_configuration": {
+        "source_model": "Qwen4 Max",
+        "source_effort": "max",
+        "source_statistic": "mean",
+        "source_bankruptcy": "2/3",
+        "source_standard_deviation_usd": 10184.097467748323,
+        "source_max_survival_days": 500
+      },
+      "source_caveat": "Source effort labels retained verbatim, including xhigh. Three-game mean and bankrupt zeros are publisher-defined, not imputed by this collector. Per-model run date undisclosed."
+    },
+    {
+      "model": {
+        "id": "discovery-next-agents-ceo-tencent-hy4-max",
+        "name": "Tencent Hy4",
+        "provider": "Tencent",
+        "reasoning_effort": "max"
+      },
+      "value": 0.0,
+      "source_id": "ceo-native-statistics",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "CEO-Bench native simulator",
+        "split": "500-day simulation,3games per source model",
+        "tool_access": "Native programmable business interface",
+        "budget": "Initial cash1millionUSD; up to500simulateddays",
+        "reasoning_setting": "max"
+      },
+      "source_configuration": {
+        "source_model": "Tencent Hy4",
+        "source_effort": "max",
+        "source_statistic": "mean",
+        "source_bankruptcy": "3/3",
+        "source_standard_deviation_usd": 0.0,
+        "source_max_survival_days": 336
+      },
+      "source_caveat": "Source effort labels retained verbatim, including xhigh. Three-game mean and bankrupt zeros are publisher-defined, not imputed by this collector. Per-model run date undisclosed."
+    },
+    {
+      "model": {
+        "id": "discovery-next-agents-ceo-inkling-2-small-max",
+        "name": "Inkling 2 Small",
+        "provider": "Thinking Machines",
+        "reasoning_effort": "max"
+      },
+      "value": 0.0,
+      "source_id": "ceo-native-statistics",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "CEO-Bench native simulator",
+        "split": "500-day simulation,3games per source model",
+        "tool_access": "Native programmable business interface",
+        "budget": "Initial cash1millionUSD; up to500simulateddays",
+        "reasoning_setting": "max"
+      },
+      "source_configuration": {
+        "source_model": "Inkling 2 Small",
+        "source_effort": "max",
+        "source_statistic": "mean",
+        "source_bankruptcy": "3/3",
+        "source_standard_deviation_usd": 0.0,
+        "source_max_survival_days": 193
+      },
+      "source_caveat": "Source effort labels retained verbatim, including xhigh. Three-game mean and bankrupt zeros are publisher-defined, not imputed by this collector. Per-model run date undisclosed."
+    }
+  ],
+  "collection_notes": "Cash has no documented finite hard maximum; no observed extrema used as bounds. Fixed logistic center0USD and scale1billionUSD declares utility on a currency unit before ranking optimization, not probability or a source-implied cap. Raw cash means unchanged. DeepSeek source is1017, excluded."
+}

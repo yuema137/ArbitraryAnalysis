@@ -1,0 +1,60 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/yuema137/ArbitraryAnalysis/schemas/index-submission.schema.json",
+  "title": "Arbitrary Analysis published index",
+  "description": "One community index under indices/<slug>.json. CI recomputes the ranking from the catalog with web/custom-index.js; it never trusts submitted scores.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "slug", "title", "author", "built_with", "catalog_sha256", "models", "weights", "ranking"],
+  "properties": {
+    "schema_version": {"const": 1},
+    "slug": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9-]{2,62}[a-z0-9]$",
+      "description": "Stable public ID. Must equal the filename without .json and must never change after merge."
+    },
+    "title": {"type": "string", "minLength": 3, "maxLength": 80},
+    "author": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9](?:[A-Za-z0-9-]{0,37}[A-Za-z0-9])?$",
+      "description": "GitHub username of the submitter, without @."
+    },
+    "description": {"type": "string", "maxLength": 280},
+    "built_with": {"enum": ["ranking", "weight"], "description": "Which builder tab produced the weights."},
+    "catalog_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$",
+      "description": "catalog.json source_sha256 at submission time. Later data corrections may change the live ranking; the gallery shows both."
+    },
+    "models": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 30,
+      "uniqueItems": true,
+      "items": {"type": "string", "minLength": 1},
+      "description": "Model configuration IDs in the index lineup. Every model must have a score on every weighted benchmark."
+    },
+    "weights": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 30,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["benchmark_id", "weight_percent"],
+        "properties": {
+          "benchmark_id": {"type": "string", "minLength": 1},
+          "weight_percent": {"type": "integer", "minimum": 1, "maximum": 100}
+        }
+      },
+      "description": "Whole-percent weights totaling exactly 100, at most one card per benchmark family."
+    },
+    "ranking": {
+      "type": "array",
+      "minItems": 2,
+      "uniqueItems": true,
+      "items": {"type": "string"},
+      "description": "Model IDs from first to last as computed at submission. Must equal the recomputed order."
+    }
+  }
+}

@@ -1,0 +1,217 @@
+{
+  "schema_version": 1,
+  "id": "dream-folding-bench-casp16-open-book-gdtts",
+  "family_id": "dream-folding-bench",
+  "name": "Dream-Folding-Bench — CASP16 Open-book (GDT_TS)",
+  "version": "CASP16 dataset; README leaderboard as of repository main 2026-12-19 (paper_casp16 configuration)",
+  "description": "Dream-Folding-Bench (Google Research): a general-purpose coding agent must predict the all-atom 3D structure of a protein from its sequence without calling or training any neural network (no structure predictor, no protein language model), with one CPU core and three hours per target and no internet. This card is the open-book setting. Value is mean GDT_TS over the 75 CASP16 evaluation units, averaged over three runs; the published standard deviation over runs is kept per observation. Effort follows the published configuration (Claude Code and Codex at max, Gemini 4 Neon and Hydrogen at XHIGH, other Gemini models at HIGH). Kimi K3.1 Pro, GPT-6.3 Astra and DeepSeek V4.1 Flash 1214 are not evaluated. The AlphaFold 3 reference row is not imported.",
+  "category": "Science (protein structure)",
+  "homepage": "https://github.com/google-research/dream-folding-bench",
+  "status": "collected",
+  "metric": {
+    "name": "GDT_TS (mean over evaluation units, mean of 3 runs)",
+    "unit": "points",
+    "higher_is_better": true,
+    "min": 0,
+    "max": 100
+  },
+  "activity": {
+    "date": "2026-12-02",
+    "evidence_url": "https://github.com/google-research/dream-folding-bench",
+    "kind": "repository last push (GitHub pushed_at)"
+  },
+  "sources": [
+    {
+      "id": "dfb-readme",
+      "url": "https://raw.githubusercontent.com/google-research/dream-folding-bench/main/README.md",
+      "retrieved_at": "2026-12-19T21:03:43+00:00",
+      "license": "Apache-2.0 (repository LICENSE: \"This project is licensed under the Apache License, Version 2.0\")",
+      "source_sha256": "0c905f4590aeba42a0571c8de3243dcfd60292a4428ca764523e7af5e0111b1d",
+      "retrieved_bytes": 22083,
+      "attribution": "Google Research, Dream-Folding-Bench (github.com/google-research/dream-folding-bench), Apache-2.0"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "claude-fable-5-2",
+        "name": "Claude Fable 5.2 (max)",
+        "provider": "Anthropic",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "Claude Fable 5.2",
+      "value": 56.9,
+      "source_id": "dfb-readme",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Claude Code",
+        "split": "CASP16, 53 single-chain targets, 75 official evaluation units; open-book setting",
+        "tool_access": "PDB and sequence databases restricted to before each target, HH-suite/MMseqs2/HMMER; renderer and evaluator tools; no neural networks; no internet",
+        "budget": "3 hours and 1 CPU core per target; effort max per configs/paper_casp16.toml; mean over 3 runs"
+      },
+      "source_rank": "1",
+      "reported_sd_over_runs": 0.2
+    },
+    {
+      "model": {
+        "id": "gemini-4-neon",
+        "name": "Gemini 4 Neon (xhigh)",
+        "provider": "Google",
+        "reasoning_effort": "xhigh"
+      },
+      "source_model_name": "Gemini 4 Neon",
+      "value": 55.3,
+      "source_id": "dfb-readme",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Gemini CLI",
+        "split": "CASP16, 53 single-chain targets, 75 official evaluation units; open-book setting",
+        "tool_access": "PDB and sequence databases restricted to before each target, HH-suite/MMseqs2/HMMER; renderer and evaluator tools; no neural networks; no internet",
+        "budget": "3 hours and 1 CPU core per target; effort xhigh per configs/paper_casp16.toml; mean over 3 runs"
+      },
+      "source_rank": "2",
+      "reported_sd_over_runs": 0.3
+    },
+    {
+      "model": {
+        "id": "gpt-6-2-sol",
+        "name": "GPT-6.2 Sol (max)",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "GPT-6.2 Sol",
+      "value": 53.3,
+      "source_id": "dfb-readme",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Codex CLI",
+        "split": "CASP16, 53 single-chain targets, 75 official evaluation units; open-book setting",
+        "tool_access": "PDB and sequence databases restricted to before each target, HH-suite/MMseqs2/HMMER; renderer and evaluator tools; no neural networks; no internet",
+        "budget": "3 hours and 1 CPU core per target; effort max per configs/paper_casp16.toml; mean over 3 runs"
+      },
+      "source_rank": "3",
+      "reported_sd_over_runs": 1.3
+    },
+    {
+      "model": {
+        "id": "claude-sonnet-5-5",
+        "name": "Claude Sonnet 5.5 (max)",
+        "provider": "Anthropic",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "Claude Sonnet 5.5",
+      "value": 52.7,
+      "source_id": "dfb-readme",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Claude Code",
+        "split": "CASP16, 53 single-chain targets, 75 official evaluation units; open-book setting",
+        "tool_access": "PDB and sequence databases restricted to before each target, HH-suite/MMseqs2/HMMER; renderer and evaluator tools; no neural networks; no internet",
+        "budget": "3 hours and 1 CPU core per target; effort max per configs/paper_casp16.toml; mean over 3 runs"
+      },
+      "source_rank": "4",
+      "reported_sd_over_runs": 1.7
+    },
+    {
+      "model": {
+        "id": "claude-opus-5-5",
+        "name": "Claude Opus 5.5 (max)",
+        "provider": "Anthropic",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "Claude Opus 5.5",
+      "value": 52.5,
+      "source_id": "dfb-readme",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Claude Code",
+        "split": "CASP16, 53 single-chain targets, 75 official evaluation units; open-book setting",
+        "tool_access": "PDB and sequence databases restricted to before each target, HH-suite/MMseqs2/HMMER; renderer and evaluator tools; no neural networks; no internet",
+        "budget": "3 hours and 1 CPU core per target; effort max per configs/paper_casp16.toml; mean over 3 runs"
+      },
+      "source_rank": "5",
+      "reported_sd_over_runs": 0.9
+    },
+    {
+      "model": {
+        "id": "dfb-gemini-4-argon-high",
+        "name": "Gemini 4 Argon (high)",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "source_model_name": "Gemini 4 Argon",
+      "value": 46.9,
+      "source_id": "dfb-readme",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Gemini CLI",
+        "split": "CASP16, 53 single-chain targets, 75 official evaluation units; open-book setting",
+        "tool_access": "PDB and sequence databases restricted to before each target, HH-suite/MMseqs2/HMMER; renderer and evaluator tools; no neural networks; no internet",
+        "budget": "3 hours and 1 CPU core per target; effort high per configs/paper_casp16.toml; mean over 3 runs"
+      },
+      "source_rank": "8",
+      "reported_sd_over_runs": 3.1
+    },
+    {
+      "model": {
+        "id": "gemini-4-carbon",
+        "name": "Gemini 4 Carbon (high)",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "source_model_name": "Gemini 4 Carbon",
+      "value": 46.6,
+      "source_id": "dfb-readme",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Gemini CLI",
+        "split": "CASP16, 53 single-chain targets, 75 official evaluation units; open-book setting",
+        "tool_access": "PDB and sequence databases restricted to before each target, HH-suite/MMseqs2/HMMER; renderer and evaluator tools; no neural networks; no internet",
+        "budget": "3 hours and 1 CPU core per target; effort high per configs/paper_casp16.toml; mean over 3 runs"
+      },
+      "source_rank": "9",
+      "reported_sd_over_runs": 1.1,
+      "source_flag": "§ Twelve sessions were run a second time by a decision the second-attempt rule does not cover; without them the scores are 14.8 (closed-book) and 42.5 (open-book). The published table value is kept."
+    },
+    {
+      "model": {
+        "id": "dfb-gemini-3-8-flash-high",
+        "name": "Gemini 3.8 Flash (high)",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "source_model_name": "Gemini 3.8 Flash",
+      "value": 40.0,
+      "source_id": "dfb-readme",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Gemini CLI",
+        "split": "CASP16, 53 single-chain targets, 75 official evaluation units; open-book setting",
+        "tool_access": "PDB and sequence databases restricted to before each target, HH-suite/MMseqs2/HMMER; renderer and evaluator tools; no neural networks; no internet",
+        "budget": "3 hours and 1 CPU core per target; effort high per configs/paper_casp16.toml; mean over 3 runs"
+      },
+      "source_rank": "10",
+      "reported_sd_over_runs": 1.7
+    },
+    {
+      "model": {
+        "id": "gemini-4-hydrogen",
+        "name": "Gemini 4 Hydrogen (xhigh)",
+        "provider": "Google",
+        "reasoning_effort": "xhigh"
+      },
+      "source_model_name": "Gemini 4 Hydrogen",
+      "value": 36.0,
+      "source_id": "dfb-readme",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Gemini CLI",
+        "split": "CASP16, 53 single-chain targets, 75 official evaluation units; open-book setting",
+        "tool_access": "PDB and sequence databases restricted to before each target, HH-suite/MMseqs2/HMMER; renderer and evaluator tools; no neural networks; no internet",
+        "budget": "3 hours and 1 CPU core per target; effort xhigh per configs/paper_casp16.toml; mean over 3 runs"
+      },
+      "source_rank": "11",
+      "reported_sd_over_runs": 2.3
+    }
+  ]
+}

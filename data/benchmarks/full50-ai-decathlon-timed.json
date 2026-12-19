@@ -1,0 +1,309 @@
+{
+  "schema_version": 1,
+  "id": "full50-ai-decathlon-timed",
+  "family_id": "ai-decathlon",
+  "name": "AI Decathlon — Timed Overall",
+  "version": "13-task timed suite / official update 2026-12-19",
+  "category": "Engineering / coding",
+  "description": "Native weighted total across 13 distinct coding, engineering, design and reasoning tasks. The source normalizes each task to 0–100 and combines the 13 scores using weights summing to 100%. This is one benchmark family; categories, tasks, standard/design tracks and unlimited continuation are not additional independent families. Every selected checkpoint completed all 13 tasks and is ranked rather than provisional. Actual source efforts and harnesses vary.",
+  "homepage": "https://octathlon.wendystars.com/decathlon/en/leaderboard/",
+  "status": "collected",
+  "metric": {
+    "name": "timed_weighted_total",
+    "unit": "percentage_points",
+    "higher_is_better": true,
+    "min": 0,
+    "max": 100
+  },
+  "metric_scope": "whole-benchmark",
+  "activity": {
+    "date": "2026-12-19",
+    "evidence_url": "https://octathlon.wendystars.com/decathlon/data/scores.json",
+    "kind": "published_score_update"
+  },
+  "sources": [
+    {
+      "id": "decathlon-official-scores",
+      "url": "https://octathlon.wendystars.com/decathlon/data/scores.json",
+      "retrieved_at": "2026-12-19T06:53:04.536657+00:00",
+      "license": "MIT License",
+      "source_sha256": "a403af4e13a08650671ed45c97afd4fa04d251381ef95b72a376b25da4f8b8de",
+      "retrieved_bytes": 85390,
+      "attribution": "Copyright (c) 2026 Wendystar, MIT License"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "full50-decathlon-claude-opus-5-5-xhigh",
+        "name": "Claude Opus 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 62.9,
+      "source_id": "decathlon-official-scores",
+      "evaluation_date": "2026-11-04",
+      "protocol": {
+        "harness": "Claude Code",
+        "split": "AI Decathlon timed leaderboard: all 13 tasks across 10 categories",
+        "tool_access": "Source-native coding agent; isolated workspace per task; no human assistance",
+        "budget": "Task-specific 60–100 minutes; timed track only; not unlimited continuation"
+      },
+      "source_settings": {
+        "model_key": "Claude/Opus5.5",
+        "source_model_id": "claude-opus-5-5",
+        "source_model_name": "Claude Opus 5.5",
+        "effort": "xhigh",
+        "tested": "2026-11-04",
+        "status": "ranked",
+        "completed_tasks": 13,
+        "fallback_route": "undisclosed"
+      },
+      "lineage": {
+        "source_url": "https://octathlon.wendystars.com/decathlon/data/scores.json",
+        "source_locator": "scores.claude-opus-5-5.total",
+        "model_settings_source_url": "https://octathlon.wendystars.com/decathlon/data/models.json",
+        "identity_mapping_note": "The official model ID and explicit display name identify the exact checkpoint; GPT display spaces are normalized to hyphens only."
+      }
+    },
+    {
+      "model": {
+        "id": "full50-decathlon-gemini-4-carbon-high",
+        "name": "Gemini 4 Carbon",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "value": 59.4,
+      "source_id": "decathlon-official-scores",
+      "evaluation_date": "2026-11-13",
+      "protocol": {
+        "harness": "Antigravity CLI",
+        "split": "AI Decathlon timed leaderboard: all 13 tasks across 10 categories",
+        "tool_access": "Source-native coding agent; isolated workspace per task; no human assistance",
+        "budget": "Task-specific 60–100 minutes; timed track only; not unlimited continuation"
+      },
+      "source_settings": {
+        "model_key": "Gemini/4Carbon",
+        "source_model_id": "gemini-4-carbon",
+        "source_model_name": "Gemini 4 Carbon",
+        "effort": "high",
+        "tested": "2026-11-13",
+        "status": "ranked",
+        "completed_tasks": 13,
+        "fallback_route": "undisclosed"
+      },
+      "lineage": {
+        "source_url": "https://octathlon.wendystars.com/decathlon/data/scores.json",
+        "source_locator": "scores.gemini-4-carbon.total",
+        "model_settings_source_url": "https://octathlon.wendystars.com/decathlon/data/models.json",
+        "identity_mapping_note": "The official model ID and explicit display name identify the exact checkpoint; GPT display spaces are normalized to hyphens only."
+      }
+    },
+    {
+      "model": {
+        "id": "full50-decathlon-kimi-k3-1-pro-max",
+        "name": "Kimi K3.1 Pro",
+        "provider": "Moonshot AI",
+        "reasoning_effort": "max"
+      },
+      "value": 37.7,
+      "source_id": "decathlon-official-scores",
+      "evaluation_date": "2026-11-15",
+      "protocol": {
+        "harness": "Kimi Code",
+        "split": "AI Decathlon timed leaderboard: all 13 tasks across 10 categories",
+        "tool_access": "Source-native coding agent; isolated workspace per task; no human assistance",
+        "budget": "Task-specific 60–100 minutes; timed track only; not unlimited continuation"
+      },
+      "source_settings": {
+        "model_key": "Kimi/K3.1Pro",
+        "source_model_id": "kimi-k3-1-pro",
+        "source_model_name": "Kimi K3.1 Pro",
+        "effort": "max",
+        "tested": "2026-11-15",
+        "status": "ranked",
+        "completed_tasks": 13,
+        "fallback_route": "undisclosed"
+      },
+      "lineage": {
+        "source_url": "https://octathlon.wendystars.com/decathlon/data/scores.json",
+        "source_locator": "scores.kimi-k3-1-pro.total",
+        "model_settings_source_url": "https://octathlon.wendystars.com/decathlon/data/models.json",
+        "identity_mapping_note": "The official model ID and explicit display name identify the exact checkpoint; GPT display spaces are normalized to hyphens only."
+      }
+    },
+    {
+      "model": {
+        "id": "full50-decathlon-gpt-6-2-sol-xhigh",
+        "name": "GPT-6.2 Sol",
+        "provider": "OpenAI",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 74.3,
+      "source_id": "decathlon-official-scores",
+      "evaluation_date": "2026-11-18",
+      "protocol": {
+        "harness": "Codex",
+        "split": "AI Decathlon timed leaderboard: all 13 tasks across 10 categories",
+        "tool_access": "Source-native coding agent; isolated workspace per task; no human assistance",
+        "budget": "Task-specific 60–100 minutes; timed track only; not unlimited continuation"
+      },
+      "source_settings": {
+        "model_key": "GPT/6.2Sol",
+        "source_model_id": "gpt-6-2-sol",
+        "source_model_name": "GPT 6.2 Sol",
+        "effort": "xhigh",
+        "tested": "2026-11-18",
+        "status": "ranked",
+        "completed_tasks": 13,
+        "fallback_route": "undisclosed"
+      },
+      "lineage": {
+        "source_url": "https://octathlon.wendystars.com/decathlon/data/scores.json",
+        "source_locator": "scores.gpt-6-2-sol.total",
+        "model_settings_source_url": "https://octathlon.wendystars.com/decathlon/data/models.json",
+        "identity_mapping_note": "The official model ID and explicit display name identify the exact checkpoint; GPT display spaces are normalized to hyphens only."
+      }
+    },
+    {
+      "model": {
+        "id": "full50-decathlon-claude-fable-5-2-xhigh",
+        "name": "Claude Fable 5.2",
+        "provider": "Anthropic",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 68.5,
+      "source_id": "decathlon-official-scores",
+      "evaluation_date": "2026-11-18",
+      "protocol": {
+        "harness": "Claude Code",
+        "split": "AI Decathlon timed leaderboard: all 13 tasks across 10 categories",
+        "tool_access": "Source-native coding agent; isolated workspace per task; no human assistance",
+        "budget": "Task-specific 60–100 minutes; timed track only; not unlimited continuation"
+      },
+      "source_settings": {
+        "model_key": "Claude/Fable5.2",
+        "source_model_id": "claude-fable-5-2",
+        "source_model_name": "Claude Fable 5.2",
+        "effort": "xhigh",
+        "tested": "2026-11-18",
+        "status": "ranked",
+        "completed_tasks": 13,
+        "fallback_route": "undisclosed"
+      },
+      "lineage": {
+        "source_url": "https://octathlon.wendystars.com/decathlon/data/scores.json",
+        "source_locator": "scores.claude-fable-5-2.total",
+        "model_settings_source_url": "https://octathlon.wendystars.com/decathlon/data/models.json",
+        "identity_mapping_note": "The official model ID and explicit display name identify the exact checkpoint; GPT display spaces are normalized to hyphens only."
+      }
+    },
+    {
+      "model": {
+        "id": "full50-decathlon-gemini-4-neon-xhigh",
+        "name": "Gemini 4 Neon",
+        "provider": "Google",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 70.6,
+      "source_id": "decathlon-official-scores",
+      "evaluation_date": "2026-11-19",
+      "protocol": {
+        "harness": "Antigravity CLI",
+        "split": "AI Decathlon timed leaderboard: all 13 tasks across 10 categories",
+        "tool_access": "Source-native coding agent; isolated workspace per task; no human assistance",
+        "budget": "Task-specific 60–100 minutes; timed track only; not unlimited continuation"
+      },
+      "source_settings": {
+        "model_key": "Gemini/4Neon",
+        "source_model_id": "gemini-4-neon",
+        "source_model_name": "Gemini 4 Neon",
+        "effort": "xhigh",
+        "tested": "2026-11-19",
+        "status": "ranked",
+        "completed_tasks": 13,
+        "fallback_route": "undisclosed"
+      },
+      "lineage": {
+        "source_url": "https://octathlon.wendystars.com/decathlon/data/scores.json",
+        "source_locator": "scores.gemini-4-neon.total",
+        "model_settings_source_url": "https://octathlon.wendystars.com/decathlon/data/models.json",
+        "identity_mapping_note": "The official model ID and explicit display name identify the exact checkpoint; GPT display spaces are normalized to hyphens only."
+      }
+    },
+    {
+      "model": {
+        "id": "full50-decathlon-gpt-6-3-astra-xhigh",
+        "name": "GPT-6.3 Astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 92.1,
+      "source_id": "decathlon-official-scores",
+      "evaluation_date": "2026-12-12",
+      "protocol": {
+        "harness": "Codex",
+        "split": "AI Decathlon timed leaderboard: all 13 tasks across 10 categories",
+        "tool_access": "Source-native coding agent; isolated workspace per task; no human assistance",
+        "budget": "Task-specific 60–100 minutes; timed track only; not unlimited continuation"
+      },
+      "source_settings": {
+        "model_key": "GPT/6.3Astra",
+        "source_model_id": "gpt-6-3-astra",
+        "source_model_name": "GPT 6.3 Astra",
+        "effort": "xhigh",
+        "tested": "2026-12-12",
+        "status": "ranked",
+        "completed_tasks": 13,
+        "fallback_route": "undisclosed"
+      },
+      "lineage": {
+        "source_url": "https://octathlon.wendystars.com/decathlon/data/scores.json",
+        "source_locator": "scores.gpt-6-3-astra.total",
+        "model_settings_source_url": "https://octathlon.wendystars.com/decathlon/data/models.json",
+        "identity_mapping_note": "The official model ID and explicit display name identify the exact checkpoint; GPT display spaces are normalized to hyphens only."
+      }
+    },
+    {
+      "model": {
+        "id": "full50-decathlon-deepseek-v4-1-flash-1214-max",
+        "name": "DeepSeek V4.1 Flash 1214",
+        "provider": "DeepSeek",
+        "reasoning_effort": "max"
+      },
+      "value": 46.5,
+      "source_id": "decathlon-official-scores",
+      "evaluation_date": "2026-12-15",
+      "protocol": {
+        "harness": "DeepSeek Harness",
+        "split": "AI Decathlon timed leaderboard: all 13 tasks across 10 categories",
+        "tool_access": "Source-native coding agent; isolated workspace per task; no human assistance",
+        "budget": "Task-specific 60–100 minutes; timed track only; not unlimited continuation"
+      },
+      "source_settings": {
+        "model_key": "DeepSeek/V4.1Flash1214",
+        "source_model_id": "deepseek-v4-1-flash-1214",
+        "source_model_name": "DeepSeek V4.1 Flash 1214",
+        "effort": "max",
+        "tested": "2026-12-15",
+        "status": "ranked",
+        "completed_tasks": 13,
+        "fallback_route": "undisclosed"
+      },
+      "lineage": {
+        "source_url": "https://octathlon.wendystars.com/decathlon/data/scores.json",
+        "source_locator": "scores.deepseek-v4-1-flash-1214.total",
+        "model_settings_source_url": "https://octathlon.wendystars.com/decathlon/data/models.json",
+        "identity_mapping_note": "The official model ID and explicit display name identify the exact checkpoint; GPT display spaces are normalized to hyphens only."
+      }
+    }
+  ],
+  "collection_notes": {
+    "full8": true,
+    "no_imputation": true,
+    "selected_checkpoint_coverage": 8,
+    "scope": "Aggregate published benign benchmark scores only; no task payloads, answers or evaluation execution.",
+    "native_settings_policy": "Exact checkpoints required; all source-published efforts/harnesses preserved. No AA Default Fallback route claim.",
+    "missing_source_scores": "The source may temporarily count provisional missing items as zero; all 8 selected rows explicitly show 13 completed tasks, status ranked."
+  }
+}

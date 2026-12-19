@@ -1,0 +1,680 @@
+{
+  "schema_version": 1,
+  "id": "tinybird-sql-current-cohort-primary",
+  "family_id": "tinybird-ai-sql-benchmark",
+  "name": "Tinybird AI SQL Benchmark — Current cohort",
+  "version": "Published live 50-query analytical SQL leaderboard",
+  "description": "Primary Tinybird composite score: 50% output exactness and 50% execution efficiency, both expressed on a 0–100 scale. The publisher computes efficiency relative to the worst raw penalty in its current board, so this snapshot is cohort-dependent. No observed-extrema normalization is added by this repository. All eight exact current checkpoints are selected by identity; moving latest aliases and TEE variants are not substituted. Native source reasoning effort is undisclosed. All 512 source rows remain in the original snapshot. Additional exact requested28-cohort releases are retained from the same frozen512-row source table; latest aliases and derivative/TEE products remain separate.",
+  "category": "Coding and software engineering",
+  "homepage": "https://llm-benchmark.tinybird.live/",
+  "status": "collected",
+  "metric": {
+    "name": "Published overall composite score",
+    "unit": "percentage_points",
+    "higher_is_better": true,
+    "min": 0,
+    "max": 100
+  },
+  "activity": {
+    "date": null,
+    "evidence_url": "https://llm-benchmark.tinybird.live/",
+    "kind": "live_score_table_without_dated_update"
+  },
+  "sources": [
+    {
+      "id": "tinybird-live-primary",
+      "url": "https://llm-benchmark.tinybird.live/",
+      "retrieved_at": "2026-12-19T06:57:50.615424+00:00",
+      "license": "CC BY 4.0 or Apache-2.0; attribution required",
+      "source_sha256": "2db26dfa912f61293762947b3d68f3ce8854bf7c38083a48a8fb32deaa1b85b7",
+      "retrieved_bytes": 1661770,
+      "attribution": "Tinybird llm-benchmark, CC BY 4.0"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "full50-code-f70cac927f48caf7c97d",
+        "name": "deepseek-v4.1-flash-1214",
+        "provider": "DeepSeek",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 79.60621924132501,
+      "source_id": "tinybird-live-primary",
+      "evaluation_date": null,
+      "source_preferred": true,
+      "protocol": {
+        "harness": "Tinybird native SQL generator and retry/validation pipeline",
+        "split": "50 analytical SQL prompts; original current leaderboard snapshot",
+        "tool_access": "Source-published benchmark protocol",
+        "budget": "undisclosed unless stated in source metadata"
+      },
+      "source_model_key": "deepseek/deepseek-v4.1-flash-1214",
+      "source_metric_field": "score",
+      "source_components": {
+        "totalQueries": 50,
+        "successfulQueries": 50,
+        "firstAttemptSuccess": 48,
+        "exactnessScore": 59.287078883595676,
+        "efficiencyScore": 99.92535959905433,
+        "rawEfficiencyScore": 0.007132843913433634
+      }
+    },
+    {
+      "model": {
+        "id": "full50-code-d4c035c206862aa5fff6",
+        "name": "gpt-6.2-sol",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 73.44429928516452,
+      "source_id": "tinybird-live-primary",
+      "evaluation_date": null,
+      "source_preferred": true,
+      "protocol": {
+        "harness": "Tinybird native SQL generator and retry/validation pipeline",
+        "split": "50 analytical SQL prompts; original current leaderboard snapshot",
+        "tool_access": "Source-published benchmark protocol",
+        "budget": "undisclosed unless stated in source metadata"
+      },
+      "source_model_key": "openai/gpt-6.2-sol",
+      "source_metric_field": "score",
+      "source_components": {
+        "totalQueries": 50,
+        "successfulQueries": 48,
+        "firstAttemptSuccess": 45,
+        "exactnessScore": 47.237032907724824,
+        "efficiencyScore": 99.65156566260421,
+        "rawEfficiencyScore": 0.03329735252271462
+      }
+    },
+    {
+      "model": {
+        "id": "full50-code-b27c65c550b9ba04e2fc",
+        "name": "gpt-6.3-astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 74.9039358120868,
+      "source_id": "tinybird-live-primary",
+      "evaluation_date": null,
+      "source_preferred": true,
+      "protocol": {
+        "harness": "Tinybird native SQL generator and retry/validation pipeline",
+        "split": "50 analytical SQL prompts; original current leaderboard snapshot",
+        "tool_access": "Source-published benchmark protocol",
+        "budget": "undisclosed unless stated in source metadata"
+      },
+      "source_model_key": "openai/gpt-6.3-astra",
+      "source_metric_field": "score",
+      "source_components": {
+        "totalQueries": 50,
+        "successfulQueries": 50,
+        "firstAttemptSuccess": 48,
+        "exactnessScore": 50.16804186579628,
+        "efficiencyScore": 99.63982975837732,
+        "rawEfficiencyScore": 0.034418868109085066
+      }
+    },
+    {
+      "model": {
+        "id": "full50-code-f4237f6a88bc6aede12c",
+        "name": "claude-fable-5.2",
+        "provider": "Anthropic",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 81.8739769322042,
+      "source_id": "tinybird-live-primary",
+      "evaluation_date": null,
+      "source_preferred": true,
+      "protocol": {
+        "harness": "Tinybird native SQL generator and retry/validation pipeline",
+        "split": "50 analytical SQL prompts; original current leaderboard snapshot",
+        "tool_access": "Source-published benchmark protocol",
+        "budget": "undisclosed unless stated in source metadata"
+      },
+      "source_model_key": "anthropic/claude-fable-5.2",
+      "source_metric_field": "score",
+      "source_components": {
+        "totalQueries": 50,
+        "successfulQueries": 50,
+        "firstAttemptSuccess": 49,
+        "exactnessScore": 63.85721117602515,
+        "efficiencyScore": 99.89074268838326,
+        "rawEfficiencyScore": 0.010440931992459641
+      }
+    },
+    {
+      "model": {
+        "id": "full50-code-8b4b6371742290fa96e5",
+        "name": "claude-opus-5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 80.62073847141208,
+      "source_id": "tinybird-live-primary",
+      "evaluation_date": null,
+      "source_preferred": true,
+      "protocol": {
+        "harness": "Tinybird native SQL generator and retry/validation pipeline",
+        "split": "50 analytical SQL prompts; original current leaderboard snapshot",
+        "tool_access": "Source-published benchmark protocol",
+        "budget": "undisclosed unless stated in source metadata"
+      },
+      "source_model_key": "anthropic/claude-opus-5.5",
+      "source_metric_field": "score",
+      "source_components": {
+        "totalQueries": 50,
+        "successfulQueries": 50,
+        "firstAttemptSuccess": 45,
+        "exactnessScore": 61.33369600425795,
+        "efficiencyScore": 99.90778093856622,
+        "rawEfficiencyScore": 0.00881270950740503
+      }
+    },
+    {
+      "model": {
+        "id": "full50-code-5af191598ce6b6539f45",
+        "name": "kimi-k3.1-pro",
+        "provider": "Moonshot AI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 76.26965268986422,
+      "source_id": "tinybird-live-primary",
+      "evaluation_date": null,
+      "source_preferred": true,
+      "protocol": {
+        "harness": "Tinybird native SQL generator and retry/validation pipeline",
+        "split": "50 analytical SQL prompts; original current leaderboard snapshot",
+        "tool_access": "Source-published benchmark protocol",
+        "budget": "undisclosed unless stated in source metadata"
+      },
+      "source_model_key": "moonshotai/kimi-k3.1-pro",
+      "source_metric_field": "score",
+      "source_components": {
+        "totalQueries": 50,
+        "successfulQueries": 50,
+        "firstAttemptSuccess": 48,
+        "exactnessScore": 52.66835531389897,
+        "efficiencyScore": 99.87095006582945,
+        "rawEfficiencyScore": 0.012332369947308762
+      }
+    },
+    {
+      "model": {
+        "id": "full50-code-0d3fb98618584a411a77",
+        "name": "gemini-4-neon",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 79.97509664395801,
+      "source_id": "tinybird-live-primary",
+      "evaluation_date": null,
+      "source_preferred": true,
+      "protocol": {
+        "harness": "Tinybird native SQL generator and retry/validation pipeline",
+        "split": "50 analytical SQL prompts; original current leaderboard snapshot",
+        "tool_access": "Source-published benchmark protocol",
+        "budget": "undisclosed unless stated in source metadata"
+      },
+      "source_model_key": "google/gemini-4-neon",
+      "source_metric_field": "score",
+      "source_components": {
+        "totalQueries": 50,
+        "successfulQueries": 50,
+        "firstAttemptSuccess": 49,
+        "exactnessScore": 60.448681029348705,
+        "efficiencyScore": 99.5015122585673,
+        "rawEfficiencyScore": 0.04763687235532805
+      }
+    },
+    {
+      "model": {
+        "id": "full50-code-3b5bcf413e0aa235a382",
+        "name": "gemini-4-carbon",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 80.54361042710204,
+      "source_id": "tinybird-live-primary",
+      "evaluation_date": null,
+      "source_preferred": true,
+      "protocol": {
+        "harness": "Tinybird native SQL generator and retry/validation pipeline",
+        "split": "50 analytical SQL prompts; original current leaderboard snapshot",
+        "tool_access": "Source-published benchmark protocol",
+        "budget": "undisclosed unless stated in source metadata"
+      },
+      "source_model_key": "google/gemini-4-carbon",
+      "source_metric_field": "score",
+      "source_components": {
+        "totalQueries": 50,
+        "successfulQueries": 50,
+        "firstAttemptSuccess": 49,
+        "exactnessScore": 61.218590570482775,
+        "efficiencyScore": 99.86863028372129,
+        "rawEfficiencyScore": 0.012554054765195806
+      }
+    },
+    {
+      "model": {
+        "id": "full50-cohort28-d9eced306db38d88adce",
+        "name": "grok-4.7",
+        "provider": "SpaceXAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 77.47840549190192,
+      "source_id": "tinybird-live-primary",
+      "evaluation_date": null,
+      "source_preferred": true,
+      "protocol": {
+        "harness": "Tinybird native SQL generator and retry/validation pipeline",
+        "split": "50 analytical SQL prompts; original current leaderboard snapshot",
+        "tool_access": "Source-published benchmark protocol",
+        "budget": "undisclosed unless stated in source metadata"
+      },
+      "source_model_key": "x-ai/grok-4.7",
+      "source_metric_field": "score",
+      "source_components": {
+        "totalQueries": 50,
+        "successfulQueries": 50,
+        "firstAttemptSuccess": 46,
+        "exactnessScore": 55.068675711648396,
+        "efficiencyScore": 99.88813527215544,
+        "rawEfficiencyScore": 0.010690103925282591
+      }
+    },
+    {
+      "model": {
+        "id": "full50-cohort28-8b1546de45594bac00c4",
+        "name": "claude-sonnet-5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 80.04315486765779,
+      "source_id": "tinybird-live-primary",
+      "evaluation_date": null,
+      "source_preferred": true,
+      "protocol": {
+        "harness": "Tinybird native SQL generator and retry/validation pipeline",
+        "split": "50 analytical SQL prompts; original current leaderboard snapshot",
+        "tool_access": "Source-published benchmark protocol",
+        "budget": "undisclosed unless stated in source metadata"
+      },
+      "source_model_key": "anthropic/claude-sonnet-5.5",
+      "source_metric_field": "score",
+      "source_components": {
+        "totalQueries": 50,
+        "successfulQueries": 50,
+        "firstAttemptSuccess": 46,
+        "exactnessScore": 60.18217505509311,
+        "efficiencyScore": 99.90413468022248,
+        "rawEfficiencyScore": 0.00916115607661427
+      }
+    },
+    {
+      "model": {
+        "id": "full50-cohort28-37316577250854c1493a",
+        "name": "claude-haiku-5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 75.46786289335759,
+      "source_id": "tinybird-live-primary",
+      "evaluation_date": null,
+      "source_preferred": true,
+      "protocol": {
+        "harness": "Tinybird native SQL generator and retry/validation pipeline",
+        "split": "50 analytical SQL prompts; original current leaderboard snapshot",
+        "tool_access": "Source-published benchmark protocol",
+        "budget": "undisclosed unless stated in source metadata"
+      },
+      "source_model_key": "anthropic/claude-haiku-5.5",
+      "source_metric_field": "score",
+      "source_components": {
+        "totalQueries": 50,
+        "successfulQueries": 50,
+        "firstAttemptSuccess": 48,
+        "exactnessScore": 51.38616876181713,
+        "efficiencyScore": 99.54955702489804,
+        "rawEfficiencyScore": 0.04304558111422181
+      }
+    },
+    {
+      "model": {
+        "id": "full50-cohort28-9e44b41a8a8aedbf1ec0",
+        "name": "mistral-5-flash",
+        "provider": "Mistral",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 78.02236907198949,
+      "source_id": "tinybird-live-primary",
+      "evaluation_date": null,
+      "source_preferred": true,
+      "protocol": {
+        "harness": "Tinybird native SQL generator and retry/validation pipeline",
+        "split": "50 analytical SQL prompts; original current leaderboard snapshot",
+        "tool_access": "Source-published benchmark protocol",
+        "budget": "undisclosed unless stated in source metadata"
+      },
+      "source_model_key": "mistralai/mistral-5-flash",
+      "source_metric_field": "score",
+      "source_components": {
+        "totalQueries": 50,
+        "successfulQueries": 50,
+        "firstAttemptSuccess": 46,
+        "exactnessScore": 56.10393242748778,
+        "efficiencyScore": 99.94080571649121,
+        "rawEfficiencyScore": 0.005656770053299121
+      }
+    },
+    {
+      "model": {
+        "id": "full50-cohort28-61016c195c849e5fbe80",
+        "name": "nemotron-3.5-super-vl",
+        "provider": "NVIDIA",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 75.80389964132172,
+      "source_id": "tinybird-live-primary",
+      "evaluation_date": null,
+      "source_preferred": true,
+      "protocol": {
+        "harness": "Tinybird native SQL generator and retry/validation pipeline",
+        "split": "50 analytical SQL prompts; original current leaderboard snapshot",
+        "tool_access": "Source-published benchmark protocol",
+        "budget": "undisclosed unless stated in source metadata"
+      },
+      "source_model_key": "nvidia/nemotron-3.5-super-vl",
+      "source_metric_field": "score",
+      "source_components": {
+        "totalQueries": 50,
+        "successfulQueries": 50,
+        "firstAttemptSuccess": 47,
+        "exactnessScore": 51.689941681293575,
+        "efficiencyScore": 99.91785760134987,
+        "rawEfficiencyScore": 0.007849755639347722
+      }
+    },
+    {
+      "model": {
+        "id": "full50-cohort28-3c4d247907959bf08909",
+        "name": "gpt-6-luna",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 76.27199969156393,
+      "source_id": "tinybird-live-primary",
+      "evaluation_date": null,
+      "source_preferred": true,
+      "protocol": {
+        "harness": "Tinybird native SQL generator and retry/validation pipeline",
+        "split": "50 analytical SQL prompts; original current leaderboard snapshot",
+        "tool_access": "Source-published benchmark protocol",
+        "budget": "undisclosed unless stated in source metadata"
+      },
+      "source_model_key": "openai/gpt-6-luna",
+      "source_metric_field": "score",
+      "source_components": {
+        "totalQueries": 50,
+        "successfulQueries": 50,
+        "firstAttemptSuccess": 35,
+        "exactnessScore": 53.62578936662848,
+        "efficiencyScore": 98.9182100164994,
+        "rawEfficiencyScore": 0.10337885383335733
+      }
+    },
+    {
+      "model": {
+        "id": "full50-cohort28-ad7efd8529a04ee5a986",
+        "name": "qwen4-max",
+        "provider": "Alibaba",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 74.94448281566085,
+      "source_id": "tinybird-live-primary",
+      "evaluation_date": null,
+      "source_preferred": true,
+      "protocol": {
+        "harness": "Tinybird native SQL generator and retry/validation pipeline",
+        "split": "50 analytical SQL prompts; original current leaderboard snapshot",
+        "tool_access": "Source-published benchmark protocol",
+        "budget": "undisclosed unless stated in source metadata"
+      },
+      "source_model_key": "qwen/qwen4-max",
+      "source_metric_field": "score",
+      "source_components": {
+        "totalQueries": 50,
+        "successfulQueries": 50,
+        "firstAttemptSuccess": 48,
+        "exactnessScore": 50.0652019947187,
+        "efficiencyScore": 99.823763636603,
+        "rawEfficiencyScore": 0.016841636112015685
+      }
+    },
+    {
+      "model": {
+        "id": "full50-cohort28-c5f9a77788e873e481ce",
+        "name": "inkling-2-small",
+        "provider": "Thinking Machines",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 76.26792893849387,
+      "source_id": "tinybird-live-primary",
+      "evaluation_date": null,
+      "source_preferred": true,
+      "protocol": {
+        "harness": "Tinybird native SQL generator and retry/validation pipeline",
+        "split": "50 analytical SQL prompts; original current leaderboard snapshot",
+        "tool_access": "Source-published benchmark protocol",
+        "budget": "undisclosed unless stated in source metadata"
+      },
+      "source_model_key": "thinkingmachines/inkling-2-small",
+      "source_metric_field": "score",
+      "source_components": {
+        "totalQueries": 50,
+        "successfulQueries": 50,
+        "firstAttemptSuccess": 45,
+        "exactnessScore": 53.08192241960861,
+        "efficiencyScore": 99.45393545737913,
+        "rawEfficiencyScore": 0.05218344354835684
+      }
+    },
+    {
+      "model": {
+        "id": "full50-cohort28-2dcd292eaab6118ffdcc",
+        "name": "muse-wonder",
+        "provider": "Meta",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 74.60534532549049,
+      "source_id": "tinybird-live-primary",
+      "evaluation_date": null,
+      "source_preferred": true,
+      "protocol": {
+        "harness": "Tinybird native SQL generator and retry/validation pipeline",
+        "split": "50 analytical SQL prompts; original current leaderboard snapshot",
+        "tool_access": "Source-published benchmark protocol",
+        "budget": "undisclosed unless stated in source metadata"
+      },
+      "source_model_key": "meta/muse-wonder",
+      "source_metric_field": "score",
+      "source_components": {
+        "totalQueries": 50,
+        "successfulQueries": 50,
+        "firstAttemptSuccess": 49,
+        "exactnessScore": 49.337206897830036,
+        "efficiencyScore": 99.87348375315095,
+        "rawEfficiencyScore": 0.012090243753440503
+      }
+    },
+    {
+      "model": {
+        "id": "full50-cohort28-279664ed84cfb19834ba",
+        "name": "qwen4-35b-a3b",
+        "provider": "Alibaba",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 72.5609900233003,
+      "source_id": "tinybird-live-primary",
+      "evaluation_date": null,
+      "source_preferred": true,
+      "protocol": {
+        "harness": "Tinybird native SQL generator and retry/validation pipeline",
+        "split": "50 analytical SQL prompts; original current leaderboard snapshot",
+        "tool_access": "Source-published benchmark protocol",
+        "budget": "undisclosed unless stated in source metadata"
+      },
+      "source_model_key": "qwen/qwen4-35b-a3b",
+      "source_metric_field": "score",
+      "source_components": {
+        "totalQueries": 50,
+        "successfulQueries": 50,
+        "firstAttemptSuccess": 48,
+        "exactnessScore": 45.17986472768607,
+        "efficiencyScore": 99.94211531891453,
+        "rawEfficiencyScore": 0.00553162081031832
+      }
+    },
+    {
+      "model": {
+        "id": "full50-cohort28-00213936eb2a791608c3",
+        "name": "minimax-m4",
+        "provider": "MiniMax",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 77.59213378518999,
+      "source_id": "tinybird-live-primary",
+      "evaluation_date": null,
+      "source_preferred": true,
+      "protocol": {
+        "harness": "Tinybird native SQL generator and retry/validation pipeline",
+        "split": "50 analytical SQL prompts; original current leaderboard snapshot",
+        "tool_access": "Source-published benchmark protocol",
+        "budget": "undisclosed unless stated in source metadata"
+      },
+      "source_model_key": "minimax/minimax-m4",
+      "source_metric_field": "score",
+      "source_components": {
+        "totalQueries": 50,
+        "successfulQueries": 50,
+        "firstAttemptSuccess": 47,
+        "exactnessScore": 55.790366411300255,
+        "efficiencyScore": 99.39390115907973,
+        "rawEfficiencyScore": 0.05792048774689736
+      }
+    },
+    {
+      "model": {
+        "id": "full50-cohort28-64189e371bca15590bd3",
+        "name": "glm-5.4",
+        "provider": "Z.ai",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 74.70458972029338,
+      "source_id": "tinybird-live-primary",
+      "evaluation_date": null,
+      "source_preferred": true,
+      "protocol": {
+        "harness": "Tinybird native SQL generator and retry/validation pipeline",
+        "split": "50 analytical SQL prompts; original current leaderboard snapshot",
+        "tool_access": "Source-published benchmark protocol",
+        "budget": "undisclosed unless stated in source metadata"
+      },
+      "source_model_key": "z-ai/glm-5.4",
+      "source_metric_field": "score",
+      "source_components": {
+        "totalQueries": 50,
+        "successfulQueries": 50,
+        "firstAttemptSuccess": 49,
+        "exactnessScore": 49.84965518421014,
+        "efficiencyScore": 99.55952425637663,
+        "rawEfficiencyScore": 0.042093084805451916
+      }
+    },
+    {
+      "model": {
+        "id": "full50-cohort28-bef4e1d0cf6f798a8ecf",
+        "name": "muse-ember-1.1",
+        "provider": "Meta",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 76.90504310763907,
+      "source_id": "tinybird-live-primary",
+      "evaluation_date": null,
+      "source_preferred": true,
+      "protocol": {
+        "harness": "Tinybird native SQL generator and retry/validation pipeline",
+        "split": "50 analytical SQL prompts; original current leaderboard snapshot",
+        "tool_access": "Source-published benchmark protocol",
+        "budget": "undisclosed unless stated in source metadata"
+      },
+      "source_model_key": "meta/muse-ember-1.1",
+      "source_metric_field": "score",
+      "source_components": {
+        "totalQueries": 50,
+        "successfulQueries": 50,
+        "firstAttemptSuccess": 46,
+        "exactnessScore": 53.877763017267895,
+        "efficiencyScore": 99.93232319801024,
+        "rawEfficiencyScore": 0.00646738306650628
+      }
+    },
+    {
+      "model": {
+        "id": "full50-cohort28-c9fcc02b96976090f7bd",
+        "name": "gpt-6.1-terra",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 75.9189908726356,
+      "source_id": "tinybird-live-primary",
+      "evaluation_date": null,
+      "source_preferred": true,
+      "protocol": {
+        "harness": "Tinybird native SQL generator and retry/validation pipeline",
+        "split": "50 analytical SQL prompts; original current leaderboard snapshot",
+        "tool_access": "Source-published benchmark protocol",
+        "budget": "undisclosed unless stated in source metadata"
+      },
+      "source_model_key": "openai/gpt-6.1-terra",
+      "source_metric_field": "score",
+      "source_components": {
+        "totalQueries": 50,
+        "successfulQueries": 49,
+        "firstAttemptSuccess": 46,
+        "exactnessScore": 51.9437129018721,
+        "efficiencyScore": 99.8942688433991,
+        "rawEfficiencyScore": 0.010103962830664939
+      }
+    },
+    {
+      "model": {
+        "id": "full50-cohort28-5da8d783a2ed62f7774c",
+        "name": "gemini-4-hydrogen",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 78.38729596178504,
+      "source_id": "tinybird-live-primary",
+      "evaluation_date": null,
+      "source_preferred": true,
+      "protocol": {
+        "harness": "Tinybird native SQL generator and retry/validation pipeline",
+        "split": "50 analytical SQL prompts; original current leaderboard snapshot",
+        "tool_access": "Source-published benchmark protocol",
+        "budget": "undisclosed unless stated in source metadata"
+      },
+      "source_model_key": "google/gemini-4-hydrogen",
+      "source_metric_field": "score",
+      "source_components": {
+        "totalQueries": 50,
+        "successfulQueries": 50,
+        "firstAttemptSuccess": 49,
+        "exactnessScore": 57.45695505154744,
+        "efficiencyScore": 99.31763687202266,
+        "rawEfficiencyScore": 0.06520851472498611
+      }
+    }
+  ]
+}

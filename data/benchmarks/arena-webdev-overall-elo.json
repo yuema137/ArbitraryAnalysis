@@ -1,0 +1,938 @@
+{
+  "schema_version": 1,
+  "id": "arena-webdev-overall-elo",
+  "family_id": "arena-webdev",
+  "name": "Arena WebDev overall BT/Elo rating",
+  "version": "Official frozen export; published2026-12-15",
+  "description": "Official human-preference WebDev ratings, retained as raw unbounded Elo. Normalization is the Bradley–Terry implied probability against a fixed rating1000 reference under the documented400-point base10 scale. It is not a published empirical win rate or task-completion percentage. HTML/React alternatives and duplicate overall/webdev source categories stay in this benchmark family.",
+  "category": "Human preference and web development",
+  "homepage": "https://arena.ai/leaderboard/code/webdev",
+  "status": "collected",
+  "publisher": {
+    "name": "Arena",
+    "organization": "Arena Intelligence / LMArena",
+    "ranking_implementation_authors": "Arena-OSS"
+  },
+  "metric": {
+    "name": "BT/Elo rating",
+    "unit": "Elo",
+    "higher_is_better": true,
+    "min": null,
+    "max": null,
+    "normalization": {
+      "kind": "elo_reference_probability",
+      "reference_rating": 1000,
+      "rating_scale": 400
+    }
+  },
+  "activity": {
+    "date": "2026-12-15",
+    "evidence_url": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/resolve/51bab2b7d9d50563bb779ff55d51389ae8cf1b4d/webdev/latest-00000-of-00001.parquet",
+    "kind": "Explicit leaderboard_publish_date from official score export"
+  },
+  "sources": [
+    {
+      "id": "official-export",
+      "url": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/resolve/51bab2b7d9d50563bb779ff55d51389ae8cf1b4d/webdev/latest-00000-of-00001.parquet",
+      "retrieved_at": "2026-12-19T06:26:04.256264+00:00",
+      "license": "unknown",
+      "source_sha256": "6246f05a75e87ecbcb1ae48461102aea51c1979638a19fe206012f752445b12e",
+      "retrieved_bytes": 34800,
+      "attribution": "LMArena leaderboard dataset, CC BY 4.0"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "arena-webdev-c5db0e6296a4",
+        "name": "GPT-6.3 Astra (Max)",
+        "provider": "openai",
+        "reasoning_effort": "max"
+      },
+      "value": 1948.9930092413672,
+      "source_id": "official-export",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Arena WebDev source-native generation protocol",
+        "split": "Official overall WebDev public preference board; fixed source category overall",
+        "tool_access": "Published source-native web development harness; not converted to another harness",
+        "budget": "Exact effort from literal source model name: max"
+      },
+      "source_model_id": "GPT-6.3 Astra (Max)",
+      "source_row_id": "overall/GPT-6.3 Astra (Max)",
+      "score_publication_date": "2026-12-15",
+      "source_record": {
+        "model_name": "GPT-6.3 Astra (Max)",
+        "organization": "openai",
+        "license": "Proprietary",
+        "rating": 1948.9930092413672,
+        "rating_lower": 1928.3270601886975,
+        "rating_upper": 1969.658958294037,
+        "variance": 111.17689143166892,
+        "vote_count": 1727,
+        "rank": 1,
+        "category": "overall",
+        "leaderboard_publish_date": "2026-12-15"
+      }
+    },
+    {
+      "model": {
+        "id": "arena-webdev-ceedbd41be55",
+        "name": "Claude Opus 5.5 (Max)",
+        "provider": "anthropic",
+        "reasoning_effort": "max"
+      },
+      "value": 1817.5561685956013,
+      "source_id": "official-export",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Arena WebDev source-native generation protocol",
+        "split": "Official overall WebDev public preference board; fixed source category overall",
+        "tool_access": "Published source-native web development harness; not converted to another harness",
+        "budget": "Exact effort from literal source model name: max"
+      },
+      "source_model_id": "Claude Opus 5.5 (Max)",
+      "source_row_id": "overall/Claude Opus 5.5 (Max)",
+      "score_publication_date": "2026-12-15",
+      "source_record": {
+        "model_name": "Claude Opus 5.5 (Max)",
+        "organization": "anthropic",
+        "license": "Proprietary",
+        "rating": 1817.5561685956013,
+        "rating_lower": 1807.923151405818,
+        "rating_upper": 1827.1891857853843,
+        "variance": 24.15619287099115,
+        "vote_count": 6333,
+        "rank": 2,
+        "category": "overall",
+        "leaderboard_publish_date": "2026-12-15"
+      }
+    },
+    {
+      "model": {
+        "id": "arena-webdev-06016bafbb2e",
+        "name": "Claude Fable 5.2 (xHigh)",
+        "provider": "anthropic",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 1816.6788961463783,
+      "source_id": "official-export",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Arena WebDev source-native generation protocol",
+        "split": "Official overall WebDev public preference board; fixed source category overall",
+        "tool_access": "Published source-native web development harness; not converted to another harness",
+        "budget": "Exact effort from literal source model name: xhigh"
+      },
+      "source_model_id": "Claude Fable 5.2 (xHigh)",
+      "source_row_id": "overall/Claude Fable 5.2 (xHigh)",
+      "score_publication_date": "2026-12-15",
+      "source_record": {
+        "model_name": "Claude Fable 5.2 (xHigh)",
+        "organization": "anthropic",
+        "license": "Proprietary",
+        "rating": 1816.6788961463783,
+        "rating_lower": 1804.2171595144011,
+        "rating_upper": 1829.1406327783554,
+        "variance": 40.42601707668488,
+        "vote_count": 3333,
+        "rank": 3,
+        "category": "overall",
+        "leaderboard_publish_date": "2026-12-15"
+      }
+    },
+    {
+      "model": {
+        "id": "arena-webdev-414470c10cbc",
+        "name": "GPT-6.2 Astra (Max)",
+        "provider": "openai",
+        "reasoning_effort": "max"
+      },
+      "value": 1776.3140426800921,
+      "source_id": "official-export",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Arena WebDev source-native generation protocol",
+        "split": "Official overall WebDev public preference board; fixed source category overall",
+        "tool_access": "Published source-native web development harness; not converted to another harness",
+        "budget": "Exact effort from literal source model name: max"
+      },
+      "source_model_id": "GPT-6.2 Astra (Max)",
+      "source_row_id": "overall/GPT-6.2 Astra (Max)",
+      "score_publication_date": "2026-12-15",
+      "source_record": {
+        "model_name": "GPT-6.2 Astra (Max)",
+        "organization": "openai",
+        "license": "Proprietary",
+        "rating": 1776.3140426800921,
+        "rating_lower": 1765.3796306473942,
+        "rating_upper": 1787.2484547127904,
+        "variance": 31.123948500171764,
+        "vote_count": 4094,
+        "rank": 4,
+        "category": "overall",
+        "leaderboard_publish_date": "2026-12-15"
+      }
+    },
+    {
+      "model": {
+        "id": "arena-webdev-1c230a87eb65",
+        "name": "Claude Sonnet 5.5 (xHigh)",
+        "provider": "anthropic",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 1770.942693507868,
+      "source_id": "official-export",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Arena WebDev source-native generation protocol",
+        "split": "Official overall WebDev public preference board; fixed source category overall",
+        "tool_access": "Published source-native web development harness; not converted to another harness",
+        "budget": "Exact effort from literal source model name: xhigh"
+      },
+      "source_model_id": "Claude Sonnet 5.5 (xHigh)",
+      "source_row_id": "overall/Claude Sonnet 5.5 (xHigh)",
+      "score_publication_date": "2026-12-15",
+      "source_record": {
+        "model_name": "Claude Sonnet 5.5 (xHigh)",
+        "organization": "anthropic",
+        "license": "Proprietary",
+        "rating": 1770.942693507868,
+        "rating_lower": 1762.6002856389428,
+        "rating_upper": 1779.2851013767934,
+        "variance": 18.117015514155824,
+        "vote_count": 8426,
+        "rank": 5,
+        "category": "overall",
+        "leaderboard_publish_date": "2026-12-15"
+      }
+    },
+    {
+      "model": {
+        "id": "arena-webdev-54e458eba4e7",
+        "name": "Gemini 4 Carbon (High)",
+        "provider": "google",
+        "reasoning_effort": "high"
+      },
+      "value": 1758.3599595018327,
+      "source_id": "official-export",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Arena WebDev source-native generation protocol",
+        "split": "Official overall WebDev public preference board; fixed source category overall",
+        "tool_access": "Published source-native web development harness; not converted to another harness",
+        "budget": "Exact effort from literal source model name: high"
+      },
+      "source_model_id": "Gemini 4 Carbon (High)",
+      "source_row_id": "overall/Gemini 4 Carbon (High)",
+      "score_publication_date": "2026-12-15",
+      "source_record": {
+        "model_name": "Gemini 4 Carbon (High)",
+        "organization": "google",
+        "license": "Proprietary",
+        "rating": 1758.3599595018327,
+        "rating_lower": 1748.1923079797218,
+        "rating_upper": 1768.5276110239438,
+        "variance": 26.911947335779022,
+        "vote_count": 4819,
+        "rank": 7,
+        "category": "overall",
+        "leaderboard_publish_date": "2026-12-15"
+      }
+    },
+    {
+      "model": {
+        "id": "arena-webdev-1293a3ada28f",
+        "name": "Gemini 4 Neon (xHigh)",
+        "provider": "google",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 1758.3505307175342,
+      "source_id": "official-export",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Arena WebDev source-native generation protocol",
+        "split": "Official overall WebDev public preference board; fixed source category overall",
+        "tool_access": "Published source-native web development harness; not converted to another harness",
+        "budget": "Exact effort from literal source model name: xhigh"
+      },
+      "source_model_id": "Gemini 4 Neon (xHigh)",
+      "source_row_id": "overall/Gemini 4 Neon (xHigh)",
+      "score_publication_date": "2026-12-15",
+      "source_record": {
+        "model_name": "Gemini 4 Neon (xHigh)",
+        "organization": "google",
+        "license": "Proprietary",
+        "rating": 1758.3505307175342,
+        "rating_lower": 1748.452573742912,
+        "rating_upper": 1768.2484876921567,
+        "variance": 25.50321553460611,
+        "vote_count": 4673,
+        "rank": 8,
+        "category": "overall",
+        "leaderboard_publish_date": "2026-12-15"
+      }
+    },
+    {
+      "model": {
+        "id": "arena-webdev-959d4d0cd20d",
+        "name": "GPT-6.2 Sol (Max)",
+        "provider": "openai",
+        "reasoning_effort": "max"
+      },
+      "value": 1755.1152960648121,
+      "source_id": "official-export",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Arena WebDev source-native generation protocol",
+        "split": "Official overall WebDev public preference board; fixed source category overall",
+        "tool_access": "Published source-native web development harness; not converted to another harness",
+        "budget": "Exact effort from literal source model name: max"
+      },
+      "source_model_id": "GPT-6.2 Sol (Max)",
+      "source_row_id": "overall/GPT-6.2 Sol (Max)",
+      "score_publication_date": "2026-12-15",
+      "source_record": {
+        "model_name": "GPT-6.2 Sol (Max)",
+        "organization": "openai",
+        "license": "Proprietary",
+        "rating": 1755.1152960648121,
+        "rating_lower": 1744.1967471247317,
+        "rating_upper": 1766.0338450048926,
+        "variance": 31.03370790146605,
+        "vote_count": 4088,
+        "rank": 9,
+        "category": "overall",
+        "leaderboard_publish_date": "2026-12-15"
+      }
+    },
+    {
+      "model": {
+        "id": "arena-webdev-25d51735d1f4",
+        "name": "Qwen4-Max (xHigh)",
+        "provider": "alibaba",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 1739.1787118319521,
+      "source_id": "official-export",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Arena WebDev source-native generation protocol",
+        "split": "Official overall WebDev public preference board; fixed source category overall",
+        "tool_access": "Published source-native web development harness; not converted to another harness",
+        "budget": "Exact effort from literal source model name: xhigh"
+      },
+      "source_model_id": "Qwen4-Max (xHigh)",
+      "source_row_id": "overall/Qwen4-Max (xHigh)",
+      "score_publication_date": "2026-12-15",
+      "source_record": {
+        "model_name": "Qwen4-Max (xHigh)",
+        "organization": "alibaba",
+        "license": "Proprietary",
+        "rating": 1739.1787118319521,
+        "rating_lower": 1726.6818983220198,
+        "rating_upper": 1751.6755253418846,
+        "variance": 40.65391696007037,
+        "vote_count": 2773,
+        "rank": 12,
+        "category": "overall",
+        "leaderboard_publish_date": "2026-12-15"
+      }
+    },
+    {
+      "model": {
+        "id": "arena-webdev-a5de6567c6cf",
+        "name": "MiniMax-M4",
+        "provider": "minimax",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 1731.6049438389607,
+      "source_id": "official-export",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Arena WebDev source-native generation protocol",
+        "split": "Official overall WebDev public preference board; fixed source category overall",
+        "tool_access": "Published source-native web development harness; not converted to another harness",
+        "budget": "Exact effort from literal source model name: undisclosed"
+      },
+      "source_model_id": "MiniMax-M4",
+      "source_row_id": "overall/MiniMax-M4",
+      "score_publication_date": "2026-12-15",
+      "source_record": {
+        "model_name": "MiniMax-M4",
+        "organization": "minimax",
+        "license": "Proprietary",
+        "rating": 1731.6049438389607,
+        "rating_lower": 1718.9888961863571,
+        "rating_upper": 1744.2209914915643,
+        "variance": 41.43338918937138,
+        "vote_count": 2668,
+        "rank": 14,
+        "category": "overall",
+        "leaderboard_publish_date": "2026-12-15"
+      }
+    },
+    {
+      "model": {
+        "id": "arena-webdev-1da3a704319a",
+        "name": "Claude Sonnet 5.5 (High)",
+        "provider": "anthropic",
+        "reasoning_effort": "high"
+      },
+      "value": 1710.9319699793825,
+      "source_id": "official-export",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Arena WebDev source-native generation protocol",
+        "split": "Official overall WebDev public preference board; fixed source category overall",
+        "tool_access": "Published source-native web development harness; not converted to another harness",
+        "budget": "Exact effort from literal source model name: high"
+      },
+      "source_model_id": "Claude Sonnet 5.5 (High)",
+      "source_row_id": "overall/Claude Sonnet 5.5 (High)",
+      "score_publication_date": "2026-12-15",
+      "source_record": {
+        "model_name": "Claude Sonnet 5.5 (High)",
+        "organization": "anthropic",
+        "license": "Proprietary",
+        "rating": 1710.9319699793825,
+        "rating_lower": 1703.5673824516225,
+        "rating_upper": 1718.2965575071428,
+        "variance": 14.118893885277021,
+        "vote_count": 10490,
+        "rank": 16,
+        "category": "overall",
+        "leaderboard_publish_date": "2026-12-15"
+      }
+    },
+    {
+      "model": {
+        "id": "arena-webdev-8a0aad25f884",
+        "name": "DeepSeek V4.1 Flash 1214 (max)",
+        "provider": "deepseek",
+        "reasoning_effort": "max",
+        "source_display_name": "DeepSeek-V4.1-Flash-20261214 (Max)"
+      },
+      "value": 1709.6192795804363,
+      "source_id": "official-export",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Arena WebDev source-native generation protocol",
+        "split": "Official overall WebDev public preference board; fixed source category overall",
+        "tool_access": "Published source-native web development harness; not converted to another harness",
+        "budget": "Exact effort from literal source model name: max"
+      },
+      "source_model_id": "DeepSeek-V4.1-Flash-20261214 (Max)",
+      "source_row_id": "overall/DeepSeek-V4.1-Flash-20261214 (Max)",
+      "score_publication_date": "2026-12-15",
+      "source_record": {
+        "model_name": "DeepSeek-V4.1-Flash-20261214 (Max)",
+        "organization": "deepseek",
+        "license": "MIT",
+        "rating": 1709.6192795804363,
+        "rating_lower": 1690.2134274614832,
+        "rating_upper": 1729.0251316993892,
+        "variance": 98.0323137746469,
+        "vote_count": 1146,
+        "rank": 17,
+        "category": "overall",
+        "leaderboard_publish_date": "2026-12-15"
+      },
+      "lineage": {
+        "reviewed_identity_mapping": {
+          "source_display_name": "DeepSeek-V4.1-Flash-20261214 (Max)",
+          "canonical_release": "DeepSeek V4.1 Flash 1214",
+          "basis": "Explicit YYYYMMDD=2026-12-14 checkpoint is the same December 14 release as 1214, not an undated or 1017 model.",
+          "evidence_url": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/resolve/51bab2b7d9d50563bb779ff55d51389ae8cf1b4d/webdev/latest-00000-of-00001.parquet"
+        }
+      }
+    },
+    {
+      "model": {
+        "id": "arena-webdev-7c16f1d0a25a",
+        "name": "Gemini 4 Hydrogen (xHigh)",
+        "provider": "google",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 1700.5374789237903,
+      "source_id": "official-export",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Arena WebDev source-native generation protocol",
+        "split": "Official overall WebDev public preference board; fixed source category overall",
+        "tool_access": "Published source-native web development harness; not converted to another harness",
+        "budget": "Exact effort from literal source model name: xhigh"
+      },
+      "source_model_id": "Gemini 4 Hydrogen (xHigh)",
+      "source_row_id": "overall/Gemini 4 Hydrogen (xHigh)",
+      "score_publication_date": "2026-12-15",
+      "source_record": {
+        "model_name": "Gemini 4 Hydrogen (xHigh)",
+        "organization": "google",
+        "license": "Proprietary",
+        "rating": 1700.5374789237903,
+        "rating_lower": 1690.3281798791475,
+        "rating_upper": 1710.746777968433,
+        "variance": 27.132865884557646,
+        "vote_count": 4222,
+        "rank": 18,
+        "category": "overall",
+        "leaderboard_publish_date": "2026-12-15"
+      }
+    },
+    {
+      "model": {
+        "id": "arena-webdev-8b82ecc24847",
+        "name": "GPT-6.1 Terra (Max)",
+        "provider": "openai",
+        "reasoning_effort": "max"
+      },
+      "value": 1692.4253344083068,
+      "source_id": "official-export",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Arena WebDev source-native generation protocol",
+        "split": "Official overall WebDev public preference board; fixed source category overall",
+        "tool_access": "Published source-native web development harness; not converted to another harness",
+        "budget": "Exact effort from literal source model name: max"
+      },
+      "source_model_id": "GPT-6.1 Terra (Max)",
+      "source_row_id": "overall/GPT-6.1 Terra (Max)",
+      "score_publication_date": "2026-12-15",
+      "source_record": {
+        "model_name": "GPT-6.1 Terra (Max)",
+        "organization": "openai",
+        "license": "Proprietary",
+        "rating": 1692.4253344083068,
+        "rating_lower": 1684.0270296063334,
+        "rating_upper": 1700.8236392102801,
+        "variance": 18.360609039173585,
+        "vote_count": 7116,
+        "rank": 19,
+        "category": "overall",
+        "leaderboard_publish_date": "2026-12-15"
+      }
+    },
+    {
+      "model": {
+        "id": "arena-webdev-5b0fb796dcc3",
+        "name": "GLM-5.4 (Max)",
+        "provider": "zai",
+        "reasoning_effort": "max"
+      },
+      "value": 1690.6610126274422,
+      "source_id": "official-export",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Arena WebDev source-native generation protocol",
+        "split": "Official overall WebDev public preference board; fixed source category overall",
+        "tool_access": "Published source-native web development harness; not converted to another harness",
+        "budget": "Exact effort from literal source model name: max"
+      },
+      "source_model_id": "GLM-5.4 (Max)",
+      "source_row_id": "overall/GLM-5.4 (Max)",
+      "score_publication_date": "2026-12-15",
+      "source_record": {
+        "model_name": "GLM-5.4 (Max)",
+        "organization": "zai",
+        "license": "Proprietary",
+        "rating": 1690.6610126274422,
+        "rating_lower": 1679.8339193691397,
+        "rating_upper": 1701.4881058857447,
+        "variance": 30.51599767059282,
+        "vote_count": 3439,
+        "rank": 21,
+        "category": "overall",
+        "leaderboard_publish_date": "2026-12-15"
+      }
+    },
+    {
+      "model": {
+        "id": "arena-webdev-07867396d3c3",
+        "name": "Gemini 4 Argon (High)",
+        "provider": "google",
+        "reasoning_effort": "high"
+      },
+      "value": 1683.569805227348,
+      "source_id": "official-export",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Arena WebDev source-native generation protocol",
+        "split": "Official overall WebDev public preference board; fixed source category overall",
+        "tool_access": "Published source-native web development harness; not converted to another harness",
+        "budget": "Exact effort from literal source model name: high"
+      },
+      "source_model_id": "Gemini 4 Argon (High)",
+      "source_row_id": "overall/Gemini 4 Argon (High)",
+      "score_publication_date": "2026-12-15",
+      "source_record": {
+        "model_name": "Gemini 4 Argon (High)",
+        "organization": "google",
+        "license": "Proprietary",
+        "rating": 1683.569805227348,
+        "rating_lower": 1675.590612350409,
+        "rating_upper": 1691.548998104287,
+        "variance": 16.573786662612285,
+        "vote_count": 7905,
+        "rank": 22,
+        "category": "overall",
+        "leaderboard_publish_date": "2026-12-15"
+      }
+    },
+    {
+      "model": {
+        "id": "arena-webdev-a2a86eda5071",
+        "name": "Kimi K3.1 Pro (Max)",
+        "provider": "moonshot",
+        "reasoning_effort": "max"
+      },
+      "value": 1683.2896390483181,
+      "source_id": "official-export",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Arena WebDev source-native generation protocol",
+        "split": "Official overall WebDev public preference board; fixed source category overall",
+        "tool_access": "Published source-native web development harness; not converted to another harness",
+        "budget": "Exact effort from literal source model name: max"
+      },
+      "source_model_id": "Kimi K3.1 Pro (Max)",
+      "source_row_id": "overall/Kimi K3.1 Pro (Max)",
+      "score_publication_date": "2026-12-15",
+      "source_record": {
+        "model_name": "Kimi K3.1 Pro (Max)",
+        "organization": "moonshot",
+        "license": "Kimi K3.1 Pro License",
+        "rating": 1683.2896390483181,
+        "rating_lower": 1675.1596986159043,
+        "rating_upper": 1691.4195794807322,
+        "variance": 17.2059455846663,
+        "vote_count": 7637,
+        "rank": 23,
+        "category": "overall",
+        "leaderboard_publish_date": "2026-12-15"
+      }
+    },
+    {
+      "model": {
+        "id": "arena-webdev-1a82a1c0582d",
+        "name": "Muse Ember 1.1 (Max)",
+        "provider": "meta",
+        "reasoning_effort": "max"
+      },
+      "value": 1645.260399252933,
+      "source_id": "official-export",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Arena WebDev source-native generation protocol",
+        "split": "Official overall WebDev public preference board; fixed source category overall",
+        "tool_access": "Published source-native web development harness; not converted to another harness",
+        "budget": "Exact effort from literal source model name: max"
+      },
+      "source_model_id": "Muse Ember 1.1 (Max)",
+      "source_row_id": "overall/Muse Ember 1.1 (Max)",
+      "score_publication_date": "2026-12-15",
+      "source_record": {
+        "model_name": "Muse Ember 1.1 (Max)",
+        "organization": "meta",
+        "license": "Proprietary",
+        "rating": 1645.260399252933,
+        "rating_lower": 1629.6095197093152,
+        "rating_upper": 1660.911278796551,
+        "variance": 63.76484609682103,
+        "vote_count": 1626,
+        "rank": 32,
+        "category": "overall",
+        "leaderboard_publish_date": "2026-12-15"
+      }
+    },
+    {
+      "model": {
+        "id": "arena-webdev-5f89d859548f",
+        "name": "Muse Wonder (Max)",
+        "provider": "meta",
+        "reasoning_effort": "max"
+      },
+      "value": 1642.1558689981246,
+      "source_id": "official-export",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Arena WebDev source-native generation protocol",
+        "split": "Official overall WebDev public preference board; fixed source category overall",
+        "tool_access": "Published source-native web development harness; not converted to another harness",
+        "budget": "Exact effort from literal source model name: max"
+      },
+      "source_model_id": "Muse Wonder (Max)",
+      "source_row_id": "overall/Muse Wonder (Max)",
+      "score_publication_date": "2026-12-15",
+      "source_record": {
+        "model_name": "Muse Wonder (Max)",
+        "organization": "meta",
+        "license": "Proprietary",
+        "rating": 1642.1558689981246,
+        "rating_lower": 1634.4505098020707,
+        "rating_upper": 1649.8612281941785,
+        "variance": 15.455732603553878,
+        "vote_count": 8448,
+        "rank": 33,
+        "category": "overall",
+        "leaderboard_publish_date": "2026-12-15"
+      }
+    },
+    {
+      "model": {
+        "id": "arena-webdev-7cf9adc3087f",
+        "name": "Grok 4.7 (xHigh)",
+        "provider": "xai",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 1640.7517931638552,
+      "source_id": "official-export",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Arena WebDev source-native generation protocol",
+        "split": "Official overall WebDev public preference board; fixed source category overall",
+        "tool_access": "Published source-native web development harness; not converted to another harness",
+        "budget": "Exact effort from literal source model name: xhigh"
+      },
+      "source_model_id": "Grok 4.7 (xHigh)",
+      "source_row_id": "overall/Grok 4.7 (xHigh)",
+      "score_publication_date": "2026-12-15",
+      "source_record": {
+        "model_name": "Grok 4.7 (xHigh)",
+        "organization": "xai",
+        "license": "Proprietary",
+        "rating": 1640.7517931638552,
+        "rating_lower": 1633.735191430708,
+        "rating_upper": 1647.768394897002,
+        "variance": 12.816146724359657,
+        "vote_count": 10948,
+        "rank": 34,
+        "category": "overall",
+        "leaderboard_publish_date": "2026-12-15"
+      }
+    },
+    {
+      "model": {
+        "id": "arena-webdev-926bdcddfc46",
+        "name": "MiMo-V2.6-Pro",
+        "provider": "xiaomi",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 1626.0415546163774,
+      "source_id": "official-export",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Arena WebDev source-native generation protocol",
+        "split": "Official overall WebDev public preference board; fixed source category overall",
+        "tool_access": "Published source-native web development harness; not converted to another harness",
+        "budget": "Exact effort from literal source model name: undisclosed"
+      },
+      "source_model_id": "MiMo-V2.6-Pro",
+      "source_row_id": "overall/MiMo-V2.6-Pro",
+      "score_publication_date": "2026-12-15",
+      "source_record": {
+        "model_name": "MiMo-V2.6-Pro",
+        "organization": "xiaomi",
+        "license": "MIT",
+        "rating": 1626.0415546163774,
+        "rating_lower": 1619.268289103192,
+        "rating_upper": 1632.8148201295628,
+        "variance": 11.942631134027602,
+        "vote_count": 12427,
+        "rank": 39,
+        "category": "overall",
+        "leaderboard_publish_date": "2026-12-15"
+      }
+    },
+    {
+      "model": {
+        "id": "arena-webdev-603e4f47f8fa",
+        "name": "Claude Haiku 5.5 (High)",
+        "provider": "anthropic",
+        "reasoning_effort": "high"
+      },
+      "value": 1594.822420519598,
+      "source_id": "official-export",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Arena WebDev source-native generation protocol",
+        "split": "Official overall WebDev public preference board; fixed source category overall",
+        "tool_access": "Published source-native web development harness; not converted to another harness",
+        "budget": "Exact effort from literal source model name: high"
+      },
+      "source_model_id": "Claude Haiku 5.5 (High)",
+      "source_row_id": "overall/Claude Haiku 5.5 (High)",
+      "score_publication_date": "2026-12-15",
+      "source_record": {
+        "model_name": "Claude Haiku 5.5 (High)",
+        "organization": "anthropic",
+        "license": "Proprietary",
+        "rating": 1594.822420519598,
+        "rating_lower": 1587.9455853748157,
+        "rating_upper": 1601.69925566438,
+        "variance": 12.310651712248426,
+        "vote_count": 11852,
+        "rank": 50,
+        "category": "overall",
+        "leaderboard_publish_date": "2026-12-15"
+      }
+    },
+    {
+      "model": {
+        "id": "arena-webdev-2f864ce7fd5a",
+        "name": "Gemini 3.8 Flash (High)",
+        "provider": "google",
+        "reasoning_effort": "high"
+      },
+      "value": 1584.494436740908,
+      "source_id": "official-export",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Arena WebDev source-native generation protocol",
+        "split": "Official overall WebDev public preference board; fixed source category overall",
+        "tool_access": "Published source-native web development harness; not converted to another harness",
+        "budget": "Exact effort from literal source model name: high"
+      },
+      "source_model_id": "Gemini 3.8 Flash (High)",
+      "source_row_id": "overall/Gemini 3.8 Flash (High)",
+      "score_publication_date": "2026-12-15",
+      "source_record": {
+        "model_name": "Gemini 3.8 Flash (High)",
+        "organization": "google",
+        "license": "Proprietary",
+        "rating": 1584.494436740908,
+        "rating_lower": 1578.4326105962816,
+        "rating_upper": 1590.5562628855341,
+        "variance": 9.565568166375813,
+        "vote_count": 16919,
+        "rank": 53,
+        "category": "overall",
+        "leaderboard_publish_date": "2026-12-15"
+      }
+    },
+    {
+      "model": {
+        "id": "arena-webdev-41d6989924a1",
+        "name": "GPT-6 Luna (Max)",
+        "provider": "openai",
+        "reasoning_effort": "max"
+      },
+      "value": 1579.8510397053883,
+      "source_id": "official-export",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Arena WebDev source-native generation protocol",
+        "split": "Official overall WebDev public preference board; fixed source category overall",
+        "tool_access": "Published source-native web development harness; not converted to another harness",
+        "budget": "Exact effort from literal source model name: max"
+      },
+      "source_model_id": "GPT-6 Luna (Max)",
+      "source_row_id": "overall/GPT-6 Luna (Max)",
+      "score_publication_date": "2026-12-15",
+      "source_record": {
+        "model_name": "GPT-6 Luna (Max)",
+        "organization": "openai",
+        "license": "Proprietary",
+        "rating": 1579.8510397053883,
+        "rating_lower": 1574.2708375337506,
+        "rating_upper": 1585.4312418770262,
+        "variance": 8.105945613318744,
+        "vote_count": 35315,
+        "rank": 58,
+        "category": "overall",
+        "leaderboard_publish_date": "2026-12-15"
+      }
+    },
+    {
+      "model": {
+        "id": "arena-webdev-8f85116e4332",
+        "name": "Mistral Large 4",
+        "provider": "mistral",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 1571.5540419113863,
+      "source_id": "official-export",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Arena WebDev source-native generation protocol",
+        "split": "Official overall WebDev public preference board; fixed source category overall",
+        "tool_access": "Published source-native web development harness; not converted to another harness",
+        "budget": "Exact effort from literal source model name: undisclosed"
+      },
+      "source_model_id": "Mistral Large 4",
+      "source_row_id": "overall/Mistral Large 4",
+      "score_publication_date": "2026-12-15",
+      "source_record": {
+        "model_name": "Mistral Large 4",
+        "organization": "mistral",
+        "license": "Modified MIT",
+        "rating": 1571.5540419113863,
+        "rating_lower": 1561.4367413182092,
+        "rating_upper": 1581.6713425045632,
+        "variance": 26.646067567165066,
+        "vote_count": 4510,
+        "rank": 61,
+        "category": "overall",
+        "leaderboard_publish_date": "2026-12-15"
+      }
+    },
+    {
+      "model": {
+        "id": "arena-webdev-7e9fc44e70f0",
+        "name": "Qwen4-35B-A3B",
+        "provider": "alibaba",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 1564.7600394954102,
+      "source_id": "official-export",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Arena WebDev source-native generation protocol",
+        "split": "Official overall WebDev public preference board; fixed source category overall",
+        "tool_access": "Published source-native web development harness; not converted to another harness",
+        "budget": "Exact effort from literal source model name: undisclosed"
+      },
+      "source_model_id": "Qwen4-35B-A3B",
+      "source_row_id": "overall/Qwen4-35B-A3B",
+      "score_publication_date": "2026-12-15",
+      "source_record": {
+        "model_name": "Qwen4-35B-A3B",
+        "organization": "alibaba",
+        "license": "Apache 2.0",
+        "rating": 1564.7600394954102,
+        "rating_lower": 1545.9883960582176,
+        "rating_upper": 1583.5316829326025,
+        "variance": 91.72936995571352,
+        "vote_count": 1068,
+        "rank": 62,
+        "category": "overall",
+        "leaderboard_publish_date": "2026-12-15"
+      }
+    }
+  ],
+  "normalization_evidence": {
+    "source": "official-ranking-code",
+    "constructor_defaults": {
+      "scale": 400.0,
+      "base": 10.0,
+      "init_rating": 1000.0
+    },
+    "code_lines": [
+      54,
+      55,
+      56,
+      75,
+      157,
+      160,
+      162,
+      163
+    ],
+    "source_conversion": "scaled_rating = raw_log_strength * (400 / log(10)) + 1000",
+    "reference_interpretation": "Fixed source-scale neutral reference level, not an observed reference model. Probability =1/(1+10**((1000-rating)/400)).",
+    "finite_bounds": null,
+    "no_observed_extrema_scaling": true
+  },
+  "excluded_ambiguous_source_names": [
+    "GPT-5.3-Codex (Codex Harness)"
+  ]
+}

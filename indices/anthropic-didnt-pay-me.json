@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "slug": "anthropic-didnt-pay-me",
+  "title": "Anthropic didn't pay me",
+  "author": "yuema137",
+  "description": "Claude Fable 5.2 first and Claude Opus 5.5 second; the other six left free. No sponsorship involved, allegedly.",
+  "built_with": "ranking",
+  "catalog_sha256": "fa270db8db26387d6d51ad1b2fe32355350939f76e4e193b67e593fbf2718eff",
+  "models": [
+    "published-7d68dbf5202fc644e080",
+    "published-25c5033f41e1f564684f",
+    "published-a0fb6b029b2c0f257b31",
+    "published-232b8dc4609172946316",
+    "published-3e515fd9937470dce771",
+    "published-6a7ce749c955719813de",
+    "published-ad793310e2c1352d02e6",
+    "published-41fa2380c6e1d67e2807"
+  ],
+  "weights": [
+    {
+      "benchmark_id": "full8-threejseval-eiffel-tower-rating",
+      "weight_percent": 5
+    },
+    {
+      "benchmark_id": "stealthmark-ground-truth-v1-10-1",
+      "weight_percent": 12
+    },
+    {
+      "benchmark_id": "pydantic-ai-llm-judge-native-dec2026",
+      "weight_percent": 8
+    },
+    {
+      "benchmark_id": "frontiermemory-v1-2-task-sol-medium",
+      "weight_percent": 25
+    },
+    {
+      "benchmark_id": "speechmap-complete-response-rate",
+      "weight_percent": 25
+    },
+    {
+      "benchmark_id": "rsi-audit-primary-pass1-20261219",
+      "weight_percent": 25
+    }
+  ],
+  "ranking": [
+    "published-7d68dbf5202fc644e080",
+    "published-25c5033f41e1f564684f",
+    "published-232b8dc4609172946316",
+    "published-a0fb6b029b2c0f257b31",
+    "published-3e515fd9937470dce771",
+    "published-41fa2380c6e1d67e2807",
+    "published-ad793310e2c1352d02e6",
+    "published-6a7ce749c955719813de"
+  ]
+}

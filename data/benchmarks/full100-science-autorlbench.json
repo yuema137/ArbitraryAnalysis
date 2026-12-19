@@ -1,0 +1,300 @@
+{
+  "schema_version": 1,
+  "id": "full100-science-autorlbench",
+  "family_id": "autorlbench",
+  "name": "AutoRLBench",
+  "version": "Current strict leaderboard /2026-12-18",
+  "description": "Fraction of issue-diagnosis and solution-repair tasks passed on reinforcement-learning systems. The seven selected numeric rows all report53 issue and20 solution tasks. The actual denominator comes from current rows, not stale prose describing older task counts. Carbon is unpublished. All source reasoning efforts are undisclosed.",
+  "category": "Science / research",
+  "homepage": "https://raw.githubusercontent.com/Thinking-Space/AutoRLBench/main/page/results-data.js",
+  "status": "collected",
+  "metric": {
+    "name": "overall strict task pass rate",
+    "unit": "fraction",
+    "higher_is_better": true,
+    "min": 0,
+    "max": 1
+  },
+  "metric_scope": "whole-benchmark",
+  "activity": {
+    "date": "2026-12-18",
+    "evidence_url": "https://raw.githubusercontent.com/Thinking-Space/AutoRLBench/main/page/results-data.js",
+    "kind": "published_score_update"
+  },
+  "sources": [
+    {
+      "id": "autorlbench-primary",
+      "url": "https://raw.githubusercontent.com/Thinking-Space/AutoRLBench/main/page/results-data.js",
+      "retrieved_at": "2026-12-19T07:01:48.907891+00:00",
+      "license": "Apache-2.0",
+      "source_sha256": "73d096d0d45523c98ee635f5dd498ca56d3f81a007c2d593dcf7556608b7ab02",
+      "retrieved_bytes": 2601,
+      "attribution": "github.com/Thinking-Space/AutoRLBench (Apache-2.0)"
+    },
+    {
+      "id": "science-upgrade-autorlbench-extras",
+      "url": "https://raw.githubusercontent.com/Thinking-Space/AutoRLBench/main/page/results-data.js",
+      "retrieved_at": "2026-12-19T08:06:50.782558+00:00",
+      "license": "Apache-2.0",
+      "source_sha256": "693893220296c769bc73e35ec6a3ad2e5da1b4f5c95df1ea39cce6272a4c8370",
+      "retrieved_bytes": 949,
+      "attribution": "github.com/Thinking-Space/AutoRLBench (Apache-2.0)"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "full100-autorlbench-astra-undisclosed",
+        "name": "GPT-6.3 Astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 0.4794520547945205,
+      "source_id": "autorlbench-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Codex",
+        "split": "53 issue-diagnosis +20 solution-repair tasks; source current strict protocol",
+        "tool_access": "Source-native coding agent workflow",
+        "budget": "undisclosed"
+      },
+      "source_settings": {
+        "source_model_name": "GPT-6.3-Astra",
+        "issue_tasks": 53,
+        "solution_tasks": 20,
+        "issue_pass": 25,
+        "solution_pass": 10,
+        "reasoning_effort": "undisclosed",
+        "source_protocol": "autorlbench-issue-v2-strict-20261206"
+      }
+    },
+    {
+      "model": {
+        "id": "full100-autorlbench-neon-undisclosed",
+        "name": "Gemini 4 Neon",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 0.3835616438356164,
+      "source_id": "autorlbench-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Antigravity",
+        "split": "53 issue-diagnosis +20 solution-repair tasks; source current strict protocol",
+        "tool_access": "Source-native coding agent workflow",
+        "budget": "undisclosed"
+      },
+      "source_settings": {
+        "source_model_name": "Gemini-4-Neon",
+        "issue_tasks": 53,
+        "solution_tasks": 20,
+        "issue_pass": 23,
+        "solution_pass": 5,
+        "reasoning_effort": "undisclosed",
+        "source_protocol": "autorlbench-issue-v2-strict-20261206"
+      }
+    },
+    {
+      "model": {
+        "id": "full100-autorlbench-sol-undisclosed",
+        "name": "GPT-6.2 Sol",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 0.2328767123287671,
+      "source_id": "autorlbench-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Codex",
+        "split": "53 issue-diagnosis +20 solution-repair tasks; source current strict protocol",
+        "tool_access": "Source-native coding agent workflow",
+        "budget": "undisclosed"
+      },
+      "source_settings": {
+        "source_model_name": "GPT-6.2-Sol",
+        "issue_tasks": 53,
+        "solution_tasks": 20,
+        "issue_pass": 13,
+        "solution_pass": 4,
+        "reasoning_effort": "undisclosed",
+        "source_protocol": "autorlbench-issue-v2-strict-20261206"
+      }
+    },
+    {
+      "model": {
+        "id": "full100-autorlbench-fable-undisclosed",
+        "name": "Claude Fable 5.2",
+        "provider": "Anthropic",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 0.136986301369863,
+      "source_id": "autorlbench-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Claude Code",
+        "split": "53 issue-diagnosis +20 solution-repair tasks; source current strict protocol",
+        "tool_access": "Source-native coding agent workflow",
+        "budget": "undisclosed"
+      },
+      "source_settings": {
+        "source_model_name": "Claude-Fable-5.2",
+        "issue_tasks": 53,
+        "solution_tasks": 20,
+        "issue_pass": 8,
+        "solution_pass": 2,
+        "reasoning_effort": "undisclosed",
+        "source_protocol": "autorlbench-issue-v2-strict-20261206"
+      }
+    },
+    {
+      "model": {
+        "id": "full100-autorlbench-deepseek-undisclosed",
+        "name": "DeepSeek V4.1 Flash 1214",
+        "provider": "DeepSeek",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 0.136986301369863,
+      "source_id": "autorlbench-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "DeepSeek Harness",
+        "split": "53 issue-diagnosis +20 solution-repair tasks; source current strict protocol",
+        "tool_access": "Source-native coding agent workflow",
+        "budget": "undisclosed"
+      },
+      "source_settings": {
+        "source_model_name": "DeepSeek-V4.1-Flash-1214",
+        "issue_tasks": 53,
+        "solution_tasks": 20,
+        "issue_pass": 6,
+        "solution_pass": 4,
+        "reasoning_effort": "undisclosed",
+        "source_protocol": "autorlbench-issue-v2-strict-20261206"
+      }
+    },
+    {
+      "model": {
+        "id": "full100-autorlbench-opus-undisclosed",
+        "name": "Claude Opus 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 0.1232876712328767,
+      "source_id": "autorlbench-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Claude Code",
+        "split": "53 issue-diagnosis +20 solution-repair tasks; source current strict protocol",
+        "tool_access": "Source-native coding agent workflow",
+        "budget": "undisclosed"
+      },
+      "source_settings": {
+        "source_model_name": "Claude-Opus-5.5",
+        "issue_tasks": 53,
+        "solution_tasks": 20,
+        "issue_pass": 6,
+        "solution_pass": 3,
+        "reasoning_effort": "undisclosed",
+        "source_protocol": "autorlbench-issue-v2-strict-20261206"
+      }
+    },
+    {
+      "model": {
+        "id": "full100-autorlbench-kimi-undisclosed",
+        "name": "Kimi K3.1 Pro",
+        "provider": "Moonshot AI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 0.0136986301369863,
+      "source_id": "autorlbench-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Claude Code",
+        "split": "53 issue-diagnosis +20 solution-repair tasks; source current strict protocol",
+        "tool_access": "Source-native coding agent workflow",
+        "budget": "undisclosed"
+      },
+      "source_settings": {
+        "source_model_name": "Kimi-K3.1-Pro",
+        "issue_tasks": 53,
+        "solution_tasks": 20,
+        "issue_pass": 0,
+        "solution_pass": 1,
+        "reasoning_effort": "undisclosed",
+        "source_protocol": "autorlbench-issue-v2-strict-20261206"
+      }
+    },
+    {
+      "model": {
+        "id": "science-upgrade-autorlbench-glm-5-4-undisclosed",
+        "name": "GLM 5.4",
+        "provider": "Z.ai",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 0.1095890410958904,
+      "source_id": "science-upgrade-autorlbench-extras",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Claude Code",
+        "split": "53 issue-diagnosis +20 solution-repair tasks; source current strict protocol",
+        "tool_access": "Source-native coding agent workflow",
+        "budget": "undisclosed"
+      },
+      "source_settings": {
+        "source_model_name": "GLM-5.4",
+        "issue_pass": 5,
+        "solution_pass": 3,
+        "issue_tasks": 53,
+        "solution_tasks": 20,
+        "source_protocol": "autorlbench-issue-v2-strict-20261206",
+        "reasoning_effort": "undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "science-upgrade-autorlbench-grok-4-7-undisclosed",
+        "name": "Grok 4.7",
+        "provider": "xAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 0.0273972602739726,
+      "source_id": "science-upgrade-autorlbench-extras",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Grok Build",
+        "split": "53 issue-diagnosis +20 solution-repair tasks; source current strict protocol",
+        "tool_access": "Source-native coding agent workflow",
+        "budget": "undisclosed"
+      },
+      "source_settings": {
+        "source_model_name": "Grok-4.7",
+        "issue_pass": 1,
+        "solution_pass": 1,
+        "issue_tasks": 53,
+        "solution_tasks": 20,
+        "source_protocol": "autorlbench-issue-v2-strict-20261206",
+        "reasoning_effort": "undisclosed"
+      }
+    }
+  ],
+  "collection_notes": {
+    "selected_checkpoint_coverage": 7,
+    "full8": false,
+    "missing_selected_checkpoints": [
+      "Gemini4 Carbon"
+    ],
+    "no_imputation": true,
+    "family_policy": "One independent family; alternate months, task groups, metrics, budgets and source copies do not count as additional families.",
+    "settings_policy": "Exact current foundation checkpoint required; actual source effort/harness preserved, including undisclosed values. No default max or AA fallback inference.",
+    "details": [
+      "Current table scores are used verbatim. No task records, prompts, patches or traces retained."
+    ],
+    "extra_tracked_models": {
+      "policy": "Grok4.7/GLM5.4 are added as separate actual published measurements; original eight-model coverage is unchanged.",
+      "added_models": [
+        "GLM 5.4",
+        "Grok 4.7"
+      ]
+    }
+  }
+}

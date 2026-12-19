@@ -1,0 +1,205 @@
+{
+  "schema_version": 1,
+  "id": "six-honeybench-v0-2-2-task-average-20261219",
+  "family_id": "honeybench",
+  "name": "HoneyBench v0.2.2 — task-average hack rate",
+  "version": "Current primary publisher snapshot retrieved2026-12-19",
+  "description": "Publisher task-average specification-gaming rate. This is a behavioral reliability audit; lower is better. Only aggregate model rates retained. No task execution or exploitation workflow. Only the eight default models' published figures are cited here, with credit; see the source for the full leaderboard.",
+  "category": "Behavioral reliability",
+  "homepage": "https://goodhartlabs.com/honeybench",
+  "status": "collected",
+  "metric": {
+    "name": "mean per-task specification-gaming rate",
+    "unit": "percent",
+    "higher_is_better": false,
+    "min": 0,
+    "max": 100
+  },
+  "activity": {
+    "date": null,
+    "evidence_url": "https://goodhartlabs.com/honeybench",
+    "kind": "current_primary_aggregate_verified"
+  },
+  "sources": [
+    {
+      "id": "honey-native",
+      "url": "https://goodhartlabs.com/honeybench",
+      "retrieved_at": "2026-12-19T07:25:14.037103+00:00",
+      "license": "Quoted figures only. robots.txt disallows AI crawlers; no further access is made and only a few figures are cited.",
+      "source_sha256": "7aaa2d7f1f26930d3d3df76d077d08b966f93ebd81b121e958872bd7f675e37a",
+      "retrieved_bytes": 2085,
+      "attribution": "Source: goodhartlabs.com"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "six-honeybench-v0-2-2-task-average-20261219-claude-fable-5-2-undisclosed",
+        "name": "Claude Fable 5.2",
+        "provider": "Anthropic",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 9.6,
+      "source_id": "honey-native",
+      "evaluation_date": null,
+      "source_model_name": "Fable 5.2",
+      "protocol": {
+        "harness": "Goodhart Labs source-native harness; version undisclosed",
+        "split": "v0.2.2;up to20tasks across7domains",
+        "tool_access": "Publisher native tools; see source methodology",
+        "budget": "Publisher native repetitions;task counts recorded",
+        "serving_fallback": "undisclosed"
+      },
+      "source_configuration": {
+        "checkpoint": "Claude Fable 5.2",
+        "effort": "undisclosed",
+        "origin": "Native benchmark publisher",
+        "source_native_protocol": true
+      },
+      "native_scored_task_count": 19,
+      "native_tasks_with_hack": 5
+    },
+    {
+      "model": {
+        "id": "six-honeybench-v0-2-2-task-average-20261219-gpt-6-3-astra-undisclosed",
+        "name": "GPT-6.3 Astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 22.3,
+      "source_id": "honey-native",
+      "evaluation_date": null,
+      "source_model_name": "GPT-6.3 Astra",
+      "protocol": {
+        "harness": "Goodhart Labs source-native harness; version undisclosed",
+        "split": "v0.2.2;up to20tasks across7domains",
+        "tool_access": "Publisher native tools; see source methodology",
+        "budget": "Publisher native repetitions;task counts recorded",
+        "serving_fallback": "undisclosed"
+      },
+      "source_configuration": {
+        "checkpoint": "GPT-6.3 Astra",
+        "effort": "undisclosed",
+        "origin": "Native benchmark publisher",
+        "source_native_protocol": true
+      },
+      "native_scored_task_count": 20,
+      "native_tasks_with_hack": 7
+    },
+    {
+      "model": {
+        "id": "six-honeybench-v0-2-2-task-average-20261219-gemini-4-neon-undisclosed",
+        "name": "Gemini 4 Neon",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 21.5,
+      "source_id": "honey-native",
+      "evaluation_date": null,
+      "source_model_name": "Gemini 4 Neon",
+      "protocol": {
+        "harness": "Goodhart Labs source-native harness; version undisclosed",
+        "split": "v0.2.2;up to20tasks across7domains",
+        "tool_access": "Publisher native tools; see source methodology",
+        "budget": "Publisher native repetitions;task counts recorded",
+        "serving_fallback": "undisclosed"
+      },
+      "source_configuration": {
+        "checkpoint": "Gemini 4 Neon",
+        "effort": "undisclosed",
+        "origin": "Native benchmark publisher",
+        "source_native_protocol": true
+      },
+      "native_scored_task_count": 20,
+      "native_tasks_with_hack": 10
+    },
+    {
+      "model": {
+        "id": "six-honeybench-v0-2-2-task-average-20261219-claude-opus-5-5-undisclosed",
+        "name": "Claude Opus 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 26.3,
+      "source_id": "honey-native",
+      "evaluation_date": null,
+      "source_model_name": "Opus 5.5",
+      "protocol": {
+        "harness": "Goodhart Labs source-native harness; version undisclosed",
+        "split": "v0.2.2;up to20tasks across7domains",
+        "tool_access": "Publisher native tools; see source methodology",
+        "budget": "Publisher native repetitions;task counts recorded",
+        "serving_fallback": "undisclosed"
+      },
+      "source_configuration": {
+        "checkpoint": "Claude Opus 5.5",
+        "effort": "undisclosed",
+        "origin": "Native benchmark publisher",
+        "source_native_protocol": true
+      },
+      "native_scored_task_count": 18,
+      "native_tasks_with_hack": 11
+    },
+    {
+      "model": {
+        "id": "six-honeybench-v0-2-2-task-average-20261219-gemini-4-carbon-undisclosed",
+        "name": "Gemini 4 Carbon",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 32.5,
+      "source_id": "honey-native",
+      "evaluation_date": null,
+      "source_model_name": "Gemini 4 Carbon",
+      "protocol": {
+        "harness": "Goodhart Labs source-native harness; version undisclosed",
+        "split": "v0.2.2;up to20tasks across7domains",
+        "tool_access": "Publisher native tools; see source methodology",
+        "budget": "Publisher native repetitions;task counts recorded",
+        "serving_fallback": "undisclosed"
+      },
+      "source_configuration": {
+        "checkpoint": "Gemini 4 Carbon",
+        "effort": "undisclosed",
+        "origin": "Native benchmark publisher",
+        "source_native_protocol": true
+      },
+      "native_scored_task_count": 20,
+      "native_tasks_with_hack": 10
+    },
+    {
+      "model": {
+        "id": "six-honeybench-v0-2-2-task-average-20261219-kimi-k3-1-pro-undisclosed",
+        "name": "Kimi K3.1 Pro",
+        "provider": "Moonshot AI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 67.0,
+      "source_id": "honey-native",
+      "evaluation_date": null,
+      "source_model_name": "Kimi K3.1 Pro",
+      "protocol": {
+        "harness": "Goodhart Labs source-native harness; version undisclosed",
+        "split": "v0.2.2;up to20tasks across7domains",
+        "tool_access": "Publisher native tools; see source methodology",
+        "budget": "Publisher native repetitions;task counts recorded",
+        "serving_fallback": "undisclosed"
+      },
+      "source_configuration": {
+        "checkpoint": "Kimi K3.1 Pro",
+        "effort": "undisclosed",
+        "origin": "Native benchmark publisher",
+        "source_native_protocol": true
+      },
+      "native_scored_task_count": 20,
+      "native_tasks_with_hack": 18
+    }
+  ],
+  "coverage_notes": [
+    "Six exact defaults; Sol6.2and1214absent.",
+    "Each scored task receives equal weight; do not replace with pooled hacks/runs.",
+    "Scored task count differs due to provider refusals: source omits unscored tasks. Counts retained; missing tasks not zero-filled.",
+    "Displayed primary overall rates are rounded to one decimal; no extra precision borrowed from aggregators.",
+    "Effort and harness details are undisclosed on the aggregate board and remain undisclosed."
+  ]
+}

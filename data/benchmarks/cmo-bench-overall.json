@@ -1,0 +1,234 @@
+{
+  "schema_version": 1,
+  "id": "cmo-bench-overall",
+  "family_id": "cmo-bench",
+  "name": "CMO-Bench — Overall criteria score (160 marketing tasks)",
+  "version": "arXiv:2612.22656v3 Table 4",
+  "description": "CMO-Bench evaluates AI agents on 160 expert-anchored digital-marketing tasks across the campaign lifecycle (insight & strategy, media planning, influencer marketing, content creation, media operations, measurement & review) in offline file workspaces, producing deliverable artifacts graded against 3,352 binary expert criteria by a fixed LLM judge. Overall = mean gated score over tasks (0-1). Models run in different production harnesses (Antigravity, Pi, Codex, Claude Code), so comparisons are coupled model+harness systems. Undated 'DeepSeek-V4.1-flash' is omitted (not identifiable as 1214). Source states high reasoning effort where supported; per-model effort is recorded as undisclosed.",
+  "category": "Marketing / Professional work",
+  "homepage": "https://arxiv.org/abs/2612.22656",
+  "status": "collected",
+  "metric": {
+    "name": "Overall gated criteria score",
+    "unit": "fraction",
+    "higher_is_better": true,
+    "min": 0,
+    "max": 1
+  },
+  "activity": {
+    "date": "2026-12-16",
+    "evidence_url": "https://arxiv.org/abs/2612.22656",
+    "kind": "paper_publication"
+  },
+  "sources": [
+    {
+      "id": "arxiv-2612-22656-v3-html",
+      "url": "https://arxiv.org/html/2612.22656",
+      "retrieved_at": "2026-12-19T21:14:17+00:00",
+      "license": "arXiv.org perpetual non-exclusive license 1.0 (no CC licence on the paper)",
+      "source_sha256": "589bfae213f0a2091e12f11d4cb05cb234bb9477cd90acf920b662e618d25188",
+      "retrieved_bytes": 459306,
+      "attribution": "Source: arXiv:2612.22656 (CMO-Bench, Zou, Ye, Zhang et al.)"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "cmo-bench-gemini-4-carbon-undisclosed",
+        "name": "Gemini 4 Carbon",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "source_model_name": "Gemini-4-Carbon",
+      "value": 0.2257,
+      "source_id": "arxiv-2612-22656-v3-html",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Antigravity v1.5.15",
+        "split": "160 anchored marketing tasks (6 work domains), pass@1, unweighted macro-average over 3,352 binary criteria",
+        "tool_access": "Offline Harbor container, no network; file-based workspace",
+        "budget": "High reasoning effort where supported; one rollout per task; timeouts up to 14,400 s; judge DeepSeek-V4.1-flash (max effort)"
+      }
+    },
+    {
+      "model": {
+        "id": "cmo-bench-gemini-4-neon-undisclosed",
+        "name": "Gemini 4 Neon",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "source_model_name": "Gemini-4-Neon",
+      "value": 0.1959,
+      "source_id": "arxiv-2612-22656-v3-html",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Antigravity v1.5.15",
+        "split": "160 anchored marketing tasks (6 work domains), pass@1, unweighted macro-average over 3,352 binary criteria",
+        "tool_access": "Offline Harbor container, no network; file-based workspace",
+        "budget": "High reasoning effort where supported; one rollout per task; timeouts up to 14,400 s; judge DeepSeek-V4.1-flash (max effort)"
+      }
+    },
+    {
+      "model": {
+        "id": "cmo-bench-kimi-k3-1-pro-undisclosed",
+        "name": "Kimi K3.1 Pro",
+        "provider": "Kimi",
+        "reasoning_effort": "undisclosed"
+      },
+      "source_model_name": "Kimi-K3.1-pro",
+      "value": 0.1479,
+      "source_id": "arxiv-2612-22656-v3-html",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Pi v0.73.1",
+        "split": "160 anchored marketing tasks (6 work domains), pass@1, unweighted macro-average over 3,352 binary criteria",
+        "tool_access": "Offline Harbor container, no network; file-based workspace",
+        "budget": "High reasoning effort where supported; one rollout per task; timeouts up to 14,400 s; judge DeepSeek-V4.1-flash (max effort)"
+      }
+    },
+    {
+      "model": {
+        "id": "cmo-bench-gpt-6-2-sol-undisclosed",
+        "name": "GPT-6.2 Sol",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "source_model_name": "GPT-6.2-sol",
+      "value": 0.153,
+      "source_id": "arxiv-2612-22656-v3-html",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Codex v0.171.0",
+        "split": "160 anchored marketing tasks (6 work domains), pass@1, unweighted macro-average over 3,352 binary criteria",
+        "tool_access": "Offline Harbor container, no network; file-based workspace",
+        "budget": "High reasoning effort where supported; one rollout per task; timeouts up to 14,400 s; judge DeepSeek-V4.1-flash (max effort)"
+      }
+    },
+    {
+      "model": {
+        "id": "cmo-bench-claude-opus-5-5-undisclosed",
+        "name": "Claude Opus 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "undisclosed"
+      },
+      "source_model_name": "Claude-Opus-5.5",
+      "value": 0.1892,
+      "source_id": "arxiv-2612-22656-v3-html",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Claude Code v2.1.330",
+        "split": "160 anchored marketing tasks (6 work domains), pass@1, unweighted macro-average over 3,352 binary criteria",
+        "tool_access": "Offline Harbor container, no network; file-based workspace",
+        "budget": "High reasoning effort where supported; one rollout per task; timeouts up to 14,400 s; judge DeepSeek-V4.1-flash (max effort)"
+      }
+    },
+    {
+      "model": {
+        "id": "cmo-bench-qwen4-max-undisclosed",
+        "name": "Qwen4 Max",
+        "provider": "Alibaba",
+        "reasoning_effort": "undisclosed"
+      },
+      "source_model_name": "Qwen4-Max",
+      "value": 0.1792,
+      "source_id": "arxiv-2612-22656-v3-html",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Pi v0.73.1",
+        "split": "160 anchored marketing tasks (6 work domains), pass@1, unweighted macro-average over 3,352 binary criteria",
+        "tool_access": "Offline Harbor container, no network; file-based workspace",
+        "budget": "High reasoning effort where supported; one rollout per task; timeouts up to 14,400 s; judge DeepSeek-V4.1-flash (max effort)"
+      }
+    },
+    {
+      "model": {
+        "id": "cmo-bench-minimax-m4-undisclosed",
+        "name": "MiniMax-M4",
+        "provider": "MiniMax",
+        "reasoning_effort": "undisclosed"
+      },
+      "source_model_name": "MiniMax-M4",
+      "value": 0.1527,
+      "source_id": "arxiv-2612-22656-v3-html",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Pi v0.73.1",
+        "split": "160 anchored marketing tasks (6 work domains), pass@1, unweighted macro-average over 3,352 binary criteria",
+        "tool_access": "Offline Harbor container, no network; file-based workspace",
+        "budget": "High reasoning effort where supported; one rollout per task; timeouts up to 14,400 s; judge DeepSeek-V4.1-flash (max effort)"
+      }
+    },
+    {
+      "model": {
+        "id": "cmo-bench-glm-5-4-undisclosed",
+        "name": "GLM-5.4",
+        "provider": "Z.ai",
+        "reasoning_effort": "undisclosed"
+      },
+      "source_model_name": "GLM-5.4",
+      "value": 0.1484,
+      "source_id": "arxiv-2612-22656-v3-html",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Pi v0.73.1",
+        "split": "160 anchored marketing tasks (6 work domains), pass@1, unweighted macro-average over 3,352 binary criteria",
+        "tool_access": "Offline Harbor container, no network; file-based workspace",
+        "budget": "High reasoning effort where supported; one rollout per task; timeouts up to 14,400 s; judge DeepSeek-V4.1-flash (max effort)"
+      }
+    },
+    {
+      "model": {
+        "id": "cmo-bench-grok-4-7-undisclosed",
+        "name": "Grok 4.7",
+        "provider": "SpaceXAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "source_model_name": "Grok-4.7",
+      "value": 0.1272,
+      "source_id": "arxiv-2612-22656-v3-html",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Pi v0.73.1",
+        "split": "160 anchored marketing tasks (6 work domains), pass@1, unweighted macro-average over 3,352 binary criteria",
+        "tool_access": "Offline Harbor container, no network; file-based workspace",
+        "budget": "High reasoning effort where supported; one rollout per task; timeouts up to 14,400 s; judge DeepSeek-V4.1-flash (max effort)"
+      }
+    },
+    {
+      "model": {
+        "id": "cmo-bench-gpt-6-2-astra-undisclosed",
+        "name": "GPT-6.2 Astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "source_model_name": "GPT-6.2-Astra",
+      "value": 0.1605,
+      "source_id": "arxiv-2612-22656-v3-html",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Codex v0.171.0",
+        "split": "160 anchored marketing tasks (6 work domains), pass@1, unweighted macro-average over 3,352 binary criteria",
+        "tool_access": "Offline Harbor container, no network; file-based workspace",
+        "budget": "High reasoning effort where supported; one rollout per task; timeouts up to 14,400 s; judge DeepSeek-V4.1-flash (max effort)"
+      }
+    },
+    {
+      "model": {
+        "id": "cmo-bench-claude-sonnet-5-5-undisclosed",
+        "name": "Claude Sonnet 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "undisclosed"
+      },
+      "source_model_name": "Claude-Sonnet-5.5",
+      "value": 0.1551,
+      "source_id": "arxiv-2612-22656-v3-html",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Claude Code v2.1.330",
+        "split": "160 anchored marketing tasks (6 work domains), pass@1, unweighted macro-average over 3,352 binary criteria",
+        "tool_access": "Offline Harbor container, no network; file-based workspace",
+        "budget": "High reasoning effort where supported; one rollout per task; timeouts up to 14,400 s; judge DeepSeek-V4.1-flash (max effort)"
+      }
+    }
+  ]
+}

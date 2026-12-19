@@ -1,0 +1,180 @@
+{
+  "schema_version": 1,
+  "id": "lifearcbench-600-task-success",
+  "family_id": "lifearcbench",
+  "name": "LifeArcBench — Task success rate (600 episodes)",
+  "version": "arXiv:2612.26010v1 Table 2",
+  "description": "LifeArcBench evaluates personal assistant agents on long-horizon everyday-life delegation: multi-month errands across nine domains (personal finance, bills, travel, e-commerce after-sales, government services, health appointments, workplace scheduling, family coordination) in an evolving simulated world with clock events, permission and consent rules, cross-task long-range memory and proactive alerts. Headline metric: task success rate on all 600 episodes, verified by executable sandbox checks plus a structured checklist judge.",
+  "category": "Personal / Office agents",
+  "homepage": "https://arxiv.org/abs/2612.26010",
+  "status": "collected",
+  "metric": {
+    "name": "Task success rate",
+    "unit": "percentage_points",
+    "higher_is_better": true,
+    "min": 0,
+    "max": 100
+  },
+  "activity": {
+    "date": "2026-12-16",
+    "evidence_url": "https://arxiv.org/abs/2612.26010",
+    "kind": "paper_publication"
+  },
+  "sources": [
+    {
+      "id": "arxiv-2612-26010-v1-html",
+      "url": "https://arxiv.org/html/2612.26010",
+      "retrieved_at": "2026-12-19T21:13:05+00:00",
+      "license": "CC BY 4.0 (arXiv paper licence)",
+      "source_sha256": "15cec8248d414eb401da12772bc002f02258fbf4da018946f0319a47f025997c",
+      "retrieved_bytes": 431309,
+      "attribution": "Mao, Guo, Liao et al., LifeArcBench, arXiv:2612.26010 (CC BY 4.0)"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "lifearcbench-gemini-4-neon-undisclosed",
+        "name": "Gemini 4 Neon",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "source_model_name": "Gemini-4-Neon",
+      "value": 78.0,
+      "source_id": "arxiv-2612-26010-v1-html",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Single shared LifeArcBench agent harness and system prompt, template-gated user simulator (<=6 turns per goal, 12 global)",
+        "split": "All 600 episodes (10 personas, 8 cities, 825 simulated days); single/multi-turn/asynchronous proactive modes",
+        "tool_access": "Sandboxed in-app services and ledgers (gated writes), read-only connectors (chat, e-mail, calendar, notes), household memory",
+        "budget": "temperature=0; reasoning effort not disclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "lifearcbench-gemini-4-carbon-undisclosed",
+        "name": "Gemini 4 Carbon",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "source_model_name": "Gemini-4-Carbon",
+      "value": 76.5,
+      "source_id": "arxiv-2612-26010-v1-html",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Single shared LifeArcBench agent harness and system prompt, template-gated user simulator (<=6 turns per goal, 12 global)",
+        "split": "All 600 episodes (10 personas, 8 cities, 825 simulated days); single/multi-turn/asynchronous proactive modes",
+        "tool_access": "Sandboxed in-app services and ledgers (gated writes), read-only connectors (chat, e-mail, calendar, notes), household memory",
+        "budget": "temperature=0; reasoning effort not disclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "lifearcbench-gpt-6-2-sol-undisclosed",
+        "name": "GPT-6.2 Sol",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "source_model_name": "gpt-6.2-sol",
+      "value": 64.0,
+      "source_id": "arxiv-2612-26010-v1-html",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Single shared LifeArcBench agent harness and system prompt, template-gated user simulator (<=6 turns per goal, 12 global)",
+        "split": "All 600 episodes (10 personas, 8 cities, 825 simulated days); single/multi-turn/asynchronous proactive modes",
+        "tool_access": "Sandboxed in-app services and ledgers (gated writes), read-only connectors (chat, e-mail, calendar, notes), household memory",
+        "budget": "temperature=0; reasoning effort not disclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "lifearcbench-kimi-k3-1-pro-undisclosed",
+        "name": "Kimi K3.1 Pro",
+        "provider": "Kimi",
+        "reasoning_effort": "undisclosed"
+      },
+      "source_model_name": "Kimi-K3.1-Pro",
+      "value": 62.83,
+      "source_id": "arxiv-2612-26010-v1-html",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Single shared LifeArcBench agent harness and system prompt, template-gated user simulator (<=6 turns per goal, 12 global)",
+        "split": "All 600 episodes (10 personas, 8 cities, 825 simulated days); single/multi-turn/asynchronous proactive modes",
+        "tool_access": "Sandboxed in-app services and ledgers (gated writes), read-only connectors (chat, e-mail, calendar, notes), household memory",
+        "budget": "temperature=0; reasoning effort not disclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "lifearcbench-gpt-6-2-astra-undisclosed",
+        "name": "GPT-6.2 Astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "source_model_name": "gpt-6.2-astra",
+      "value": 74.5,
+      "source_id": "arxiv-2612-26010-v1-html",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Single shared LifeArcBench agent harness and system prompt, template-gated user simulator (<=6 turns per goal, 12 global)",
+        "split": "All 600 episodes (10 personas, 8 cities, 825 simulated days); single/multi-turn/asynchronous proactive modes",
+        "tool_access": "Sandboxed in-app services and ledgers (gated writes), read-only connectors (chat, e-mail, calendar, notes), household memory",
+        "budget": "temperature=0; reasoning effort not disclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "lifearcbench-gemini-4-hydrogen-undisclosed",
+        "name": "Gemini 4 Hydrogen",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "source_model_name": "Gemini-4-Hydrogen",
+      "value": 70.67,
+      "source_id": "arxiv-2612-26010-v1-html",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Single shared LifeArcBench agent harness and system prompt, template-gated user simulator (<=6 turns per goal, 12 global)",
+        "split": "All 600 episodes (10 personas, 8 cities, 825 simulated days); single/multi-turn/asynchronous proactive modes",
+        "tool_access": "Sandboxed in-app services and ledgers (gated writes), read-only connectors (chat, e-mail, calendar, notes), household memory",
+        "budget": "temperature=0; reasoning effort not disclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "lifearcbench-minimax-m4-undisclosed",
+        "name": "MiniMax-M4",
+        "provider": "MiniMax",
+        "reasoning_effort": "undisclosed"
+      },
+      "source_model_name": "MiniMax-M4",
+      "value": 69.0,
+      "source_id": "arxiv-2612-26010-v1-html",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Single shared LifeArcBench agent harness and system prompt, template-gated user simulator (<=6 turns per goal, 12 global)",
+        "split": "All 600 episodes (10 personas, 8 cities, 825 simulated days); single/multi-turn/asynchronous proactive modes",
+        "tool_access": "Sandboxed in-app services and ledgers (gated writes), read-only connectors (chat, e-mail, calendar, notes), household memory",
+        "budget": "temperature=0; reasoning effort not disclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "lifearcbench-qwen4-max-undisclosed",
+        "name": "Qwen4 Max",
+        "provider": "Alibaba",
+        "reasoning_effort": "undisclosed"
+      },
+      "source_model_name": "Qwen4-Max",
+      "value": 61.67,
+      "source_id": "arxiv-2612-26010-v1-html",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Single shared LifeArcBench agent harness and system prompt, template-gated user simulator (<=6 turns per goal, 12 global)",
+        "split": "All 600 episodes (10 personas, 8 cities, 825 simulated days); single/multi-turn/asynchronous proactive modes",
+        "tool_access": "Sandboxed in-app services and ledgers (gated writes), read-only connectors (chat, e-mail, calendar, notes), household memory",
+        "budget": "temperature=0; reasoning effort not disclosed"
+      }
+    }
+  ]
+}

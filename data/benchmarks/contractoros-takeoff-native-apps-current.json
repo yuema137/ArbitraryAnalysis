@@ -1,0 +1,203 @@
+{
+  "schema_version": 1,
+  "id": "contractoros-takeoff-native-apps-current",
+  "family_id": "contractoros-takeoff",
+  "name": "ContractorOS — quantity takeoff",
+  "version": "Current author leaderboard snapshot 2026-12-19",
+  "description": "Quantity takeoff for two real construction drawing sets. Uses only vendor-native consumer app rows selected by application identity before considering scores. Per-row harness and session differences are disclosed; no raw-API or Antigravity scores are mixed in.",
+  "category": "Professional work",
+  "homepage": "https://contractoros.build/benchmarks/takeoff/",
+  "status": "collected",
+  "metric": {
+    "name": "bill-of-quantities lines within tolerance",
+    "unit": "percent",
+    "higher_is_better": true,
+    "min": 0,
+    "max": 100
+  },
+  "activity": {
+    "date": null,
+    "evidence_url": "https://contractoros.build/benchmarks/takeoff/",
+    "kind": "current_primary_benchmark_specific_table_verified"
+  },
+  "sources": [
+    {
+      "id": "contractoros-takeoff-native-apps-current-primary",
+      "url": "https://contractoros.build/benchmarks/takeoff/",
+      "retrieved_at": "2026-12-19T07:26:09.795394+00:00",
+      "license": "unknown; public aggregate leaderboard, score reuse terms unspecified",
+      "source_sha256": "85b5e60ff6d6013e0a1340cfd5f9f5a55b391327fefa12b7c31b92f51d8a5e28",
+      "retrieved_bytes": 5370,
+      "attribution": "Source: contractoros.build"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "contractoros-takeoff-native-apps-current-gemini-4-carbon-undisclosed",
+        "name": "Gemini 4 Carbon",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 60.0,
+      "source_id": "contractoros-takeoff-native-apps-current-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Gemini app",
+        "split": "130 bill-of-quantities lines: 48 electrical lines for a performing arts centre and 82 plumbing lines for a supermarket",
+        "budget": "One published run per pairing. Five models received both sets in one session; Gemini 4 Neon used publisher Task mode with one session per set. Reasoning effort was not disclosed for these native-app rows.",
+        "source_native_protocol": true,
+        "session_mode": "Both drawing sets in one session",
+        "tool_access": "Native consumer application tools, supplied drawing folder and blank bills; exact tool configuration undisclosed"
+      },
+      "source_configuration": {
+        "checkpoint": "Gemini 4 Carbon",
+        "source_display_name": "Gemini 4 Carbon electrical + plumbing · both sets in one session",
+        "effort": "undisclosed",
+        "origin": "Native benchmark publisher",
+        "source_native_protocol": true
+      },
+      "source_model_name": "Gemini 4 Carbon electrical + plumbing · both sets in one session"
+    },
+    {
+      "model": {
+        "id": "contractoros-takeoff-native-apps-current-claude-fable-5-2-undisclosed",
+        "name": "Claude Fable 5.2",
+        "provider": "Anthropic",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 59.2,
+      "source_id": "contractoros-takeoff-native-apps-current-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Claude desktop app",
+        "split": "130 bill-of-quantities lines: 48 electrical lines for a performing arts centre and 82 plumbing lines for a supermarket",
+        "budget": "One published run per pairing. Five models received both sets in one session; Gemini 4 Neon used publisher Task mode with one session per set. Reasoning effort was not disclosed for these native-app rows.",
+        "source_native_protocol": true,
+        "session_mode": "Both drawing sets in one session",
+        "tool_access": "Native consumer application tools, supplied drawing folder and blank bills; exact tool configuration undisclosed"
+      },
+      "source_configuration": {
+        "checkpoint": "Claude Fable 5.2",
+        "source_display_name": "Claude Fable 5.2 electrical + plumbing · both sets in one session",
+        "effort": "undisclosed",
+        "origin": "Native benchmark publisher",
+        "source_native_protocol": true
+      },
+      "source_model_name": "Claude Fable 5.2 electrical + plumbing · both sets in one session"
+    },
+    {
+      "model": {
+        "id": "contractoros-takeoff-native-apps-current-gpt-6-3-astra-undisclosed",
+        "name": "GPT-6.3 Astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 53.8,
+      "source_id": "contractoros-takeoff-native-apps-current-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "ChatGPT desktop app",
+        "split": "130 bill-of-quantities lines: 48 electrical lines for a performing arts centre and 82 plumbing lines for a supermarket",
+        "budget": "One published run per pairing. Five models received both sets in one session; Gemini 4 Neon used publisher Task mode with one session per set. Reasoning effort was not disclosed for these native-app rows.",
+        "source_native_protocol": true,
+        "session_mode": "Both drawing sets in one session",
+        "tool_access": "Native consumer application tools, supplied drawing folder and blank bills; exact tool configuration undisclosed"
+      },
+      "source_configuration": {
+        "checkpoint": "GPT-6.3 Astra",
+        "source_display_name": "GPT-6.3 Astra electrical + plumbing · both sets in one session",
+        "effort": "undisclosed",
+        "origin": "Native benchmark publisher",
+        "source_native_protocol": true
+      },
+      "source_model_name": "GPT-6.3 Astra electrical + plumbing · both sets in one session"
+    },
+    {
+      "model": {
+        "id": "contractoros-takeoff-native-apps-current-claude-opus-5-5-undisclosed",
+        "name": "Claude Opus 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 53.1,
+      "source_id": "contractoros-takeoff-native-apps-current-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Claude desktop app",
+        "split": "130 bill-of-quantities lines: 48 electrical lines for a performing arts centre and 82 plumbing lines for a supermarket",
+        "budget": "One published run per pairing. Five models received both sets in one session; Gemini 4 Neon used publisher Task mode with one session per set. Reasoning effort was not disclosed for these native-app rows.",
+        "source_native_protocol": true,
+        "session_mode": "Both drawing sets in one session",
+        "tool_access": "Native consumer application tools, supplied drawing folder and blank bills; exact tool configuration undisclosed"
+      },
+      "source_configuration": {
+        "checkpoint": "Claude Opus 5.5",
+        "source_display_name": "Claude Opus 5.5 electrical + plumbing · both sets in one session",
+        "effort": "undisclosed",
+        "origin": "Native benchmark publisher",
+        "source_native_protocol": true
+      },
+      "source_model_name": "Claude Opus 5.5 electrical + plumbing · both sets in one session"
+    },
+    {
+      "model": {
+        "id": "contractoros-takeoff-native-apps-current-gemini-4-neon-undisclosed",
+        "name": "Gemini 4 Neon",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 51.5,
+      "source_id": "contractoros-takeoff-native-apps-current-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Gemini app",
+        "split": "130 bill-of-quantities lines: 48 electrical lines for a performing arts centre and 82 plumbing lines for a supermarket",
+        "budget": "One published run per pairing. Five models received both sets in one session; Gemini 4 Neon used publisher Task mode with one session per set. Reasoning effort was not disclosed for these native-app rows.",
+        "source_native_protocol": true,
+        "session_mode": "One session per drawing set; publisher Task mode",
+        "tool_access": "Native consumer application tools, supplied drawing folder and blank bills; exact tool configuration undisclosed"
+      },
+      "source_configuration": {
+        "checkpoint": "Gemini 4 Neon",
+        "source_display_name": "Gemini 4 Neon electrical + plumbing · Task mode",
+        "effort": "undisclosed",
+        "origin": "Native benchmark publisher",
+        "source_native_protocol": true
+      },
+      "source_model_name": "Gemini 4 Neon electrical + plumbing · Task mode"
+    },
+    {
+      "model": {
+        "id": "contractoros-takeoff-native-apps-current-gpt-6-2-sol-undisclosed",
+        "name": "GPT-6.2 Sol",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 49.2,
+      "source_id": "contractoros-takeoff-native-apps-current-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "ChatGPT desktop app",
+        "split": "130 bill-of-quantities lines: 48 electrical lines for a performing arts centre and 82 plumbing lines for a supermarket",
+        "budget": "One published run per pairing. Five models received both sets in one session; Gemini 4 Neon used publisher Task mode with one session per set. Reasoning effort was not disclosed for these native-app rows.",
+        "source_native_protocol": true,
+        "session_mode": "Both drawing sets in one session",
+        "tool_access": "Native consumer application tools, supplied drawing folder and blank bills; exact tool configuration undisclosed"
+      },
+      "source_configuration": {
+        "checkpoint": "GPT-6.2 Sol",
+        "source_display_name": "GPT-6.2 Sol electrical + plumbing · both sets in one session",
+        "effort": "undisclosed",
+        "origin": "Native benchmark publisher",
+        "source_native_protocol": true
+      },
+      "source_model_name": "GPT-6.2 Sol electrical + plumbing · both sets in one session"
+    }
+  ],
+  "collection_notes": {
+    "coverage_policy": "At least six exact current default releases; older checkpoints remain excluded.",
+    "source_native_protocol": true,
+    "family_policy": "One independent benchmark family; metrics, subtasks, settings and sources do not create extra families."
+  }
+}

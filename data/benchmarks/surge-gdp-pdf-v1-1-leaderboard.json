@@ -1,0 +1,414 @@
+{
+  "schema_version": 1,
+  "id": "surge-gdp-pdf-v1-1-leaderboard",
+  "family_id": "gdp-pdf",
+  "name": "GDP.pdf v1.1 — Surge AI leaderboard (rubric score)",
+  "version": "v1.1 (harness repo @ 9a4a9079db7b); leaderboard retrieved 2026-12-19",
+  "description": "GDP.pdf (Surge AI) tests professional multimodal reasoning over real-world PDFs (reports, contracts, filings, records): 100 expert-written prompts across ten domains, each graded against expert rubric criteria by an LLM judge; the agent works in a sandbox with a document toolchain. Value is the published leaderboard percentage score per model at its listed reasoning setting ('Adaptive/Max' recorded as max).",
+  "category": "Professional documents / Multimodal",
+  "homepage": "https://surgehq.ai/benchmarks/gdp-pdf",
+  "status": "collected",
+  "metric": {
+    "name": "Rubric score",
+    "unit": "percentage_points",
+    "higher_is_better": true,
+    "min": 0,
+    "max": 100
+  },
+  "activity": {
+    "date": "2026-12-08",
+    "evidence_url": "https://github.com/surge-ai/gdp-pdf",
+    "kind": "official_harness_update"
+  },
+  "sources": [
+    {
+      "id": "surgehq-gdp-pdf-page",
+      "url": "https://surgehq.ai/benchmarks/gdp-pdf",
+      "retrieved_at": "2026-12-19T21:09:59+00:00",
+      "license": "unknown; no results licence; surgehq.ai terms of use (app.surgehq.ai/terms-of-use) govern labeling services and contain no scraping or redistribution clause; harness repo github.com/surge-ai/gdp-pdf is Apache-2.0",
+      "source_sha256": "486239bc8cec5ac345a5c2c2241fc6a71e5fe7f8eb5872c7e2117e2a5d115683",
+      "retrieved_bytes": 739858,
+      "attribution": "Source: surgehq.ai (Surge AI, GDP.pdf)"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "surge-gdp-pdf-gemini-4-carbon-high",
+        "name": "Gemini 4 Carbon (high)",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "source_model_name": "Gemini 4 Carbon (High reasoning)",
+      "value": 56.4,
+      "source_id": "surgehq-gdp-pdf-page",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Surge GDP.pdf v1.1 agent harness (OpenHands SDK via Harbor); LLM judge per rubric (default google/gemini-3.8-flash per repo)",
+        "split": "GDP.pdf v1.1 (100 expert prompts with real-world PDFs, ten domains); official leaderboard",
+        "tool_access": "Sandbox terminal, file editor (renders page images), task tracker; network limited to model API host",
+        "budget": "Reasoning setting as published per row; other limits not disclosed on leaderboard"
+      }
+    },
+    {
+      "model": {
+        "id": "surge-gdp-pdf-gpt-6-3-astra-max",
+        "name": "GPT-6.3 Astra (max)",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "GPT 6.3 Astra (Max reasoning)",
+      "value": 55.3,
+      "source_id": "surgehq-gdp-pdf-page",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Surge GDP.pdf v1.1 agent harness (OpenHands SDK via Harbor); LLM judge per rubric (default google/gemini-3.8-flash per repo)",
+        "split": "GDP.pdf v1.1 (100 expert prompts with real-world PDFs, ten domains); official leaderboard",
+        "tool_access": "Sandbox terminal, file editor (renders page images), task tracker; network limited to model API host",
+        "budget": "Reasoning setting as published per row; other limits not disclosed on leaderboard"
+      }
+    },
+    {
+      "model": {
+        "id": "surge-gdp-pdf-muse-wonder-max",
+        "name": "Muse Wonder (max)",
+        "provider": "Meta",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "Muse Wonder 1.0 (Max reasoning)",
+      "value": 54.8,
+      "source_id": "surgehq-gdp-pdf-page",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Surge GDP.pdf v1.1 agent harness (OpenHands SDK via Harbor); LLM judge per rubric (default google/gemini-3.8-flash per repo)",
+        "split": "GDP.pdf v1.1 (100 expert prompts with real-world PDFs, ten domains); official leaderboard",
+        "tool_access": "Sandbox terminal, file editor (renders page images), task tracker; network limited to model API host",
+        "budget": "Reasoning setting as published per row; other limits not disclosed on leaderboard"
+      }
+    },
+    {
+      "model": {
+        "id": "surge-gdp-pdf-gemini-4-hydrogen-xhigh",
+        "name": "Gemini 4 Hydrogen (xhigh)",
+        "provider": "Google",
+        "reasoning_effort": "xhigh"
+      },
+      "source_model_name": "Gemini 4 Hydrogen (xHigh reasoning)",
+      "value": 54.2,
+      "source_id": "surgehq-gdp-pdf-page",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Surge GDP.pdf v1.1 agent harness (OpenHands SDK via Harbor); LLM judge per rubric (default google/gemini-3.8-flash per repo)",
+        "split": "GDP.pdf v1.1 (100 expert prompts with real-world PDFs, ten domains); official leaderboard",
+        "tool_access": "Sandbox terminal, file editor (renders page images), task tracker; network limited to model API host",
+        "budget": "Reasoning setting as published per row; other limits not disclosed on leaderboard"
+      }
+    },
+    {
+      "model": {
+        "id": "surge-gdp-pdf-gemini-4-argon-high",
+        "name": "Gemini 4 Argon (high)",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "source_model_name": "Gemini 4 Argon (High reasoning)",
+      "value": 53.6,
+      "source_id": "surgehq-gdp-pdf-page",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Surge GDP.pdf v1.1 agent harness (OpenHands SDK via Harbor); LLM judge per rubric (default google/gemini-3.8-flash per repo)",
+        "split": "GDP.pdf v1.1 (100 expert prompts with real-world PDFs, ten domains); official leaderboard",
+        "tool_access": "Sandbox terminal, file editor (renders page images), task tracker; network limited to model API host",
+        "budget": "Reasoning setting as published per row; other limits not disclosed on leaderboard"
+      }
+    },
+    {
+      "model": {
+        "id": "surge-gdp-pdf-gemini-4-neon-high",
+        "name": "Gemini 4 Neon (high)",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "source_model_name": "Gemini 4 Neon (High reasoning)",
+      "value": 53.4,
+      "source_id": "surgehq-gdp-pdf-page",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Surge GDP.pdf v1.1 agent harness (OpenHands SDK via Harbor); LLM judge per rubric (default google/gemini-3.8-flash per repo)",
+        "split": "GDP.pdf v1.1 (100 expert prompts with real-world PDFs, ten domains); official leaderboard",
+        "tool_access": "Sandbox terminal, file editor (renders page images), task tracker; network limited to model API host",
+        "budget": "Reasoning setting as published per row; other limits not disclosed on leaderboard"
+      }
+    },
+    {
+      "model": {
+        "id": "surge-gdp-pdf-claude-fable-5-2-max",
+        "name": "Claude Fable 5.2 (max)",
+        "provider": "Anthropic",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "Claude Fable 5.2 (Adaptive/Max)",
+      "value": 51.8,
+      "source_id": "surgehq-gdp-pdf-page",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Surge GDP.pdf v1.1 agent harness (OpenHands SDK via Harbor); LLM judge per rubric (default google/gemini-3.8-flash per repo)",
+        "split": "GDP.pdf v1.1 (100 expert prompts with real-world PDFs, ten domains); official leaderboard",
+        "tool_access": "Sandbox terminal, file editor (renders page images), task tracker; network limited to model API host",
+        "budget": "Reasoning setting as published per row; other limits not disclosed on leaderboard"
+      }
+    },
+    {
+      "model": {
+        "id": "surge-gdp-pdf-claude-sonnet-5-5-max",
+        "name": "Claude Sonnet 5.5 (max)",
+        "provider": "Anthropic",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "Claude Sonnet 5.5 (Adaptive/Max)",
+      "value": 51.2,
+      "source_id": "surgehq-gdp-pdf-page",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Surge GDP.pdf v1.1 agent harness (OpenHands SDK via Harbor); LLM judge per rubric (default google/gemini-3.8-flash per repo)",
+        "split": "GDP.pdf v1.1 (100 expert prompts with real-world PDFs, ten domains); official leaderboard",
+        "tool_access": "Sandbox terminal, file editor (renders page images), task tracker; network limited to model API host",
+        "budget": "Reasoning setting as published per row; other limits not disclosed on leaderboard"
+      }
+    },
+    {
+      "model": {
+        "id": "surge-gdp-pdf-gpt-6-2-astra-max",
+        "name": "GPT 6.2 Astra (max)",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "GPT 6.2 Astra (Max reasoning)",
+      "value": 49.2,
+      "source_id": "surgehq-gdp-pdf-page",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Surge GDP.pdf v1.1 agent harness (OpenHands SDK via Harbor); LLM judge per rubric (default google/gemini-3.8-flash per repo)",
+        "split": "GDP.pdf v1.1 (100 expert prompts with real-world PDFs, ten domains); official leaderboard",
+        "tool_access": "Sandbox terminal, file editor (renders page images), task tracker; network limited to model API host",
+        "budget": "Reasoning setting as published per row; other limits not disclosed on leaderboard"
+      }
+    },
+    {
+      "model": {
+        "id": "surge-gdp-pdf-claude-opus-5-5-max",
+        "name": "Claude Opus 5.5 (max)",
+        "provider": "Anthropic",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "Claude Opus 5.5 (Adaptive/Max)",
+      "value": 48.8,
+      "source_id": "surgehq-gdp-pdf-page",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Surge GDP.pdf v1.1 agent harness (OpenHands SDK via Harbor); LLM judge per rubric (default google/gemini-3.8-flash per repo)",
+        "split": "GDP.pdf v1.1 (100 expert prompts with real-world PDFs, ten domains); official leaderboard",
+        "tool_access": "Sandbox terminal, file editor (renders page images), task tracker; network limited to model API host",
+        "budget": "Reasoning setting as published per row; other limits not disclosed on leaderboard"
+      }
+    },
+    {
+      "model": {
+        "id": "surge-gdp-pdf-gpt-6-2-sol-max",
+        "name": "GPT-6.2 Sol (max)",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "GPT 6.2 Sol (Max reasoning)",
+      "value": 48.8,
+      "source_id": "surgehq-gdp-pdf-page",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Surge GDP.pdf v1.1 agent harness (OpenHands SDK via Harbor); LLM judge per rubric (default google/gemini-3.8-flash per repo)",
+        "split": "GDP.pdf v1.1 (100 expert prompts with real-world PDFs, ten domains); official leaderboard",
+        "tool_access": "Sandbox terminal, file editor (renders page images), task tracker; network limited to model API host",
+        "budget": "Reasoning setting as published per row; other limits not disclosed on leaderboard"
+      }
+    },
+    {
+      "model": {
+        "id": "surge-gdp-pdf-grok-4-7-xhigh",
+        "name": "Grok 4.7 (xhigh)",
+        "provider": "SpaceXAI",
+        "reasoning_effort": "xhigh"
+      },
+      "source_model_name": "Grok 4.7 (xHigh reasoning)",
+      "value": 48.8,
+      "source_id": "surgehq-gdp-pdf-page",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Surge GDP.pdf v1.1 agent harness (OpenHands SDK via Harbor); LLM judge per rubric (default google/gemini-3.8-flash per repo)",
+        "split": "GDP.pdf v1.1 (100 expert prompts with real-world PDFs, ten domains); official leaderboard",
+        "tool_access": "Sandbox terminal, file editor (renders page images), task tracker; network limited to model API host",
+        "budget": "Reasoning setting as published per row; other limits not disclosed on leaderboard"
+      }
+    },
+    {
+      "model": {
+        "id": "surge-gdp-pdf-kimi-k3-1-pro-max",
+        "name": "Kimi K3.1 Pro (max)",
+        "provider": "Kimi",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "Kimi K3.1 Pro (Max reasoning)",
+      "value": 46.6,
+      "source_id": "surgehq-gdp-pdf-page",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Surge GDP.pdf v1.1 agent harness (OpenHands SDK via Harbor); LLM judge per rubric (default google/gemini-3.8-flash per repo)",
+        "split": "GDP.pdf v1.1 (100 expert prompts with real-world PDFs, ten domains); official leaderboard",
+        "tool_access": "Sandbox terminal, file editor (renders page images), task tracker; network limited to model API host",
+        "budget": "Reasoning setting as published per row; other limits not disclosed on leaderboard"
+      }
+    },
+    {
+      "model": {
+        "id": "surge-gdp-pdf-tencent-hy4-high",
+        "name": "Tencent Hy4 (high)",
+        "provider": "Tencent",
+        "reasoning_effort": "high"
+      },
+      "source_model_name": "Hy Hy4 (High reasoning)",
+      "value": 46.4,
+      "source_id": "surgehq-gdp-pdf-page",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Surge GDP.pdf v1.1 agent harness (OpenHands SDK via Harbor); LLM judge per rubric (default google/gemini-3.8-flash per repo)",
+        "split": "GDP.pdf v1.1 (100 expert prompts with real-world PDFs, ten domains); official leaderboard",
+        "tool_access": "Sandbox terminal, file editor (renders page images), task tracker; network limited to model API host",
+        "budget": "Reasoning setting as published per row; other limits not disclosed on leaderboard"
+      }
+    },
+    {
+      "model": {
+        "id": "surge-gdp-pdf-gemini-3-8-flash-high",
+        "name": "Gemini 3.8 Flash (high)",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "source_model_name": "Gemini 3.8 Flash (High reasoning)",
+      "value": 44.2,
+      "source_id": "surgehq-gdp-pdf-page",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Surge GDP.pdf v1.1 agent harness (OpenHands SDK via Harbor); LLM judge per rubric (default google/gemini-3.8-flash per repo)",
+        "split": "GDP.pdf v1.1 (100 expert prompts with real-world PDFs, ten domains); official leaderboard",
+        "tool_access": "Sandbox terminal, file editor (renders page images), task tracker; network limited to model API host",
+        "budget": "Reasoning setting as published per row; other limits not disclosed on leaderboard"
+      }
+    },
+    {
+      "model": {
+        "id": "surge-gdp-pdf-inkling-2-small-xhigh",
+        "name": "Inkling 2 Small (xhigh)",
+        "provider": "Thinking Machines",
+        "reasoning_effort": "xhigh"
+      },
+      "source_model_name": "Inkling 2 Small (xHigh reasoning)",
+      "value": 43.6,
+      "source_id": "surgehq-gdp-pdf-page",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Surge GDP.pdf v1.1 agent harness (OpenHands SDK via Harbor); LLM judge per rubric (default google/gemini-3.8-flash per repo)",
+        "split": "GDP.pdf v1.1 (100 expert prompts with real-world PDFs, ten domains); official leaderboard",
+        "tool_access": "Sandbox terminal, file editor (renders page images), task tracker; network limited to model API host",
+        "budget": "Reasoning setting as published per row; other limits not disclosed on leaderboard"
+      }
+    },
+    {
+      "model": {
+        "id": "surge-gdp-pdf-qwen4-max-xhigh",
+        "name": "Qwen4 Max (xhigh)",
+        "provider": "Alibaba",
+        "reasoning_effort": "xhigh"
+      },
+      "source_model_name": "Qwen 4 Max (xHigh reasoning)",
+      "value": 43.6,
+      "source_id": "surgehq-gdp-pdf-page",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Surge GDP.pdf v1.1 agent harness (OpenHands SDK via Harbor); LLM judge per rubric (default google/gemini-3.8-flash per repo)",
+        "split": "GDP.pdf v1.1 (100 expert prompts with real-world PDFs, ten domains); official leaderboard",
+        "tool_access": "Sandbox terminal, file editor (renders page images), task tracker; network limited to model API host",
+        "budget": "Reasoning setting as published per row; other limits not disclosed on leaderboard"
+      }
+    },
+    {
+      "model": {
+        "id": "surge-gdp-pdf-glm-5-4-max",
+        "name": "GLM-5.4 (max)",
+        "provider": "Z.ai",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "GLM 5.4 (Max reasoning)",
+      "value": 41.4,
+      "source_id": "surgehq-gdp-pdf-page",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Surge GDP.pdf v1.1 agent harness (OpenHands SDK via Harbor); LLM judge per rubric (default google/gemini-3.8-flash per repo)",
+        "split": "GDP.pdf v1.1 (100 expert prompts with real-world PDFs, ten domains); official leaderboard",
+        "tool_access": "Sandbox terminal, file editor (renders page images), task tracker; network limited to model API host",
+        "budget": "Reasoning setting as published per row; other limits not disclosed on leaderboard"
+      }
+    },
+    {
+      "model": {
+        "id": "surge-gdp-pdf-deepseek-v4-1-flash-max",
+        "name": "DeepSeek V4.1 Flash 1214 (max)",
+        "provider": "DeepSeek",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "DeepSeek V4.1 Flash 1214 (Max reasoning)",
+      "value": 39.3,
+      "source_id": "surgehq-gdp-pdf-page",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Surge GDP.pdf v1.1 agent harness (OpenHands SDK via Harbor); LLM judge per rubric (default google/gemini-3.8-flash per repo)",
+        "split": "GDP.pdf v1.1 (100 expert prompts with real-world PDFs, ten domains); official leaderboard",
+        "tool_access": "Sandbox terminal, file editor (renders page images), task tracker; network limited to model API host",
+        "budget": "Reasoning setting as published per row; other limits not disclosed on leaderboard"
+      }
+    },
+    {
+      "model": {
+        "id": "surge-gdp-pdf-amazon-ergo-max",
+        "name": "Amazon Ergo (max)",
+        "provider": "Amazon",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "Ergo 1.0 (Max reasoning)",
+      "value": 33.1,
+      "source_id": "surgehq-gdp-pdf-page",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Surge GDP.pdf v1.1 agent harness (OpenHands SDK via Harbor); LLM judge per rubric (default google/gemini-3.8-flash per repo)",
+        "split": "GDP.pdf v1.1 (100 expert prompts with real-world PDFs, ten domains); official leaderboard",
+        "tool_access": "Sandbox terminal, file editor (renders page images), task tracker; network limited to model API host",
+        "budget": "Reasoning setting as published per row; other limits not disclosed on leaderboard"
+      }
+    },
+    {
+      "model": {
+        "id": "surge-gdp-pdf-mistral-large-4-high",
+        "name": "Mistral Large 4 (high)",
+        "provider": "Mistral",
+        "reasoning_effort": "high"
+      },
+      "source_model_name": "Mistral Large 4 (High reasoning)",
+      "value": 32.8,
+      "source_id": "surgehq-gdp-pdf-page",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Surge GDP.pdf v1.1 agent harness (OpenHands SDK via Harbor); LLM judge per rubric (default google/gemini-3.8-flash per repo)",
+        "split": "GDP.pdf v1.1 (100 expert prompts with real-world PDFs, ten domains); official leaderboard",
+        "tool_access": "Sandbox terminal, file editor (renders page images), task tracker; network limited to model API host",
+        "budget": "Reasoning setting as published per row; other limits not disclosed on leaderboard"
+      }
+    }
+  ]
+}

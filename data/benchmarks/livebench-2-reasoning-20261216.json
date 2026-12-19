@@ -1,0 +1,495 @@
+{
+  "schema_version": 1,
+  "id": "livebench-2-reasoning-20261216",
+  "family_id": "livebench-2",
+  "name": "LiveBench 2.0 — Reasoning",
+  "version": "2026-12-16 suite release",
+  "description": "Short logic, spatial, and theory-of-mind tasks, each with a correct answer, graded against ground truth. Each score is the publisher mean task score from one run, on a 0–100 scale. Published zero scores include failures to measure a task after one rerun; this is the source scoring policy, not missing-value imputation by this project. Overall composite is not imported.",
+  "category": "Abstract reasoning",
+  "homepage": "https://livebench.ai/",
+  "status": "collected",
+  "metric": {
+    "name": "suite mean task score",
+    "unit": "percentage points",
+    "higher_is_better": true,
+    "min": 0,
+    "max": 100
+  },
+  "activity": {
+    "date": "2026-12-16",
+    "evidence_url": "https://livebench.ai/data/20261216/notes.json",
+    "kind": "score_release"
+  },
+  "sources": [
+    {
+      "id": "livebench-release-table",
+      "url": "https://livebench.ai/data/20261216/table.csv",
+      "retrieved_at": "2026-12-19T05:11:53.990501+00:00",
+      "license": "CC BY 4.0 (LiveBench published leaderboard results)",
+      "source_sha256": "c1e2f058a0b3d4352cad40e58ebfd33252b833e31a7d3899240711a6e282fe55",
+      "retrieved_bytes": 1792,
+      "attribution": "LiveBench (livebench.ai), CC BY 4.0"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "livebench-claude-fable-5-2-xhigh-84520992",
+        "name": "Claude Fable 5.2 (xhigh)",
+        "provider": "Anthropic",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 88.8,
+      "source_id": "livebench-release-table",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "LiveBench 2.0 official sandbox and fixed tool set",
+        "split": "2026-12-16 Reasoning suite",
+        "tool_access": "fixed suite-specific tool set; see official methodology",
+        "budget": "single run; task rerun policy as described in release notes"
+      },
+      "source_model_id": "claude-fable-5.2",
+      "source_display_name": "Claude Fable 5.2 (xhigh)",
+      "model_metadata_source_id": "livebench-model-metadata"
+    },
+    {
+      "model": {
+        "id": "claude-haiku-5-5",
+        "name": "Claude Haiku 5.5 (max)",
+        "provider": "Anthropic",
+        "reasoning_effort": "max"
+      },
+      "value": 82.4,
+      "source_id": "livebench-release-table",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "LiveBench 2.0 official sandbox and fixed tool set",
+        "split": "2026-12-16 Reasoning suite",
+        "tool_access": "fixed suite-specific tool set; see official methodology",
+        "budget": "single run; task rerun policy as described in release notes"
+      },
+      "source_model_id": "claude-haiku-5.5",
+      "source_display_name": "Claude Haiku 5.5",
+      "model_metadata_source_id": "livebench-model-metadata"
+    },
+    {
+      "model": {
+        "id": "claude-opus-5-5",
+        "name": "Claude Opus 5.5 (max)",
+        "provider": "Anthropic",
+        "reasoning_effort": "max"
+      },
+      "value": 92.2,
+      "source_id": "livebench-release-table",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "LiveBench 2.0 official sandbox and fixed tool set",
+        "split": "2026-12-16 Reasoning suite",
+        "tool_access": "fixed suite-specific tool set; see official methodology",
+        "budget": "single run; task rerun policy as described in release notes"
+      },
+      "source_model_id": "claude-opus-5.5",
+      "source_display_name": "Claude Opus 5.5",
+      "model_metadata_source_id": "livebench-model-metadata"
+    },
+    {
+      "model": {
+        "id": "claude-sonnet-5-5",
+        "name": "Claude Sonnet 5.5 (max)",
+        "provider": "Anthropic",
+        "reasoning_effort": "max"
+      },
+      "value": 91.6,
+      "source_id": "livebench-release-table",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "LiveBench 2.0 official sandbox and fixed tool set",
+        "split": "2026-12-16 Reasoning suite",
+        "tool_access": "fixed suite-specific tool set; see official methodology",
+        "budget": "single run; task rerun policy as described in release notes"
+      },
+      "source_model_id": "claude-sonnet-5.5",
+      "source_display_name": "Claude Sonnet 5.5",
+      "model_metadata_source_id": "livebench-model-metadata"
+    },
+    {
+      "model": {
+        "id": "deepseek-v4-1-flash",
+        "name": "DeepSeek V4.1 Flash 1214 (max)",
+        "provider": "DeepSeek",
+        "reasoning_effort": "max"
+      },
+      "value": 91.1,
+      "source_id": "livebench-release-table",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "LiveBench 2.0 official sandbox and fixed tool set",
+        "split": "2026-12-16 Reasoning suite",
+        "tool_access": "fixed suite-specific tool set; see official methodology",
+        "budget": "single run; task rerun policy as described in release notes"
+      },
+      "source_model_id": "deepseek-v4.1-flash-1214",
+      "source_display_name": "DeepSeek V4.1 Flash 1214",
+      "model_metadata_source_id": "livebench-model-metadata"
+    },
+    {
+      "model": {
+        "id": "gemini-4-carbon",
+        "name": "Gemini 4 Carbon (high)",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "value": 90.6,
+      "source_id": "livebench-release-table",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "LiveBench 2.0 official sandbox and fixed tool set",
+        "split": "2026-12-16 Reasoning suite",
+        "tool_access": "fixed suite-specific tool set; see official methodology",
+        "budget": "single run; task rerun policy as described in release notes"
+      },
+      "source_model_id": "gemini-4-carbon",
+      "source_display_name": "Gemini 4 Carbon",
+      "model_metadata_source_id": "livebench-model-metadata"
+    },
+    {
+      "model": {
+        "id": "gemini-4-hydrogen",
+        "name": "Gemini 4 Hydrogen (xhigh)",
+        "provider": "Google",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 88.6,
+      "source_id": "livebench-release-table",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "LiveBench 2.0 official sandbox and fixed tool set",
+        "split": "2026-12-16 Reasoning suite",
+        "tool_access": "fixed suite-specific tool set; see official methodology",
+        "budget": "single run; task rerun policy as described in release notes"
+      },
+      "source_model_id": "gemini-4-hydrogen",
+      "source_display_name": "Gemini 4 Hydrogen",
+      "model_metadata_source_id": "livebench-model-metadata"
+    },
+    {
+      "model": {
+        "id": "gemini-4-neon",
+        "name": "Gemini 4 Neon (xhigh)",
+        "provider": "Google",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 89.6,
+      "source_id": "livebench-release-table",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "LiveBench 2.0 official sandbox and fixed tool set",
+        "split": "2026-12-16 Reasoning suite",
+        "tool_access": "fixed suite-specific tool set; see official methodology",
+        "budget": "single run; task rerun policy as described in release notes"
+      },
+      "source_model_id": "gemini-4-neon",
+      "source_display_name": "Gemini 4 Neon",
+      "model_metadata_source_id": "livebench-model-metadata"
+    },
+    {
+      "model": {
+        "id": "glm-5-4",
+        "name": "GLM-5.4 (max)",
+        "provider": "Z.ai",
+        "reasoning_effort": "max"
+      },
+      "value": 85.2,
+      "source_id": "livebench-release-table",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "LiveBench 2.0 official sandbox and fixed tool set",
+        "split": "2026-12-16 Reasoning suite",
+        "tool_access": "fixed suite-specific tool set; see official methodology",
+        "budget": "single run; task rerun policy as described in release notes"
+      },
+      "source_model_id": "glm-5.4",
+      "source_display_name": "GLM-5.4",
+      "model_metadata_source_id": "livebench-model-metadata"
+    },
+    {
+      "model": {
+        "id": "gpt-6-luna",
+        "name": "GPT-6 Luna (max)",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "value": 81.8,
+      "source_id": "livebench-release-table",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "LiveBench 2.0 official sandbox and fixed tool set",
+        "split": "2026-12-16 Reasoning suite",
+        "tool_access": "fixed suite-specific tool set; see official methodology",
+        "budget": "single run; task rerun policy as described in release notes"
+      },
+      "source_model_id": "gpt-6-luna",
+      "source_display_name": "GPT-6 Luna",
+      "model_metadata_source_id": "livebench-model-metadata"
+    },
+    {
+      "model": {
+        "id": "gpt-6-1-terra",
+        "name": "GPT-6.1 Terra (max)",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "value": 88.7,
+      "source_id": "livebench-release-table",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "LiveBench 2.0 official sandbox and fixed tool set",
+        "split": "2026-12-16 Reasoning suite",
+        "tool_access": "fixed suite-specific tool set; see official methodology",
+        "budget": "single run; task rerun policy as described in release notes"
+      },
+      "source_model_id": "gpt-6.1-terra",
+      "source_display_name": "GPT-6.1 Terra",
+      "model_metadata_source_id": "livebench-model-metadata"
+    },
+    {
+      "model": {
+        "id": "gpt-6-2-sol",
+        "name": "GPT-6.2 Sol (max)",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "value": 90.6,
+      "source_id": "livebench-release-table",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "LiveBench 2.0 official sandbox and fixed tool set",
+        "split": "2026-12-16 Reasoning suite",
+        "tool_access": "fixed suite-specific tool set; see official methodology",
+        "budget": "single run; task rerun policy as described in release notes"
+      },
+      "source_model_id": "gpt-6.2-sol",
+      "source_display_name": "GPT-6.2 Sol",
+      "model_metadata_source_id": "livebench-model-metadata"
+    },
+    {
+      "model": {
+        "id": "gpt-6-3-astra",
+        "name": "GPT-6.3 Astra (max)",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "value": 90.1,
+      "source_id": "livebench-release-table",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "LiveBench 2.0 official sandbox and fixed tool set",
+        "split": "2026-12-16 Reasoning suite",
+        "tool_access": "fixed suite-specific tool set; see official methodology",
+        "budget": "single run; task rerun policy as described in release notes"
+      },
+      "source_model_id": "gpt-6.3-astra",
+      "source_display_name": "GPT-6.3 Astra",
+      "model_metadata_source_id": "livebench-model-metadata"
+    },
+    {
+      "model": {
+        "id": "grok-4-7",
+        "name": "Grok 4.7 (xhigh)",
+        "provider": "SpaceXAI",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 82.7,
+      "source_id": "livebench-release-table",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "LiveBench 2.0 official sandbox and fixed tool set",
+        "split": "2026-12-16 Reasoning suite",
+        "tool_access": "fixed suite-specific tool set; see official methodology",
+        "budget": "single run; task rerun policy as described in release notes"
+      },
+      "source_model_id": "grok-4.7",
+      "source_display_name": "Grok 4.7",
+      "model_metadata_source_id": "livebench-model-metadata"
+    },
+    {
+      "model": {
+        "id": "livebench-inkling-2-small-xhigh-010db596",
+        "name": "Inkling 2 Small (xhigh)",
+        "provider": "Thinking Machines",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 87.1,
+      "source_id": "livebench-release-table",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "LiveBench 2.0 official sandbox and fixed tool set",
+        "split": "2026-12-16 Reasoning suite",
+        "tool_access": "fixed suite-specific tool set; see official methodology",
+        "budget": "single run; task rerun policy as described in release notes"
+      },
+      "source_model_id": "inkling-2-small",
+      "source_display_name": "Inkling 2 Small",
+      "model_metadata_source_id": "livebench-model-metadata"
+    },
+    {
+      "model": {
+        "id": "livebench-kimi-k3-1-pro-max-73a0e129",
+        "name": "Kimi K3.1 Pro (max)",
+        "provider": "Moonshot AI",
+        "reasoning_effort": "max"
+      },
+      "value": 91.1,
+      "source_id": "livebench-release-table",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "LiveBench 2.0 official sandbox and fixed tool set",
+        "split": "2026-12-16 Reasoning suite",
+        "tool_access": "fixed suite-specific tool set; see official methodology",
+        "budget": "single run; task rerun policy as described in release notes"
+      },
+      "source_model_id": "kimi-k3.1-pro",
+      "source_display_name": "Kimi K3.1 Pro",
+      "model_metadata_source_id": "livebench-model-metadata"
+    },
+    {
+      "model": {
+        "id": "livebench-mimo-v2-6-pro-high-fecb3ccd",
+        "name": "MiMo V2.6 Pro (high)",
+        "provider": "Xiaomi",
+        "reasoning_effort": "high"
+      },
+      "value": 79.6,
+      "source_id": "livebench-release-table",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "LiveBench 2.0 official sandbox and fixed tool set",
+        "split": "2026-12-16 Reasoning suite",
+        "tool_access": "fixed suite-specific tool set; see official methodology",
+        "budget": "single run; task rerun policy as described in release notes"
+      },
+      "source_model_id": "mimo-v2.6-pro",
+      "source_display_name": "MiMo V2.6 Pro",
+      "model_metadata_source_id": "livebench-model-metadata"
+    },
+    {
+      "model": {
+        "id": "minimax-m4",
+        "name": "MiniMax-M4 (max)",
+        "provider": "MiniMax",
+        "reasoning_effort": "max"
+      },
+      "value": 85.8,
+      "source_id": "livebench-release-table",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "LiveBench 2.0 official sandbox and fixed tool set",
+        "split": "2026-12-16 Reasoning suite",
+        "tool_access": "fixed suite-specific tool set; see official methodology",
+        "budget": "single run; task rerun policy as described in release notes"
+      },
+      "source_model_id": "minimax-m4",
+      "source_display_name": "MiniMax M4",
+      "model_metadata_source_id": "livebench-model-metadata"
+    },
+    {
+      "model": {
+        "id": "muse-ember-1-1",
+        "name": "Muse Ember 1.1 (max)",
+        "provider": "Meta",
+        "reasoning_effort": "max"
+      },
+      "value": 90.6,
+      "source_id": "livebench-release-table",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "LiveBench 2.0 official sandbox and fixed tool set",
+        "split": "2026-12-16 Reasoning suite",
+        "tool_access": "fixed suite-specific tool set; see official methodology",
+        "budget": "single run; task rerun policy as described in release notes"
+      },
+      "source_model_id": "muse-ember-1.1",
+      "source_display_name": "Muse Ember 1.1",
+      "model_metadata_source_id": "livebench-model-metadata"
+    },
+    {
+      "model": {
+        "id": "livebench-nemotron-super-vl-3-5-max-ed795a97",
+        "name": "Nemotron 3.5 Super VL (max)",
+        "provider": "NVIDIA",
+        "reasoning_effort": "max"
+      },
+      "value": 74.6,
+      "source_id": "livebench-release-table",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "LiveBench 2.0 official sandbox and fixed tool set",
+        "split": "2026-12-16 Reasoning suite",
+        "tool_access": "fixed suite-specific tool set; see official methodology",
+        "budget": "single run; task rerun policy as described in release notes"
+      },
+      "source_model_id": "nemotron-super-vl-3.5",
+      "source_display_name": "Nemotron 3.5 Super VL",
+      "model_metadata_source_id": "livebench-model-metadata"
+    },
+    {
+      "model": {
+        "id": "livebench-qwen4-35b-a3b-max-6527e9a2",
+        "name": "Qwen4-35B-A3B (max)",
+        "provider": "Alibaba",
+        "reasoning_effort": "max"
+      },
+      "value": 75.8,
+      "source_id": "livebench-release-table",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "LiveBench 2.0 official sandbox and fixed tool set",
+        "split": "2026-12-16 Reasoning suite",
+        "tool_access": "fixed suite-specific tool set; see official methodology",
+        "budget": "single run; task rerun policy as described in release notes"
+      },
+      "source_model_id": "qwen4-35b-a3b",
+      "source_display_name": "Qwen4-35B-A3B",
+      "model_metadata_source_id": "livebench-model-metadata"
+    },
+    {
+      "model": {
+        "id": "livebench-qwen4-max-xhigh-5655dd68",
+        "name": "Qwen4-Max (xhigh)",
+        "provider": "Alibaba",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 92.2,
+      "source_id": "livebench-release-table",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "LiveBench 2.0 official sandbox and fixed tool set",
+        "split": "2026-12-16 Reasoning suite",
+        "tool_access": "fixed suite-specific tool set; see official methodology",
+        "budget": "single run; task rerun policy as described in release notes"
+      },
+      "source_model_id": "qwen4-max",
+      "source_display_name": "Qwen4-Max",
+      "model_metadata_source_id": "livebench-model-metadata"
+    }
+  ],
+  "exact_base_cohort_matches": [
+    "claude-haiku-5-5",
+    "claude-opus-5-5",
+    "claude-sonnet-5-5",
+    "deepseek-v4-1-flash",
+    "gemini-4-carbon",
+    "gemini-4-hydrogen",
+    "gemini-4-neon",
+    "glm-5-4",
+    "gpt-6-luna",
+    "gpt-6-1-terra",
+    "gpt-6-2-sol",
+    "gpt-6-3-astra",
+    "grok-4-7",
+    "minimax-m4",
+    "muse-ember-1-1"
+  ],
+  "comparison_scope_note": "These are constituent suites of LiveBench 2.0, grouped under one benchmark family to avoid presenting seven correlated suite columns as seven independent benchmark families.",
+  "mapping_notes": "Exact source model display name and published effort are checked against cohort name/provider/effort. Mechanical punctuation differences and reviewed xAI/SpaceXAI spelling are allowed. Fable5.2 is xhigh, not max; it is retained as a distinct source configuration. Unknown efforts and version-mismatched previews are not guessed into cohort IDs."
+}

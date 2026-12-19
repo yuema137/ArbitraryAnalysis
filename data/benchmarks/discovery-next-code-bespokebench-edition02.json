@@ -1,0 +1,237 @@
+{
+  "schema_version": 1,
+  "id": "discovery-next-code-bespokebench-edition02",
+  "family_id": "bespokebench",
+  "name": "BespokeBench — Edition 02 official Score",
+  "version": "Edition02; metricv2; official15-query population published2026-12-13",
+  "description": "Whole analytical-program optimization benchmark:15fixed queries from6workload families,5independent attempts per model/query, paired timings against DuckDB2.0.0 on the same measurement host. Official Score is a geometric mean over all75planned attempts, assigning incorrect programs0.1speedup. It differs from workload-weighted speedup and best-of5, neither used here. Six exact current releases are measured. Source explicitly states maximum effort for Astra6.3; other selected efforts and exact harness revision remain undisclosed. Raw speedups are unbounded: the declared logistic transform uses center1 and scale1 in baseline-speedup units, fixed before optimization and not fitted to this cohort. It is a utility transformation, not a probability. SQL workload tasks are not audited TPC or LDBC benchmark results.",
+  "category": "Coding and software engineering",
+  "homepage": "https://www.embucket.com/bespokebench",
+  "status": "collected",
+  "metric": {
+    "name": "Official Score v2: geometric speedup versus DuckDB2.0.0",
+    "unit": "ratio",
+    "higher_is_better": true,
+    "min": null,
+    "max": null,
+    "normalization": {
+      "kind": "fixed_logistic",
+      "center": 1,
+      "scale": 1
+    }
+  },
+  "activity": {
+    "date": "2026-12-13",
+    "kind": "source_reported_score_publication",
+    "evidence_url": "https://www.embucket.com/bespokebench"
+  },
+  "sources": [
+    {
+      "id": "discovery-next-code-bespokebench",
+      "url": "https://www.embucket.com/downloads/bespokebench/edition-02/scores.json",
+      "retrieved_at": "2026-12-19T08:03:43.938164+00:00",
+      "license": "unknown; published aggregate score metadata",
+      "source_sha256": "bbc803d880d0d74978642a185a61ca740fe98335e919804c331141fb27bd7762",
+      "retrieved_bytes": 6241,
+      "attribution": "Source: embucket.com"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "discovery-next-code-bespoke-0dd173324dc5ce56",
+        "name": "GPT-6.3 Astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "value": 10.674687826115422,
+      "source_id": "discovery-next-code-bespokebench",
+      "evaluation_date": null,
+      "source_model_name": "GPT-6.3 Astra",
+      "source_model_key": "openai-astra-6-3",
+      "source_score_publication_date": "2026-12-13",
+      "source_reasoning_mode": "Maximum effort explicitly source-stated for Astra6.3; otherwise undisclosed",
+      "protocol": {
+        "harness": "Publisher solo coding-agent sandbox; exact harness revision undisclosed in aggregate source",
+        "split": "Edition02 official15-query population; same75planned episodes/model",
+        "tool_access": "Publisher code sandbox; public inputs plus private correctness suites and dedicated measurement host",
+        "budget": "5independent episodes/query; author states up to1hour and60agent steps/attempt"
+      },
+      "source_correct_attempts": 75,
+      "source_planned_attempts": 75,
+      "source_correctness_rate": 1,
+      "source_score_ci95": [
+        10.351093276998435,
+        11.022224251598711
+      ]
+    },
+    {
+      "model": {
+        "id": "discovery-next-code-bespoke-d0ee25b7b319b58f",
+        "name": "Claude Fable 5.2",
+        "provider": "Anthropic",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 5.90656598214426,
+      "source_id": "discovery-next-code-bespokebench",
+      "evaluation_date": null,
+      "source_model_name": "Claude Fable 5.2",
+      "source_model_key": "claude-fable-5-2",
+      "source_score_publication_date": "2026-12-13",
+      "source_reasoning_mode": "Maximum effort explicitly source-stated for Astra6.3; otherwise undisclosed",
+      "protocol": {
+        "harness": "Publisher solo coding-agent sandbox; exact harness revision undisclosed in aggregate source",
+        "split": "Edition02 official15-query population; same75planned episodes/model",
+        "tool_access": "Publisher code sandbox; public inputs plus private correctness suites and dedicated measurement host",
+        "budget": "5independent episodes/query; author states up to1hour and60agent steps/attempt"
+      },
+      "source_correct_attempts": 75,
+      "source_planned_attempts": 75,
+      "source_correctness_rate": 1,
+      "source_score_ci95": [
+        5.590570907071458,
+        6.247263360092617
+      ]
+    },
+    {
+      "model": {
+        "id": "discovery-next-code-bespoke-830442bbff16fc1b",
+        "name": "GPT-6.2 Sol",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 5.638901496904956,
+      "source_id": "discovery-next-code-bespokebench",
+      "evaluation_date": null,
+      "source_model_name": "GPT-6.2 Sol",
+      "source_model_key": "openai-sol",
+      "source_score_publication_date": "2026-12-13",
+      "source_reasoning_mode": "Maximum effort explicitly source-stated for Astra6.3; otherwise undisclosed",
+      "protocol": {
+        "harness": "Publisher solo coding-agent sandbox; exact harness revision undisclosed in aggregate source",
+        "split": "Edition02 official15-query population; same75planned episodes/model",
+        "tool_access": "Publisher code sandbox; public inputs plus private correctness suites and dedicated measurement host",
+        "budget": "5independent episodes/query; author states up to1hour and60agent steps/attempt"
+      },
+      "source_correct_attempts": 75,
+      "source_planned_attempts": 75,
+      "source_correctness_rate": 1,
+      "source_score_ci95": [
+        5.468291162792997,
+        5.821715302534142
+      ]
+    },
+    {
+      "model": {
+        "id": "discovery-next-code-bespoke-c2e12767b806c6b3",
+        "name": "Gemini 4 Neon",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 4.405113040744397,
+      "source_id": "discovery-next-code-bespokebench",
+      "evaluation_date": null,
+      "source_model_name": "Gemini 4 Neon",
+      "source_model_key": "gemini-neon",
+      "source_score_publication_date": "2026-12-13",
+      "source_reasoning_mode": "Maximum effort explicitly source-stated for Astra6.3; otherwise undisclosed",
+      "protocol": {
+        "harness": "Publisher solo coding-agent sandbox; exact harness revision undisclosed in aggregate source",
+        "split": "Edition02 official15-query population; same75planned episodes/model",
+        "tool_access": "Publisher code sandbox; public inputs plus private correctness suites and dedicated measurement host",
+        "budget": "5independent episodes/query; author states up to1hour and60agent steps/attempt"
+      },
+      "source_correct_attempts": 72,
+      "source_planned_attempts": 75,
+      "source_correctness_rate": 0.96,
+      "source_score_ci95": [
+        3.6029519967793453,
+        5.210637847837137
+      ]
+    },
+    {
+      "model": {
+        "id": "discovery-next-code-bespoke-2c7695e42465eda0",
+        "name": "Claude Opus 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 3.972115902793153,
+      "source_id": "discovery-next-code-bespokebench",
+      "evaluation_date": null,
+      "source_model_name": "Claude Opus 5.5",
+      "source_model_key": "claude-opus-5-5",
+      "source_score_publication_date": "2026-12-13",
+      "source_reasoning_mode": "Maximum effort explicitly source-stated for Astra6.3; otherwise undisclosed",
+      "protocol": {
+        "harness": "Publisher solo coding-agent sandbox; exact harness revision undisclosed in aggregate source",
+        "split": "Edition02 official15-query population; same75planned episodes/model",
+        "tool_access": "Publisher code sandbox; public inputs plus private correctness suites and dedicated measurement host",
+        "budget": "5independent episodes/query; author states up to1hour and60agent steps/attempt"
+      },
+      "source_correct_attempts": 75,
+      "source_planned_attempts": 75,
+      "source_correctness_rate": 1,
+      "source_score_ci95": [
+        3.836460812596337,
+        4.110234099831522
+      ]
+    },
+    {
+      "model": {
+        "id": "discovery-next-code-bespoke-bcc91ab55ecedea5",
+        "name": "Gemini 4 Carbon",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 2.360294623868618,
+      "source_id": "discovery-next-code-bespokebench",
+      "evaluation_date": null,
+      "source_model_name": "Gemini 4 Carbon",
+      "source_model_key": "gemini-carbon",
+      "source_score_publication_date": "2026-12-13",
+      "source_reasoning_mode": "Maximum effort explicitly source-stated for Astra6.3; otherwise undisclosed",
+      "protocol": {
+        "harness": "Publisher solo coding-agent sandbox; exact harness revision undisclosed in aggregate source",
+        "split": "Edition02 official15-query population; same75planned episodes/model",
+        "tool_access": "Publisher code sandbox; public inputs plus private correctness suites and dedicated measurement host",
+        "budget": "5independent episodes/query; author states up to1hour and60agent steps/attempt"
+      },
+      "source_correct_attempts": 66,
+      "source_planned_attempts": 75,
+      "source_correctness_rate": 0.88,
+      "source_score_ci95": [
+        1.8212742964446946,
+        2.9608385122701044
+      ]
+    },
+    {
+      "model": {
+        "id": "discovery-next-code-bespoke-cd5411a60f8a3f88",
+        "name": "Grok 4.7",
+        "provider": "xAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 1.4470718539780356,
+      "source_id": "discovery-next-code-bespokebench",
+      "evaluation_date": null,
+      "source_model_name": "Grok 4.7",
+      "source_model_key": "grok",
+      "source_score_publication_date": "2026-12-13",
+      "source_reasoning_mode": "Maximum effort explicitly source-stated for Astra6.3; otherwise undisclosed",
+      "protocol": {
+        "harness": "Publisher solo coding-agent sandbox; exact harness revision undisclosed in aggregate source",
+        "split": "Edition02 official15-query population; same75planned episodes/model",
+        "tool_access": "Publisher code sandbox; public inputs plus private correctness suites and dedicated measurement host",
+        "budget": "5independent episodes/query; author states up to1hour and60agent steps/attempt"
+      },
+      "source_correct_attempts": 71,
+      "source_planned_attempts": 75,
+      "source_correctness_rate": 0.9466666666666667,
+      "source_score_ci95": [
+        1.2846377463486527,
+        1.6122198232594145
+      ]
+    }
+  ]
+}

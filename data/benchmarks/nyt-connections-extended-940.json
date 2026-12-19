@@ -1,0 +1,473 @@
+{
+  "schema_version": 1,
+  "id": "nyt-connections-extended-940",
+  "family_id": "nyt-connections",
+  "name": "Extended NYT Connections — 940 puzzles",
+  "version": "940 puzzles; quadratic-v1; 2026-12-19 snapshot",
+  "description": "Verbal association puzzles with extra trick words. Fixed quadratic-v1 credit is (correct groups / 4)^2 per puzzle. Only full-coverage 940-puzzle records are included; newest-100 and incomplete runs are excluded. Source settings and raw rounded published values are retained. Public puzzles may overlap training data.",
+  "category": "Language reasoning",
+  "homepage": "https://github.com/lechmazur/nyt-connections",
+  "status": "collected",
+  "metric": {
+    "name": "Mean quadratic-v1 puzzle credit",
+    "unit": "percent",
+    "higher_is_better": true,
+    "min": 0,
+    "max": 100
+  },
+  "activity": {
+    "date": "2026-12-14",
+    "evidence_url": "https://github.com/lechmazur/nyt-connections",
+    "kind": "Dated publisher update adding the exact DeepSeek 1214 high run"
+  },
+  "sources": [
+    {
+      "id": "leaderboard",
+      "url": "https://raw.githubusercontent.com/lechmazur/nyt-connections/master/README.md",
+      "retrieved_at": "2026-12-19T06:55:30.261879+00:00",
+      "license": "unknown",
+      "source_sha256": "e162590f1139563ef0781b4d620e22ed641863e2875eabb720bcdffbbb677ae5",
+      "retrieved_bytes": 40161,
+      "attribution": "Source: github.com/lechmazur/nyt-connections"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "full50-games-bd80c2ab39cc2625",
+        "name": "Gemini 4 Carbon",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "value": 99.3,
+      "source_id": "leaderboard",
+      "evaluation_date": null,
+      "source_model_name": "Gemini 4 Carbon (high reasoning)",
+      "protocol": {
+        "harness": "Lech Mazur Extended NYT Connections",
+        "split": "All 940 puzzles; quadratic-v1 mean group credit",
+        "tool_access": "No tools; source reasoning settings",
+        "budget": "high reasoning"
+      },
+      "sample_size": 940
+    },
+    {
+      "model": {
+        "id": "full50-games-389f83e3ffa71807",
+        "name": "Gemini 4 Neon",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "value": 99.1,
+      "source_id": "leaderboard",
+      "evaluation_date": null,
+      "source_model_name": "Gemini 4 Neon (high reasoning)",
+      "protocol": {
+        "harness": "Lech Mazur Extended NYT Connections",
+        "split": "All 940 puzzles; quadratic-v1 mean group credit",
+        "tool_access": "No tools; source reasoning settings",
+        "budget": "high reasoning"
+      },
+      "sample_size": 940
+    },
+    {
+      "model": {
+        "id": "full50-games-3748b5e6f2812077",
+        "name": "Gemini 4 Argon",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "value": 98.6,
+      "source_id": "leaderboard",
+      "evaluation_date": null,
+      "source_model_name": "Gemini 4 Argon (high reasoning)",
+      "protocol": {
+        "harness": "Lech Mazur Extended NYT Connections",
+        "split": "All 940 puzzles; quadratic-v1 mean group credit",
+        "tool_access": "No tools; source reasoning settings",
+        "budget": "high reasoning"
+      },
+      "sample_size": 940
+    },
+    {
+      "model": {
+        "id": "full50-games-32ffde238d567bc3",
+        "name": "GPT-6.3 Astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "high"
+      },
+      "value": 98.6,
+      "source_id": "leaderboard",
+      "evaluation_date": null,
+      "source_model_name": "GPT-6.3 Astra (high reasoning)",
+      "protocol": {
+        "harness": "Lech Mazur Extended NYT Connections",
+        "split": "All 940 puzzles; quadratic-v1 mean group credit",
+        "tool_access": "No tools; source reasoning settings",
+        "budget": "high reasoning"
+      },
+      "sample_size": 940
+    },
+    {
+      "model": {
+        "id": "full50-games-2271d15fd36965a4",
+        "name": "GPT-6.2 Astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "high"
+      },
+      "value": 98.2,
+      "source_id": "leaderboard",
+      "evaluation_date": null,
+      "source_model_name": "GPT-6.2 Astra (high reasoning)",
+      "protocol": {
+        "harness": "Lech Mazur Extended NYT Connections",
+        "split": "All 940 puzzles; quadratic-v1 mean group credit",
+        "tool_access": "No tools; source reasoning settings",
+        "budget": "high reasoning"
+      },
+      "sample_size": 940
+    },
+    {
+      "model": {
+        "id": "full50-games-4e36d0649ffd8e63",
+        "name": "Gemini 3.8 Flash",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "value": 97.4,
+      "source_id": "leaderboard",
+      "evaluation_date": null,
+      "source_model_name": "Gemini 3.8 Flash (high reasoning)",
+      "protocol": {
+        "harness": "Lech Mazur Extended NYT Connections",
+        "split": "All 940 puzzles; quadratic-v1 mean group credit",
+        "tool_access": "No tools; source reasoning settings",
+        "budget": "high reasoning"
+      },
+      "sample_size": 940
+    },
+    {
+      "model": {
+        "id": "full50-games-fdacf235a8cde86e",
+        "name": "Claude Fable 5.2",
+        "provider": "Anthropic",
+        "reasoning_effort": "high"
+      },
+      "value": 97.3,
+      "source_id": "leaderboard",
+      "evaluation_date": null,
+      "source_model_name": "Claude Fable 5.2 (high reasoning)",
+      "protocol": {
+        "harness": "Lech Mazur Extended NYT Connections",
+        "split": "All 940 puzzles; quadratic-v1 mean group credit",
+        "tool_access": "No tools; source reasoning settings",
+        "budget": "high reasoning"
+      },
+      "sample_size": 940
+    },
+    {
+      "model": {
+        "id": "full50-games-c642c50d78c4ffb4",
+        "name": "GPT-6.2 Sol",
+        "provider": "OpenAI",
+        "reasoning_effort": "high"
+      },
+      "value": 94.1,
+      "source_id": "leaderboard",
+      "evaluation_date": null,
+      "source_model_name": "GPT-6.2 Sol (high reasoning)",
+      "protocol": {
+        "harness": "Lech Mazur Extended NYT Connections",
+        "split": "All 940 puzzles; quadratic-v1 mean group credit",
+        "tool_access": "No tools; source reasoning settings",
+        "budget": "high reasoning"
+      },
+      "sample_size": 940
+    },
+    {
+      "model": {
+        "id": "full50-games-870b27706dca4719",
+        "name": "Kimi K3.1 Pro",
+        "provider": "Moonshot AI",
+        "reasoning_effort": "high"
+      },
+      "value": 93.4,
+      "source_id": "leaderboard",
+      "evaluation_date": null,
+      "source_model_name": "Kimi K3.1 Pro (high reasoning)",
+      "protocol": {
+        "harness": "Lech Mazur Extended NYT Connections",
+        "split": "All 940 puzzles; quadratic-v1 mean group credit",
+        "tool_access": "No tools; source reasoning settings",
+        "budget": "high reasoning"
+      },
+      "sample_size": 940
+    },
+    {
+      "model": {
+        "id": "full50-games-e5285709a6e9a3f7",
+        "name": "DeepSeek V4.1 Flash 1214",
+        "provider": "DeepSeek",
+        "reasoning_effort": "high"
+      },
+      "value": 92.3,
+      "source_id": "leaderboard",
+      "evaluation_date": null,
+      "source_model_name": "DeepSeek V4.1 Flash 1214 (high reasoning)",
+      "protocol": {
+        "harness": "Lech Mazur Extended NYT Connections",
+        "split": "All 940 puzzles; quadratic-v1 mean group credit",
+        "tool_access": "No tools; source reasoning settings",
+        "budget": "high reasoning"
+      },
+      "sample_size": 940
+    },
+    {
+      "model": {
+        "id": "full50-games-90b02b943d09b155",
+        "name": "Qwen 4 Max",
+        "provider": "Alibaba",
+        "reasoning_effort": "high"
+      },
+      "value": 90.8,
+      "source_id": "leaderboard",
+      "evaluation_date": null,
+      "source_model_name": "Qwen 4 Max (high)",
+      "protocol": {
+        "harness": "Lech Mazur Extended NYT Connections",
+        "split": "All 940 puzzles; quadratic-v1 mean group credit",
+        "tool_access": "No tools; source reasoning settings",
+        "budget": "high"
+      },
+      "sample_size": 940
+    },
+    {
+      "model": {
+        "id": "full50-games-f7451ceb960aa534",
+        "name": "Claude Opus 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "high"
+      },
+      "value": 88.5,
+      "source_id": "leaderboard",
+      "evaluation_date": null,
+      "source_model_name": "Claude Opus 5.5 (high reasoning)",
+      "protocol": {
+        "harness": "Lech Mazur Extended NYT Connections",
+        "split": "All 940 puzzles; quadratic-v1 mean group credit",
+        "tool_access": "No tools; source reasoning settings",
+        "budget": "high reasoning"
+      },
+      "sample_size": 940
+    },
+    {
+      "model": {
+        "id": "full50-games-a086b7ac91b887e9",
+        "name": "Claude Opus 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "medium"
+      },
+      "value": 87.8,
+      "source_id": "leaderboard",
+      "evaluation_date": null,
+      "source_model_name": "Claude Opus 5.5 (medium reasoning)",
+      "protocol": {
+        "harness": "Lech Mazur Extended NYT Connections",
+        "split": "All 940 puzzles; quadratic-v1 mean group credit",
+        "tool_access": "No tools; source reasoning settings",
+        "budget": "medium reasoning"
+      },
+      "sample_size": 940
+    },
+    {
+      "model": {
+        "id": "full50-games-b230630e21b92f63",
+        "name": "GPT-6.1 Terra",
+        "provider": "OpenAI",
+        "reasoning_effort": "high"
+      },
+      "value": 86.8,
+      "source_id": "leaderboard",
+      "evaluation_date": null,
+      "source_model_name": "GPT-6.1 Terra (high reasoning)",
+      "protocol": {
+        "harness": "Lech Mazur Extended NYT Connections",
+        "split": "All 940 puzzles; quadratic-v1 mean group credit",
+        "tool_access": "No tools; source reasoning settings",
+        "budget": "high reasoning"
+      },
+      "sample_size": 940
+    },
+    {
+      "model": {
+        "id": "full50-games-5865c1ac127014ad",
+        "name": "Claude Sonnet 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "high"
+      },
+      "value": 80.5,
+      "source_id": "leaderboard",
+      "evaluation_date": null,
+      "source_model_name": "Claude Sonnet 5.5 (high reasoning)",
+      "protocol": {
+        "harness": "Lech Mazur Extended NYT Connections",
+        "split": "All 940 puzzles; quadratic-v1 mean group credit",
+        "tool_access": "No tools; source reasoning settings",
+        "budget": "high reasoning"
+      },
+      "sample_size": 940
+    },
+    {
+      "model": {
+        "id": "full50-games-22f0896a1abbd238",
+        "name": "Mistral 5 Flash",
+        "provider": "Mistral AI",
+        "reasoning_effort": "high"
+      },
+      "value": 77.7,
+      "source_id": "leaderboard",
+      "evaluation_date": null,
+      "source_model_name": "Mistral 5 Flash (high)",
+      "protocol": {
+        "harness": "Lech Mazur Extended NYT Connections",
+        "split": "All 940 puzzles; quadratic-v1 mean group credit",
+        "tool_access": "No tools; source reasoning settings",
+        "budget": "high"
+      },
+      "sample_size": 940
+    },
+    {
+      "model": {
+        "id": "full50-games-1f15527d0a5b6fb9",
+        "name": "Grok 4.7",
+        "provider": "xAI",
+        "reasoning_effort": "high"
+      },
+      "value": 76.8,
+      "source_id": "leaderboard",
+      "evaluation_date": null,
+      "source_model_name": "Grok 4.7 (high reasoning)",
+      "protocol": {
+        "harness": "Lech Mazur Extended NYT Connections",
+        "split": "All 940 puzzles; quadratic-v1 mean group credit",
+        "tool_access": "No tools; source reasoning settings",
+        "budget": "high reasoning"
+      },
+      "sample_size": 940
+    },
+    {
+      "model": {
+        "id": "full50-games-e9b106986f097a94",
+        "name": "GLM-5.4",
+        "provider": "Z.ai",
+        "reasoning_effort": "high"
+      },
+      "value": 76.3,
+      "source_id": "leaderboard",
+      "evaluation_date": null,
+      "source_model_name": "GLM-5.4 (high reasoning)",
+      "protocol": {
+        "harness": "Lech Mazur Extended NYT Connections",
+        "split": "All 940 puzzles; quadratic-v1 mean group credit",
+        "tool_access": "No tools; source reasoning settings",
+        "budget": "high reasoning"
+      },
+      "sample_size": 940
+    },
+    {
+      "model": {
+        "id": "full50-games-d454e0476da6b79e",
+        "name": "GPT-6 Luna",
+        "provider": "OpenAI",
+        "reasoning_effort": "high"
+      },
+      "value": 68.7,
+      "source_id": "leaderboard",
+      "evaluation_date": null,
+      "source_model_name": "GPT-6 Luna (high reasoning)",
+      "protocol": {
+        "harness": "Lech Mazur Extended NYT Connections",
+        "split": "All 940 puzzles; quadratic-v1 mean group credit",
+        "tool_access": "No tools; source reasoning settings",
+        "budget": "high reasoning"
+      },
+      "sample_size": 940
+    },
+    {
+      "model": {
+        "id": "full50-games-b54cea932652c180",
+        "name": "Claude Haiku 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "high"
+      },
+      "value": 65.7,
+      "source_id": "leaderboard",
+      "evaluation_date": null,
+      "source_model_name": "Claude Haiku 5.5 (high reasoning)",
+      "protocol": {
+        "harness": "Lech Mazur Extended NYT Connections",
+        "split": "All 940 puzzles; quadratic-v1 mean group credit",
+        "tool_access": "No tools; source reasoning settings",
+        "budget": "high reasoning"
+      },
+      "sample_size": 940
+    },
+    {
+      "model": {
+        "id": "full50-games-35dff90b5a1d1a5a",
+        "name": "MiniMax M4",
+        "provider": "MiniMax",
+        "reasoning_effort": "high"
+      },
+      "value": 56.7,
+      "source_id": "leaderboard",
+      "evaluation_date": null,
+      "source_model_name": "MiniMax M4 (high reasoning)",
+      "protocol": {
+        "harness": "Lech Mazur Extended NYT Connections",
+        "split": "All 940 puzzles; quadratic-v1 mean group credit",
+        "tool_access": "No tools; source reasoning settings",
+        "budget": "high reasoning"
+      },
+      "sample_size": 940
+    },
+    {
+      "model": {
+        "id": "full50-games-05a737a05b204a0f",
+        "name": "Qwen4-35B-A3B",
+        "provider": "Alibaba",
+        "reasoning_effort": "high"
+      },
+      "value": 50.3,
+      "source_id": "leaderboard",
+      "evaluation_date": null,
+      "source_model_name": "Qwen4-35B-A3B (high)",
+      "protocol": {
+        "harness": "Lech Mazur Extended NYT Connections",
+        "split": "All 940 puzzles; quadratic-v1 mean group credit",
+        "tool_access": "No tools; source reasoning settings",
+        "budget": "high"
+      },
+      "sample_size": 940
+    },
+    {
+      "model": {
+        "id": "full50-games-d0bfb8e7a5cff225",
+        "name": "Mistral Large 4",
+        "provider": "Mistral AI",
+        "reasoning_effort": "high"
+      },
+      "value": 27.4,
+      "source_id": "leaderboard",
+      "evaluation_date": null,
+      "source_model_name": "Mistral Large 4 (high)",
+      "protocol": {
+        "harness": "Lech Mazur Extended NYT Connections",
+        "split": "All 940 puzzles; quadratic-v1 mean group credit",
+        "tool_access": "No tools; source reasoning settings",
+        "budget": "high"
+      },
+      "sample_size": 940
+    }
+  ]
+}

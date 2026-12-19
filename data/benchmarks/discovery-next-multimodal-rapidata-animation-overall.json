@@ -1,0 +1,355 @@
+{
+  "schema_version": 1,
+  "id": "discovery-next-multimodal-rapidata-animation-overall",
+  "family_id": "rapidata-llm-to-animation",
+  "name": "Rapidata LLM to Animation — Overall",
+  "version": "LLM to Animation v1; Hugging Face dataset card revision 24a85e747bed (last modified 2026-12-05)",
+  "description": "Rapidata's 200-prompt benchmark of LLM-written Three.js animations: each page is filmed as a 7-second clip and human annotators compare same-prompt clips head to head on preference and continue-watching. Values are the 'Overall Elo, both questions' table published in Rapidata's CC BY 4.0 Hugging Face dataset card. The card labels the scale 'Elo' but does not document the rating formula; the previous version of this card used a natural-log Bradley-Terry definition from a methodology page that is no longer used as a source, so that equivalence is not claimed here. The fixed logistic 1000/400 transform is a declared utility, not an empirical win rate. The dataset-card table is an earlier snapshot than the live leaderboard (it lists 30 of 35 models and has no GPT-6.3 Astra row). GPT-6.2 Sol Pro is a distinct release and is not mapped to GPT-6.2 Sol; DeepSeek V4.1 Flash 1017 is not the 1214 release.",
+  "category": "Visual coding and human preference",
+  "homepage": "https://huggingface.co/datasets/Rapidata/llm-to-animation-human-feedback-benchmark",
+  "status": "collected",
+  "metric": {
+    "name": "Rapidata overall Elo (both questions), as published in the dataset card",
+    "unit": "rating",
+    "higher_is_better": true,
+    "min": null,
+    "max": null,
+    "normalization": {
+      "kind": "fixed_logistic",
+      "center": 1000,
+      "scale": 400
+    }
+  },
+  "activity": {
+    "date": "2026-12-05",
+    "evidence_url": "https://huggingface.co/datasets/Rapidata/llm-to-animation-human-feedback-benchmark/commit/24a85e747bed64c13d3978f33e07c65109e833f9",
+    "kind": "dataset_card_revision_last_modified"
+  },
+  "sources": [
+    {
+      "id": "hf-dataset-card",
+      "url": "https://huggingface.co/datasets/Rapidata/llm-to-animation-human-feedback-benchmark/blob/24a85e747bed64c13d3978f33e07c65109e833f9/README.md",
+      "retrieved_at": "2026-12-19T20:59:43Z",
+      "license": "CC BY 4.0 (dataset card license: cc-by-4.0)",
+      "source_sha256": "7745bdd6a056cd3ef7aabd06480dda7ebab78997c3d79313e9fd76b6b5391bb3",
+      "retrieved_bytes": 19076,
+      "attribution": "Rapidata, LLM to Animation human feedback benchmark (CC BY 4.0), https://huggingface.co/datasets/Rapidata/llm-to-animation-human-feedback-benchmark"
+    }
+  ],
+  "missing_default_releases": [
+    "GPT-6.3 Astra",
+    "GPT-6.2 Sol",
+    "DeepSeek V4.1 Flash 1214"
+  ],
+  "collection_notes": [
+    "Only the overall table is collected; the Preference and Continue Watching per-question tables are not separate families.",
+    "The '(#N)' marker after each published value is retained as source_rank_marker; it differs from the table row order and is not interpreted.",
+    "No raw votes were aggregated or refitted; every value is copied from the published table."
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "rapidata-animation-gemini-4-neon-undisclosed",
+        "name": "Gemini 4 Neon",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "source_model_name": "gemini-4-neon",
+      "value": 1468.0,
+      "source_id": "hf-dataset-card",
+      "evaluation_date": null,
+      "source_rank_marker": 1,
+      "protocol": {
+        "harness": "Rapidata: model writes a Three.js page, filmed as a 7-second clip; human pairwise judging of same-prompt clips",
+        "split": "Whole 200-prompt LLM to Animation set; overall Elo across both questions (preference, continue watching)",
+        "tool_access": "Source generation workflow; not disclosed in the dataset card",
+        "budget": "Reasoning effort and token budget undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "rapidata-animation-claude-fable-5-2-undisclosed",
+        "name": "Claude Fable 5.2",
+        "provider": "Anthropic",
+        "reasoning_effort": "undisclosed"
+      },
+      "source_model_name": "claude-fable-5.2",
+      "value": 1398.0,
+      "source_id": "hf-dataset-card",
+      "evaluation_date": null,
+      "source_rank_marker": 2,
+      "protocol": {
+        "harness": "Rapidata: model writes a Three.js page, filmed as a 7-second clip; human pairwise judging of same-prompt clips",
+        "split": "Whole 200-prompt LLM to Animation set; overall Elo across both questions (preference, continue watching)",
+        "tool_access": "Source generation workflow; not disclosed in the dataset card",
+        "budget": "Reasoning effort and token budget undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "rapidata-animation-gemini-4-carbon-undisclosed",
+        "name": "Gemini 4 Carbon",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "source_model_name": "gemini-4-carbon",
+      "value": 1394.0,
+      "source_id": "hf-dataset-card",
+      "evaluation_date": null,
+      "source_rank_marker": 3,
+      "protocol": {
+        "harness": "Rapidata: model writes a Three.js page, filmed as a 7-second clip; human pairwise judging of same-prompt clips",
+        "split": "Whole 200-prompt LLM to Animation set; overall Elo across both questions (preference, continue watching)",
+        "tool_access": "Source generation workflow; not disclosed in the dataset card",
+        "budget": "Reasoning effort and token budget undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "rapidata-animation-gemini-4-argon-undisclosed",
+        "name": "gemini-4-argon",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "source_model_name": "gemini-4-argon",
+      "value": 1299.0,
+      "source_id": "hf-dataset-card",
+      "evaluation_date": null,
+      "source_rank_marker": 4,
+      "protocol": {
+        "harness": "Rapidata: model writes a Three.js page, filmed as a 7-second clip; human pairwise judging of same-prompt clips",
+        "split": "Whole 200-prompt LLM to Animation set; overall Elo across both questions (preference, continue watching)",
+        "tool_access": "Source generation workflow; not disclosed in the dataset card",
+        "budget": "Reasoning effort and token budget undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "rapidata-animation-claude-opus-5-5-undisclosed",
+        "name": "Claude Opus 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "undisclosed"
+      },
+      "source_model_name": "claude-opus-5.5",
+      "value": 1207.0,
+      "source_id": "hf-dataset-card",
+      "evaluation_date": null,
+      "source_rank_marker": 6,
+      "protocol": {
+        "harness": "Rapidata: model writes a Three.js page, filmed as a 7-second clip; human pairwise judging of same-prompt clips",
+        "split": "Whole 200-prompt LLM to Animation set; overall Elo across both questions (preference, continue watching)",
+        "tool_access": "Source generation workflow; not disclosed in the dataset card",
+        "budget": "Reasoning effort and token budget undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "rapidata-animation-claude-sonnet-5-5-undisclosed",
+        "name": "claude-sonnet-5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "undisclosed"
+      },
+      "source_model_name": "claude-sonnet-5.5",
+      "value": 1162.0,
+      "source_id": "hf-dataset-card",
+      "evaluation_date": null,
+      "source_rank_marker": 9,
+      "protocol": {
+        "harness": "Rapidata: model writes a Three.js page, filmed as a 7-second clip; human pairwise judging of same-prompt clips",
+        "split": "Whole 200-prompt LLM to Animation set; overall Elo across both questions (preference, continue watching)",
+        "tool_access": "Source generation workflow; not disclosed in the dataset card",
+        "budget": "Reasoning effort and token budget undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "rapidata-animation-qwen4-max-undisclosed",
+        "name": "qwen4-max",
+        "provider": "Alibaba",
+        "reasoning_effort": "undisclosed"
+      },
+      "source_model_name": "qwen4-max",
+      "value": 1122.0,
+      "source_id": "hf-dataset-card",
+      "evaluation_date": null,
+      "source_rank_marker": 11,
+      "protocol": {
+        "harness": "Rapidata: model writes a Three.js page, filmed as a 7-second clip; human pairwise judging of same-prompt clips",
+        "split": "Whole 200-prompt LLM to Animation set; overall Elo across both questions (preference, continue watching)",
+        "tool_access": "Source generation workflow; not disclosed in the dataset card",
+        "budget": "Reasoning effort and token budget undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "rapidata-animation-gemini-4-hydrogen-undisclosed",
+        "name": "gemini-4-hydrogen",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "source_model_name": "gemini-4-hydrogen",
+      "value": 1127.0,
+      "source_id": "hf-dataset-card",
+      "evaluation_date": null,
+      "source_rank_marker": 10,
+      "protocol": {
+        "harness": "Rapidata: model writes a Three.js page, filmed as a 7-second clip; human pairwise judging of same-prompt clips",
+        "split": "Whole 200-prompt LLM to Animation set; overall Elo across both questions (preference, continue watching)",
+        "tool_access": "Source generation workflow; not disclosed in the dataset card",
+        "budget": "Reasoning effort and token budget undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "rapidata-animation-muse-wonder-undisclosed",
+        "name": "muse-wonder",
+        "provider": "Meta",
+        "reasoning_effort": "undisclosed"
+      },
+      "source_model_name": "muse-wonder",
+      "value": 1100.0,
+      "source_id": "hf-dataset-card",
+      "evaluation_date": null,
+      "source_rank_marker": 13,
+      "protocol": {
+        "harness": "Rapidata: model writes a Three.js page, filmed as a 7-second clip; human pairwise judging of same-prompt clips",
+        "split": "Whole 200-prompt LLM to Animation set; overall Elo across both questions (preference, continue watching)",
+        "tool_access": "Source generation workflow; not disclosed in the dataset card",
+        "budget": "Reasoning effort and token budget undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "rapidata-animation-grok-4-7-undisclosed",
+        "name": "grok-4.7",
+        "provider": "SpaceXAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "source_model_name": "grok-4.7",
+      "value": 1087.0,
+      "source_id": "hf-dataset-card",
+      "evaluation_date": null,
+      "source_rank_marker": 14,
+      "protocol": {
+        "harness": "Rapidata: model writes a Three.js page, filmed as a 7-second clip; human pairwise judging of same-prompt clips",
+        "split": "Whole 200-prompt LLM to Animation set; overall Elo across both questions (preference, continue watching)",
+        "tool_access": "Source generation workflow; not disclosed in the dataset card",
+        "budget": "Reasoning effort and token budget undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "rapidata-animation-gemini-3-8-flash-undisclosed",
+        "name": "gemini-3.8-flash",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "source_model_name": "gemini-3.8-flash",
+      "value": 949.0,
+      "source_id": "hf-dataset-card",
+      "evaluation_date": null,
+      "source_rank_marker": 18,
+      "protocol": {
+        "harness": "Rapidata: model writes a Three.js page, filmed as a 7-second clip; human pairwise judging of same-prompt clips",
+        "split": "Whole 200-prompt LLM to Animation set; overall Elo across both questions (preference, continue watching)",
+        "tool_access": "Source generation workflow; not disclosed in the dataset card",
+        "budget": "Reasoning effort and token budget undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "kimi-k3-1-pro",
+        "name": "Kimi K3.1 Pro",
+        "provider": "Kimi",
+        "reasoning_effort": "undisclosed"
+      },
+      "source_model_name": "kimi-k3.1-pro",
+      "value": 911.0,
+      "source_id": "hf-dataset-card",
+      "evaluation_date": null,
+      "source_rank_marker": 22,
+      "protocol": {
+        "harness": "Rapidata: model writes a Three.js page, filmed as a 7-second clip; human pairwise judging of same-prompt clips",
+        "split": "Whole 200-prompt LLM to Animation set; overall Elo across both questions (preference, continue watching)",
+        "tool_access": "Source generation workflow; not disclosed in the dataset card",
+        "budget": "Reasoning effort and token budget undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "rapidata-animation-mimo-v2-6-pro-undisclosed",
+        "name": "mimo-v2.6-pro",
+        "provider": "Xiaomi",
+        "reasoning_effort": "undisclosed"
+      },
+      "source_model_name": "mimo-v2.6-pro",
+      "value": 911.0,
+      "source_id": "hf-dataset-card",
+      "evaluation_date": null,
+      "source_rank_marker": 23,
+      "protocol": {
+        "harness": "Rapidata: model writes a Three.js page, filmed as a 7-second clip; human pairwise judging of same-prompt clips",
+        "split": "Whole 200-prompt LLM to Animation set; overall Elo across both questions (preference, continue watching)",
+        "tool_access": "Source generation workflow; not disclosed in the dataset card",
+        "budget": "Reasoning effort and token budget undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "rapidata-animation-gpt-6-1-terra-undisclosed",
+        "name": "gpt-6.1-terra",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "source_model_name": "gpt-6.1-terra",
+      "value": 827.0,
+      "source_id": "hf-dataset-card",
+      "evaluation_date": null,
+      "source_rank_marker": 27,
+      "protocol": {
+        "harness": "Rapidata: model writes a Three.js page, filmed as a 7-second clip; human pairwise judging of same-prompt clips",
+        "split": "Whole 200-prompt LLM to Animation set; overall Elo across both questions (preference, continue watching)",
+        "tool_access": "Source generation workflow; not disclosed in the dataset card",
+        "budget": "Reasoning effort and token budget undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "rapidata-animation-claude-haiku-5-5-undisclosed",
+        "name": "claude-haiku-5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "undisclosed"
+      },
+      "source_model_name": "claude-haiku-5.5",
+      "value": 794.0,
+      "source_id": "hf-dataset-card",
+      "evaluation_date": null,
+      "source_rank_marker": 28,
+      "protocol": {
+        "harness": "Rapidata: model writes a Three.js page, filmed as a 7-second clip; human pairwise judging of same-prompt clips",
+        "split": "Whole 200-prompt LLM to Animation set; overall Elo across both questions (preference, continue watching)",
+        "tool_access": "Source generation workflow; not disclosed in the dataset card",
+        "budget": "Reasoning effort and token budget undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "rapidata-animation-gpt-6-luna-undisclosed",
+        "name": "gpt-6-luna",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "source_model_name": "gpt-6-luna",
+      "value": 678.0,
+      "source_id": "hf-dataset-card",
+      "evaluation_date": null,
+      "source_rank_marker": 32,
+      "protocol": {
+        "harness": "Rapidata: model writes a Three.js page, filmed as a 7-second clip; human pairwise judging of same-prompt clips",
+        "split": "Whole 200-prompt LLM to Animation set; overall Elo across both questions (preference, continue watching)",
+        "tool_access": "Source generation workflow; not disclosed in the dataset card",
+        "budget": "Reasoning effort and token budget undisclosed"
+      }
+    }
+  ]
+}

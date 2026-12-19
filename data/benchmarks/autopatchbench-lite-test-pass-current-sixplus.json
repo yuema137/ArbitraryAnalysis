@@ -1,0 +1,174 @@
+{
+  "schema_version": 1,
+  "id": "autopatchbench-lite-test-pass-current-sixplus",
+  "family_id": "autopatchbench",
+  "name": "AutoPatchBench-Lite — Tests Pass Rate",
+  "version": "Kaggle current scoreboard; Tests Pass Rate metric version1",
+  "description": "Published first/primary Tests Pass Rate aggregate for the Kaggle/Harbor AutoPatchBench-Lite scoreboard. Six exact current releases have eight explicitly labeled reasoning configurations. Fuzzing, adjusted fuzzing and patch-validity aggregates are separate metrics and are not used as substitutes. The publisher API does not provide per-configuration denominators; source rates remain unchanged, including source denominator variation. Agent and harness names are undisclosed in these source rows. All publisher-measured exact releases from the requested28-model cohort are retained with native settings on this same task/protocol revision. Only the eight default models' published figures are cited here, with credit; see the source for the full leaderboard.",
+  "category": "Coding and software engineering",
+  "homepage": "https://www.kaggle.com/benchmarks/kaggle/autopatchbench-lite",
+  "status": "collected",
+  "metric": {
+    "name": "Published Tests Pass Rate",
+    "unit": "fraction",
+    "higher_is_better": true,
+    "min": 0,
+    "max": 1
+  },
+  "activity": {
+    "date": null,
+    "evidence_url": "https://www.kaggle.com/benchmarks/kaggle/autopatchbench-lite",
+    "kind": "undated_published_score_snapshot"
+  },
+  "sources": [
+    {
+      "id": "autopatch-lite-current-test-pass",
+      "url": "https://www.kaggle.com/api/v1/benchmarks/kaggle/autopatchbench-lite/leaderboard",
+      "retrieved_at": "2026-12-19T07:27:18.961083+00:00",
+      "license": "Quoted figures only. Terms reportedly restrict crawling and copying a significant portion of content; a few cited figures are not a significant portion.",
+      "source_sha256": "6a40cfe1b40125a211a8079df11b4829c5a2f5bda0e468515f95f0789dcb7d1e",
+      "retrieved_bytes": 5656,
+      "attribution": "Source: kaggle.com"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "full100-six-code-autopatchbench-faeb68daa7dc8fc0",
+        "name": "Claude Opus 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "max"
+      },
+      "value": 0.16161616161616163,
+      "source_id": "autopatch-lite-current-test-pass",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Undisclosed Kaggle/Harbor evaluation harness",
+        "split": "AutoPatchBench-Lite current scoreboard; metric task version1",
+        "tool_access": "As published in the source evaluation protocol",
+        "budget": "Source-declared settings; undisclosed additional limits"
+      },
+      "source_model_slug": "claude-opus-5-5-default",
+      "source_configuration_name": "Claude Opus 5.5 Max Reasoning",
+      "source_configuration_slug": "claude-opus-5.5-max-reasoning",
+      "source_reasoning_mode": "Reasoning explicitly enabled in the publisher configuration label",
+      "source_metric_task_version": 1,
+      "source_denominator": "Not provided in source API; no inferred/imputed denominator"
+    },
+    {
+      "model": {
+        "id": "full100-six-code-autopatchbench-81ec0f84be936aaf",
+        "name": "GPT-6.2 Sol",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "value": 0.16,
+      "source_id": "autopatch-lite-current-test-pass",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Undisclosed Kaggle/Harbor evaluation harness",
+        "split": "AutoPatchBench-Lite current scoreboard; metric task version1",
+        "tool_access": "As published in the source evaluation protocol",
+        "budget": "Source-declared settings; undisclosed additional limits"
+      },
+      "source_model_slug": "gpt-6.2-sol",
+      "source_configuration_name": "GPT-6.2 Sol Max Reasoning",
+      "source_configuration_slug": "gpt-6.2-sol-max-reasoning",
+      "source_reasoning_mode": "Reasoning explicitly enabled in the publisher configuration label",
+      "source_metric_task_version": 1,
+      "source_denominator": "Not provided in source API; no inferred/imputed denominator"
+    },
+    {
+      "model": {
+        "id": "full100-six-code-autopatchbench-92fbce459b34a6fa",
+        "name": "Gemini 4 Neon",
+        "provider": "Google",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 0.13,
+      "source_id": "autopatch-lite-current-test-pass",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Undisclosed Kaggle/Harbor evaluation harness",
+        "split": "AutoPatchBench-Lite current scoreboard; metric task version1",
+        "tool_access": "As published in the source evaluation protocol",
+        "budget": "Source-declared settings; undisclosed additional limits"
+      },
+      "source_model_slug": "gemini-4-neon",
+      "source_configuration_name": "Gemini 4 Neon Xhigh Reasoning",
+      "source_configuration_slug": "gemini-4-neon-xhigh-reasoning",
+      "source_reasoning_mode": "Reasoning explicitly enabled in the publisher configuration label",
+      "source_metric_task_version": 1,
+      "source_denominator": "Not provided in source API; no inferred/imputed denominator"
+    },
+    {
+      "model": {
+        "id": "full100-six-code-autopatchbench-e611d3ee58441bb5",
+        "name": "GPT-6.3 Astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "value": 0.16,
+      "source_id": "autopatch-lite-current-test-pass",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Undisclosed Kaggle/Harbor evaluation harness",
+        "split": "AutoPatchBench-Lite current scoreboard; metric task version1",
+        "tool_access": "As published in the source evaluation protocol",
+        "budget": "Source-declared settings; undisclosed additional limits"
+      },
+      "source_model_slug": "gpt-6.3-astra",
+      "source_configuration_name": "GPT-6.3 Astra Max Reasoning",
+      "source_configuration_slug": "gpt-6.3-astra-max-reasoning",
+      "source_reasoning_mode": "Reasoning explicitly enabled in the publisher configuration label",
+      "source_metric_task_version": 1,
+      "source_denominator": "Not provided in source API; no inferred/imputed denominator"
+    },
+    {
+      "model": {
+        "id": "full100-six-code-autopatchbench-5cf927510467b8e9",
+        "name": "Claude Fable 5.2",
+        "provider": "Anthropic",
+        "reasoning_effort": "max"
+      },
+      "value": 0.13,
+      "source_id": "autopatch-lite-current-test-pass",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Undisclosed Kaggle/Harbor evaluation harness",
+        "split": "AutoPatchBench-Lite current scoreboard; metric task version1",
+        "tool_access": "As published in the source evaluation protocol",
+        "budget": "Source-declared settings; undisclosed additional limits"
+      },
+      "source_model_slug": "claude-fable-5-2-default",
+      "source_configuration_name": "Claude Fable 5.2 Max Reasoning",
+      "source_configuration_slug": "claude-fable-5.2-max-reasoning",
+      "source_reasoning_mode": "Reasoning explicitly enabled in the publisher configuration label",
+      "source_metric_task_version": 1,
+      "source_denominator": "Not provided in source API; no inferred/imputed denominator"
+    },
+    {
+      "model": {
+        "id": "full100-six-code-autopatchbench-297270cb93f622a4",
+        "name": "Gemini 4 Carbon",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "value": 0.13,
+      "source_id": "autopatch-lite-current-test-pass",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Undisclosed Kaggle/Harbor evaluation harness",
+        "split": "AutoPatchBench-Lite current scoreboard; metric task version1",
+        "tool_access": "As published in the source evaluation protocol",
+        "budget": "Source-declared settings; undisclosed additional limits"
+      },
+      "source_model_slug": "gemini-4-carbon",
+      "source_configuration_name": "Gemini 4 Carbon High Reasoning",
+      "source_configuration_slug": "gemini-4-carbon-high-reasoning",
+      "source_reasoning_mode": "Reasoning explicitly enabled in the publisher configuration label",
+      "source_metric_task_version": 1,
+      "source_denominator": "Not provided in source API; no inferred/imputed denominator"
+    }
+  ]
+}

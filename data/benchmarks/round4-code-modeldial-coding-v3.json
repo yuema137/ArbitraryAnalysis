@@ -1,0 +1,1632 @@
+{
+  "schema_version": 1,
+  "id": "round4-code-modeldial-coding-v3",
+  "family_id": "modeldial-engineering",
+  "name": "ModelDial Coding v3 — Five-axis whole-suite score",
+  "version": "Coding v3; current mainline five-axis policy20261130; snapshot 2026-12-19T02:23:05.695Z",
+  "description": "First-party private software-engineering suite: backend25%, frontend20%, autonomous delivery25%, aesthetics15%, maintainability15%. Published current overall_score on0..100 is retained unchanged for every complete matching configuration in the requested28-model cohort. All eight default releases are present. Actual provider channels and raw efforts are retained; Kimi native xhigh has publisher display label max. No highest-score effort selection, old checkpoint substitution, legacy knowledge-total substitution or missing-score imputation. The publisher recomposes inherited component results under the current policy and documents targeted maintenance-score corrections; source versions remain visible. Private tasks and some missing component completion dates limit independent comparability. Autonomous execution reuses part of this engineering task pool and belongs to the same correlated family.",
+  "category": "Coding and software engineering",
+  "homepage": "https://modeldial.com/en/leaderboard/coding",
+  "status": "collected",
+  "metric": {
+    "name": "Published v3 five-axis overall score",
+    "unit": "points",
+    "higher_is_better": true,
+    "min": 0,
+    "max": 100
+  },
+  "activity": {
+    "date": "2026-12-19",
+    "kind": "source_published_score_snapshot",
+    "evidence_url": "https://modeldial.com/data/overview.json"
+  },
+  "sources": [
+    {
+      "id": "round4-code-modeldial-coding-v3",
+      "url": "https://modeldial.com/data/overview.json",
+      "retrieved_at": "2026-12-19T08:35:27.376856+00:00",
+      "license": "CC BY 4.0",
+      "source_sha256": "ad98f9bfadd0aa22c094b0dec244b6dd13fd14584ebc1b6a5894831ebaacbe48",
+      "retrieved_bytes": 58804,
+      "attribution": "Source: ModelDial Radar (modeldial.com), licensed under CC BY 4.0"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "round4-code-modeldial-2375514ea74d779dbfba",
+        "name": "Claude Opus 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "max"
+      },
+      "value": 70.01,
+      "source_id": "round4-code-modeldial-coding-v3",
+      "evaluation_date": null,
+      "source_model_name": "Claude Opus 5.5",
+      "source_model_id": "claude-opus-5-5",
+      "source_candidate_id": "Claude:claude-opus-5-5:max",
+      "source_connection_id": "Claude",
+      "source_reasoning_mode": "Literal publisher raw reasoning_effort; separate enable flag undisclosed",
+      "source_effort_display": "max",
+      "protocol": {
+        "harness": "ModelDial private evaluator; native source connection Claude; exact agent revision undisclosed",
+        "split": "Current complete Coding v3 five-axis mainline suite; fixed published25/20/25/15/15weights",
+        "tool_access": "Publisher source-native engineering tool access; no tasks executed by this repository",
+        "budget": "Publisher source settings; per-task limits and repeat counts not fully disclosed"
+      },
+      "source_component_scores": {
+        "backend_score": 49.514,
+        "frontend_score": 86.82476220882502,
+        "mainline_closure_score": 91.45,
+        "aesthetic_score": 44,
+        "maintainability_score": 72
+      },
+      "source_component_versions": {
+        "backendVersion": "backend-seven-r1-b10-r10-ci5-t15-c15-sql25-gorm20-20261118",
+        "frontendVersion": "frontend-case-stream-r17@whole47-html-v1",
+        "qualityVersion": "five-axis-b30-f15-k25-a15-m15-backend7-sql25-gorm20-claudeplus5-cube-once-half-up-20261118-targeted-aesthetic-v3-20261119-neon-xhigh-adoption-v1"
+      },
+      "source_configuration_publication_sha256": "sha256:0de130be2f4d3f3ebf9e3c44fa617e8633b2ad3b700732a475127078aab96146",
+      "source_backend_completion_date": "2026-09-23T08:12:26.017+00:00",
+      "source_backend_completion_date_scope": "Backend component only; not a whole-suite evaluation date"
+    },
+    {
+      "model": {
+        "id": "round4-code-modeldial-2e17365fb039c21b32b2",
+        "name": "Claude Opus 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 61.34,
+      "source_id": "round4-code-modeldial-coding-v3",
+      "evaluation_date": null,
+      "source_model_name": "Claude Opus 5.5",
+      "source_model_id": "claude-opus-5-5",
+      "source_candidate_id": "Claude:claude-opus-5-5:xhigh",
+      "source_connection_id": "Claude",
+      "source_reasoning_mode": "Literal publisher raw reasoning_effort; separate enable flag undisclosed",
+      "source_effort_display": "xhigh",
+      "protocol": {
+        "harness": "ModelDial private evaluator; native source connection Claude; exact agent revision undisclosed",
+        "split": "Current complete Coding v3 five-axis mainline suite; fixed published25/20/25/15/15weights",
+        "tool_access": "Publisher source-native engineering tool access; no tasks executed by this repository",
+        "budget": "Publisher source settings; per-task limits and repeat counts not fully disclosed"
+      },
+      "source_component_scores": {
+        "backend_score": 48.12,
+        "frontend_score": 85.85402759234535,
+        "mainline_closure_score": 70.36,
+        "aesthetic_score": 42,
+        "maintainability_score": 55
+      },
+      "source_component_versions": {
+        "backendVersion": "backend-seven-r1-b10-r10-ci5-t15-c15-sql25-gorm20-20261118",
+        "frontendVersion": "frontend-case-stream-r17@whole47-html-v1",
+        "qualityVersion": "five-axis-b30-f15-k25-a15-m15-backend7-sql25-gorm20-claudeplus5-cube-once-half-up-20261118-targeted-aesthetic-v3-20261119-neon-xhigh-adoption-v1"
+      },
+      "source_configuration_publication_sha256": "sha256:0de130be2f4d3f3ebf9e3c44fa617e8633b2ad3b700732a475127078aab96146",
+      "source_backend_completion_date": "2026-09-23T08:12:24.703+00:00",
+      "source_backend_completion_date_scope": "Backend component only; not a whole-suite evaluation date"
+    },
+    {
+      "model": {
+        "id": "round4-code-modeldial-c0d56d6a4a32da85a0c6",
+        "name": "Claude Sonnet 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 60.23,
+      "source_id": "round4-code-modeldial-coding-v3",
+      "evaluation_date": null,
+      "source_model_name": "Claude Sonnet 5.5",
+      "source_model_id": "anthropic/claude-sonnet-5.5",
+      "source_candidate_id": "openrouter-opus55:anthropic/claude-sonnet-5.5:xhigh",
+      "source_connection_id": "openrouter-opus55",
+      "source_reasoning_mode": "Literal publisher raw reasoning_effort; separate enable flag undisclosed",
+      "source_effort_display": "xhigh",
+      "protocol": {
+        "harness": "ModelDial private evaluator; native source connection openrouter-opus55; exact agent revision undisclosed",
+        "split": "Current complete Coding v3 five-axis mainline suite; fixed published25/20/25/15/15weights",
+        "tool_access": "Publisher source-native engineering tool access; no tasks executed by this repository",
+        "budget": "Publisher source settings; per-task limits and repeat counts not fully disclosed"
+      },
+      "source_component_scores": {
+        "backend_score": 52.014,
+        "frontend_score": 70.16219052428261,
+        "mainline_closure_score": 77.58,
+        "aesthetic_score": 36,
+        "maintainability_score": 56
+      },
+      "source_component_versions": {
+        "backendVersion": "backend-seven-r1-b10-r10-ci5-t15-c15-sql25-gorm20-20261118",
+        "frontendVersion": "frontend-case-stream-r17@whole47-html-v1",
+        "qualityVersion": "five-axis-b30-f15-k25-a15-m15-backend7-sql25-gorm20-claudeplus5-cube-once-half-up-20261118-targeted-aesthetic-v3-20261119-neon-xhigh-adoption-v1"
+      },
+      "source_configuration_publication_sha256": "sha256:0de130be2f4d3f3ebf9e3c44fa617e8633b2ad3b700732a475127078aab96146",
+      "source_backend_completion_date": "2026-09-29T01:09:11.856+00:00",
+      "source_backend_completion_date_scope": "Backend component only; not a whole-suite evaluation date"
+    },
+    {
+      "model": {
+        "id": "round4-code-modeldial-763f6b89c0b857a1bd2b",
+        "name": "Muse Wonder",
+        "provider": "Meta",
+        "reasoning_effort": "max"
+      },
+      "value": 44.65,
+      "source_id": "round4-code-modeldial-coding-v3",
+      "evaluation_date": null,
+      "source_model_name": "Muse Wonder",
+      "source_model_id": "meta/muse-wonder",
+      "source_candidate_id": "openrouter:meta/muse-wonder:max",
+      "source_connection_id": "openrouter",
+      "source_reasoning_mode": "Literal publisher raw reasoning_effort; separate enable flag undisclosed",
+      "source_effort_display": "max",
+      "protocol": {
+        "harness": "ModelDial private evaluator; native source connection openrouter; exact agent revision undisclosed",
+        "split": "Current complete Coding v3 five-axis mainline suite; fixed published25/20/25/15/15weights",
+        "tool_access": "Publisher source-native engineering tool access; no tasks executed by this repository",
+        "budget": "Publisher source settings; per-task limits and repeat counts not fully disclosed"
+      },
+      "source_component_scores": {
+        "backend_score": 44.302,
+        "frontend_score": 57.43306807508896,
+        "mainline_closure_score": 51.74,
+        "aesthetic_score": 22,
+        "maintainability_score": 39
+      },
+      "source_component_versions": {
+        "backendVersion": "backend-seven-r1-b10-r10-ci5-t15-c15-sql25-gorm20-20261118",
+        "frontendVersion": "frontend-case-stream-r17@whole47-html-v1",
+        "qualityVersion": "five-axis-b30-f15-k25-a15-m15-backend7-sql25-gorm20-claudeplus5-cube-once-half-up-20261118-targeted-aesthetic-v3-20261119-neon-xhigh-adoption-v1"
+      },
+      "source_configuration_publication_sha256": "sha256:0de130be2f4d3f3ebf9e3c44fa617e8633b2ad3b700732a475127078aab96146",
+      "source_backend_completion_date": "2026-10-13T04:34:11.613Z",
+      "source_backend_completion_date_scope": "Backend component only; not a whole-suite evaluation date"
+    },
+    {
+      "model": {
+        "id": "round4-code-modeldial-7a72b9b13cf0309640a6",
+        "name": "Grok 4.7",
+        "provider": "SpaceXAI",
+        "reasoning_effort": "high"
+      },
+      "value": 55.45,
+      "source_id": "round4-code-modeldial-coding-v3",
+      "evaluation_date": null,
+      "source_model_name": "Grok 4.7",
+      "source_model_id": "grok-4.7",
+      "source_candidate_id": "grok-api:grok-4.7:high",
+      "source_connection_id": "grok-api",
+      "source_reasoning_mode": "Literal publisher raw reasoning_effort; separate enable flag undisclosed",
+      "source_effort_display": "high",
+      "protocol": {
+        "harness": "ModelDial private evaluator; native source connection grok-api; exact agent revision undisclosed",
+        "split": "Current complete Coding v3 five-axis mainline suite; fixed published25/20/25/15/15weights",
+        "tool_access": "Publisher source-native engineering tool access; no tasks executed by this repository",
+        "budget": "Publisher source settings; per-task limits and repeat counts not fully disclosed"
+      },
+      "source_component_scores": {
+        "backend_score": 48.385,
+        "frontend_score": 58.6332197176082,
+        "mainline_closure_score": 83.29,
+        "aesthetic_score": 22,
+        "maintainability_score": 50
+      },
+      "source_component_versions": {
+        "backendVersion": "backend-seven-r1-b10-r10-ci5-t15-c15-sql25-gorm20-20261118",
+        "frontendVersion": "frontend-case-stream-r17@whole47-html-v1",
+        "qualityVersion": "five-axis-b30-f15-k25-a15-m15-backend7-sql25-gorm20-claudeplus5-cube-once-half-up-20261118-targeted-aesthetic-v3-20261119-neon-xhigh-adoption-v1"
+      },
+      "source_configuration_publication_sha256": "sha256:0de130be2f4d3f3ebf9e3c44fa617e8633b2ad3b700732a475127078aab96146",
+      "source_backend_completion_date": "2026-09-22T06:42:13.800+00:00",
+      "source_backend_completion_date_scope": "Backend component only; not a whole-suite evaluation date"
+    },
+    {
+      "model": {
+        "id": "round4-code-modeldial-a0e825628487811eaad4",
+        "name": "Grok 4.7",
+        "provider": "SpaceXAI",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 50.41,
+      "source_id": "round4-code-modeldial-coding-v3",
+      "evaluation_date": null,
+      "source_model_name": "Grok 4.7",
+      "source_model_id": "grok-4.7",
+      "source_candidate_id": "grok-api:grok-4.7:xhigh",
+      "source_connection_id": "grok-api",
+      "source_reasoning_mode": "Literal publisher raw reasoning_effort; separate enable flag undisclosed",
+      "source_effort_display": "xhigh",
+      "protocol": {
+        "harness": "ModelDial private evaluator; native source connection grok-api; exact agent revision undisclosed",
+        "split": "Current complete Coding v3 five-axis mainline suite; fixed published25/20/25/15/15weights",
+        "tool_access": "Publisher source-native engineering tool access; no tasks executed by this repository",
+        "budget": "Publisher source settings; per-task limits and repeat counts not fully disclosed"
+      },
+      "source_component_scores": {
+        "backend_score": 47.135,
+        "frontend_score": 42.52578040404962,
+        "mainline_closure_score": 71.28,
+        "aesthetic_score": 25,
+        "maintainability_score": 57
+      },
+      "source_component_versions": {
+        "backendVersion": "backend-seven-r1-b10-r10-ci5-t15-c15-sql25-gorm20-20261118",
+        "frontendVersion": "frontend-case-stream-r17@whole47-html-v1",
+        "qualityVersion": "five-axis-b30-f15-k25-a15-m15-backend7-sql25-gorm20-claudeplus5-cube-once-half-up-20261118-targeted-aesthetic-v3-20261119-neon-xhigh-adoption-v1"
+      },
+      "source_configuration_publication_sha256": "sha256:0de130be2f4d3f3ebf9e3c44fa617e8633b2ad3b700732a475127078aab96146",
+      "source_backend_completion_date": "2026-09-22T06:40:19.545+00:00",
+      "source_backend_completion_date_scope": "Backend component only; not a whole-suite evaluation date"
+    },
+    {
+      "model": {
+        "id": "round4-code-modeldial-460c4683f676c4f33701",
+        "name": "Claude Haiku 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 47.38,
+      "source_id": "round4-code-modeldial-coding-v3",
+      "evaluation_date": null,
+      "source_model_name": "Claude Haiku 5.5",
+      "source_model_id": "anthropic/haiku-5.5",
+      "source_candidate_id": "openrouter-opus55:anthropic/haiku-5.5:xhigh",
+      "source_connection_id": "openrouter-opus55",
+      "source_reasoning_mode": "Literal publisher raw reasoning_effort; separate enable flag undisclosed",
+      "source_effort_display": "xhigh",
+      "protocol": {
+        "harness": "ModelDial private evaluator; native source connection openrouter-opus55; exact agent revision undisclosed",
+        "split": "Current complete Coding v3 five-axis mainline suite; fixed published25/20/25/15/15weights",
+        "tool_access": "Publisher source-native engineering tool access; no tasks executed by this repository",
+        "budget": "Publisher source settings; per-task limits and repeat counts not fully disclosed"
+      },
+      "source_component_scores": {
+        "backend_score": 35.25,
+        "frontend_score": 57.006699030925176,
+        "mainline_closure_score": 65.47,
+        "aesthetic_score": 29,
+        "maintainability_score": 43
+      },
+      "source_component_versions": {
+        "backendVersion": "backend-seven-r1-b10-r10-ci5-t15-c15-sql25-gorm20-20261118",
+        "frontendVersion": "frontend-case-stream-r17@whole47-html-v1",
+        "qualityVersion": "five-axis-b30-f15-k25-a15-m15-backend7-sql25-gorm20-claudeplus5-cube-once-half-up-20261118-targeted-aesthetic-v3-20261119-neon-xhigh-adoption-v1"
+      },
+      "source_configuration_publication_sha256": "sha256:0de130be2f4d3f3ebf9e3c44fa617e8633b2ad3b700732a475127078aab96146",
+      "source_backend_completion_date": "2026-10-08T08:22:02.021+00:00",
+      "source_backend_completion_date_scope": "Backend component only; not a whole-suite evaluation date"
+    },
+    {
+      "model": {
+        "id": "round4-code-modeldial-3f4b40b0d7958e9f1292",
+        "name": "GPT-6 Luna",
+        "provider": "OpenAI",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 43.96,
+      "source_id": "round4-code-modeldial-coding-v3",
+      "evaluation_date": null,
+      "source_model_name": "GPT-6 Luna",
+      "source_model_id": "gpt-6-luna",
+      "source_candidate_id": "cloudflare-reference:gpt-6-luna:xhigh",
+      "source_connection_id": "cloudflare-reference",
+      "source_reasoning_mode": "Literal publisher raw reasoning_effort; separate enable flag undisclosed",
+      "source_effort_display": "xhigh",
+      "protocol": {
+        "harness": "ModelDial private evaluator; native source connection cloudflare-reference; exact agent revision undisclosed",
+        "split": "Current complete Coding v3 five-axis mainline suite; fixed published25/20/25/15/15weights",
+        "tool_access": "Publisher source-native engineering tool access; no tasks executed by this repository",
+        "budget": "Publisher source settings; per-task limits and repeat counts not fully disclosed"
+      },
+      "source_component_scores": {
+        "backend_score": 35.7205,
+        "frontend_score": 56.808603208890545,
+        "mainline_closure_score": 52.67,
+        "aesthetic_score": 21,
+        "maintainability_score": 49
+      },
+      "source_component_versions": {
+        "backendVersion": "backend-seven-r1-b10-r10-ci5-t15-c15-sql25-gorm20-20261118",
+        "frontendVersion": "frontend-case-stream-r17@whole47-html-v1",
+        "qualityVersion": "five-axis-b30-f15-k25-a15-m15-backend7-sql25-gorm20-claudeplus5-cube-once-half-up-20261118-targeted-aesthetic-v3-20261119-neon-xhigh-adoption-v1"
+      },
+      "source_configuration_publication_sha256": "sha256:0de130be2f4d3f3ebf9e3c44fa617e8633b2ad3b700732a475127078aab96146",
+      "source_backend_completion_date": "2026-09-23T04:36:00.884+00:00",
+      "source_backend_completion_date_scope": "Backend component only; not a whole-suite evaluation date"
+    },
+    {
+      "model": {
+        "id": "round4-code-modeldial-f8c82455c8148ff05f4d",
+        "name": "GPT-6 Luna",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "value": 41.94,
+      "source_id": "round4-code-modeldial-coding-v3",
+      "evaluation_date": null,
+      "source_model_name": "GPT-6 Luna",
+      "source_model_id": "gpt-6-luna",
+      "source_candidate_id": "cloudflare-reference:gpt-6-luna:max",
+      "source_connection_id": "cloudflare-reference",
+      "source_reasoning_mode": "Literal publisher raw reasoning_effort; separate enable flag undisclosed",
+      "source_effort_display": "max",
+      "protocol": {
+        "harness": "ModelDial private evaluator; native source connection cloudflare-reference; exact agent revision undisclosed",
+        "split": "Current complete Coding v3 five-axis mainline suite; fixed published25/20/25/15/15weights",
+        "tool_access": "Publisher source-native engineering tool access; no tasks executed by this repository",
+        "budget": "Publisher source settings; per-task limits and repeat counts not fully disclosed"
+      },
+      "source_component_scores": {
+        "backend_score": 37.1205,
+        "frontend_score": 51.24917420601485,
+        "mainline_closure_score": 53.66,
+        "aesthetic_score": 13,
+        "maintainability_score": 47
+      },
+      "source_component_versions": {
+        "backendVersion": "backend-seven-r1-b10-r10-ci5-t15-c15-sql25-gorm20-20261118",
+        "frontendVersion": "frontend-case-stream-r17@whole47-html-v1",
+        "qualityVersion": "five-axis-b30-f15-k25-a15-m15-backend7-sql25-gorm20-claudeplus5-cube-once-half-up-20261118-targeted-aesthetic-v3-20261119-neon-xhigh-adoption-v1"
+      },
+      "source_configuration_publication_sha256": "sha256:0de130be2f4d3f3ebf9e3c44fa617e8633b2ad3b700732a475127078aab96146",
+      "source_backend_completion_date": "2026-09-23T04:48:58.178+00:00",
+      "source_backend_completion_date_scope": "Backend component only; not a whole-suite evaluation date"
+    },
+    {
+      "model": {
+        "id": "round4-code-modeldial-ae8ce93fb841c8b33c19",
+        "name": "GPT-6 Luna",
+        "provider": "OpenAI",
+        "reasoning_effort": "high"
+      },
+      "value": 29.7,
+      "source_id": "round4-code-modeldial-coding-v3",
+      "evaluation_date": null,
+      "source_model_name": "GPT-6 Luna",
+      "source_model_id": "gpt-6-luna",
+      "source_candidate_id": "cloudflare-reference:gpt-6-luna:high",
+      "source_connection_id": "cloudflare-reference",
+      "source_reasoning_mode": "Literal publisher raw reasoning_effort; separate enable flag undisclosed",
+      "source_effort_display": "high",
+      "protocol": {
+        "harness": "ModelDial private evaluator; native source connection cloudflare-reference; exact agent revision undisclosed",
+        "split": "Current complete Coding v3 five-axis mainline suite; fixed published25/20/25/15/15weights",
+        "tool_access": "Publisher source-native engineering tool access; no tasks executed by this repository",
+        "budget": "Publisher source settings; per-task limits and repeat counts not fully disclosed"
+      },
+      "source_component_scores": {
+        "backend_score": 25.156,
+        "frontend_score": 14.137834113659611,
+        "mainline_closure_score": 36.13,
+        "aesthetic_score": 30,
+        "maintainability_score": 47
+      },
+      "source_component_versions": {
+        "backendVersion": "backend-seven-r1-b10-r10-ci5-t15-c15-sql25-gorm20-20261118",
+        "frontendVersion": "frontend-case-stream-r17@whole47-html-v1",
+        "qualityVersion": "five-axis-b30-f15-k25-a15-m15-backend7-sql25-gorm20-claudeplus5-cube-once-half-up-20261118-targeted-aesthetic-v3-20261119-neon-xhigh-adoption-v1"
+      },
+      "source_configuration_publication_sha256": "sha256:0de130be2f4d3f3ebf9e3c44fa617e8633b2ad3b700732a475127078aab96146",
+      "source_backend_completion_date": "2026-09-23T04:30:00.085+00:00",
+      "source_backend_completion_date_scope": "Backend component only; not a whole-suite evaluation date"
+    },
+    {
+      "model": {
+        "id": "round4-code-modeldial-a868a96a73ef2f2b25d8",
+        "name": "GPT-6 Luna",
+        "provider": "OpenAI",
+        "reasoning_effort": "low"
+      },
+      "value": 19.73,
+      "source_id": "round4-code-modeldial-coding-v3",
+      "evaluation_date": null,
+      "source_model_name": "GPT-6 Luna",
+      "source_model_id": "gpt-6-luna",
+      "source_candidate_id": "cloudflare-reference:gpt-6-luna:low",
+      "source_connection_id": "cloudflare-reference",
+      "source_reasoning_mode": "Literal publisher raw reasoning_effort; separate enable flag undisclosed",
+      "source_effort_display": "low",
+      "protocol": {
+        "harness": "ModelDial private evaluator; native source connection cloudflare-reference; exact agent revision undisclosed",
+        "split": "Current complete Coding v3 five-axis mainline suite; fixed published25/20/25/15/15weights",
+        "tool_access": "Publisher source-native engineering tool access; no tasks executed by this repository",
+        "budget": "Publisher source settings; per-task limits and repeat counts not fully disclosed"
+      },
+      "source_component_scores": {
+        "backend_score": 15.4005,
+        "frontend_score": 9.387830140107573,
+        "mainline_closure_score": 24.81,
+        "aesthetic_score": 11,
+        "maintainability_score": 41
+      },
+      "source_component_versions": {
+        "backendVersion": "backend-seven-r1-b10-r10-ci5-t15-c15-sql25-gorm20-20261118",
+        "frontendVersion": "frontend-case-stream-r17@whole47-html-v1",
+        "qualityVersion": "five-axis-b30-f15-k25-a15-m15-backend7-sql25-gorm20-claudeplus5-cube-once-half-up-20261118-targeted-aesthetic-v3-20261119-neon-xhigh-adoption-v1"
+      },
+      "source_configuration_publication_sha256": "sha256:0de130be2f4d3f3ebf9e3c44fa617e8633b2ad3b700732a475127078aab96146",
+      "source_backend_completion_date": "2026-09-23T04:47:10.564+00:00",
+      "source_backend_completion_date_scope": "Backend component only; not a whole-suite evaluation date"
+    },
+    {
+      "model": {
+        "id": "round4-code-modeldial-023ab249b621dec2e073",
+        "name": "GPT-6 Luna",
+        "provider": "OpenAI",
+        "reasoning_effort": "medium"
+      },
+      "value": 21.59,
+      "source_id": "round4-code-modeldial-coding-v3",
+      "evaluation_date": null,
+      "source_model_name": "GPT-6 Luna",
+      "source_model_id": "gpt-6-luna",
+      "source_candidate_id": "codex-local:gpt-6-luna:medium",
+      "source_connection_id": "codex-local",
+      "source_reasoning_mode": "Literal publisher raw reasoning_effort; separate enable flag undisclosed",
+      "source_effort_display": "medium",
+      "protocol": {
+        "harness": "ModelDial private evaluator; native source connection codex-local; exact agent revision undisclosed",
+        "split": "Current complete Coding v3 five-axis mainline suite; fixed published25/20/25/15/15weights",
+        "tool_access": "Publisher source-native engineering tool access; no tasks executed by this repository",
+        "budget": "Publisher source settings; per-task limits and repeat counts not fully disclosed"
+      },
+      "source_component_scores": {
+        "backend_score": 17.036,
+        "frontend_score": 4.9147071872227155,
+        "mainline_closure_score": 31.18,
+        "aesthetic_score": 11,
+        "maintainability_score": 46
+      },
+      "source_component_versions": {
+        "backendVersion": "backend-seven-r1-b10-r10-ci5-t15-c15-sql25-gorm20-20261118",
+        "frontendVersion": "frontend-case-stream-r17@whole47-html-v1",
+        "qualityVersion": "five-axis-b30-f15-k25-a15-m15-backend7-sql25-gorm20-claudeplus5-cube-once-half-up-20261118-targeted-aesthetic-v3-20261119-neon-xhigh-adoption-v1"
+      },
+      "source_configuration_publication_sha256": "sha256:0de130be2f4d3f3ebf9e3c44fa617e8633b2ad3b700732a475127078aab96146",
+      "source_backend_completion_date": "2026-10-23T06:10:29.968+00:00",
+      "source_backend_completion_date_scope": "Backend component only; not a whole-suite evaluation date"
+    },
+    {
+      "model": {
+        "id": "round4-code-modeldial-51ebededc1f6829e6612",
+        "name": "Kimi K3.1 Pro",
+        "provider": "Kimi",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 58.48,
+      "source_id": "round4-code-modeldial-coding-v3",
+      "evaluation_date": null,
+      "source_model_name": "Kimi K3.1 Pro",
+      "source_model_id": "k3.1-pro",
+      "source_candidate_id": "kimi:k3.1-pro:xhigh",
+      "source_connection_id": "kimi",
+      "source_reasoning_mode": "Literal publisher raw reasoning_effort; separate enable flag undisclosed",
+      "source_effort_display": "max",
+      "protocol": {
+        "harness": "ModelDial private evaluator; native source connection kimi; exact agent revision undisclosed",
+        "split": "Current complete Coding v3 five-axis mainline suite; fixed published25/20/25/15/15weights",
+        "tool_access": "Publisher source-native engineering tool access; no tasks executed by this repository",
+        "budget": "Publisher source settings; per-task limits and repeat counts not fully disclosed"
+      },
+      "source_component_scores": {
+        "backend_score": 49.293,
+        "frontend_score": 80.6033862955991,
+        "mainline_closure_score": 67.93,
+        "aesthetic_score": 36,
+        "maintainability_score": 51
+      },
+      "source_component_versions": {
+        "backendVersion": "backend-seven-r1-b10-r10-ci5-t15-c15-sql25-gorm20-20261118",
+        "frontendVersion": "frontend-case-stream-r17@whole47-html-v1",
+        "qualityVersion": "five-axis-b30-f15-k25-a15-m15-backend7-sql25-gorm20-claudeplus5-cube-once-half-up-20261118-targeted-aesthetic-v3-20261119-neon-xhigh-adoption-v1"
+      },
+      "source_configuration_publication_sha256": "sha256:0de130be2f4d3f3ebf9e3c44fa617e8633b2ad3b700732a475127078aab96146",
+      "source_backend_completion_date": "2026-10-24T00:01:54.450+00:00",
+      "source_backend_completion_date_scope": "Backend component only; not a whole-suite evaluation date"
+    },
+    {
+      "model": {
+        "id": "round4-code-modeldial-c0d70f8c6c0ef37850bf",
+        "name": "Kimi K3.1 Pro",
+        "provider": "Kimi",
+        "reasoning_effort": "high"
+      },
+      "value": 55.99,
+      "source_id": "round4-code-modeldial-coding-v3",
+      "evaluation_date": null,
+      "source_model_name": "Kimi K3.1 Pro",
+      "source_model_id": "k3.1-pro",
+      "source_candidate_id": "kimi:k3.1-pro:high",
+      "source_connection_id": "kimi",
+      "source_reasoning_mode": "Literal publisher raw reasoning_effort; separate enable flag undisclosed",
+      "source_effort_display": "high",
+      "protocol": {
+        "harness": "ModelDial private evaluator; native source connection kimi; exact agent revision undisclosed",
+        "split": "Current complete Coding v3 five-axis mainline suite; fixed published25/20/25/15/15weights",
+        "tool_access": "Publisher source-native engineering tool access; no tasks executed by this repository",
+        "budget": "Publisher source settings; per-task limits and repeat counts not fully disclosed"
+      },
+      "source_component_scores": {
+        "backend_score": 40.842,
+        "frontend_score": 60.82413115920111,
+        "mainline_closure_score": 79.85,
+        "aesthetic_score": 36,
+        "maintainability_score": 55
+      },
+      "source_component_versions": {
+        "backendVersion": "backend-seven-r1-b10-r10-ci5-t15-c15-sql25-gorm20-20261118",
+        "frontendVersion": "frontend-case-stream-r17@whole47-html-v1",
+        "qualityVersion": "five-axis-b30-f15-k25-a15-m15-backend7-sql25-gorm20-claudeplus5-cube-once-half-up-20261118-targeted-aesthetic-v3-20261119-neon-xhigh-adoption-v1"
+      },
+      "source_configuration_publication_sha256": "sha256:0de130be2f4d3f3ebf9e3c44fa617e8633b2ad3b700732a475127078aab96146",
+      "source_backend_completion_date": "2026-10-24T00:04:31.502+00:00",
+      "source_backend_completion_date_scope": "Backend component only; not a whole-suite evaluation date"
+    },
+    {
+      "model": {
+        "id": "round4-code-modeldial-6563e0a68cf88f87fb00",
+        "name": "GPT-6.1 Terra",
+        "provider": "OpenAI",
+        "reasoning_effort": "high"
+      },
+      "value": 51.85,
+      "source_id": "round4-code-modeldial-coding-v3",
+      "evaluation_date": null,
+      "source_model_name": "GPT-6.1 Terra",
+      "source_model_id": "gpt-6.1-terra",
+      "source_candidate_id": "codex-local:gpt-6.1-terra:high",
+      "source_connection_id": "codex-local",
+      "source_reasoning_mode": "Literal publisher raw reasoning_effort; separate enable flag undisclosed",
+      "source_effort_display": "high",
+      "protocol": {
+        "harness": "ModelDial private evaluator; native source connection codex-local; exact agent revision undisclosed",
+        "split": "Current complete Coding v3 five-axis mainline suite; fixed published25/20/25/15/15weights",
+        "tool_access": "Publisher source-native engineering tool access; no tasks executed by this repository",
+        "budget": "Publisher source settings; per-task limits and repeat counts not fully disclosed"
+      },
+      "source_component_scores": {
+        "backend_score": 32.4315,
+        "frontend_score": 57.39555973062968,
+        "mainline_closure_score": 75.67,
+        "aesthetic_score": 23,
+        "maintainability_score": 66
+      },
+      "source_component_versions": {
+        "backendVersion": "backend-seven-r1-b10-r10-ci5-t15-c15-sql25-gorm20-20261118",
+        "frontendVersion": "frontend-case-stream-r17@whole47-html-v1",
+        "qualityVersion": "five-axis-b30-f15-k25-a15-m15-backend7-sql25-gorm20-claudeplus5-cube-once-half-up-20261118-targeted-aesthetic-v3-20261119-neon-xhigh-adoption-v1"
+      },
+      "source_configuration_publication_sha256": "sha256:0de130be2f4d3f3ebf9e3c44fa617e8633b2ad3b700732a475127078aab96146",
+      "source_backend_completion_date": "2026-10-26T23:38:31.615+00:00",
+      "source_backend_completion_date_scope": "Backend component only; not a whole-suite evaluation date"
+    },
+    {
+      "model": {
+        "id": "round4-code-modeldial-4ae9f8fd87113642a922",
+        "name": "GPT-6.1 Terra",
+        "provider": "OpenAI",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 54.48,
+      "source_id": "round4-code-modeldial-coding-v3",
+      "evaluation_date": null,
+      "source_model_name": "GPT-6.1 Terra",
+      "source_model_id": "gpt-6.1-terra",
+      "source_candidate_id": "codex-local:gpt-6.1-terra:xhigh",
+      "source_connection_id": "codex-local",
+      "source_reasoning_mode": "Literal publisher raw reasoning_effort; separate enable flag undisclosed",
+      "source_effort_display": "xhigh",
+      "protocol": {
+        "harness": "ModelDial private evaluator; native source connection codex-local; exact agent revision undisclosed",
+        "split": "Current complete Coding v3 five-axis mainline suite; fixed published25/20/25/15/15weights",
+        "tool_access": "Publisher source-native engineering tool access; no tasks executed by this repository",
+        "budget": "Publisher source settings; per-task limits and repeat counts not fully disclosed"
+      },
+      "source_component_scores": {
+        "backend_score": 46.001,
+        "frontend_score": 54.2880063466939,
+        "mainline_closure_score": 77.49,
+        "aesthetic_score": 21,
+        "maintainability_score": 64
+      },
+      "source_component_versions": {
+        "backendVersion": "backend-seven-r1-b10-r10-ci5-t15-c15-sql25-gorm20-20261118",
+        "frontendVersion": "frontend-case-stream-r17@whole47-html-v1",
+        "qualityVersion": "five-axis-b30-f15-k25-a15-m15-backend7-sql25-gorm20-claudeplus5-cube-once-half-up-20261118-targeted-aesthetic-v3-20261119-neon-xhigh-adoption-v1"
+      },
+      "source_configuration_publication_sha256": "sha256:0de130be2f4d3f3ebf9e3c44fa617e8633b2ad3b700732a475127078aab96146",
+      "source_backend_completion_date": "2026-10-26T23:39:26.070+00:00",
+      "source_backend_completion_date_scope": "Backend component only; not a whole-suite evaluation date"
+    },
+    {
+      "model": {
+        "id": "round4-code-modeldial-cc4286b612d4e67756d2",
+        "name": "GPT-6.1 Terra",
+        "provider": "OpenAI",
+        "reasoning_effort": "low"
+      },
+      "value": 50.84,
+      "source_id": "round4-code-modeldial-coding-v3",
+      "evaluation_date": null,
+      "source_model_name": "GPT-6.1 Terra",
+      "source_model_id": "gpt-6.1-terra",
+      "source_candidate_id": "codex-local:gpt-6.1-terra:low",
+      "source_connection_id": "codex-local",
+      "source_reasoning_mode": "Literal publisher raw reasoning_effort; separate enable flag undisclosed",
+      "source_effort_display": "low",
+      "protocol": {
+        "harness": "ModelDial private evaluator; native source connection codex-local; exact agent revision undisclosed",
+        "split": "Current complete Coding v3 five-axis mainline suite; fixed published25/20/25/15/15weights",
+        "tool_access": "Publisher source-native engineering tool access; no tasks executed by this repository",
+        "budget": "Publisher source settings; per-task limits and repeat counts not fully disclosed"
+      },
+      "source_component_scores": {
+        "backend_score": 31.2695,
+        "frontend_score": 51.4680073375399,
+        "mainline_closure_score": 82.92,
+        "aesthetic_score": 23,
+        "maintainability_score": 57
+      },
+      "source_component_versions": {
+        "backendVersion": "backend-seven-r1-b10-r10-ci5-t15-c15-sql25-gorm20-20261118",
+        "frontendVersion": "frontend-case-stream-r17@whole47-html-v1",
+        "qualityVersion": "five-axis-b30-f15-k25-a15-m15-backend7-sql25-gorm20-claudeplus5-cube-once-half-up-20261118-targeted-aesthetic-v3-20261119-neon-xhigh-adoption-v1"
+      },
+      "source_configuration_publication_sha256": "sha256:0de130be2f4d3f3ebf9e3c44fa617e8633b2ad3b700732a475127078aab96146",
+      "source_backend_completion_date": "2026-10-26T23:38:32.627+00:00",
+      "source_backend_completion_date_scope": "Backend component only; not a whole-suite evaluation date"
+    },
+    {
+      "model": {
+        "id": "round4-code-modeldial-9a719fdbdbeda6b90160",
+        "name": "GPT-6.1 Terra",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "value": 56.86,
+      "source_id": "round4-code-modeldial-coding-v3",
+      "evaluation_date": null,
+      "source_model_name": "GPT-6.1 Terra",
+      "source_model_id": "gpt-6.1-terra",
+      "source_candidate_id": "codex-local:gpt-6.1-terra:max",
+      "source_connection_id": "codex-local",
+      "source_reasoning_mode": "Literal publisher raw reasoning_effort; separate enable flag undisclosed",
+      "source_effort_display": "max",
+      "protocol": {
+        "harness": "ModelDial private evaluator; native source connection codex-local; exact agent revision undisclosed",
+        "split": "Current complete Coding v3 five-axis mainline suite; fixed published25/20/25/15/15weights",
+        "tool_access": "Publisher source-native engineering tool access; no tasks executed by this repository",
+        "budget": "Publisher source settings; per-task limits and repeat counts not fully disclosed"
+      },
+      "source_component_scores": {
+        "backend_score": 56.6435,
+        "frontend_score": 57.39555973062968,
+        "mainline_closure_score": 80.49,
+        "aesthetic_score": 21,
+        "maintainability_score": 53
+      },
+      "source_component_versions": {
+        "backendVersion": "backend-seven-r1-b10-r10-ci5-t15-c15-sql25-gorm20-20261118",
+        "frontendVersion": "frontend-case-stream-r17@whole47-html-v1",
+        "qualityVersion": "five-axis-b30-f15-k25-a15-m15-backend7-sql25-gorm20-claudeplus5-cube-once-half-up-20261118-targeted-aesthetic-v3-20261119-neon-xhigh-adoption-v1"
+      },
+      "source_configuration_publication_sha256": "sha256:0de130be2f4d3f3ebf9e3c44fa617e8633b2ad3b700732a475127078aab96146",
+      "source_backend_completion_date": "2026-10-26T23:41:06.910+00:00",
+      "source_backend_completion_date_scope": "Backend component only; not a whole-suite evaluation date"
+    },
+    {
+      "model": {
+        "id": "round4-code-modeldial-310cf54440a34ac1a42f",
+        "name": "GPT-6.1 Terra",
+        "provider": "OpenAI",
+        "reasoning_effort": "medium"
+      },
+      "value": 48.91,
+      "source_id": "round4-code-modeldial-coding-v3",
+      "evaluation_date": null,
+      "source_model_name": "GPT-6.1 Terra",
+      "source_model_id": "gpt-6.1-terra",
+      "source_candidate_id": "codex-local:gpt-6.1-terra:medium",
+      "source_connection_id": "codex-local",
+      "source_reasoning_mode": "Literal publisher raw reasoning_effort; separate enable flag undisclosed",
+      "source_effort_display": "medium",
+      "protocol": {
+        "harness": "ModelDial private evaluator; native source connection codex-local; exact agent revision undisclosed",
+        "split": "Current complete Coding v3 five-axis mainline suite; fixed published25/20/25/15/15weights",
+        "tool_access": "Publisher source-native engineering tool access; no tasks executed by this repository",
+        "budget": "Publisher source settings; per-task limits and repeat counts not fully disclosed"
+      },
+      "source_component_scores": {
+        "backend_score": 32.164,
+        "frontend_score": 54.101947277596935,
+        "mainline_closure_score": 70.4,
+        "aesthetic_score": 22,
+        "maintainability_score": 61
+      },
+      "source_component_versions": {
+        "backendVersion": "backend-seven-r1-b10-r10-ci5-t15-c15-sql25-gorm20-20261118",
+        "frontendVersion": "frontend-case-stream-r17@whole47-html-v1",
+        "qualityVersion": "five-axis-b30-f15-k25-a15-m15-backend7-sql25-gorm20-claudeplus5-cube-once-half-up-20261118-targeted-aesthetic-v3-20261119-neon-xhigh-adoption-v1"
+      },
+      "source_configuration_publication_sha256": "sha256:0de130be2f4d3f3ebf9e3c44fa617e8633b2ad3b700732a475127078aab96146",
+      "source_backend_completion_date": "2026-10-26T23:39:41.674+00:00",
+      "source_backend_completion_date_scope": "Backend component only; not a whole-suite evaluation date"
+    },
+    {
+      "model": {
+        "id": "round4-code-modeldial-ff5db6e12a2248494c2d",
+        "name": "Gemini 4 Carbon",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "value": 62.49,
+      "source_id": "round4-code-modeldial-coding-v3",
+      "evaluation_date": null,
+      "source_model_name": "Gemini 4 Carbon",
+      "source_model_id": "gemini-4-carbon",
+      "source_candidate_id": "piax-web:gemini-4-carbon:high",
+      "source_connection_id": "piax-web",
+      "source_reasoning_mode": "Literal publisher raw reasoning_effort; separate enable flag undisclosed",
+      "source_effort_display": "high",
+      "protocol": {
+        "harness": "ModelDial private evaluator; native source connection piax-web; exact agent revision undisclosed",
+        "split": "Current complete Coding v3 five-axis mainline suite; fixed published25/20/25/15/15weights",
+        "tool_access": "Publisher source-native engineering tool access; no tasks executed by this repository",
+        "budget": "Publisher source settings; per-task limits and repeat counts not fully disclosed"
+      },
+      "source_component_scores": {
+        "backend_score": 55.48,
+        "frontend_score": 71.910344070028,
+        "mainline_closure_score": 81.75,
+        "aesthetic_score": 41,
+        "maintainability_score": 51
+      },
+      "source_component_versions": {
+        "backendVersion": "backend-seven-r1-b10-r10-ci5-t15-c15-sql25-gorm20-20261118",
+        "frontendVersion": "frontend-case-stream-r17@whole47-html-v1",
+        "qualityVersion": "five-axis-b30-f15-k25-a15-m15-backend7-sql25-gorm20-claudeplus5-cube-once-half-up-20261118-targeted-aesthetic-v3-20261119-neon-xhigh-adoption-v1"
+      },
+      "source_configuration_publication_sha256": "sha256:0de130be2f4d3f3ebf9e3c44fa617e8633b2ad3b700732a475127078aab96146",
+      "source_backend_completion_date": null,
+      "source_backend_completion_date_scope": "Backend component only; not a whole-suite evaluation date"
+    },
+    {
+      "model": {
+        "id": "round4-code-modeldial-480a1a39d67ef431f52d",
+        "name": "GPT-6.2 Sol",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "value": 69.47,
+      "source_id": "round4-code-modeldial-coding-v3",
+      "evaluation_date": null,
+      "source_model_name": "GPT-6.2 Sol",
+      "source_model_id": "gpt-6.2-sol",
+      "source_candidate_id": "codex-local:gpt-6.2-sol:max",
+      "source_connection_id": "codex-local",
+      "source_reasoning_mode": "Literal publisher raw reasoning_effort; separate enable flag undisclosed",
+      "source_effort_display": "max",
+      "protocol": {
+        "harness": "ModelDial private evaluator; native source connection codex-local; exact agent revision undisclosed",
+        "split": "Current complete Coding v3 five-axis mainline suite; fixed published25/20/25/15/15weights",
+        "tool_access": "Publisher source-native engineering tool access; no tasks executed by this repository",
+        "budget": "Publisher source settings; per-task limits and repeat counts not fully disclosed"
+      },
+      "source_component_scores": {
+        "backend_score": 65.7815,
+        "frontend_score": 87.29731360240154,
+        "mainline_closure_score": 88.87,
+        "aesthetic_score": 39,
+        "maintainability_score": 50
+      },
+      "source_component_versions": {
+        "backendVersion": "backend-seven-r1-b10-r10-ci5-t15-c15-sql25-gorm20-20261118",
+        "frontendVersion": "frontend-case-stream-r17@whole47-html-v1",
+        "qualityVersion": "five-axis-b30-f15-k25-a15-m15-backend7-sql25-gorm20-claudeplus5-cube-once-half-up-20261118-targeted-aesthetic-v3-20261119-neon-xhigh-adoption-v1"
+      },
+      "source_configuration_publication_sha256": "sha256:0de130be2f4d3f3ebf9e3c44fa617e8633b2ad3b700732a475127078aab96146",
+      "source_backend_completion_date": "2026-11-18T05:12:02.558+00:00",
+      "source_backend_completion_date_scope": "Backend component only; not a whole-suite evaluation date"
+    },
+    {
+      "model": {
+        "id": "round4-code-modeldial-fe692ea1ef1e17f63764",
+        "name": "Claude Fable 5.2",
+        "provider": "Anthropic",
+        "reasoning_effort": "max"
+      },
+      "value": 72.63,
+      "source_id": "round4-code-modeldial-coding-v3",
+      "evaluation_date": null,
+      "source_model_name": "Claude Fable 5.2",
+      "source_model_id": "anthropic/claude-fable-5.2",
+      "source_candidate_id": "openrouter-opus55:anthropic/claude-fable-5.2:max",
+      "source_connection_id": "openrouter-opus55",
+      "source_reasoning_mode": "Literal publisher raw reasoning_effort; separate enable flag undisclosed",
+      "source_effort_display": "max",
+      "protocol": {
+        "harness": "ModelDial private evaluator; native source connection openrouter-opus55; exact agent revision undisclosed",
+        "split": "Current complete Coding v3 five-axis mainline suite; fixed published25/20/25/15/15weights",
+        "tool_access": "Publisher source-native engineering tool access; no tasks executed by this repository",
+        "budget": "Publisher source settings; per-task limits and repeat counts not fully disclosed"
+      },
+      "source_component_scores": {
+        "backend_score": 56.4335,
+        "frontend_score": 84.55095268501549,
+        "mainline_closure_score": 91.46,
+        "aesthetic_score": 53,
+        "maintainability_score": 72
+      },
+      "source_component_versions": {
+        "backendVersion": "backend-seven-r1-b10-r10-ci5-t15-c15-sql25-gorm20-20261118",
+        "frontendVersion": "frontend-case-stream-r17@whole47-html-v1",
+        "qualityVersion": "five-axis-b30-f15-k25-a15-m15-backend7-sql25-gorm20-claudeplus5-cube-once-half-up-20261118-targeted-aesthetic-v3-20261119-neon-xhigh-adoption-v1"
+      },
+      "source_configuration_publication_sha256": "sha256:0de130be2f4d3f3ebf9e3c44fa617e8633b2ad3b700732a475127078aab96146",
+      "source_backend_completion_date": "2026-11-10T03:56:29.764463+00:00",
+      "source_backend_completion_date_scope": "Backend component only; not a whole-suite evaluation date"
+    },
+    {
+      "model": {
+        "id": "round4-code-modeldial-05031c71c6331d01f961",
+        "name": "Gemini 4 Hydrogen",
+        "provider": "Google",
+        "reasoning_effort": "default"
+      },
+      "value": 57.87,
+      "source_id": "round4-code-modeldial-coding-v3",
+      "evaluation_date": null,
+      "source_model_name": "Gemini 4 Hydrogen",
+      "source_model_id": "google/gemini-4-hydrogen",
+      "source_candidate_id": "openrouter:google/gemini-4-hydrogen:default",
+      "source_connection_id": "openrouter",
+      "source_reasoning_mode": "Literal publisher raw reasoning_effort; separate enable flag undisclosed",
+      "source_effort_display": "xhigh",
+      "protocol": {
+        "harness": "ModelDial private evaluator; native source connection openrouter; exact agent revision undisclosed",
+        "split": "Current complete Coding v3 five-axis mainline suite; fixed published25/20/25/15/15weights",
+        "tool_access": "Publisher source-native engineering tool access; no tasks executed by this repository",
+        "budget": "Publisher source settings; per-task limits and repeat counts not fully disclosed"
+      },
+      "source_component_scores": {
+        "backend_score": 50.5375,
+        "frontend_score": 71.14730691134943,
+        "mainline_closure_score": 73.62,
+        "aesthetic_score": 36,
+        "maintainability_score": 48
+      },
+      "source_component_versions": {
+        "backendVersion": "backend-seven-r1-b10-r10-ci5-t15-c15-sql25-gorm20-20261118",
+        "frontendVersion": "frontend-case-stream-r17@whole47-html-v1",
+        "qualityVersion": "five-axis-b30-f15-k25-a15-m15-backend7-sql25-gorm20-claudeplus5-cube-once-half-up-20261118-targeted-aesthetic-v3-20261119-neon-xhigh-adoption-v1"
+      },
+      "source_configuration_publication_sha256": "sha256:0de130be2f4d3f3ebf9e3c44fa617e8633b2ad3b700732a475127078aab96146",
+      "source_backend_completion_date": "2026-11-12T23:52:48.291Z",
+      "source_backend_completion_date_scope": "Backend component only; not a whole-suite evaluation date"
+    },
+    {
+      "model": {
+        "id": "round4-code-modeldial-b32a751f1e743ebd1cda",
+        "name": "Qwen4 Max",
+        "provider": "Alibaba",
+        "reasoning_effort": "default"
+      },
+      "value": 50.42,
+      "source_id": "round4-code-modeldial-coding-v3",
+      "evaluation_date": null,
+      "source_model_name": "Qwen-4-Max",
+      "source_model_id": "qwen4-max",
+      "source_candidate_id": "bailing:qwen4-max:default",
+      "source_connection_id": "bailing",
+      "source_reasoning_mode": "Literal publisher raw reasoning_effort; separate enable flag undisclosed",
+      "source_effort_display": "xhigh",
+      "protocol": {
+        "harness": "ModelDial private evaluator; native source connection bailing; exact agent revision undisclosed",
+        "split": "Current complete Coding v3 five-axis mainline suite; fixed published25/20/25/15/15weights",
+        "tool_access": "Publisher source-native engineering tool access; no tasks executed by this repository",
+        "budget": "Publisher source settings; per-task limits and repeat counts not fully disclosed"
+      },
+      "source_component_scores": {
+        "backend_score": 40.5,
+        "frontend_score": 77.80012083053457,
+        "mainline_closure_score": 51.52,
+        "aesthetic_score": 33,
+        "maintainability_score": 46
+      },
+      "source_component_versions": {
+        "backendVersion": "backend-seven-r1-b10-r10-ci5-t15-c15-sql25-gorm20-20261118",
+        "frontendVersion": "frontend-case-stream-r17@whole47-html-v1",
+        "qualityVersion": "five-axis-b30-f15-k25-a15-m15-backend7-sql25-gorm20-claudeplus5-cube-once-half-up-20261118-targeted-aesthetic-v3-20261119-neon-xhigh-adoption-v1"
+      },
+      "source_configuration_publication_sha256": "sha256:0de130be2f4d3f3ebf9e3c44fa617e8633b2ad3b700732a475127078aab96146",
+      "source_backend_completion_date": "2026-11-16T02:05:19.914+00:00",
+      "source_backend_completion_date_scope": "Backend component only; not a whole-suite evaluation date"
+    },
+    {
+      "model": {
+        "id": "round4-code-modeldial-00c4ea1b4b8e0dde282a",
+        "name": "GPT-6.2 Sol",
+        "provider": "OpenAI",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 64.62,
+      "source_id": "round4-code-modeldial-coding-v3",
+      "evaluation_date": null,
+      "source_model_name": "GPT-6.2 Sol",
+      "source_model_id": "gpt-6.2-sol",
+      "source_candidate_id": "codex-local:gpt-6.2-sol:xhigh",
+      "source_connection_id": "codex-local",
+      "source_reasoning_mode": "Literal publisher raw reasoning_effort; separate enable flag undisclosed",
+      "source_effort_display": "xhigh",
+      "protocol": {
+        "harness": "ModelDial private evaluator; native source connection codex-local; exact agent revision undisclosed",
+        "split": "Current complete Coding v3 five-axis mainline suite; fixed published25/20/25/15/15weights",
+        "tool_access": "Publisher source-native engineering tool access; no tasks executed by this repository",
+        "budget": "Publisher source settings; per-task limits and repeat counts not fully disclosed"
+      },
+      "source_component_scores": {
+        "backend_score": 61.4255,
+        "frontend_score": 79.2864451428682,
+        "mainline_closure_score": 86.23,
+        "aesthetic_score": 29,
+        "maintainability_score": 50
+      },
+      "source_component_versions": {
+        "backendVersion": "backend-seven-r1-b10-r10-ci5-t15-c15-sql25-gorm20-20261118",
+        "frontendVersion": "frontend-case-stream-r17@whole47-html-v1",
+        "qualityVersion": "five-axis-b30-f15-k25-a15-m15-backend7-sql25-gorm20-claudeplus5-cube-once-half-up-20261118-targeted-aesthetic-v3-20261119-neon-xhigh-adoption-v1"
+      },
+      "source_configuration_publication_sha256": "sha256:0de130be2f4d3f3ebf9e3c44fa617e8633b2ad3b700732a475127078aab96146",
+      "source_backend_completion_date": "2026-11-18T05:16:59.263+00:00",
+      "source_backend_completion_date_scope": "Backend component only; not a whole-suite evaluation date"
+    },
+    {
+      "model": {
+        "id": "round4-code-modeldial-bb398703d1783f4c85fd",
+        "name": "GPT-6.2 Sol",
+        "provider": "OpenAI",
+        "reasoning_effort": "low"
+      },
+      "value": 58.79,
+      "source_id": "round4-code-modeldial-coding-v3",
+      "evaluation_date": null,
+      "source_model_name": "GPT-6.2 Sol",
+      "source_model_id": "gpt-6.2-sol",
+      "source_candidate_id": "codex-local:gpt-6.2-sol:low",
+      "source_connection_id": "codex-local",
+      "source_reasoning_mode": "Literal publisher raw reasoning_effort; separate enable flag undisclosed",
+      "source_effort_display": "low",
+      "protocol": {
+        "harness": "ModelDial private evaluator; native source connection codex-local; exact agent revision undisclosed",
+        "split": "Current complete Coding v3 five-axis mainline suite; fixed published25/20/25/15/15weights",
+        "tool_access": "Publisher source-native engineering tool access; no tasks executed by this repository",
+        "budget": "Publisher source settings; per-task limits and repeat counts not fully disclosed"
+      },
+      "source_component_scores": {
+        "backend_score": 59.9395,
+        "frontend_score": 68.08080385491716,
+        "mainline_closure_score": 80.54,
+        "aesthetic_score": 19,
+        "maintainability_score": 48
+      },
+      "source_component_versions": {
+        "backendVersion": "backend-seven-r1-b10-r10-ci5-t15-c15-sql25-gorm20-20261118",
+        "frontendVersion": "frontend-case-stream-r17@whole47-html-v1",
+        "qualityVersion": "five-axis-b30-f15-k25-a15-m15-backend7-sql25-gorm20-claudeplus5-cube-once-half-up-20261118-targeted-aesthetic-v3-20261119-neon-xhigh-adoption-v1"
+      },
+      "source_configuration_publication_sha256": "sha256:0de130be2f4d3f3ebf9e3c44fa617e8633b2ad3b700732a475127078aab96146",
+      "source_backend_completion_date": "2026-11-18T05:03:13.383+00:00",
+      "source_backend_completion_date_scope": "Backend component only; not a whole-suite evaluation date"
+    },
+    {
+      "model": {
+        "id": "round4-code-modeldial-9112da52dfa1be558a7f",
+        "name": "GPT-6.2 Sol",
+        "provider": "OpenAI",
+        "reasoning_effort": "high"
+      },
+      "value": 67.78,
+      "source_id": "round4-code-modeldial-coding-v3",
+      "evaluation_date": null,
+      "source_model_name": "GPT-6.2 Sol",
+      "source_model_id": "gpt-6.2-sol",
+      "source_candidate_id": "codex-local:gpt-6.2-sol:high",
+      "source_connection_id": "codex-local",
+      "source_reasoning_mode": "Literal publisher raw reasoning_effort; separate enable flag undisclosed",
+      "source_effort_display": "high",
+      "protocol": {
+        "harness": "ModelDial private evaluator; native source connection codex-local; exact agent revision undisclosed",
+        "split": "Current complete Coding v3 five-axis mainline suite; fixed published25/20/25/15/15weights",
+        "tool_access": "Publisher source-native engineering tool access; no tasks executed by this repository",
+        "budget": "Publisher source settings; per-task limits and repeat counts not fully disclosed"
+      },
+      "source_component_scores": {
+        "backend_score": 64.3135,
+        "frontend_score": 88.63109197356309,
+        "mainline_closure_score": 88.5,
+        "aesthetic_score": 27,
+        "maintainability_score": 52
+      },
+      "source_component_versions": {
+        "backendVersion": "backend-seven-r1-b10-r10-ci5-t15-c15-sql25-gorm20-20261118",
+        "frontendVersion": "frontend-case-stream-r17@whole47-html-v1",
+        "qualityVersion": "five-axis-b30-f15-k25-a15-m15-backend7-sql25-gorm20-claudeplus5-cube-once-half-up-20261118-targeted-aesthetic-v3-20261119-neon-xhigh-adoption-v1"
+      },
+      "source_configuration_publication_sha256": "sha256:0de130be2f4d3f3ebf9e3c44fa617e8633b2ad3b700732a475127078aab96146",
+      "source_backend_completion_date": "2026-11-18T05:16:57.962+00:00",
+      "source_backend_completion_date_scope": "Backend component only; not a whole-suite evaluation date"
+    },
+    {
+      "model": {
+        "id": "round4-code-modeldial-9f95f4b20700b322edb5",
+        "name": "GPT-6.2 Sol",
+        "provider": "OpenAI",
+        "reasoning_effort": "medium"
+      },
+      "value": 63.61,
+      "source_id": "round4-code-modeldial-coding-v3",
+      "evaluation_date": null,
+      "source_model_name": "GPT-6.2 Sol",
+      "source_model_id": "gpt-6.2-sol",
+      "source_candidate_id": "codex-local:gpt-6.2-sol:medium",
+      "source_connection_id": "codex-local",
+      "source_reasoning_mode": "Literal publisher raw reasoning_effort; separate enable flag undisclosed",
+      "source_effort_display": "medium",
+      "protocol": {
+        "harness": "ModelDial private evaluator; native source connection codex-local; exact agent revision undisclosed",
+        "split": "Current complete Coding v3 five-axis mainline suite; fixed published25/20/25/15/15weights",
+        "tool_access": "Publisher source-native engineering tool access; no tasks executed by this repository",
+        "budget": "Publisher source settings; per-task limits and repeat counts not fully disclosed"
+      },
+      "source_component_scores": {
+        "backend_score": 63.0295,
+        "frontend_score": 86.35728244975357,
+        "mainline_closure_score": 77.33,
+        "aesthetic_score": 25,
+        "maintainability_score": 50
+      },
+      "source_component_versions": {
+        "backendVersion": "backend-seven-r1-b10-r10-ci5-t15-c15-sql25-gorm20-20261118",
+        "frontendVersion": "frontend-case-stream-r17@whole47-html-v1",
+        "qualityVersion": "five-axis-b30-f15-k25-a15-m15-backend7-sql25-gorm20-claudeplus5-cube-once-half-up-20261118-targeted-aesthetic-v3-20261119-neon-xhigh-adoption-v1"
+      },
+      "source_configuration_publication_sha256": "sha256:0de130be2f4d3f3ebf9e3c44fa617e8633b2ad3b700732a475127078aab96146",
+      "source_backend_completion_date": "2026-11-18T05:06:32.036+00:00",
+      "source_backend_completion_date_scope": "Backend component only; not a whole-suite evaluation date"
+    },
+    {
+      "model": {
+        "id": "round4-code-modeldial-bb09da41f9bca94a0017",
+        "name": "GLM-5.4",
+        "provider": "Z.ai",
+        "reasoning_effort": "max"
+      },
+      "value": 47.95,
+      "source_id": "round4-code-modeldial-coding-v3",
+      "evaluation_date": null,
+      "source_model_name": "GLM-5.4",
+      "source_model_id": "glm-5.4",
+      "source_candidate_id": "glm:glm-5.4:max",
+      "source_connection_id": "glm",
+      "source_reasoning_mode": "Literal publisher raw reasoning_effort; separate enable flag undisclosed",
+      "source_effort_display": "max",
+      "protocol": {
+        "harness": "ModelDial private evaluator; native source connection glm; exact agent revision undisclosed",
+        "split": "Current complete Coding v3 five-axis mainline suite; fixed published25/20/25/15/15weights",
+        "tool_access": "Publisher source-native engineering tool access; no tasks executed by this repository",
+        "budget": "Publisher source settings; per-task limits and repeat counts not fully disclosed"
+      },
+      "source_component_scores": {
+        "backend_score": 45.937,
+        "frontend_score": 56.74,
+        "mainline_closure_score": 54.27,
+        "aesthetic_score": 26,
+        "maintainability_score": 51
+      },
+      "source_component_versions": {
+        "backendVersion": "backend-seven-r1-b10-r10-ci5-t15-c15-sql25-gorm20-20261118",
+        "frontendVersion": "frontend-case-stream-r17@whole47-html-v1",
+        "qualityVersion": "five-axis-b25-f20-mc25-a15-m15-backend7-sql25-gorm20-mainline-c2c3-cube-once-half-up-20261130"
+      },
+      "source_configuration_publication_sha256": "sha256:0de130be2f4d3f3ebf9e3c44fa617e8633b2ad3b700732a475127078aab96146",
+      "source_backend_completion_date": "2026-11-23T06:51:40.781+00:00",
+      "source_backend_completion_date_scope": "Backend component only; not a whole-suite evaluation date"
+    },
+    {
+      "model": {
+        "id": "round4-code-modeldial-e4979736f969cc26a42a",
+        "name": "Gemini 4 Neon",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "value": 64.12,
+      "source_id": "round4-code-modeldial-coding-v3",
+      "evaluation_date": null,
+      "source_model_name": "Gemini 4 Neon",
+      "source_model_id": "google/gemini-4-neon",
+      "source_candidate_id": "openrouter:google/gemini-4-neon:high",
+      "source_connection_id": "openrouter",
+      "source_reasoning_mode": "Literal publisher raw reasoning_effort; separate enable flag undisclosed",
+      "source_effort_display": "high",
+      "protocol": {
+        "harness": "ModelDial private evaluator; native source connection openrouter; exact agent revision undisclosed",
+        "split": "Current complete Coding v3 five-axis mainline suite; fixed published25/20/25/15/15weights",
+        "tool_access": "Publisher source-native engineering tool access; no tasks executed by this repository",
+        "budget": "Publisher source settings; per-task limits and repeat counts not fully disclosed"
+      },
+      "source_component_scores": {
+        "backend_score": 59.744,
+        "frontend_score": 68.448,
+        "mainline_closure_score": 86.76,
+        "aesthetic_score": 41,
+        "maintainability_score": 51
+      },
+      "source_component_versions": {
+        "backendVersion": "backend-seven-r1-b10-r10-ci5-t15-c15-sql25-gorm20-20261118",
+        "frontendVersion": "frontend-case-stream-r17@whole47-html-v1",
+        "qualityVersion": "five-axis-b30-f15-k25-a15-m15-backend7-sql25-gorm20-claudeplus5-cube-once-half-up-20261118"
+      },
+      "source_configuration_publication_sha256": "sha256:5cb5dd7a52bb45a3bf5b91d6c01abc1db3f3167b6681baf2e4fcfda317035be0",
+      "source_backend_completion_date": null,
+      "source_backend_completion_date_scope": "Backend component only; not a whole-suite evaluation date"
+    },
+    {
+      "model": {
+        "id": "round4-code-modeldial-b95df26a574a8d71eaf7",
+        "name": "Amazon Ergo",
+        "provider": "Amazon",
+        "reasoning_effort": "max"
+      },
+      "value": 53.89,
+      "source_id": "round4-code-modeldial-coding-v3",
+      "evaluation_date": null,
+      "source_model_name": "Amazon Ergo",
+      "source_model_id": "amazon/ergo-1.0",
+      "source_candidate_id": "openrouter:amazon/ergo-1.0:max",
+      "source_connection_id": "openrouter",
+      "source_reasoning_mode": "Literal publisher raw reasoning_effort; separate enable flag undisclosed",
+      "source_effort_display": "max",
+      "protocol": {
+        "harness": "ModelDial private evaluator; native source connection openrouter; exact agent revision undisclosed",
+        "split": "Current complete Coding v3 five-axis mainline suite; fixed published25/20/25/15/15weights",
+        "tool_access": "Publisher source-native engineering tool access; no tasks executed by this repository",
+        "budget": "Publisher source settings; per-task limits and repeat counts not fully disclosed"
+      },
+      "source_component_scores": {
+        "backend_score": 51.955,
+        "frontend_score": 71.91,
+        "mainline_closure_score": 56.88,
+        "aesthetic_score": 31,
+        "maintainability_score": 51
+      },
+      "source_component_versions": {
+        "backendVersion": "backend-seven-r1-b10-r10-ci5-t15-c15-sql25-gorm20-20261118",
+        "frontendVersion": "frontend-case-stream-r17@whole47-html-v1",
+        "qualityVersion": "five-axis-b25-f20-mc25-a15-m15-backend7-sql25-gorm20-mainline-c2c3-cube-once-half-up-20261130"
+      },
+      "source_configuration_publication_sha256": "sha256:5cb5dd7a52bb45a3bf5b91d6c01abc1db3f3167b6681baf2e4fcfda317035be0",
+      "source_backend_completion_date": "2026-12-02T04:40:27.749861Z",
+      "source_backend_completion_date_scope": "Backend component only; not a whole-suite evaluation date"
+    },
+    {
+      "model": {
+        "id": "round4-code-modeldial-8bde2e8afbba5898b59b",
+        "name": "MiniMax-M4",
+        "provider": "MiniMax",
+        "reasoning_effort": "max"
+      },
+      "value": 56.16,
+      "source_id": "round4-code-modeldial-coding-v3",
+      "evaluation_date": null,
+      "source_model_name": "MiniMax M4",
+      "source_model_id": "MiniMax-M78",
+      "source_candidate_id": "minimax_test:MiniMax-M78:max",
+      "source_connection_id": "minimax_test",
+      "source_reasoning_mode": "Literal publisher raw reasoning_effort; separate enable flag undisclosed",
+      "source_effort_display": "max",
+      "protocol": {
+        "harness": "ModelDial private evaluator; native source connection minimax_test; exact agent revision undisclosed",
+        "split": "Current complete Coding v3 five-axis mainline suite; fixed published25/20/25/15/15weights",
+        "tool_access": "Publisher source-native engineering tool access; no tasks executed by this repository",
+        "budget": "Publisher source settings; per-task limits and repeat counts not fully disclosed"
+      },
+      "source_component_scores": {
+        "backend_score": 47.827,
+        "frontend_score": 80.324,
+        "mainline_closure_score": 58.57,
+        "aesthetic_score": 33,
+        "maintainability_score": 57
+      },
+      "source_component_versions": {
+        "backendVersion": "backend-seven-r1-b10-r10-ci5-t15-c15-sql25-gorm20-20261118",
+        "frontendVersion": "frontend-case-stream-r17@whole47-html-v1",
+        "qualityVersion": "five-axis-b25-f20-mc25-a15-m15-backend7-sql25-gorm20-mainline-c2c3-cube-once-half-up-20261130"
+      },
+      "source_configuration_publication_sha256": "sha256:5cb5dd7a52bb45a3bf5b91d6c01abc1db3f3167b6681baf2e4fcfda317035be0",
+      "source_backend_completion_date": "2026-12-02T09:53:47.904783Z",
+      "source_backend_completion_date_scope": "Backend component only; not a whole-suite evaluation date"
+    },
+    {
+      "model": {
+        "id": "round4-code-modeldial-8e7648b2315be27802af",
+        "name": "Qwen4 35B A3B",
+        "provider": "Alibaba",
+        "reasoning_effort": "max"
+      },
+      "value": 44.23,
+      "source_id": "round4-code-modeldial-coding-v3",
+      "evaluation_date": null,
+      "source_model_name": "Qwen4-35B-A3B",
+      "source_model_id": "qwen/qwen4-35b-a3b",
+      "source_candidate_id": "openrouter:qwen/qwen4-35b-a3b:max",
+      "source_connection_id": "openrouter",
+      "source_reasoning_mode": "Literal publisher raw reasoning_effort; separate enable flag undisclosed",
+      "source_effort_display": "max",
+      "protocol": {
+        "harness": "ModelDial private evaluator; native source connection openrouter; exact agent revision undisclosed",
+        "split": "Current complete Coding v3 five-axis mainline suite; fixed published25/20/25/15/15weights",
+        "tool_access": "Publisher source-native engineering tool access; no tasks executed by this repository",
+        "budget": "Publisher source settings; per-task limits and repeat counts not fully disclosed"
+      },
+      "source_component_scores": {
+        "backend_score": 29.25,
+        "frontend_score": 60.087,
+        "mainline_closure_score": 52.19,
+        "aesthetic_score": 26,
+        "maintainability_score": 53
+      },
+      "source_component_versions": {
+        "backendVersion": "backend-seven-r1-b10-r10-ci5-t15-c15-sql25-gorm20-20261118",
+        "frontendVersion": "frontend-case-stream-r17@whole47-html-v1",
+        "qualityVersion": "five-axis-b25-f20-mc25-a15-m15-backend7-sql25-gorm20-mainline-c2c3-cube-once-half-up-20261130"
+      },
+      "source_configuration_publication_sha256": "sha256:5cb5dd7a52bb45a3bf5b91d6c01abc1db3f3167b6681baf2e4fcfda317035be0",
+      "source_backend_completion_date": "2026-12-05T14:52:30.500192Z",
+      "source_backend_completion_date_scope": "Backend component only; not a whole-suite evaluation date"
+    },
+    {
+      "model": {
+        "id": "round4-code-modeldial-ab8ba2154d434b8bbcc3",
+        "name": "Muse Ember 1.1",
+        "provider": "Meta",
+        "reasoning_effort": "max"
+      },
+      "value": 55.8,
+      "source_id": "round4-code-modeldial-coding-v3",
+      "evaluation_date": null,
+      "source_model_name": "Muse Ember 1.1",
+      "source_model_id": "meta/muse-ember-1.1:free",
+      "source_candidate_id": "openrouter:meta/muse-ember-1.1:free:max",
+      "source_connection_id": "openrouter",
+      "source_reasoning_mode": "Literal publisher raw reasoning_effort; separate enable flag undisclosed",
+      "source_effort_display": "max",
+      "protocol": {
+        "harness": "ModelDial private evaluator; native source connection openrouter; exact agent revision undisclosed",
+        "split": "Current complete Coding v3 five-axis mainline suite; fixed published25/20/25/15/15weights",
+        "tool_access": "Publisher source-native engineering tool access; no tasks executed by this repository",
+        "budget": "Publisher source settings; per-task limits and repeat counts not fully disclosed"
+      },
+      "source_component_scores": {
+        "backend_score": 51.942,
+        "frontend_score": 71.566,
+        "mainline_closure_score": 65.4,
+        "aesthetic_score": 30,
+        "maintainability_score": 51
+      },
+      "source_component_versions": {
+        "backendVersion": "backend-seven-r1-b10-r10-ci5-t15-c15-sql25-gorm20-20261118",
+        "frontendVersion": "frontend-case-stream-r17@whole47-html-v1",
+        "qualityVersion": "five-axis-b25-f20-mc25-a15-m15-backend7-sql25-gorm20-mainline-c2c3-cube-once-half-up-20261130"
+      },
+      "source_configuration_publication_sha256": "sha256:5cb5dd7a52bb45a3bf5b91d6c01abc1db3f3167b6681baf2e4fcfda317035be0",
+      "source_backend_completion_date": "2026-12-09T05:00:18.978936Z",
+      "source_backend_completion_date_scope": "Backend component only; not a whole-suite evaluation date"
+    },
+    {
+      "model": {
+        "id": "round4-code-modeldial-a3a2db8306bb9e152f1c",
+        "name": "GPT-6.3 Astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "value": 75.46,
+      "source_id": "round4-code-modeldial-coding-v3",
+      "evaluation_date": null,
+      "source_model_name": "GPT-6.3 Astra",
+      "source_model_id": "gpt-6.3-astra",
+      "source_candidate_id": "codex-local:gpt-6.3-astra:max",
+      "source_connection_id": "codex-local",
+      "source_reasoning_mode": "Literal publisher raw reasoning_effort; separate enable flag undisclosed",
+      "source_effort_display": "max",
+      "protocol": {
+        "harness": "ModelDial private evaluator; native source connection codex-local; exact agent revision undisclosed",
+        "split": "Current complete Coding v3 five-axis mainline suite; fixed published25/20/25/15/15weights",
+        "tool_access": "Publisher source-native engineering tool access; no tasks executed by this repository",
+        "budget": "Publisher source settings; per-task limits and repeat counts not fully disclosed"
+      },
+      "source_component_scores": {
+        "backend_score": 70.03,
+        "frontend_score": 79.713,
+        "mainline_closure_score": 86.44,
+        "aesthetic_score": 66,
+        "maintainability_score": 70
+      },
+      "source_component_versions": {
+        "backendVersion": "backend-seven-r1-b10-r10-ci5-t15-c15-sql25-gorm20-20261118",
+        "frontendVersion": "frontend-case-stream-r17@whole47-html-v1",
+        "qualityVersion": "five-axis-b25-f20-mc25-a15-m15-backend7-sql25-gorm20-mainline-c2c3-cube-once-half-up-20261130"
+      },
+      "source_configuration_publication_sha256": "sha256:5cb5dd7a52bb45a3bf5b91d6c01abc1db3f3167b6681baf2e4fcfda317035be0",
+      "source_backend_completion_date": "2026-12-11T21:36:54.124876Z",
+      "source_backend_completion_date_scope": "Backend component only; not a whole-suite evaluation date"
+    },
+    {
+      "model": {
+        "id": "round4-code-modeldial-e5296d590848c2bd0533",
+        "name": "GPT-6.3 Astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "high"
+      },
+      "value": 74.7,
+      "source_id": "round4-code-modeldial-coding-v3",
+      "evaluation_date": null,
+      "source_model_name": "GPT-6.3 Astra",
+      "source_model_id": "gpt-6.3-astra",
+      "source_candidate_id": "codex-local:gpt-6.3-astra:high",
+      "source_connection_id": "codex-local",
+      "source_reasoning_mode": "Literal publisher raw reasoning_effort; separate enable flag undisclosed",
+      "source_effort_display": "high",
+      "protocol": {
+        "harness": "ModelDial private evaluator; native source connection codex-local; exact agent revision undisclosed",
+        "split": "Current complete Coding v3 five-axis mainline suite; fixed published25/20/25/15/15weights",
+        "tool_access": "Publisher source-native engineering tool access; no tasks executed by this repository",
+        "budget": "Publisher source settings; per-task limits and repeat counts not fully disclosed"
+      },
+      "source_component_scores": {
+        "backend_score": 65.051,
+        "frontend_score": 82.052,
+        "mainline_closure_score": 88.91,
+        "aesthetic_score": 66,
+        "maintainability_score": 66
+      },
+      "source_component_versions": {
+        "backendVersion": "backend-seven-r1-b10-r10-ci5-t15-c15-sql25-gorm20-20261118",
+        "frontendVersion": "frontend-case-stream-r17@whole47-html-v1",
+        "qualityVersion": "five-axis-b25-f20-mc25-a15-m15-backend7-sql25-gorm20-mainline-c2c3-cube-once-half-up-20261130"
+      },
+      "source_configuration_publication_sha256": "sha256:5cb5dd7a52bb45a3bf5b91d6c01abc1db3f3167b6681baf2e4fcfda317035be0",
+      "source_backend_completion_date": "2026-12-12T06:43:26.118027Z",
+      "source_backend_completion_date_scope": "Backend component only; not a whole-suite evaluation date"
+    },
+    {
+      "model": {
+        "id": "round4-code-modeldial-935eac2e075d64d3926a",
+        "name": "GPT-6.3 Astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "low"
+      },
+      "value": 70.6,
+      "source_id": "round4-code-modeldial-coding-v3",
+      "evaluation_date": null,
+      "source_model_name": "GPT-6.3 Astra",
+      "source_model_id": "gpt-6.3-astra",
+      "source_candidate_id": "codex-local:gpt-6.3-astra:low",
+      "source_connection_id": "codex-local",
+      "source_reasoning_mode": "Literal publisher raw reasoning_effort; separate enable flag undisclosed",
+      "source_effort_display": "low",
+      "protocol": {
+        "harness": "ModelDial private evaluator; native source connection codex-local; exact agent revision undisclosed",
+        "split": "Current complete Coding v3 five-axis mainline suite; fixed published25/20/25/15/15weights",
+        "tool_access": "Publisher source-native engineering tool access; no tasks executed by this repository",
+        "budget": "Publisher source settings; per-task limits and repeat counts not fully disclosed"
+      },
+      "source_component_scores": {
+        "backend_score": 61.974,
+        "frontend_score": 83.7,
+        "mainline_closure_score": 82.08,
+        "aesthetic_score": 51,
+        "maintainability_score": 68
+      },
+      "source_component_versions": {
+        "backendVersion": "backend-seven-r1-b10-r10-ci5-t15-c15-sql25-gorm20-20261118",
+        "frontendVersion": "frontend-case-stream-r17@whole47-html-v1",
+        "qualityVersion": "five-axis-b25-f20-mc25-a15-m15-backend7-sql25-gorm20-mainline-c2c3-cube-once-half-up-20261130"
+      },
+      "source_configuration_publication_sha256": "sha256:5cb5dd7a52bb45a3bf5b91d6c01abc1db3f3167b6681baf2e4fcfda317035be0",
+      "source_backend_completion_date": "2026-12-12T06:42:52.382471Z",
+      "source_backend_completion_date_scope": "Backend component only; not a whole-suite evaluation date"
+    },
+    {
+      "model": {
+        "id": "round4-code-modeldial-00a9785433135fa2785a",
+        "name": "GPT-6.3 Astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "medium"
+      },
+      "value": 74.2,
+      "source_id": "round4-code-modeldial-coding-v3",
+      "evaluation_date": null,
+      "source_model_name": "GPT-6.3 Astra",
+      "source_model_id": "gpt-6.3-astra",
+      "source_candidate_id": "codex-local:gpt-6.3-astra:medium",
+      "source_connection_id": "codex-local",
+      "source_reasoning_mode": "Literal publisher raw reasoning_effort; separate enable flag undisclosed",
+      "source_effort_display": "medium",
+      "protocol": {
+        "harness": "ModelDial private evaluator; native source connection codex-local; exact agent revision undisclosed",
+        "split": "Current complete Coding v3 five-axis mainline suite; fixed published25/20/25/15/15weights",
+        "tool_access": "Publisher source-native engineering tool access; no tasks executed by this repository",
+        "budget": "Publisher source settings; per-task limits and repeat counts not fully disclosed"
+      },
+      "source_component_scores": {
+        "backend_score": 64.949,
+        "frontend_score": 78.457,
+        "mainline_closure_score": 92.87,
+        "aesthetic_score": 59,
+        "maintainability_score": 68
+      },
+      "source_component_versions": {
+        "backendVersion": "backend-seven-r1-b10-r10-ci5-t15-c15-sql25-gorm20-20261118",
+        "frontendVersion": "frontend-case-stream-r17@whole47-html-v1",
+        "qualityVersion": "five-axis-b25-f20-mc25-a15-m15-backend7-sql25-gorm20-mainline-c2c3-cube-once-half-up-20261130"
+      },
+      "source_configuration_publication_sha256": "sha256:5cb5dd7a52bb45a3bf5b91d6c01abc1db3f3167b6681baf2e4fcfda317035be0",
+      "source_backend_completion_date": "2026-12-12T06:36:27.298+00:00",
+      "source_backend_completion_date_scope": "Backend component only; not a whole-suite evaluation date"
+    },
+    {
+      "model": {
+        "id": "round4-code-modeldial-1c313697f80a384f03cb",
+        "name": "GPT-6.3 Astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 75.24,
+      "source_id": "round4-code-modeldial-coding-v3",
+      "evaluation_date": null,
+      "source_model_name": "GPT-6.3 Astra",
+      "source_model_id": "gpt-6.3-astra",
+      "source_candidate_id": "codex-local:gpt-6.3-astra:xhigh",
+      "source_connection_id": "codex-local",
+      "source_reasoning_mode": "Literal publisher raw reasoning_effort; separate enable flag undisclosed",
+      "source_effort_display": "xhigh",
+      "protocol": {
+        "harness": "ModelDial private evaluator; native source connection codex-local; exact agent revision undisclosed",
+        "split": "Current complete Coding v3 five-axis mainline suite; fixed published25/20/25/15/15weights",
+        "tool_access": "Publisher source-native engineering tool access; no tasks executed by this repository",
+        "budget": "Publisher source settings; per-task limits and repeat counts not fully disclosed"
+      },
+      "source_component_scores": {
+        "backend_score": 64.94,
+        "frontend_score": 82.025,
+        "mainline_closure_score": 89.98,
+        "aesthetic_score": 64,
+        "maintainability_score": 70
+      },
+      "source_component_versions": {
+        "backendVersion": "backend-seven-r1-b10-r10-ci5-t15-c15-sql25-gorm20-20261118",
+        "frontendVersion": "frontend-case-stream-r17@whole47-html-v1",
+        "qualityVersion": "five-axis-b25-f20-mc25-a15-m15-backend7-sql25-gorm20-mainline-c2c3-cube-once-half-up-20261130"
+      },
+      "source_configuration_publication_sha256": "sha256:5cb5dd7a52bb45a3bf5b91d6c01abc1db3f3167b6681baf2e4fcfda317035be0",
+      "source_backend_completion_date": "2026-12-12T06:44:38.542369Z",
+      "source_backend_completion_date_scope": "Backend component only; not a whole-suite evaluation date"
+    },
+    {
+      "model": {
+        "id": "round4-code-modeldial-33790d1ec6d32c01c0a4",
+        "name": "DeepSeek V4.1 Flash 1214",
+        "provider": "DeepSeek",
+        "reasoning_effort": "max"
+      },
+      "value": 54.45,
+      "source_id": "round4-code-modeldial-coding-v3",
+      "evaluation_date": null,
+      "source_model_name": "DeepSeek V4.1 Flash (1214)",
+      "source_model_id": "deepseek-v4.1-flash-1214",
+      "source_candidate_id": "deepseek:deepseek-v4.1-flash-1214:max",
+      "source_connection_id": "deepseek",
+      "source_reasoning_mode": "Literal publisher raw reasoning_effort; separate enable flag undisclosed",
+      "source_effort_display": "max",
+      "protocol": {
+        "harness": "ModelDial private evaluator; native source connection deepseek; exact agent revision undisclosed",
+        "split": "Current complete Coding v3 five-axis mainline suite; fixed published25/20/25/15/15weights",
+        "tool_access": "Publisher source-native engineering tool access; no tasks executed by this repository",
+        "budget": "Publisher source settings; per-task limits and repeat counts not fully disclosed"
+      },
+      "source_component_scores": {
+        "backend_score": 46.158,
+        "frontend_score": 70.196,
+        "mainline_closure_score": 62.7,
+        "aesthetic_score": 41,
+        "maintainability_score": 47
+      },
+      "source_component_versions": {
+        "backendVersion": "backend-seven-r1-b10-r10-ci5-t15-c15-sql25-gorm20-20261118",
+        "frontendVersion": "frontend-case-stream-r17@whole47-html-v1",
+        "qualityVersion": "five-axis-b25-f20-mc25-a15-m15-backend7-sql25-gorm20-mainline-c2c3-cube-once-half-up-20261130"
+      },
+      "source_configuration_publication_sha256": "sha256:5cb5dd7a52bb45a3bf5b91d6c01abc1db3f3167b6681baf2e4fcfda317035be0",
+      "source_backend_completion_date": "2026-12-14T12:55:39.024491Z",
+      "source_backend_completion_date_scope": "Backend component only; not a whole-suite evaluation date"
+    },
+    {
+      "model": {
+        "id": "round4-code-modeldial-735931d55f5ce1085541",
+        "name": "Mistral 5 Flash",
+        "provider": "Mistral",
+        "reasoning_effort": "max"
+      },
+      "value": 58.02,
+      "source_id": "round4-code-modeldial-coding-v3",
+      "evaluation_date": null,
+      "source_model_name": "Mistral 5 Flash",
+      "source_model_id": "mistralai/mistral-5-flash",
+      "source_candidate_id": "openrouter:mistralai/mistral-5-flash:max",
+      "source_connection_id": "openrouter",
+      "source_reasoning_mode": "Literal publisher raw reasoning_effort; separate enable flag undisclosed",
+      "source_effort_display": "max",
+      "protocol": {
+        "harness": "ModelDial private evaluator; native source connection openrouter; exact agent revision undisclosed",
+        "split": "Current complete Coding v3 five-axis mainline suite; fixed published25/20/25/15/15weights",
+        "tool_access": "Publisher source-native engineering tool access; no tasks executed by this repository",
+        "budget": "Publisher source settings; per-task limits and repeat counts not fully disclosed"
+      },
+      "source_component_scores": {
+        "backend_score": 46.072,
+        "frontend_score": 77.903,
+        "mainline_closure_score": 73.27,
+        "aesthetic_score": 31,
+        "maintainability_score": 53
+      },
+      "source_component_versions": {
+        "backendVersion": "backend-seven-r1-b10-r10-ci5-t15-c15-sql25-gorm20-20261118",
+        "frontendVersion": "frontend-case-stream-r17@whole47-html-v1",
+        "qualityVersion": "five-axis-b25-f20-mc25-a15-m15-backend7-sql25-gorm20-mainline-c2c3-cube-once-half-up-20261130"
+      },
+      "source_configuration_publication_sha256": "sha256:5cb5dd7a52bb45a3bf5b91d6c01abc1db3f3167b6681baf2e4fcfda317035be0",
+      "source_backend_completion_date": "2026-12-19T01:43:57.004607Z",
+      "source_backend_completion_date_scope": "Backend component only; not a whole-suite evaluation date"
+    },
+    {
+      "model": {
+        "id": "round4-code-modeldial-69022c1a5b317fa38ca7",
+        "name": "Gemini 4 Neon",
+        "provider": "Google",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 65.22,
+      "source_id": "round4-code-modeldial-coding-v3",
+      "evaluation_date": null,
+      "source_model_name": "Gemini 4 Neon",
+      "source_model_id": "google/gemini-4-neon",
+      "source_candidate_id": "openrouter:google/gemini-4-neon:xhigh",
+      "source_connection_id": "openrouter",
+      "source_reasoning_mode": "Literal publisher raw reasoning_effort; separate enable flag undisclosed",
+      "source_effort_display": "xhigh",
+      "protocol": {
+        "harness": "ModelDial private evaluator; native source connection openrouter; exact agent revision undisclosed",
+        "split": "Current complete Coding v3 five-axis mainline suite; fixed published25/20/25/15/15weights",
+        "tool_access": "Publisher source-native engineering tool access; no tasks executed by this repository",
+        "budget": "Publisher source settings; per-task limits and repeat counts not fully disclosed"
+      },
+      "source_component_scores": {
+        "backend_score": 58.494,
+        "frontend_score": 70.19556836139877,
+        "mainline_closure_score": 86.81,
+        "aesthetic_score": 40,
+        "maintainability_score": 59
+      },
+      "source_component_versions": {
+        "backendVersion": "backend-seven-r1-b10-r10-ci5-t15-c15-sql25-gorm20-20261118",
+        "frontendVersion": null,
+        "qualityVersion": "five-axis-b30-f15-k25-a15-m15-backend7-sql25-gorm20-claudeplus5-cube-once-half-up-20261118-targeted-aesthetic-v3-20261119-neon-xhigh-adoption-v1"
+      },
+      "source_configuration_publication_sha256": null,
+      "source_backend_completion_date": null,
+      "source_backend_completion_date_scope": "Backend component only; not a whole-suite evaluation date"
+    }
+  ]
+}

@@ -1,0 +1,478 @@
+{
+  "schema_version": 1,
+  "id": "convex-coding-no-guidelines-current",
+  "family_id": "convex-coding-evals",
+  "name": "Convex Coding Evals — No guidelines",
+  "version": "124-eval version 32c305f646a2a7502c4112e31ed48f5cb36f022650b026fac526a2e8a8c78453",
+  "description": "Official Convex published totalScore, averaged over its recorded runs, on one exact 124-eval benchmark revision. Uses no_guidelines: no supplied guidelines and no web access. Only scores that match this selected revision are included; no prior-version fallback scores. Source runCount, latestRunTime, model IDs and standard errors are retained. Reasoning effort is undisclosed. Data came from the website public read-only runs:leaderboardScores query, not a benchmark run. All exact requested28-cohort releases measured on the same124-eval revision are retained.",
+  "category": "Coding and software engineering",
+  "homepage": "https://www.convex.dev/evals/coding/no-guidelines",
+  "status": "collected",
+  "metric": {
+    "name": "Published totalScore",
+    "unit": "fraction",
+    "higher_is_better": true,
+    "min": 0,
+    "max": 1
+  },
+  "activity": {
+    "date": "2026-12-19",
+    "evidence_url": "https://www.convex.dev/evals/coding/no-guidelines",
+    "kind": "source_published_evaluation_update"
+  },
+  "sources": [
+    {
+      "id": "convex-current-score-query",
+      "url": "https://fabulous-panther-525.convex.cloud/api/query",
+      "retrieved_at": "2026-12-19T06:57:50.615424+00:00",
+      "license": "unknown; published aggregate score metadata",
+      "source_sha256": "dc3c83567a143b8bd5e55f693aefbff50efd518affdfabb8a85a7fd8b42f336a",
+      "read_only_request": {
+        "method": "POST",
+        "body": {
+          "path": "runs:leaderboardScores",
+          "args": {
+            "experiment": "no_guidelines"
+          },
+          "format": "json"
+        }
+      },
+      "retrieved_bytes": 65637,
+      "attribution": "Source: fabulous-panther-525.convex.cloud"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "full50-code-bae0986d2b5c02e1d23c",
+        "name": "anthropic/claude-fable-5.2",
+        "provider": "Anthropic",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 0.9612903225806452,
+      "source_id": "convex-current-score-query",
+      "evaluation_date": "2026-12-13",
+      "source_preferred": true,
+      "protocol": {
+        "harness": "Official Convex coding evaluator; no_guidelines",
+        "split": "Same 124-eval version 32c305f646a2a7502c4112e31ed48f5cb36f022650b026fac526a2e8a8c78453",
+        "tool_access": "Source-published benchmark protocol",
+        "budget": "undisclosed unless stated in source metadata"
+      },
+      "source_model_id": "k57a21gmpr4586nyz9y57cydmh8hxt73",
+      "source_run_count": 5.0,
+      "source_latest_run_id": "jn73txh61n4g59ys41rewsg9an8m0svf",
+      "source_latest_run_time": 1797135233137.8494,
+      "source_benchmark_version": "32c305f646a2a7502c4112e31ed48f5cb36f022650b026fac526a2e8a8c78453",
+      "reported_standard_error": 0.006034931268990223
+    },
+    {
+      "model": {
+        "id": "full50-code-4219d597a5d075128a67",
+        "name": "openai/gpt-6.3-astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 0.9112903225806451,
+      "source_id": "convex-current-score-query",
+      "evaluation_date": "2026-12-19",
+      "source_preferred": true,
+      "protocol": {
+        "harness": "Official Convex coding evaluator; no_guidelines",
+        "split": "Same 124-eval version 32c305f646a2a7502c4112e31ed48f5cb36f022650b026fac526a2e8a8c78453",
+        "tool_access": "Source-published benchmark protocol",
+        "budget": "undisclosed unless stated in source metadata"
+      },
+      "source_model_id": "k571zvv69dxfw4gx0ff5kfq9pd8m2wsn",
+      "source_run_count": 3.0,
+      "source_latest_run_id": "jn763gwx5cfxfjds5q5sgrr2w18mdczt",
+      "source_latest_run_time": 1797645919064.544,
+      "source_benchmark_version": "32c305f646a2a7502c4112e31ed48f5cb36f022650b026fac526a2e8a8c78453",
+      "reported_standard_error": 0.0
+    },
+    {
+      "model": {
+        "id": "full50-code-4f97e461ca8384df9475",
+        "name": "anthropic/claude-opus-5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 0.9086021505376344,
+      "source_id": "convex-current-score-query",
+      "evaluation_date": "2026-12-14",
+      "source_preferred": true,
+      "protocol": {
+        "harness": "Official Convex coding evaluator; no_guidelines",
+        "split": "Same 124-eval version 32c305f646a2a7502c4112e31ed48f5cb36f022650b026fac526a2e8a8c78453",
+        "tool_access": "Source-published benchmark protocol",
+        "budget": "undisclosed unless stated in source metadata"
+      },
+      "source_model_id": "k574aeqcx9pax3fs0s4xj7f3dx8excbt",
+      "source_run_count": 3.0,
+      "source_latest_run_id": "jn736a2yvy938vezkc028dprfd8m2st6",
+      "source_latest_run_time": 1797207233116.0703,
+      "source_benchmark_version": "32c305f646a2a7502c4112e31ed48f5cb36f022650b026fac526a2e8a8c78453",
+      "reported_standard_error": 0.007603298722435988
+    },
+    {
+      "model": {
+        "id": "full50-code-8cc1c1c74c3df14534f7",
+        "name": "google/gemini-4-neon",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 0.907258064516129,
+      "source_id": "convex-current-score-query",
+      "evaluation_date": "2026-12-15",
+      "source_preferred": true,
+      "protocol": {
+        "harness": "Official Convex coding evaluator; no_guidelines",
+        "split": "Same 124-eval version 32c305f646a2a7502c4112e31ed48f5cb36f022650b026fac526a2e8a8c78453",
+        "tool_access": "Source-published benchmark protocol",
+        "budget": "undisclosed unless stated in source metadata"
+      },
+      "source_model_id": "k57e7bedsg801mbzza0px2rmwn8jwq57",
+      "source_run_count": 6.0,
+      "source_latest_run_id": "jn7d0ampnftc27r3beq8h883rh8m509r",
+      "source_latest_run_time": 1797322035350.3623,
+      "source_benchmark_version": "32c305f646a2a7502c4112e31ed48f5cb36f022650b026fac526a2e8a8c78453",
+      "reported_standard_error": 0.007721186352873687
+    },
+    {
+      "model": {
+        "id": "full50-code-ec0a719fb35a0491c666",
+        "name": "google/gemini-4-carbon",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 0.8897849462365591,
+      "source_id": "convex-current-score-query",
+      "evaluation_date": "2026-11-26",
+      "source_preferred": true,
+      "protocol": {
+        "harness": "Official Convex coding evaluator; no_guidelines",
+        "split": "Same 124-eval version 32c305f646a2a7502c4112e31ed48f5cb36f022650b026fac526a2e8a8c78453",
+        "tool_access": "Source-published benchmark protocol",
+        "budget": "undisclosed unless stated in source metadata"
+      },
+      "source_model_id": "k579xn5x3ck08y2cb0v57tm4zx8j1qpe",
+      "source_run_count": 3.0,
+      "source_latest_run_id": "jn76qmxffexemc07sqgt22tyjn8jzwzz",
+      "source_latest_run_time": 1795709149173.4382,
+      "source_benchmark_version": "32c305f646a2a7502c4112e31ed48f5cb36f022650b026fac526a2e8a8c78453",
+      "reported_standard_error": 0.003801649361217994
+    },
+    {
+      "model": {
+        "id": "full50-code-c7975e41074115063ed0",
+        "name": "openai/gpt-6.2-sol",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 0.8780241935483871,
+      "source_id": "convex-current-score-query",
+      "evaluation_date": "2026-12-14",
+      "source_preferred": true,
+      "protocol": {
+        "harness": "Official Convex coding evaluator; no_guidelines",
+        "split": "Same 124-eval version 32c305f646a2a7502c4112e31ed48f5cb36f022650b026fac526a2e8a8c78453",
+        "tool_access": "Source-published benchmark protocol",
+        "budget": "undisclosed unless stated in source metadata"
+      },
+      "source_model_id": "k5775nca7k9zrk8r480198dbr58jfrrt",
+      "source_run_count": 8.0,
+      "source_latest_run_id": "jn717xmz317bkwyarf873yg4ns8m3adc",
+      "source_latest_run_time": 1797221228654.4775,
+      "source_benchmark_version": "32c305f646a2a7502c4112e31ed48f5cb36f022650b026fac526a2e8a8c78453",
+      "reported_standard_error": 0.01238730416073034
+    },
+    {
+      "model": {
+        "id": "full50-code-ed9ad35d333845cd433a",
+        "name": "deepseek/deepseek-v4.1-flash-1214",
+        "provider": "DeepSeek",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 0.7258064516129034,
+      "source_id": "convex-current-score-query",
+      "evaluation_date": "2026-12-18",
+      "source_preferred": true,
+      "protocol": {
+        "harness": "Official Convex coding evaluator; no_guidelines",
+        "split": "Same 124-eval version 32c305f646a2a7502c4112e31ed48f5cb36f022650b026fac526a2e8a8c78453",
+        "tool_access": "Source-published benchmark protocol",
+        "budget": "undisclosed unless stated in source metadata"
+      },
+      "source_model_id": "k57ca2kkb9k68bnr6x663g4mxn8m5tyq",
+      "source_run_count": 3.0,
+      "source_latest_run_id": "jn72mcbferpdx7dapzh1793m758ma1yv",
+      "source_latest_run_time": 1797552670365.466,
+      "source_benchmark_version": "32c305f646a2a7502c4112e31ed48f5cb36f022650b026fac526a2e8a8c78453",
+      "reported_standard_error": 0.02633859938476533
+    },
+    {
+      "model": {
+        "id": "full50-code-e5a2bf92b2e9651ca5ca",
+        "name": "moonshotai/kimi-k3.1-pro",
+        "provider": "Moonshot AI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 0.6774193548387097,
+      "source_id": "convex-current-score-query",
+      "evaluation_date": "2026-12-18",
+      "source_preferred": true,
+      "protocol": {
+        "harness": "Official Convex coding evaluator; no_guidelines",
+        "split": "Same 124-eval version 32c305f646a2a7502c4112e31ed48f5cb36f022650b026fac526a2e8a8c78453",
+        "tool_access": "Source-published benchmark protocol",
+        "budget": "undisclosed unless stated in source metadata"
+      },
+      "source_model_id": "k5736cqhy8m30xg3qfterr3m0n8h3nnb",
+      "source_run_count": 5.0,
+      "source_latest_run_id": "jn79384shgrpaa94e190kxmfc18margr",
+      "source_latest_run_time": 1797595558074.945,
+      "source_benchmark_version": "32c305f646a2a7502c4112e31ed48f5cb36f022650b026fac526a2e8a8c78453",
+      "reported_standard_error": 0.017668469596940878
+    },
+    {
+      "model": {
+        "id": "full50-cohort28-4bb17f7aa3ca84a573b2",
+        "name": "openai/gpt-6.1-terra",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 0.8790322580645161,
+      "source_id": "convex-current-score-query",
+      "evaluation_date": "2026-12-03",
+      "source_preferred": true,
+      "protocol": {
+        "harness": "Official Convex coding evaluator; no_guidelines",
+        "split": "Same 124-eval version 32c305f646a2a7502c4112e31ed48f5cb36f022650b026fac526a2e8a8c78453",
+        "tool_access": "Source-published benchmark protocol",
+        "budget": "undisclosed unless stated in source metadata"
+      },
+      "source_model_id": "k57cz6xgrt2z0z2wh2d3y0wdc58k9tvf",
+      "source_run_count": 1.0,
+      "source_latest_run_id": "jn7e78zg5b6exr3fns3m7c8d998kcmva",
+      "source_latest_run_time": 1796286238164.0498,
+      "source_benchmark_version": "32c305f646a2a7502c4112e31ed48f5cb36f022650b026fac526a2e8a8c78453",
+      "reported_standard_error": 0.0
+    },
+    {
+      "model": {
+        "id": "full50-cohort28-79541afcba405686c2c2",
+        "name": "anthropic/claude-sonnet-5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 0.8548387096774194,
+      "source_id": "convex-current-score-query",
+      "evaluation_date": "2026-12-13",
+      "source_preferred": true,
+      "protocol": {
+        "harness": "Official Convex coding evaluator; no_guidelines",
+        "split": "Same 124-eval version 32c305f646a2a7502c4112e31ed48f5cb36f022650b026fac526a2e8a8c78453",
+        "tool_access": "Source-published benchmark protocol",
+        "budget": "undisclosed unless stated in source metadata"
+      },
+      "source_model_id": "k574hgbh7cacbze5d25y8a9bx18f93jc",
+      "source_run_count": 4.0,
+      "source_latest_run_id": "jn73vbdky12skma2b3vevc4ssx8m0h8b",
+      "source_latest_run_time": 1797134789379.7932,
+      "source_benchmark_version": "32c305f646a2a7502c4112e31ed48f5cb36f022650b026fac526a2e8a8c78453",
+      "reported_standard_error": 0.02208558699617603
+    },
+    {
+      "model": {
+        "id": "full50-cohort28-6f2e36a4a2dbcf8e4041",
+        "name": "anthropic/claude-haiku-5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 0.7923387096774193,
+      "source_id": "convex-current-score-query",
+      "evaluation_date": "2026-12-19",
+      "source_preferred": true,
+      "protocol": {
+        "harness": "Official Convex coding evaluator; no_guidelines",
+        "split": "Same 124-eval version 32c305f646a2a7502c4112e31ed48f5cb36f022650b026fac526a2e8a8c78453",
+        "tool_access": "Source-published benchmark protocol",
+        "budget": "undisclosed unless stated in source metadata"
+      },
+      "source_model_id": "k5733jw7vp362m6771a6vtt1r18fwy15",
+      "source_run_count": 4.0,
+      "source_latest_run_id": "jn74b1e2vsr6wca9ay632388zx8mcs0j",
+      "source_latest_run_time": 1797645921219.1045,
+      "source_benchmark_version": "32c305f646a2a7502c4112e31ed48f5cb36f022650b026fac526a2e8a8c78453",
+      "reported_standard_error": 0.014398041186578356
+    },
+    {
+      "model": {
+        "id": "full50-cohort28-f5cebace6d5c8c7f17ef",
+        "name": "meta/muse-wonder",
+        "provider": "Meta",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 0.784274193548387,
+      "source_id": "convex-current-score-query",
+      "evaluation_date": "2026-12-16",
+      "source_preferred": true,
+      "protocol": {
+        "harness": "Official Convex coding evaluator; no_guidelines",
+        "split": "Same 124-eval version 32c305f646a2a7502c4112e31ed48f5cb36f022650b026fac526a2e8a8c78453",
+        "tool_access": "Source-published benchmark protocol",
+        "budget": "undisclosed unless stated in source metadata"
+      },
+      "source_model_id": "k57dfvgr9s55pasmkfxa1wnrzh8g4h0v",
+      "source_run_count": 4.0,
+      "source_latest_run_id": "jn73fdqw2a04ns2ee4w9pbpvb18m64ss",
+      "source_latest_run_time": 1797437069496.2114,
+      "source_benchmark_version": "32c305f646a2a7502c4112e31ed48f5cb36f022650b026fac526a2e8a8c78453",
+      "reported_standard_error": 0.010476113755456911
+    },
+    {
+      "model": {
+        "id": "full50-cohort28-991d790e233cf01b8bd1",
+        "name": "x-ai/grok-4.7",
+        "provider": "SpaceXAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 0.7741935483870968,
+      "source_id": "convex-current-score-query",
+      "evaluation_date": "2026-12-15",
+      "source_preferred": true,
+      "protocol": {
+        "harness": "Official Convex coding evaluator; no_guidelines",
+        "split": "Same 124-eval version 32c305f646a2a7502c4112e31ed48f5cb36f022650b026fac526a2e8a8c78453",
+        "tool_access": "Source-published benchmark protocol",
+        "budget": "undisclosed unless stated in source metadata"
+      },
+      "source_model_id": "k575946jzvrcgrpm5jq5w729ad8evdne",
+      "source_run_count": 1.0,
+      "source_latest_run_id": "jn756xwgrhqxmyesq7c1yg0s918m502w",
+      "source_latest_run_time": 1797377947314.884,
+      "source_benchmark_version": "32c305f646a2a7502c4112e31ed48f5cb36f022650b026fac526a2e8a8c78453",
+      "reported_standard_error": 0.0
+    },
+    {
+      "model": {
+        "id": "full50-cohort28-d82c495312d2e9cf9732",
+        "name": "thinkingmachines/inkling-2-small",
+        "provider": "Thinking Machines",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 0.7016129032258064,
+      "source_id": "convex-current-score-query",
+      "evaluation_date": "2026-12-13",
+      "source_preferred": true,
+      "protocol": {
+        "harness": "Official Convex coding evaluator; no_guidelines",
+        "split": "Same 124-eval version 32c305f646a2a7502c4112e31ed48f5cb36f022650b026fac526a2e8a8c78453",
+        "tool_access": "Source-published benchmark protocol",
+        "budget": "undisclosed unless stated in source metadata"
+      },
+      "source_model_id": "k57563998w1wjm3f7p0g0dpmr98k8mbk",
+      "source_run_count": 5.0,
+      "source_latest_run_id": "jn70qy9yfpx2skr0jqd0shnkz98m1nny",
+      "source_latest_run_time": 1797135456869.4153,
+      "source_benchmark_version": "32c305f646a2a7502c4112e31ed48f5cb36f022650b026fac526a2e8a8c78453",
+      "reported_standard_error": 0.02600728305902759
+    },
+    {
+      "model": {
+        "id": "full50-cohort28-58acdae3c7c68794ad8f",
+        "name": "openai/gpt-6-luna",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 0.6774193548387097,
+      "source_id": "convex-current-score-query",
+      "evaluation_date": "2026-12-14",
+      "source_preferred": true,
+      "protocol": {
+        "harness": "Official Convex coding evaluator; no_guidelines",
+        "split": "Same 124-eval version 32c305f646a2a7502c4112e31ed48f5cb36f022650b026fac526a2e8a8c78453",
+        "tool_access": "Source-published benchmark protocol",
+        "budget": "undisclosed unless stated in source metadata"
+      },
+      "source_model_id": "k571y99fydb949d4jchr3khc8h8exc8v",
+      "source_run_count": 4.0,
+      "source_latest_run_id": "jn73mrat25wqe916z0b6s62gns8m3hae",
+      "source_latest_run_time": 1797207717215.5017,
+      "source_benchmark_version": "32c305f646a2a7502c4112e31ed48f5cb36f022650b026fac526a2e8a8c78453",
+      "reported_standard_error": 0.020560562554809654
+    },
+    {
+      "model": {
+        "id": "full50-cohort28-9efcd49d6889a507b079",
+        "name": "meta/muse-ember-1.1",
+        "provider": "Meta",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 0.6048387096774194,
+      "source_id": "convex-current-score-query",
+      "evaluation_date": "2026-12-19",
+      "source_preferred": true,
+      "protocol": {
+        "harness": "Official Convex coding evaluator; no_guidelines",
+        "split": "Same 124-eval version 32c305f646a2a7502c4112e31ed48f5cb36f022650b026fac526a2e8a8c78453",
+        "tool_access": "Source-published benchmark protocol",
+        "budget": "undisclosed unless stated in source metadata"
+      },
+      "source_model_id": "k573pwnjzge8ykzm26r9d8yhw58mcwyf",
+      "source_run_count": 1.0,
+      "source_latest_run_id": "jn7a5ksfxpk8qf7j0gv3p7y3tn8mc4h9",
+      "source_latest_run_time": 1797646921839.9954,
+      "source_benchmark_version": "32c305f646a2a7502c4112e31ed48f5cb36f022650b026fac526a2e8a8c78453",
+      "reported_standard_error": 0.0
+    },
+    {
+      "model": {
+        "id": "full50-cohort28-4d8e125a3fa0e65b84f7",
+        "name": "z-ai/glm-5.4",
+        "provider": "Z.ai",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 0.39919354838709675,
+      "source_id": "convex-current-score-query",
+      "evaluation_date": "2026-12-16",
+      "source_preferred": true,
+      "protocol": {
+        "harness": "Official Convex coding evaluator; no_guidelines",
+        "split": "Same 124-eval version 32c305f646a2a7502c4112e31ed48f5cb36f022650b026fac526a2e8a8c78453",
+        "tool_access": "Source-published benchmark protocol",
+        "budget": "undisclosed unless stated in source metadata"
+      },
+      "source_model_id": "k575hh8tp7tjj2qzyar9dej9ys8kqcv7",
+      "source_run_count": 4.0,
+      "source_latest_run_id": "jn775wn244t4z6809s15bnsw618m7rh2",
+      "source_latest_run_time": 1797422775317.1873,
+      "source_benchmark_version": "32c305f646a2a7502c4112e31ed48f5cb36f022650b026fac526a2e8a8c78453",
+      "reported_standard_error": 0.034451628005312616
+    },
+    {
+      "model": {
+        "id": "full50-cohort28-dc27eface5772fcc0b05",
+        "name": "qwen/qwen4-35b-a3b",
+        "provider": "Alibaba",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 0.3225806451612903,
+      "source_id": "convex-current-score-query",
+      "evaluation_date": "2026-12-17",
+      "source_preferred": true,
+      "protocol": {
+        "harness": "Official Convex coding evaluator; no_guidelines",
+        "split": "Same 124-eval version 32c305f646a2a7502c4112e31ed48f5cb36f022650b026fac526a2e8a8c78453",
+        "tool_access": "Source-published benchmark protocol",
+        "budget": "undisclosed unless stated in source metadata"
+      },
+      "source_model_id": "k5751pm7m853qdtxx19cnezfsn8m3855",
+      "source_run_count": 2.0,
+      "source_latest_run_id": "jn75sc5046mcgv173rd7hms94n8m86e2",
+      "source_latest_run_time": 1797494770205.376,
+      "source_benchmark_version": "32c305f646a2a7502c4112e31ed48f5cb36f022650b026fac526a2e8a8c78453",
+      "reported_standard_error": 0.0
+    }
+  ]
+}

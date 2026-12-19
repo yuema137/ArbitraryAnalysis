@@ -1,0 +1,905 @@
+{
+  "schema_version": 1,
+  "id": "agent-arena-native-source-gauge-20261218",
+  "family_id": "agent-arena",
+  "name": "Agent Arena — aggregate IPS score",
+  "version": "Leaderboard published 2026-12-18; lmarena-ai/leaderboard-dataset revision 89fca2b172af, subset agent, split latest",
+  "description": "Agent Arena aggregate leaderboard from randomized real Agent Mode user sessions, taken from LMArena's official CC BY 4.0 Hugging Face dataset (subset 'agent', split 'latest', category 'overall', published 2026-12-18). The dataset publishes the raw IPS score (τ̂, a signed treatment-effect estimate with 95% interval), not the anchored publisher index (about 1000-1450) used by the previous version of this card, so the metric is changed accordingly. It is not a success rate. The fixed logistic with center 0 (zero estimated effect) and scale 0.1 is a declared utility fixed by unit convention, not fitted to observed scores. Each published model/effort row is kept; several releases appear at more than one effort. Sub-signal subsets are not separate families.",
+  "category": "General agents",
+  "homepage": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
+  "status": "collected",
+  "metric": {
+    "name": "Agent Arena aggregate IPS score (tau-hat)",
+    "unit": "IPS effect estimate",
+    "higher_is_better": true,
+    "min": null,
+    "max": null,
+    "normalization": {
+      "kind": "fixed_logistic",
+      "center": 0,
+      "scale": 0.1
+    }
+  },
+  "activity": {
+    "date": "2026-12-18",
+    "evidence_url": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
+    "kind": "leaderboard_publish_date_in_official_dataset"
+  },
+  "sources": [
+    {
+      "id": "lmarena-agent-latest",
+      "url": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/agent/latest-00000-of-00001.parquet",
+      "retrieved_at": "2026-12-19T20:57:56Z",
+      "license": "CC BY 4.0 (dataset card license: cc-by-4.0)",
+      "source_sha256": "da9088f9c0744f31683f1e7c6e864c4f17b2991b9ef5be4e4bea94818344dfa4",
+      "retrieved_bytes": 12128,
+      "attribution": "LMArena, lmarena-ai/leaderboard-dataset (CC BY 4.0), https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset"
+    }
+  ],
+  "collection_notes": [
+    "Schema per the dataset card: score = IPS score (τ̂); score_ci_lower/upper = 95% bounds; session_count = distinct sessions (aggregate subset only).",
+    "DeepSeek-V4.1-Flash-20261214 and -20261017 are distinct rows; only 20261214 is mapped to the default DeepSeek V4.1 Flash 1214.",
+    "Default releases appear at: Claude Fable 5.2 max; GPT-6.3 Astra max and medium; Claude Opus 5.5 max and high; Gemini 4 Neon xhigh; Gemini 4 Carbon high; GPT-6.2 Sol max; Kimi K3.1 Pro max; DeepSeek V4.1 Flash 1214 max.",
+    "No arena.ai web pages or APIs were used."
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "claude-fable-5-2",
+        "name": "Claude Fable 5.2 (max)",
+        "provider": "Anthropic",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "Claude Fable 5.2 (Max)",
+      "value": 0.3463308613578665,
+      "source_id": "lmarena-agent-latest",
+      "evaluation_date": null,
+      "source_score_ci95": [
+        0.3233417343463034,
+        0.3693199883694296
+      ],
+      "source_session_count": 15564,
+      "source_observation_count": 802966,
+      "source_rank": 1,
+      "source_leaderboard_publish_date": "2026-12-18",
+      "protocol": {
+        "harness": "Arena Agent Mode, live user sessions; IPS (inverse propensity score) aggregate across Agent Arena signals",
+        "split": "Agent Arena aggregate subset, category overall, leaderboard published 2026-12-18",
+        "tool_access": "Arena Agent Mode tools",
+        "budget": "Effort as published in the model name; task budgets undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "gpt-6-3-astra",
+        "name": "GPT-6.3 Astra (max)",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "GPT-6.3 Astra (Max)",
+      "value": 0.2937238677997259,
+      "source_id": "lmarena-agent-latest",
+      "evaluation_date": null,
+      "source_score_ci95": [
+        0.26831217259076884,
+        0.319135563008683
+      ],
+      "source_session_count": 9309,
+      "source_observation_count": 409653,
+      "source_rank": 2,
+      "source_leaderboard_publish_date": "2026-12-18",
+      "protocol": {
+        "harness": "Arena Agent Mode, live user sessions; IPS (inverse propensity score) aggregate across Agent Arena signals",
+        "split": "Agent Arena aggregate subset, category overall, leaderboard published 2026-12-18",
+        "tool_access": "Arena Agent Mode tools",
+        "budget": "Effort as published in the model name; task budgets undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "claude-opus-5-5",
+        "name": "Claude Opus 5.5 (max)",
+        "provider": "Anthropic",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "Claude Opus 5.5 (Max)",
+      "value": 0.2754998902311716,
+      "source_id": "lmarena-agent-latest",
+      "evaluation_date": null,
+      "source_score_ci95": [
+        0.2489579299855725,
+        0.3020418504767707
+      ],
+      "source_session_count": 11163,
+      "source_observation_count": 162077,
+      "source_rank": 3,
+      "source_leaderboard_publish_date": "2026-12-18",
+      "protocol": {
+        "harness": "Arena Agent Mode, live user sessions; IPS (inverse propensity score) aggregate across Agent Arena signals",
+        "split": "Agent Arena aggregate subset, category overall, leaderboard published 2026-12-18",
+        "tool_access": "Arena Agent Mode tools",
+        "budget": "Effort as published in the model name; task budgets undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "gemini-4-neon",
+        "name": "Gemini 4 Neon (xhigh)",
+        "provider": "Google",
+        "reasoning_effort": "xhigh"
+      },
+      "source_model_name": "Gemini 4 Neon (xHigh)",
+      "value": 0.24004560860151722,
+      "source_id": "lmarena-agent-latest",
+      "evaluation_date": null,
+      "source_score_ci95": [
+        0.22377486898995824,
+        0.2563163482130762
+      ],
+      "source_session_count": 15775,
+      "source_observation_count": 554521,
+      "source_rank": 4,
+      "source_leaderboard_publish_date": "2026-12-18",
+      "protocol": {
+        "harness": "Arena Agent Mode, live user sessions; IPS (inverse propensity score) aggregate across Agent Arena signals",
+        "split": "Agent Arena aggregate subset, category overall, leaderboard published 2026-12-18",
+        "tool_access": "Arena Agent Mode tools",
+        "budget": "Effort as published in the model name; task budgets undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "gemini-4-carbon",
+        "name": "Gemini 4 Carbon (high)",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "source_model_name": "Gemini 4 Carbon (High)",
+      "value": 0.21219795127767288,
+      "source_id": "lmarena-agent-latest",
+      "evaluation_date": null,
+      "source_score_ci95": [
+        0.20435600748881524,
+        0.22003989506653052
+      ],
+      "source_session_count": 65446,
+      "source_observation_count": 802615,
+      "source_rank": 5,
+      "source_leaderboard_publish_date": "2026-12-18",
+      "protocol": {
+        "harness": "Arena Agent Mode, live user sessions; IPS (inverse propensity score) aggregate across Agent Arena signals",
+        "split": "Agent Arena aggregate subset, category overall, leaderboard published 2026-12-18",
+        "tool_access": "Arena Agent Mode tools",
+        "budget": "Effort as published in the model name; task budgets undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "agent-arena-gpt-6-3-astra-medium",
+        "name": "GPT-6.3 Astra (medium)",
+        "provider": "OpenAI",
+        "reasoning_effort": "medium"
+      },
+      "source_model_name": "GPT-6.3 Astra (Medium)",
+      "value": 0.21140420992946068,
+      "source_id": "lmarena-agent-latest",
+      "evaluation_date": null,
+      "source_score_ci95": [
+        0.18687517461034275,
+        0.23593324524857862
+      ],
+      "source_session_count": 5874,
+      "source_observation_count": 202429,
+      "source_rank": 6,
+      "source_leaderboard_publish_date": "2026-12-18",
+      "protocol": {
+        "harness": "Arena Agent Mode, live user sessions; IPS (inverse propensity score) aggregate across Agent Arena signals",
+        "split": "Agent Arena aggregate subset, category overall, leaderboard published 2026-12-18",
+        "tool_access": "Arena Agent Mode tools",
+        "budget": "Effort as published in the model name; task budgets undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "claude-sonnet-5-5",
+        "name": "Claude Sonnet 5.5 (max)",
+        "provider": "Anthropic",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "Claude Sonnet 5.5 (Max)",
+      "value": 0.18648506403732235,
+      "source_id": "lmarena-agent-latest",
+      "evaluation_date": null,
+      "source_score_ci95": [
+        0.14780861306147822,
+        0.22516151501316647
+      ],
+      "source_session_count": 6902,
+      "source_observation_count": 85347,
+      "source_rank": 7,
+      "source_leaderboard_publish_date": "2026-12-18",
+      "protocol": {
+        "harness": "Arena Agent Mode, live user sessions; IPS (inverse propensity score) aggregate across Agent Arena signals",
+        "split": "Agent Arena aggregate subset, category overall, leaderboard published 2026-12-18",
+        "tool_access": "Arena Agent Mode tools",
+        "budget": "Effort as published in the model name; task budgets undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "agent-arena-claude-opus-5-5-high",
+        "name": "Claude Opus 5.5 (high)",
+        "provider": "Anthropic",
+        "reasoning_effort": "high"
+      },
+      "source_model_name": "Claude Opus 5.5 (High)",
+      "value": 0.18397011402177596,
+      "source_id": "lmarena-agent-latest",
+      "evaluation_date": null,
+      "source_score_ci95": [
+        0.1692047141815395,
+        0.1987355138620124
+      ],
+      "source_session_count": 22418,
+      "source_observation_count": 479840,
+      "source_rank": 8,
+      "source_leaderboard_publish_date": "2026-12-18",
+      "protocol": {
+        "harness": "Arena Agent Mode, live user sessions; IPS (inverse propensity score) aggregate across Agent Arena signals",
+        "split": "Agent Arena aggregate subset, category overall, leaderboard published 2026-12-18",
+        "tool_access": "Arena Agent Mode tools",
+        "budget": "Effort as published in the model name; task budgets undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "gemini-4-hydrogen",
+        "name": "Gemini 4 Hydrogen (xhigh)",
+        "provider": "Google",
+        "reasoning_effort": "xhigh"
+      },
+      "source_model_name": "Gemini 4 Hydrogen (xHigh)",
+      "value": 0.16298623325132655,
+      "source_id": "lmarena-agent-latest",
+      "evaluation_date": null,
+      "source_score_ci95": [
+        0.14815357751480704,
+        0.17781888898784606
+      ],
+      "source_session_count": 18162,
+      "source_observation_count": 598742,
+      "source_rank": 10,
+      "source_leaderboard_publish_date": "2026-12-18",
+      "protocol": {
+        "harness": "Arena Agent Mode, live user sessions; IPS (inverse propensity score) aggregate across Agent Arena signals",
+        "split": "Agent Arena aggregate subset, category overall, leaderboard published 2026-12-18",
+        "tool_access": "Arena Agent Mode tools",
+        "budget": "Effort as published in the model name; task budgets undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "agent-arena-gpt-6-2-astra-max",
+        "name": "GPT-6.2 Astra (max)",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "GPT-6.2 Astra (Max)",
+      "value": 0.14464591106592758,
+      "source_id": "lmarena-agent-latest",
+      "evaluation_date": null,
+      "source_score_ci95": [
+        0.1272382981366126,
+        0.16205352399524256
+      ],
+      "source_session_count": 13162,
+      "source_observation_count": 615624,
+      "source_rank": 13,
+      "source_leaderboard_publish_date": "2026-12-18",
+      "protocol": {
+        "harness": "Arena Agent Mode, live user sessions; IPS (inverse propensity score) aggregate across Agent Arena signals",
+        "split": "Agent Arena aggregate subset, category overall, leaderboard published 2026-12-18",
+        "tool_access": "Arena Agent Mode tools",
+        "budget": "Effort as published in the model name; task budgets undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "gpt-6-1-terra",
+        "name": "GPT-6.1 Terra (max)",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "GPT-6.1 Terra (Max)",
+      "value": 0.1321314536955319,
+      "source_id": "lmarena-agent-latest",
+      "evaluation_date": null,
+      "source_score_ci95": [
+        0.12141908582990403,
+        0.14284382156115974
+      ],
+      "source_session_count": 34872,
+      "source_observation_count": 1328998,
+      "source_rank": 14,
+      "source_leaderboard_publish_date": "2026-12-18",
+      "protocol": {
+        "harness": "Arena Agent Mode, live user sessions; IPS (inverse propensity score) aggregate across Agent Arena signals",
+        "split": "Agent Arena aggregate subset, category overall, leaderboard published 2026-12-18",
+        "tool_access": "Arena Agent Mode tools",
+        "budget": "Effort as published in the model name; task budgets undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "agent-arena-claude-sonnet-5-5-high",
+        "name": "Claude Sonnet 5.5 (high)",
+        "provider": "Anthropic",
+        "reasoning_effort": "high"
+      },
+      "source_model_name": "Claude Sonnet 5.5 (High)",
+      "value": 0.1277145350462177,
+      "source_id": "lmarena-agent-latest",
+      "evaluation_date": null,
+      "source_score_ci95": [
+        0.09970209121702281,
+        0.15572697887541256
+      ],
+      "source_session_count": 9867,
+      "source_observation_count": 142268,
+      "source_rank": 16,
+      "source_leaderboard_publish_date": "2026-12-18",
+      "protocol": {
+        "harness": "Arena Agent Mode, live user sessions; IPS (inverse propensity score) aggregate across Agent Arena signals",
+        "split": "Agent Arena aggregate subset, category overall, leaderboard published 2026-12-18",
+        "tool_access": "Arena Agent Mode tools",
+        "budget": "Effort as published in the model name; task budgets undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "agent-arena-gemini-4-argon-high",
+        "name": "Gemini 4 Argon (high)",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "source_model_name": "Gemini 4 Argon (High)",
+      "value": 0.1256672091628174,
+      "source_id": "lmarena-agent-latest",
+      "evaluation_date": null,
+      "source_score_ci95": [
+        0.11498085778665781,
+        0.136353560538977
+      ],
+      "source_session_count": 43873,
+      "source_observation_count": 418660,
+      "source_rank": 17,
+      "source_leaderboard_publish_date": "2026-12-18",
+      "protocol": {
+        "harness": "Arena Agent Mode, live user sessions; IPS (inverse propensity score) aggregate across Agent Arena signals",
+        "split": "Agent Arena aggregate subset, category overall, leaderboard published 2026-12-18",
+        "tool_access": "Arena Agent Mode tools",
+        "budget": "Effort as published in the model name; task budgets undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "gpt-6-2-sol",
+        "name": "GPT-6.2 Sol (max)",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "GPT-6.2 Sol (Max)",
+      "value": 0.11777665317479573,
+      "source_id": "lmarena-agent-latest",
+      "evaluation_date": null,
+      "source_score_ci95": [
+        0.09924162054502347,
+        0.13631168580456798
+      ],
+      "source_session_count": 11949,
+      "source_observation_count": 653514,
+      "source_rank": 18,
+      "source_leaderboard_publish_date": "2026-12-18",
+      "protocol": {
+        "harness": "Arena Agent Mode, live user sessions; IPS (inverse propensity score) aggregate across Agent Arena signals",
+        "split": "Agent Arena aggregate subset, category overall, leaderboard published 2026-12-18",
+        "tool_access": "Arena Agent Mode tools",
+        "budget": "Effort as published in the model name; task budgets undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "agent-arena-minimax-m4-undisclosed",
+        "name": "MiniMax-M4",
+        "provider": "MiniMax",
+        "reasoning_effort": "undisclosed"
+      },
+      "source_model_name": "MiniMax-M4",
+      "value": 0.10953563779766796,
+      "source_id": "lmarena-agent-latest",
+      "evaluation_date": null,
+      "source_score_ci95": [
+        0.09292728617143431,
+        0.12614398942390162
+      ],
+      "source_session_count": 21478,
+      "source_observation_count": 852911,
+      "source_rank": 19,
+      "source_leaderboard_publish_date": "2026-12-18",
+      "protocol": {
+        "harness": "Arena Agent Mode, live user sessions; IPS (inverse propensity score) aggregate across Agent Arena signals",
+        "split": "Agent Arena aggregate subset, category overall, leaderboard published 2026-12-18",
+        "tool_access": "Arena Agent Mode tools",
+        "budget": "Effort as published in the model name; task budgets undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "agent-arena-qwen4-max-xhigh",
+        "name": "Qwen4-Max (xhigh)",
+        "provider": "Alibaba",
+        "reasoning_effort": "xhigh"
+      },
+      "source_model_name": "Qwen4-Max (xHigh)",
+      "value": 0.06390413199899143,
+      "source_id": "lmarena-agent-latest",
+      "evaluation_date": null,
+      "source_score_ci95": [
+        0.04903204619469015,
+        0.07877621780329272
+      ],
+      "source_session_count": 16377,
+      "source_observation_count": 101543,
+      "source_rank": 24,
+      "source_leaderboard_publish_date": "2026-12-18",
+      "protocol": {
+        "harness": "Arena Agent Mode, live user sessions; IPS (inverse propensity score) aggregate across Agent Arena signals",
+        "split": "Agent Arena aggregate subset, category overall, leaderboard published 2026-12-18",
+        "tool_access": "Arena Agent Mode tools",
+        "budget": "Effort as published in the model name; task budgets undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "agent-arena-gpt-6-1-terra-medium",
+        "name": "GPT-6.1 Terra (medium)",
+        "provider": "OpenAI",
+        "reasoning_effort": "medium"
+      },
+      "source_model_name": "GPT-6.1 Terra (Medium)",
+      "value": 0.062110949293964095,
+      "source_id": "lmarena-agent-latest",
+      "evaluation_date": null,
+      "source_score_ci95": [
+        0.05672570036708491,
+        0.06749619822084328
+      ],
+      "source_session_count": 102912,
+      "source_observation_count": 2605183,
+      "source_rank": 25,
+      "source_leaderboard_publish_date": "2026-12-18",
+      "protocol": {
+        "harness": "Arena Agent Mode, live user sessions; IPS (inverse propensity score) aggregate across Agent Arena signals",
+        "split": "Agent Arena aggregate subset, category overall, leaderboard published 2026-12-18",
+        "tool_access": "Arena Agent Mode tools",
+        "budget": "Effort as published in the model name; task budgets undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "mistral-5-0-flash",
+        "name": "Mistral 5 Flash (max)",
+        "provider": "Mistral",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "Mistral 5 Flash (max)",
+      "value": 0.059890868303024335,
+      "source_id": "lmarena-agent-latest",
+      "evaluation_date": null,
+      "source_score_ci95": [
+        0.026642136047751466,
+        0.0931396005582972
+      ],
+      "source_session_count": 4198,
+      "source_observation_count": 109315,
+      "source_rank": 26,
+      "source_leaderboard_publish_date": "2026-12-18",
+      "protocol": {
+        "harness": "Arena Agent Mode, live user sessions; IPS (inverse propensity score) aggregate across Agent Arena signals",
+        "split": "Agent Arena aggregate subset, category overall, leaderboard published 2026-12-18",
+        "tool_access": "Arena Agent Mode tools",
+        "budget": "Effort as published in the model name; task budgets undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "kimi-k3-1-pro-max",
+        "name": "Kimi K3.1 Pro (max)",
+        "provider": "Kimi",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "Kimi K3.1 Pro (Max)",
+      "value": 0.05470614937354221,
+      "source_id": "lmarena-agent-latest",
+      "evaluation_date": null,
+      "source_score_ci95": [
+        0.04261728736364101,
+        0.0667950113834434
+      ],
+      "source_session_count": 22755,
+      "source_observation_count": 259267,
+      "source_rank": 27,
+      "source_leaderboard_publish_date": "2026-12-18",
+      "protocol": {
+        "harness": "Arena Agent Mode, live user sessions; IPS (inverse propensity score) aggregate across Agent Arena signals",
+        "split": "Agent Arena aggregate subset, category overall, leaderboard published 2026-12-18",
+        "tool_access": "Arena Agent Mode tools",
+        "budget": "Effort as published in the model name; task budgets undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "deepseek-v4-1-flash",
+        "name": "DeepSeek V4.1 Flash 1214 (max)",
+        "provider": "DeepSeek",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "DeepSeek-V4.1-Flash-20261214 (Max)",
+      "value": 0.05350894911043772,
+      "source_id": "lmarena-agent-latest",
+      "evaluation_date": null,
+      "source_score_ci95": [
+        0.038561199062893944,
+        0.0684566991579815
+      ],
+      "source_session_count": 16701,
+      "source_observation_count": 612485,
+      "source_rank": 28,
+      "source_leaderboard_publish_date": "2026-12-18",
+      "protocol": {
+        "harness": "Arena Agent Mode, live user sessions; IPS (inverse propensity score) aggregate across Agent Arena signals",
+        "split": "Agent Arena aggregate subset, category overall, leaderboard published 2026-12-18",
+        "tool_access": "Arena Agent Mode tools",
+        "budget": "Effort as published in the model name; task budgets undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "glm-5-4",
+        "name": "GLM-5.4 (max)",
+        "provider": "Z.ai",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "GLM-5.4 (Max)",
+      "value": 0.03358597730677545,
+      "source_id": "lmarena-agent-latest",
+      "evaluation_date": null,
+      "source_score_ci95": [
+        0.014135613825008393,
+        0.0530363407885425
+      ],
+      "source_session_count": 9097,
+      "source_observation_count": 367748,
+      "source_rank": 31,
+      "source_leaderboard_publish_date": "2026-12-18",
+      "protocol": {
+        "harness": "Arena Agent Mode, live user sessions; IPS (inverse propensity score) aggregate across Agent Arena signals",
+        "split": "Agent Arena aggregate subset, category overall, leaderboard published 2026-12-18",
+        "tool_access": "Arena Agent Mode tools",
+        "budget": "Effort as published in the model name; task budgets undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "muse-wonder",
+        "name": "Muse Wonder (max)",
+        "provider": "Meta",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "Muse Wonder (Max)",
+      "value": 0.015804976725923667,
+      "source_id": "lmarena-agent-latest",
+      "evaluation_date": null,
+      "source_score_ci95": [
+        0.0006183193029761884,
+        0.030991634148871145
+      ],
+      "source_session_count": 15126,
+      "source_observation_count": 253872,
+      "source_rank": 32,
+      "source_leaderboard_publish_date": "2026-12-18",
+      "protocol": {
+        "harness": "Arena Agent Mode, live user sessions; IPS (inverse propensity score) aggregate across Agent Arena signals",
+        "split": "Agent Arena aggregate subset, category overall, leaderboard published 2026-12-18",
+        "tool_access": "Arena Agent Mode tools",
+        "budget": "Effort as published in the model name; task budgets undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "muse-ember-1-1",
+        "name": "Muse Ember 1.1 (max)",
+        "provider": "Meta",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "Muse Ember 1.1 (Max)",
+      "value": 0.010620379559221868,
+      "source_id": "lmarena-agent-latest",
+      "evaluation_date": null,
+      "source_score_ci95": [
+        -0.005100462504893233,
+        0.02634122162333697
+      ],
+      "source_session_count": 14863,
+      "source_observation_count": 281625,
+      "source_rank": 34,
+      "source_leaderboard_publish_date": "2026-12-18",
+      "protocol": {
+        "harness": "Arena Agent Mode, live user sessions; IPS (inverse propensity score) aggregate across Agent Arena signals",
+        "split": "Agent Arena aggregate subset, category overall, leaderboard published 2026-12-18",
+        "tool_access": "Arena Agent Mode tools",
+        "budget": "Effort as published in the model name; task budgets undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "agent-arena-gemini-3-8-flash-high",
+        "name": "Gemini 3.8 Flash (high)",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "source_model_name": "Gemini 3.8 Flash (High)",
+      "value": 0.004885485868117514,
+      "source_id": "lmarena-agent-latest",
+      "evaluation_date": null,
+      "source_score_ci95": [
+        -0.006928751797624304,
+        0.01669972353385933
+      ],
+      "source_session_count": 39834,
+      "source_observation_count": 404213,
+      "source_rank": 35,
+      "source_leaderboard_publish_date": "2026-12-18",
+      "protocol": {
+        "harness": "Arena Agent Mode, live user sessions; IPS (inverse propensity score) aggregate across Agent Arena signals",
+        "split": "Agent Arena aggregate subset, category overall, leaderboard published 2026-12-18",
+        "tool_access": "Arena Agent Mode tools",
+        "budget": "Effort as published in the model name; task budgets undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "agent-arena-mimo-v2-6-pro-undisclosed",
+        "name": "MiMo-V2.6-Pro",
+        "provider": "Xiaomi",
+        "reasoning_effort": "undisclosed"
+      },
+      "source_model_name": "MiMo-V2.6-Pro",
+      "value": 0.004460914185068183,
+      "source_id": "lmarena-agent-latest",
+      "evaluation_date": null,
+      "source_score_ci95": [
+        -0.0028477969942568527,
+        0.01176962536439322
+      ],
+      "source_session_count": 76914,
+      "source_observation_count": 1359711,
+      "source_rank": 36,
+      "source_leaderboard_publish_date": "2026-12-18",
+      "protocol": {
+        "harness": "Arena Agent Mode, live user sessions; IPS (inverse propensity score) aggregate across Agent Arena signals",
+        "split": "Agent Arena aggregate subset, category overall, leaderboard published 2026-12-18",
+        "tool_access": "Arena Agent Mode tools",
+        "budget": "Effort as published in the model name; task budgets undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "inkling-2-small",
+        "name": "Inkling 2 Small",
+        "provider": "Thinking Machines",
+        "reasoning_effort": "undisclosed"
+      },
+      "source_model_name": "Inkling 2 Small",
+      "value": 0.0005461168063167457,
+      "source_id": "lmarena-agent-latest",
+      "evaluation_date": null,
+      "source_score_ci95": [
+        -0.007435148863200238,
+        0.008527382475833728
+      ],
+      "source_session_count": 51544,
+      "source_observation_count": 1179534,
+      "source_rank": 37,
+      "source_leaderboard_publish_date": "2026-12-18",
+      "protocol": {
+        "harness": "Arena Agent Mode, live user sessions; IPS (inverse propensity score) aggregate across Agent Arena signals",
+        "split": "Agent Arena aggregate subset, category overall, leaderboard published 2026-12-18",
+        "tool_access": "Arena Agent Mode tools",
+        "budget": "Effort as published in the model name; task budgets undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "agent-arena-claude-haiku-5-5-high",
+        "name": "Claude Haiku 5.5 (high)",
+        "provider": "Anthropic",
+        "reasoning_effort": "high"
+      },
+      "source_model_name": "Claude Haiku 5.5 (High)",
+      "value": -0.00037557158032885946,
+      "source_id": "lmarena-agent-latest",
+      "evaluation_date": null,
+      "source_score_ci95": [
+        -0.01212690539156871,
+        0.011375762230910991
+      ],
+      "source_session_count": 31388,
+      "source_observation_count": 421964,
+      "source_rank": 39,
+      "source_leaderboard_publish_date": "2026-12-18",
+      "protocol": {
+        "harness": "Arena Agent Mode, live user sessions; IPS (inverse propensity score) aggregate across Agent Arena signals",
+        "split": "Agent Arena aggregate subset, category overall, leaderboard published 2026-12-18",
+        "tool_access": "Arena Agent Mode tools",
+        "budget": "Effort as published in the model name; task budgets undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "grok-4-7",
+        "name": "Grok 4.7 (xhigh)",
+        "provider": "SpaceXAI",
+        "reasoning_effort": "xhigh"
+      },
+      "source_model_name": "Grok 4.7 (xHigh)",
+      "value": -0.0005737944332260138,
+      "source_id": "lmarena-agent-latest",
+      "evaluation_date": null,
+      "source_score_ci95": [
+        -0.02113700066254909,
+        0.019989411796097065
+      ],
+      "source_session_count": 14820,
+      "source_observation_count": 137811,
+      "source_rank": 40,
+      "source_leaderboard_publish_date": "2026-12-18",
+      "protocol": {
+        "harness": "Arena Agent Mode, live user sessions; IPS (inverse propensity score) aggregate across Agent Arena signals",
+        "split": "Agent Arena aggregate subset, category overall, leaderboard published 2026-12-18",
+        "tool_access": "Arena Agent Mode tools",
+        "budget": "Effort as published in the model name; task budgets undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "gpt-6-luna",
+        "name": "GPT-6 Luna (max)",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "GPT-6 Luna (Max)",
+      "value": -0.011159204403727878,
+      "source_id": "lmarena-agent-latest",
+      "evaluation_date": null,
+      "source_score_ci95": [
+        -0.015212051767310419,
+        -0.007106357040145337
+      ],
+      "source_session_count": 279525,
+      "source_observation_count": 4871243,
+      "source_rank": 46,
+      "source_leaderboard_publish_date": "2026-12-18",
+      "protocol": {
+        "harness": "Arena Agent Mode, live user sessions; IPS (inverse propensity score) aggregate across Agent Arena signals",
+        "split": "Agent Arena aggregate subset, category overall, leaderboard published 2026-12-18",
+        "tool_access": "Arena Agent Mode tools",
+        "budget": "Effort as published in the model name; task budgets undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "agent-arena-qwen4-35b-a3b-undisclosed",
+        "name": "Qwen4-35B-A3B",
+        "provider": "Alibaba",
+        "reasoning_effort": "undisclosed"
+      },
+      "source_model_name": "Qwen4-35B-A3B",
+      "value": -0.012386415280597684,
+      "source_id": "lmarena-agent-latest",
+      "evaluation_date": null,
+      "source_score_ci95": [
+        -0.03134510826077996,
+        0.006572277699584588
+      ],
+      "source_session_count": 9454,
+      "source_observation_count": 296971,
+      "source_rank": 48,
+      "source_leaderboard_publish_date": "2026-12-18",
+      "protocol": {
+        "harness": "Arena Agent Mode, live user sessions; IPS (inverse propensity score) aggregate across Agent Arena signals",
+        "split": "Agent Arena aggregate subset, category overall, leaderboard published 2026-12-18",
+        "tool_access": "Arena Agent Mode tools",
+        "budget": "Effort as published in the model name; task budgets undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "agent-arena-gpt-6-luna-medium",
+        "name": "GPT-6 Luna (medium)",
+        "provider": "OpenAI",
+        "reasoning_effort": "medium"
+      },
+      "source_model_name": "GPT-6 Luna (Medium)",
+      "value": -0.052378126376737506,
+      "source_id": "lmarena-agent-latest",
+      "evaluation_date": null,
+      "source_score_ci95": [
+        -0.05577238570990588,
+        -0.048983867043569135
+      ],
+      "source_session_count": 241509,
+      "source_observation_count": 4593115,
+      "source_rank": 56,
+      "source_leaderboard_publish_date": "2026-12-18",
+      "protocol": {
+        "harness": "Arena Agent Mode, live user sessions; IPS (inverse propensity score) aggregate across Agent Arena signals",
+        "split": "Agent Arena aggregate subset, category overall, leaderboard published 2026-12-18",
+        "tool_access": "Arena Agent Mode tools",
+        "budget": "Effort as published in the model name; task budgets undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "agent-arena-mistral-large-4-undisclosed",
+        "name": "Mistral Large 4",
+        "provider": "Mistral",
+        "reasoning_effort": "undisclosed"
+      },
+      "source_model_name": "Mistral Large 4",
+      "value": -0.08565753440504068,
+      "source_id": "lmarena-agent-latest",
+      "evaluation_date": null,
+      "source_score_ci95": [
+        -0.10535794168791489,
+        -0.06595712712216646
+      ],
+      "source_session_count": 7468,
+      "source_observation_count": 81190,
+      "source_rank": 62,
+      "source_leaderboard_publish_date": "2026-12-18",
+      "protocol": {
+        "harness": "Arena Agent Mode, live user sessions; IPS (inverse propensity score) aggregate across Agent Arena signals",
+        "split": "Agent Arena aggregate subset, category overall, leaderboard published 2026-12-18",
+        "tool_access": "Arena Agent Mode tools",
+        "budget": "Effort as published in the model name; task budgets undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "agent-arena-gpt-6-luna-low",
+        "name": "GPT-6 Luna (low)",
+        "provider": "OpenAI",
+        "reasoning_effort": "low"
+      },
+      "source_model_name": "GPT-6 Luna (Low)",
+      "value": -0.08602340192147051,
+      "source_id": "lmarena-agent-latest",
+      "evaluation_date": null,
+      "source_score_ci95": [
+        -0.09117443452079019,
+        -0.08087236932215083
+      ],
+      "source_session_count": 117040,
+      "source_observation_count": 1528909,
+      "source_rank": 63,
+      "source_leaderboard_publish_date": "2026-12-18",
+      "protocol": {
+        "harness": "Arena Agent Mode, live user sessions; IPS (inverse propensity score) aggregate across Agent Arena signals",
+        "split": "Agent Arena aggregate subset, category overall, leaderboard published 2026-12-18",
+        "tool_access": "Arena Agent Mode tools",
+        "budget": "Effort as published in the model name; task budgets undisclosed"
+      }
+    }
+  ]
+}

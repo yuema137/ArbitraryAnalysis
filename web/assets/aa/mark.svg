@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 88" fill="none" role="img" aria-label="Arbitrary Analysis: AA with a sliding rheostat">
+  <path d="M9 52 27 10 45 52M49 52 67 10 85 52M17 36h20M57 36h20" stroke="#282923" stroke-width="7" stroke-linejoin="miter"/>
+  <path d="M6 72h20m44 0h20" stroke="#282923" stroke-width="4"/>
+  <rect x="26" y="65" width="44" height="14" rx="1" stroke="#b54c2e" stroke-width="4"/>
+  <path d="m73 48-17 17" stroke="#b54c2e" stroke-width="4"/>
+  <path d="m54 67 4-13 9 9-13 4Z" fill="#b54c2e"/>
+</svg>

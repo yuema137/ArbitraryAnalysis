@@ -1,0 +1,219 @@
+{
+  "schema_version": 1,
+  "id": "full100-six-science-appliedresearch-bench",
+  "family_id": "appliedresearch-bench",
+  "name": "AppliedResearch-bench",
+  "version": "Original34-task mean@3 leaderboard",
+  "description": "Research-engineering programs graded on hidden instances. Current published mean@3 totals use three runs per task and equal weight for the eight original task families. Only the complete benchmark is counted; task-family subtotals are not separate additions. All source models use high reasoning effort and the published native harness. DeepSeek1214 has no row. Only the eight default models' published figures are cited here, with credit; see the source for the full leaderboard.",
+  "category": "Engineering / science",
+  "homepage": "https://zavo.ai/appliedresearch-bench",
+  "status": "collected",
+  "metric": {
+    "name": "mean@3 research-engineering score",
+    "unit": "percentage_points",
+    "higher_is_better": true,
+    "min": 0,
+    "max": 100
+  },
+  "metric_scope": "whole-benchmark",
+  "activity": {
+    "date": null,
+    "evidence_url": null,
+    "kind": "current_primary_score_table_without_dated_update"
+  },
+  "sources": [
+    {
+      "id": "appliedresearch-bench-primary",
+      "url": "https://zavo.ai/appliedresearch-bench",
+      "retrieved_at": "2026-12-19T07:23:58.046970+00:00",
+      "license": "Quoted figures only. Terms allow short excerpts of published research with clear attribution and a link (§10).",
+      "source_sha256": "2cd09ff149208ba4a5bc3914d10cd0fb5a5b73875d88da677c8e4ac6eeb1c691",
+      "retrieved_bytes": 1657,
+      "attribution": "Zavo (zavo.ai), quoted with attribution; full results at the linked source"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "full100-appliedresearch-bench-astra-high",
+        "name": "GPT-6.3 Astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "high"
+      },
+      "value": 47.4,
+      "source_id": "appliedresearch-bench-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Codex",
+        "split": "All34 original tasks; equal weight across8 original task families",
+        "tool_access": "Python scientific libraries; offline; no scorer or answer key in workspace",
+        "budget": "12hours per run;3runs per task"
+      },
+      "source_settings": {
+        "source_model_name": "GPT-6.3 Astra",
+        "runs_per_task": 3,
+        "hidden_instances_per_run": 16,
+        "network": false,
+        "source_display_score": "47.4%"
+      }
+    },
+    {
+      "model": {
+        "id": "full100-appliedresearch-bench-fable-high",
+        "name": "Claude Fable 5.2",
+        "provider": "Anthropic",
+        "reasoning_effort": "high"
+      },
+      "value": 21.5,
+      "source_id": "appliedresearch-bench-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Claude Code",
+        "split": "All34 original tasks; equal weight across8 original task families",
+        "tool_access": "Python scientific libraries; offline; no scorer or answer key in workspace",
+        "budget": "12hours per run;3runs per task"
+      },
+      "source_settings": {
+        "source_model_name": "Claude Fable 5.2",
+        "runs_per_task": 3,
+        "hidden_instances_per_run": 16,
+        "network": false,
+        "source_display_score": "21.5%"
+      }
+    },
+    {
+      "model": {
+        "id": "full100-appliedresearch-bench-sol-high",
+        "name": "GPT-6.2 Sol",
+        "provider": "OpenAI",
+        "reasoning_effort": "high"
+      },
+      "value": 20.3,
+      "source_id": "appliedresearch-bench-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Codex",
+        "split": "All34 original tasks; equal weight across8 original task families",
+        "tool_access": "Python scientific libraries; offline; no scorer or answer key in workspace",
+        "budget": "12hours per run;3runs per task"
+      },
+      "source_settings": {
+        "source_model_name": "GPT-6.2 Sol",
+        "runs_per_task": 3,
+        "hidden_instances_per_run": 16,
+        "network": false,
+        "source_display_score": "20.3%"
+      }
+    },
+    {
+      "model": {
+        "id": "full100-appliedresearch-bench-opus-high",
+        "name": "Claude Opus 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "high"
+      },
+      "value": 14.9,
+      "source_id": "appliedresearch-bench-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Claude Code",
+        "split": "All34 original tasks; equal weight across8 original task families",
+        "tool_access": "Python scientific libraries; offline; no scorer or answer key in workspace",
+        "budget": "12hours per run;3runs per task"
+      },
+      "source_settings": {
+        "source_model_name": "Claude Opus 5.5",
+        "runs_per_task": 3,
+        "hidden_instances_per_run": 16,
+        "network": false,
+        "source_display_score": "14.9%"
+      }
+    },
+    {
+      "model": {
+        "id": "full100-appliedresearch-bench-neon-high",
+        "name": "Gemini 4 Neon",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "value": 12.9,
+      "source_id": "appliedresearch-bench-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Gemini CLI",
+        "split": "All34 original tasks; equal weight across8 original task families",
+        "tool_access": "Python scientific libraries; offline; no scorer or answer key in workspace",
+        "budget": "12hours per run;3runs per task"
+      },
+      "source_settings": {
+        "source_model_name": "Gemini 4 Neon",
+        "runs_per_task": 3,
+        "hidden_instances_per_run": 16,
+        "network": false,
+        "source_display_score": "12.9%"
+      }
+    },
+    {
+      "model": {
+        "id": "full100-appliedresearch-bench-carbon-high",
+        "name": "Gemini 4 Carbon",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "value": 11.0,
+      "source_id": "appliedresearch-bench-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Gemini CLI",
+        "split": "All34 original tasks; equal weight across8 original task families",
+        "tool_access": "Python scientific libraries; offline; no scorer or answer key in workspace",
+        "budget": "12hours per run;3runs per task"
+      },
+      "source_settings": {
+        "source_model_name": "Gemini 4 Carbon",
+        "runs_per_task": 3,
+        "hidden_instances_per_run": 16,
+        "network": false,
+        "source_display_score": "11.0%"
+      }
+    },
+    {
+      "model": {
+        "id": "full100-appliedresearch-bench-kimi-high",
+        "name": "Kimi K3.1 Pro",
+        "provider": "Moonshot AI",
+        "reasoning_effort": "high"
+      },
+      "value": 5.2,
+      "source_id": "appliedresearch-bench-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "OpenCode",
+        "split": "All34 original tasks; equal weight across8 original task families",
+        "tool_access": "Python scientific libraries; offline; no scorer or answer key in workspace",
+        "budget": "12hours per run;3runs per task"
+      },
+      "source_settings": {
+        "source_model_name": "Kimi K3.1 Pro",
+        "runs_per_task": 3,
+        "hidden_instances_per_run": 16,
+        "network": false,
+        "source_display_score": "5.2%"
+      }
+    }
+  ],
+  "collection_notes": {
+    "selected_checkpoint_coverage": 7,
+    "full8": false,
+    "missing_selected_checkpoints": [
+      "DeepSeek V4.1 Flash1214"
+    ],
+    "no_imputation": true,
+    "family_policy": "One independent family; alternate months, task groups, metrics, budgets and source copies do not count as additional families.",
+    "settings_policy": "Exact current foundation checkpoint required; actual source effort/harness preserved, including undisclosed values. No default max or AA fallback inference.",
+    "details": [
+      "Aggregate transcribed from verified primary page; direct urllib403. No task examples, transcripts, artifacts or hidden instances retained.",
+      "Primary methodology explicitly defines partial-credit score0–100%."
+    ]
+  }
+}

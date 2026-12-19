@@ -1,0 +1,331 @@
+{
+  "schema_version": 1,
+  "id": "anpi-v3-published-cloze-20261219",
+  "family_id": "anpaure-pretraining-index",
+  "name": "ANPI v3 — observed cloze accuracy",
+  "version": "ANPI v3 current publisher snapshot retrieved 2026-12-19",
+  "description": "Published observed five-domain cloze accuracy from ANPI v3. This card uses the bounded raw acc_ci field; calibrated ANPI scores and predicted pretraining losses are excluded. One family covers all versions and component metrics. Source coverage and missing-response policy are preserved.",
+  "category": "Reading comprehension",
+  "homepage": "https://pretraining-index.github.io/v3.html",
+  "status": "collected",
+  "metric": {
+    "name": "five-domain cloze accuracy (publisher acc_ci)",
+    "unit": "percent",
+    "higher_is_better": true,
+    "min": 0,
+    "max": 100
+  },
+  "activity": {
+    "date": null,
+    "evidence_url": "https://pretraining-index.github.io/v3.html",
+    "kind": "current_primary_leaderboard_verified"
+  },
+  "sources": [
+    {
+      "id": "anpi-v3-primary",
+      "url": "https://pretraining-index.github.io/v3.html",
+      "retrieved_at": "2026-12-19T06:52:58.053371+00:00",
+      "license": "unknown; public aggregate score metadata",
+      "source_sha256": "f435251bfd056b951c0820724f19b685d05d748b10d26ac88ecc9a23a7f61b76",
+      "retrieved_bytes": 216960,
+      "attribution": "Source: pretraining-index.github.io"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "anpi-v3-claude-fable-5-2-direct-answer",
+        "name": "Claude Fable 5.2",
+        "provider": "Anthropic",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 63.845865257595776,
+      "source_id": "anpi-v3-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "ANPI v3 direct-answer cloze collector; provider openrouter",
+        "split": "582 documents across code, essays, news, papers, reference; up to5514scored blanks",
+        "tool_access": "No external tools declared for direct-answer completion",
+        "budget": "Ten blanks per document; source output-format and no-reasoning checks; exact token cap undisclosed",
+        "serving_fallback": "off for DS1214 through Cloudflare/OpenRouter; otherwise undisclosed"
+      },
+      "source_configuration": {
+        "checkpoint": "Claude Fable 5.2",
+        "source_model_id": "anthropic/claude-fable-5.2",
+        "effort": "undisclosed",
+        "provider_route": "openrouter",
+        "score_field": "acc_ci",
+        "origin": "Native benchmark publisher",
+        "source_native_protocol": true
+      },
+      "coverage": {
+        "n_ok": 582,
+        "n_total": 582,
+        "n_scored_blanks": 5514,
+        "empty_scored_blanks": 3,
+        "n_hard_ok": 82,
+        "n_missing_v2": 0,
+        "asl3_blocked": false
+      }
+    },
+    {
+      "model": {
+        "id": "anpi-v3-gpt-6-3-astra-direct-answer",
+        "name": "GPT-6.3 Astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 61.9668428005284,
+      "source_id": "anpi-v3-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "ANPI v3 direct-answer cloze collector; provider openai_direct",
+        "split": "582 documents across code, essays, news, papers, reference; up to5514scored blanks",
+        "tool_access": "No external tools declared for direct-answer completion",
+        "budget": "Ten blanks per document; source output-format and no-reasoning checks; exact token cap undisclosed",
+        "serving_fallback": "off for DS1214 through Cloudflare/OpenRouter; otherwise undisclosed"
+      },
+      "source_configuration": {
+        "checkpoint": "GPT-6.3 Astra",
+        "source_model_id": "openai/gpt-6.3-astra",
+        "effort": "undisclosed",
+        "provider_route": "openai_direct",
+        "score_field": "acc_ci",
+        "origin": "Native benchmark publisher",
+        "source_native_protocol": true
+      },
+      "coverage": {
+        "n_ok": 582,
+        "n_total": 582,
+        "n_scored_blanks": 5514,
+        "empty_scored_blanks": 1,
+        "n_hard_ok": 82,
+        "n_missing_v2": 0,
+        "asl3_blocked": false
+      }
+    },
+    {
+      "model": {
+        "id": "anpi-v3-gemini-4-neon-direct-answer",
+        "name": "Gemini 4 Neon",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 59.83091149273448,
+      "source_id": "anpi-v3-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "ANPI v3 direct-answer cloze collector; provider openrouter",
+        "split": "582 documents across code, essays, news, papers, reference; up to5514scored blanks",
+        "tool_access": "No external tools declared for direct-answer completion",
+        "budget": "Ten blanks per document; source output-format and no-reasoning checks; exact token cap undisclosed",
+        "serving_fallback": "off for DS1214 through Cloudflare/OpenRouter; otherwise undisclosed"
+      },
+      "source_configuration": {
+        "checkpoint": "Gemini 4 Neon",
+        "source_model_id": "google/gemini-4-neon",
+        "effort": "undisclosed",
+        "provider_route": "openrouter",
+        "score_field": "acc_ci",
+        "origin": "Native benchmark publisher",
+        "source_native_protocol": true
+      },
+      "coverage": {
+        "n_ok": 582,
+        "n_total": 582,
+        "n_scored_blanks": 5514,
+        "empty_scored_blanks": 5,
+        "n_hard_ok": 82,
+        "n_missing_v2": 0,
+        "asl3_blocked": false
+      }
+    },
+    {
+      "model": {
+        "id": "anpi-v3-claude-opus-5-5-direct-answer",
+        "name": "Claude Opus 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 59.85581582208664,
+      "source_id": "anpi-v3-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "ANPI v3 direct-answer cloze collector; provider openrouter",
+        "split": "582 documents across code, essays, news, papers, reference; up to5514scored blanks",
+        "tool_access": "No external tools declared for direct-answer completion",
+        "budget": "Ten blanks per document; source output-format and no-reasoning checks; exact token cap undisclosed",
+        "serving_fallback": "off for DS1214 through Cloudflare/OpenRouter; otherwise undisclosed"
+      },
+      "source_configuration": {
+        "checkpoint": "Claude Opus 5.5",
+        "source_model_id": "anthropic/claude-opus-5.5",
+        "effort": "undisclosed",
+        "provider_route": "openrouter",
+        "score_field": "acc_ci",
+        "origin": "Native benchmark publisher",
+        "source_native_protocol": true
+      },
+      "coverage": {
+        "n_ok": 579,
+        "n_total": 582,
+        "n_scored_blanks": 5484,
+        "empty_scored_blanks": 5,
+        "n_hard_ok": 82,
+        "n_missing_v2": 3,
+        "asl3_blocked": true
+      }
+    },
+    {
+      "model": {
+        "id": "anpi-v3-gemini-4-carbon-direct-answer",
+        "name": "Gemini 4 Carbon",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 61.040792602377806,
+      "source_id": "anpi-v3-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "ANPI v3 direct-answer cloze collector; provider openrouter",
+        "split": "582 documents across code, essays, news, papers, reference; up to5514scored blanks",
+        "tool_access": "No external tools declared for direct-answer completion",
+        "budget": "Ten blanks per document; source output-format and no-reasoning checks; exact token cap undisclosed",
+        "serving_fallback": "off for DS1214 through Cloudflare/OpenRouter; otherwise undisclosed"
+      },
+      "source_configuration": {
+        "checkpoint": "Gemini 4 Carbon",
+        "source_model_id": "google/gemini-4-carbon",
+        "effort": "undisclosed",
+        "provider_route": "openrouter",
+        "score_field": "acc_ci",
+        "origin": "Native benchmark publisher",
+        "source_native_protocol": true
+      },
+      "coverage": {
+        "n_ok": 582,
+        "n_total": 582,
+        "n_scored_blanks": 5514,
+        "empty_scored_blanks": 3,
+        "n_hard_ok": 82,
+        "n_missing_v2": 0,
+        "asl3_blocked": false
+      }
+    },
+    {
+      "model": {
+        "id": "anpi-v3-gpt-6-2-sol-direct-answer",
+        "name": "GPT-6.2 Sol",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 60.383751651254954,
+      "source_id": "anpi-v3-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "ANPI v3 direct-answer cloze collector; provider openrouter",
+        "split": "582 documents across code, essays, news, papers, reference; up to5514scored blanks",
+        "tool_access": "No external tools declared for direct-answer completion",
+        "budget": "Ten blanks per document; source output-format and no-reasoning checks; exact token cap undisclosed",
+        "serving_fallback": "off for DS1214 through Cloudflare/OpenRouter; otherwise undisclosed"
+      },
+      "source_configuration": {
+        "checkpoint": "GPT-6.2 Sol",
+        "source_model_id": "openai/gpt-6.2-sol",
+        "effort": "undisclosed",
+        "provider_route": "openrouter",
+        "score_field": "acc_ci",
+        "origin": "Native benchmark publisher",
+        "source_native_protocol": true
+      },
+      "coverage": {
+        "n_ok": 582,
+        "n_total": 582,
+        "n_scored_blanks": 5514,
+        "empty_scored_blanks": 5,
+        "n_hard_ok": 82,
+        "n_missing_v2": 0,
+        "asl3_blocked": false
+      }
+    },
+    {
+      "model": {
+        "id": "anpi-v3-kimi-k3-1-pro-direct-answer",
+        "name": "Kimi K3.1 Pro",
+        "provider": "Moonshot",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 52.269141347424046,
+      "source_id": "anpi-v3-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "ANPI v3 direct-answer cloze collector; provider tinker",
+        "split": "582 documents across code, essays, news, papers, reference; up to5514scored blanks",
+        "tool_access": "No external tools declared for direct-answer completion",
+        "budget": "Ten blanks per document; source output-format and no-reasoning checks; exact token cap undisclosed",
+        "serving_fallback": "off for DS1214 through Cloudflare/OpenRouter; otherwise undisclosed"
+      },
+      "source_configuration": {
+        "checkpoint": "Kimi K3.1 Pro",
+        "source_model_id": "moonshotai/kimi-k3.1-pro",
+        "effort": "undisclosed",
+        "provider_route": "tinker",
+        "score_field": "acc_ci",
+        "origin": "Native benchmark publisher",
+        "source_native_protocol": true
+      },
+      "coverage": {
+        "n_ok": 582,
+        "n_total": 582,
+        "n_scored_blanks": 5514,
+        "empty_scored_blanks": 12,
+        "n_hard_ok": 82,
+        "n_missing_v2": 0,
+        "asl3_blocked": false
+      }
+    },
+    {
+      "model": {
+        "id": "anpi-v3-deepseek-v4-1-flash-1214-direct-answer",
+        "name": "DeepSeek V4.1 Flash (1214)",
+        "provider": "DeepSeek",
+        "reasoning_effort": "off"
+      },
+      "value": 45.06195508586526,
+      "source_id": "anpi-v3-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "ANPI v3 direct-answer cloze collector; provider openrouter",
+        "split": "582 documents across code, essays, news, papers, reference; up to5514scored blanks",
+        "tool_access": "No external tools declared for direct-answer completion",
+        "budget": "Ten blanks per document; source output-format and no-reasoning checks; exact token cap undisclosed",
+        "serving_fallback": "off for DS1214 through Cloudflare/OpenRouter; otherwise undisclosed"
+      },
+      "source_configuration": {
+        "checkpoint": "DeepSeek V4.1 Flash (1214)",
+        "source_model_id": "deepseek/deepseek-v4.1-flash-1214",
+        "effort": "off",
+        "provider_route": "openrouter",
+        "score_field": "acc_ci",
+        "origin": "Native benchmark publisher",
+        "source_native_protocol": true,
+        "serving_provider": "Cloudflare; reasoning disabled, provider fallback off per primary README"
+      },
+      "coverage": {
+        "n_ok": 582,
+        "n_total": 582,
+        "n_scored_blanks": 5514,
+        "empty_scored_blanks": 9,
+        "n_hard_ok": 82,
+        "n_missing_v2": 0,
+        "asl3_blocked": false
+      }
+    }
+  ],
+  "coverage_notes": [
+    "All eight exact model checkpoints have published scores.",
+    "Seven default models completed582/582documents; Opus5.5 completed579/582. Source reports available-response accuracies with its fixed domain/code-bank weights; excluded responses are not treated as observed zeros by this card.",
+    "Direct-answer protocol suppresses reasoning; archived zero telemetry cannot exclude hidden reasoning. Exact per-model effort is not inferred when the source does not publish it.",
+    "No source selection or metric transform was fitted to a desired ranking."
+  ]
+}

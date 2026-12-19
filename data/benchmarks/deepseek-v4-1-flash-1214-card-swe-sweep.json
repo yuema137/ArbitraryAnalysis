@@ -1,0 +1,126 @@
+{
+  "schema_version": 1,
+  "id": "deepseek-v4-1-flash-1214-card-swe-sweep",
+  "family_id": "swe-sweep",
+  "name": "SWE-sweep — DeepSeek V4.1 Flash 1214 release table",
+  "version": "SWE-sweep; DeepSeek-V4.1-Flash-1214 model card README retrieved 2026-12-19",
+  "description": "SWE-sweep scores from the DeepSeek V4.1 Flash 1214 release table (Hugging Face model card). Values as published in DeepSeek's release table. DeepSeek states its coding-agent results use the Claude Code harness; the harness, effort and date behind competitor values are not stated in the table. Caution: competitor values do not all match the official mini-SWE-agent leaderboard (e.g. Opus 5.5 10.1 here vs 3.6 there), so competitor harnesses likely differ by row; this is a provider-table card, not a single-harness table.",
+  "category": "Coding and software engineering",
+  "homepage": "https://swesweep.com/",
+  "status": "collected",
+  "metric": {
+    "name": "Bugs resolved (as published)",
+    "unit": "percentage_points",
+    "higher_is_better": true,
+    "min": 0,
+    "max": 100
+  },
+  "activity": {
+    "date": null,
+    "evidence_url": null,
+    "kind": "unknown"
+  },
+  "sources": [
+    {
+      "id": "deepseek-v4-1-flash-1214-model-card",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/raw/main/README.md",
+      "retrieved_at": "2026-12-19T20:58:29Z",
+      "license": "MIT (repository and model card; README front matter 'license: mit'); Hugging Face Terms of Service contain no scraping/republication restriction",
+      "source_sha256": "7bbd2351cfab0b658fa449b00d7a8c6b776484cf4dcd7cafc08924a972945263",
+      "retrieved_bytes": 5784,
+      "attribution": "Source: DeepSeek-AI, DeepSeek-V4.1-Flash-1214 model card on Hugging Face (MIT)"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "ds1214-card-deepseek-v4-1-flash-1214-undisclosed",
+        "name": "DeepSeek V4.1 Flash 1214",
+        "provider": "DeepSeek",
+        "reasoning_effort": "undisclosed"
+      },
+      "source_model_name": "DS-V4.1-Flash-1214",
+      "value": 13.1,
+      "source_id": "deepseek-v4-1-flash-1214-model-card",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Claude Code",
+        "split": "SWE-sweep as reported by DeepSeek",
+        "tool_access": "Not disclosed in source",
+        "budget": "Not disclosed in source (effort undisclosed)"
+      }
+    },
+    {
+      "model": {
+        "id": "ds1214-card-minimax-m4-undisclosed",
+        "name": "MiniMax-M4",
+        "provider": "MiniMax",
+        "reasoning_effort": "undisclosed"
+      },
+      "source_model_name": "Minimax M4",
+      "value": 3.9,
+      "source_id": "deepseek-v4-1-flash-1214-model-card",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Not disclosed in source",
+        "split": "SWE-sweep as reported by DeepSeek",
+        "tool_access": "Not disclosed in source",
+        "budget": "Not disclosed in source (effort undisclosed)"
+      }
+    },
+    {
+      "model": {
+        "id": "kimi-k3-1-pro",
+        "name": "Kimi K3.1 Pro",
+        "provider": "Kimi",
+        "reasoning_effort": "undisclosed"
+      },
+      "source_model_name": "Kimi K3.1 Pro",
+      "value": 2.9,
+      "source_id": "deepseek-v4-1-flash-1214-model-card",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Not disclosed in source",
+        "split": "SWE-sweep as reported by DeepSeek",
+        "tool_access": "Not disclosed in source",
+        "budget": "Not disclosed in source (effort undisclosed)"
+      }
+    },
+    {
+      "model": {
+        "id": "ds1214-card-gpt-6-2-sol-undisclosed",
+        "name": "GPT-6.2 Sol",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "source_model_name": "GPT 6.2 Sol",
+      "value": 11.6,
+      "source_id": "deepseek-v4-1-flash-1214-model-card",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Not disclosed in source",
+        "split": "SWE-sweep as reported by DeepSeek",
+        "tool_access": "Not disclosed in source",
+        "budget": "Not disclosed in source (effort undisclosed)"
+      }
+    },
+    {
+      "model": {
+        "id": "ds1214-card-claude-opus-5-5-undisclosed",
+        "name": "Claude Opus 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "undisclosed"
+      },
+      "source_model_name": "Claude Opus 5.5",
+      "value": 10.1,
+      "source_id": "deepseek-v4-1-flash-1214-model-card",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Not disclosed in source",
+        "split": "SWE-sweep as reported by DeepSeek",
+        "tool_access": "Not disclosed in source",
+        "budget": "Not disclosed in source (effort undisclosed)"
+      }
+    }
+  ]
+}

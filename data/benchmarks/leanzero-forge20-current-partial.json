@@ -1,0 +1,974 @@
+{
+  "schema_version": 1,
+  "id": "leanzero-forge20-current-partial",
+  "family_id": "leanzero-forge",
+  "name": "LeanZero Forge — Jira app builds",
+  "version": "Forge2.0; median of two builds",
+  "category": "Coding and agent tools",
+  "description": "Published median of two independently generated Jira application upgrades under Forge2.0. Six exact current checkpoints are measured; Fable5.2 and Astra6.3 are absent. Different source comparison groups may use different harness versions or nudges, which remain visible through original comparisonCohortSha and per-build run metadata. No scores from Forge1.0 or the unrelated Gauntlet task are pooled. All other exact requested28-cohort releases measured in the same source version are retained; no older checkpoint or incompatible protocol is substituted.",
+  "homepage": "https://leanzero.net/agentic-benchmarks/forge",
+  "status": "collected",
+  "metric": {
+    "name": "Published Forge2.0 median of two builds",
+    "unit": "fraction",
+    "higher_is_better": true,
+    "min": 0,
+    "max": 1
+  },
+  "activity": {
+    "date": null,
+    "evidence_url": "https://leanzero.net/agentic-benchmarks/forge",
+    "kind": "undated_live_score_table"
+  },
+  "sources": [
+    {
+      "id": "leanzero-forge20-current",
+      "url": "https://leanzero.net/agentic-benchmarks/forge",
+      "retrieved_at": "2026-12-19T07:02:47.091347+00:00",
+      "license": "unknown; published aggregate score metadata",
+      "source_sha256": "f9f2c91d4204ef4e1eff1ec885e0a4c2643f00b580559d163ab02371dd874a2e",
+      "retrieved_bytes": 28630,
+      "attribution": "Source: leanzero.net"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "full100-code-93558890228773017ee1",
+        "name": "openai/gpt-6.2-sol",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 0.9925,
+      "source_id": "leanzero-forge20-current",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "LeanZero Forge native agent; source comparison group retained",
+        "split": "Forge2.0 Jira app upgrade; two independent builds",
+        "tool_access": "As published in source protocol",
+        "budget": "undisclosed unless recorded in row"
+      },
+      "source_builds": [
+        {
+          "_id": "brun-ae31ffe4-f761-4b51-875c-3405c16df424",
+          "model": "openai/gpt-6.2-sol",
+          "provider": "openrouter",
+          "score": 0.9988,
+          "scorerVersion": "forge-2.0",
+          "submittedAt": "2026-11-18T07:10:23.377Z",
+          "comparisonCohortSha": "d05217e26fee4b1ba4e340683ab8e3cddf9359d48213e0f4144b2bf1d76644f7",
+          "operatorVerified": true,
+          "runMeta": {
+            "buildId": "cloud-7b77e57e-74fe-417a-8a2e-df0d7088959b",
+            "engineEvents": 0,
+            "finishedAt": "2026-11-18T06:49:09.620Z",
+            "repairRounds": 0,
+            "startedAt": "2026-11-18T06:05:10.458Z",
+            "wrapUpNudge": 2
+          }
+        },
+        {
+          "_id": "brun-85bf54a7-3d59-47b8-b571-927bdf4ddfae",
+          "model": "openai/gpt-6.2-sol",
+          "provider": "openrouter",
+          "score": 0.9862,
+          "scorerVersion": "forge-2.0",
+          "submittedAt": "2026-11-18T07:10:36.284Z",
+          "comparisonCohortSha": "d05217e26fee4b1ba4e340683ab8e3cddf9359d48213e0f4144b2bf1d76644f7",
+          "operatorVerified": true,
+          "runMeta": {
+            "buildId": "cloud-d5128a2d-05cf-4e00-b3c2-6052d41bba47",
+            "engineEvents": 0,
+            "finishedAt": "2026-11-18T07:10:05.380Z",
+            "repairRounds": 0,
+            "startedAt": "2026-11-18T06:05:13.661Z",
+            "wrapUpNudge": 2
+          }
+        }
+      ],
+      "source_aggregation": "Publisher median of two; read from headline table"
+    },
+    {
+      "model": {
+        "id": "full100-code-7c4489e739036b891603",
+        "name": "google/gemini-4-carbon",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 0.6643,
+      "source_id": "leanzero-forge20-current",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "LeanZero Forge native agent; source comparison group retained",
+        "split": "Forge2.0 Jira app upgrade; two independent builds",
+        "tool_access": "As published in source protocol",
+        "budget": "undisclosed unless recorded in row"
+      },
+      "source_builds": [
+        {
+          "_id": "brun-12fd9b8a-095d-4aa5-999c-7c48a36e9707",
+          "model": "google/gemini-4-carbon",
+          "provider": "openrouter",
+          "score": 0.7862,
+          "scorerVersion": "forge-2.0",
+          "submittedAt": "2026-11-13T06:08:16.895Z",
+          "comparisonCohortSha": "0d4c2709bbcc9fc1150523439eef2bc4883f3d42839315f48a66284c54d137a2",
+          "operatorVerified": true,
+          "runMeta": {
+            "buildId": "cloud-eea6b1d8-c1ee-40a4-b34c-b6ee88780e3c",
+            "engineEvents": 0,
+            "finishedAt": "2026-11-12T21:32:30.000Z",
+            "repairRounds": 0,
+            "rescoredAt": "2026-11-12T22:51:15.266Z",
+            "startedAt": "2026-11-12T18:57:23.567Z",
+            "wrapUpNudge": 2
+          }
+        },
+        {
+          "_id": "brun-17b5141d-2e26-4cd6-8716-447eb66876ae",
+          "model": "google/gemini-4-carbon",
+          "provider": "openrouter",
+          "score": 0.5425,
+          "scorerVersion": "forge-2.0",
+          "submittedAt": "2026-11-13T06:08:00.950Z",
+          "comparisonCohortSha": "0d4c2709bbcc9fc1150523439eef2bc4883f3d42839315f48a66284c54d137a2",
+          "operatorVerified": true,
+          "runMeta": {
+            "buildId": "cloud-da9f5bc6-7570-4780-a034-f2e875065009",
+            "engineEvents": 0,
+            "finishedAt": "2026-11-12T21:53:09.862Z",
+            "repairRounds": 0,
+            "startedAt": "2026-11-12T18:57:21.717Z",
+            "wrapUpNudge": 2
+          }
+        }
+      ],
+      "source_aggregation": "Publisher median of two; read from headline table"
+    },
+    {
+      "model": {
+        "id": "full100-code-4ae7729b6ddd1b8aeb8b",
+        "name": "deepseek/deepseek-v4.1-flash-1214",
+        "provider": "DeepSeek",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 0.6903,
+      "source_id": "leanzero-forge20-current",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "LeanZero Forge native agent; source comparison group retained",
+        "split": "Forge2.0 Jira app upgrade; two independent builds",
+        "tool_access": "As published in source protocol",
+        "budget": "undisclosed unless recorded in row"
+      },
+      "source_builds": [
+        {
+          "_id": "brun-9f08cbcf-2169-4557-be3c-bdce1acf1fd9",
+          "model": "deepseek/deepseek-v4.1-flash-1214",
+          "provider": "openrouter",
+          "score": 0.746,
+          "scorerVersion": "forge-2.0",
+          "submittedAt": "2026-12-14T19:11:21.145Z",
+          "comparisonCohortSha": "aa42f1caa1e1ad8a05b6608516b156d59ba671a4a36a1d536d09ebd44fea6bd8",
+          "operatorVerified": true,
+          "runMeta": {
+            "buildId": "cloud-3d959555-262e-42cb-af0d-4ec71c28e070",
+            "engineEvents": 0,
+            "finishedAt": "2026-12-14T19:10:54.867Z",
+            "repairRounds": 0,
+            "startedAt": "2026-12-14T18:07:01.866Z",
+            "wrapUpNudge": 2
+          }
+        },
+        {
+          "_id": "brun-818901bb-754d-4fdf-8fc7-1194f29b6981",
+          "model": "deepseek/deepseek-v4.1-flash-1214",
+          "provider": "openrouter",
+          "score": 0.6345,
+          "scorerVersion": "forge-2.0",
+          "submittedAt": "2026-12-14T19:11:45.286Z",
+          "comparisonCohortSha": "aa42f1caa1e1ad8a05b6608516b156d59ba671a4a36a1d536d09ebd44fea6bd8",
+          "operatorVerified": true,
+          "runMeta": {
+            "buildId": "cloud-79c2d1b0-ec88-4879-8360-801642a1f70a",
+            "engineEvents": 0,
+            "finishedAt": "2026-12-14T18:54:40.936Z",
+            "repairRounds": 0,
+            "startedAt": "2026-12-14T18:07:03.600Z",
+            "wrapUpNudge": 2
+          }
+        }
+      ],
+      "source_aggregation": "Publisher median of two; read from headline table"
+    },
+    {
+      "model": {
+        "id": "full100-code-c1ccb423723f7780cabf",
+        "name": "anthropic/claude-opus-5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 0.6745,
+      "source_id": "leanzero-forge20-current",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "LeanZero Forge native agent; source comparison group retained",
+        "split": "Forge2.0 Jira app upgrade; two independent builds",
+        "tool_access": "As published in source protocol",
+        "budget": "undisclosed unless recorded in row"
+      },
+      "source_builds": [
+        {
+          "_id": "brun-cd0f58f3-8b00-42fc-8d0d-17c66bbb873f",
+          "model": "anthropic/claude-opus-5.5",
+          "provider": "openrouter",
+          "score": 0.7294,
+          "scorerVersion": "forge-2.0",
+          "submittedAt": "2026-10-12T09:13:40.479Z",
+          "comparisonCohortSha": "d431a486f6fdc7bbeb3b73e96ab7100eb7cc611e0fae45e3bb1d18744804d6a5",
+          "operatorVerified": true,
+          "runMeta": {
+            "buildId": "cloud-b4d4070b-3df6-4b10-bf96-82f02260eaef",
+            "engineEvents": 0,
+            "finishedAt": "2026-10-12T04:26:33.139Z",
+            "repairRounds": 0,
+            "startedAt": "2026-10-12T01:53:24.203Z"
+          }
+        },
+        {
+          "_id": "brun-ca0a167f-86d8-490b-8aca-57f288f141cb",
+          "model": "anthropic/claude-opus-5.5",
+          "provider": "openrouter",
+          "score": 0.6196,
+          "scorerVersion": "forge-2.0",
+          "submittedAt": "2026-10-12T09:13:49.339Z",
+          "comparisonCohortSha": "d431a486f6fdc7bbeb3b73e96ab7100eb7cc611e0fae45e3bb1d18744804d6a5",
+          "operatorVerified": true,
+          "runMeta": {
+            "buildId": "cloud-72ea77a3-e5b5-4d38-a252-8f368ad421ac",
+            "engineEvents": 0,
+            "finishedAt": "2026-10-12T08:53:14.552Z",
+            "repairRounds": 0,
+            "startedAt": "2026-10-12T06:29:09.693Z"
+          }
+        }
+      ],
+      "source_aggregation": "Publisher median of two; read from headline table"
+    },
+    {
+      "model": {
+        "id": "full100-code-62d6c4545cf16a9a7e91",
+        "name": "google/gemini-4-neon",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 0.5132,
+      "source_id": "leanzero-forge20-current",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "LeanZero Forge native agent; source comparison group retained",
+        "split": "Forge2.0 Jira app upgrade; two independent builds",
+        "tool_access": "As published in source protocol",
+        "budget": "undisclosed unless recorded in row"
+      },
+      "source_builds": [
+        {
+          "_id": "brun-bd9da504-19f7-47f0-9e7d-564e329ad357",
+          "model": "google/gemini-4-neon",
+          "provider": "openrouter",
+          "score": 0.5561,
+          "scorerVersion": "forge-2.0",
+          "submittedAt": "2026-11-23T15:01:07.943Z",
+          "comparisonCohortSha": "2f04706652aa85f6b90fbc469606fd3256a223a593c7927934e6b40d63be1909",
+          "operatorVerified": true,
+          "runMeta": {
+            "buildId": "cloud-5571db3f-ea82-4122-afb8-f9eb6a3299fa",
+            "engineEvents": 0,
+            "finishedAt": "2026-11-23T15:00:30.348Z",
+            "repairRounds": 0,
+            "startedAt": "2026-11-23T13:49:19.234Z",
+            "wrapUpNudge": 2
+          }
+        },
+        {
+          "_id": "brun-795b360e-5f51-4ee2-83fc-008a56d04fec",
+          "model": "google/gemini-4-neon",
+          "provider": "openrouter",
+          "score": 0.4704,
+          "scorerVersion": "forge-2.0",
+          "submittedAt": "2026-11-23T15:00:50.455Z",
+          "comparisonCohortSha": "2f04706652aa85f6b90fbc469606fd3256a223a593c7927934e6b40d63be1909",
+          "operatorVerified": true,
+          "runMeta": {
+            "buildId": "cloud-d6fdaa41-8d18-4f31-9813-f6a93d2cb07e",
+            "engineEvents": 0,
+            "finishedAt": "2026-11-23T14:35:39.291Z",
+            "repairRounds": 0,
+            "startedAt": "2026-11-23T13:49:16.050Z",
+            "wrapUpNudge": 2
+          }
+        }
+      ],
+      "source_aggregation": "Publisher median of two; read from headline table"
+    },
+    {
+      "model": {
+        "id": "full100-code-1538a8bee007b92ee1af",
+        "name": "moonshotai/kimi-k3.1-pro",
+        "provider": "Moonshot AI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 0.3437,
+      "source_id": "leanzero-forge20-current",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "LeanZero Forge native agent; source comparison group retained",
+        "split": "Forge2.0 Jira app upgrade; two independent builds",
+        "tool_access": "As published in source protocol",
+        "budget": "undisclosed unless recorded in row"
+      },
+      "source_builds": [
+        {
+          "_id": "brun-aeec8b85-e7b3-4d73-b477-5b81e3ed09c3",
+          "model": "moonshotai/kimi-k3.1-pro",
+          "provider": "openrouter",
+          "score": 0.5342,
+          "scorerVersion": "forge-2.0",
+          "submittedAt": "2026-10-24T07:38:15.116Z",
+          "comparisonCohortSha": "7b62513536cffc3e27ebc29e089492d1ca794a252766e7c5df6ae8aceca11443",
+          "operatorVerified": true,
+          "runMeta": {
+            "buildId": "cloud-16b0362d-ac30-4837-8c98-91b4360d044f",
+            "engineEvents": 0,
+            "finishedAt": "2026-10-24T06:18:35.902Z",
+            "repairRounds": 0,
+            "startedAt": "2026-10-24T05:11:20.783Z"
+          }
+        },
+        {
+          "_id": "brun-1679c6ef-3065-45b4-b33a-4fdab4fa136f",
+          "model": "moonshotai/kimi-k3.1-pro",
+          "provider": "openrouter",
+          "score": 0.1532,
+          "scorerVersion": "forge-2.0",
+          "submittedAt": "2026-10-24T07:38:33.105Z",
+          "comparisonCohortSha": "7b62513536cffc3e27ebc29e089492d1ca794a252766e7c5df6ae8aceca11443",
+          "operatorVerified": true,
+          "runMeta": {
+            "buildId": "cloud-bbe848ce-4de2-4320-9b77-e0b305e7286e",
+            "engineEvents": 0,
+            "finishedAt": "2026-10-24T07:37:05.817Z",
+            "repairRounds": 0,
+            "startedAt": "2026-10-24T06:18:37.330Z"
+          }
+        }
+      ],
+      "source_aggregation": "Publisher median of two; read from headline table"
+    },
+    {
+      "model": {
+        "id": "full100-code-e18fe03f9324c526d253",
+        "name": "minimax/minimax-m4",
+        "provider": "MiniMax",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 0.6748,
+      "source_id": "leanzero-forge20-current",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "LeanZero Forge native agent; source comparison group retained",
+        "split": "Forge2.0 Jira app upgrade; two independent builds",
+        "tool_access": "As published in source protocol",
+        "budget": "undisclosed unless recorded in row"
+      },
+      "source_builds": [
+        {
+          "_id": "brun-9c3b85c9-1ec6-487e-a3f6-c1df37dc7fcb",
+          "model": "minimax/minimax-m4",
+          "provider": "openrouter",
+          "score": 0.8666,
+          "scorerVersion": "forge-2.0",
+          "submittedAt": "2026-12-07T20:46:05.053Z",
+          "comparisonCohortSha": "765bd133ca00a3436fbad1d85c783ebc1dc4622071b96a75df26df41ccb99cf1",
+          "operatorVerified": true,
+          "runMeta": {
+            "buildId": "cloud-8cb1fdeb-a12e-4ed7-bf8c-e0f18b662405",
+            "engineEvents": 0,
+            "finishedAt": "2026-12-07T19:40:27.712Z",
+            "repairRounds": 0,
+            "rescoredAt": "2026-12-07T20:43:49.414Z",
+            "startedAt": "2026-12-07T18:11:20.102Z",
+            "wrapUpNudge": 2
+          }
+        },
+        {
+          "_id": "brun-2e57d066-0811-4115-a803-9c43d7be02db",
+          "model": "minimax/minimax-m4",
+          "provider": "openrouter",
+          "score": 0.483,
+          "scorerVersion": "forge-2.0",
+          "submittedAt": "2026-12-07T20:45:42.021Z",
+          "comparisonCohortSha": "765bd133ca00a3436fbad1d85c783ebc1dc4622071b96a75df26df41ccb99cf1",
+          "operatorVerified": true,
+          "runMeta": {
+            "buildId": "cloud-64b2efc9-e283-4671-8837-810e34fbbb2f",
+            "engineEvents": 0,
+            "finishedAt": "2026-12-07T19:17:29.114Z",
+            "repairRounds": 0,
+            "startedAt": "2026-12-07T18:11:16.929Z",
+            "wrapUpNudge": 2
+          }
+        }
+      ],
+      "source_aggregation": "Publisher median of two; read from headline table"
+    },
+    {
+      "model": {
+        "id": "full100-code-1c3e9f78f600d9ca7b89",
+        "name": "anthropic/claude-sonnet-5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 0.5692,
+      "source_id": "leanzero-forge20-current",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "LeanZero Forge native agent; source comparison group retained",
+        "split": "Forge2.0 Jira app upgrade; two independent builds",
+        "tool_access": "As published in source protocol",
+        "budget": "undisclosed unless recorded in row"
+      },
+      "source_builds": [
+        {
+          "_id": "brun-515eb79d-85d5-4777-85a1-92a37b03cb87",
+          "model": "anthropic/claude-sonnet-5.5",
+          "provider": "openrouter",
+          "score": 0.5899,
+          "scorerVersion": "forge-2.0",
+          "submittedAt": "2026-10-12T21:38:32.669Z",
+          "comparisonCohortSha": "dea7654978225e3ae1f2c4ec774a19e554903094dcb8686eae7870ea284339af",
+          "operatorVerified": true,
+          "runMeta": {
+            "buildId": "cloud-475863a2-f60e-4a9f-9a0e-f0a004072a9b",
+            "engineEvents": 0,
+            "finishedAt": "2026-10-12T20:48:56.097Z",
+            "repairRounds": 0,
+            "startedAt": "2026-10-12T19:30:40.383Z"
+          }
+        },
+        {
+          "_id": "brun-f1a95fc5-a5ec-4fe4-9356-e07bf0841d8e",
+          "model": "anthropic/claude-sonnet-5.5",
+          "provider": "openrouter",
+          "score": 0.5485,
+          "scorerVersion": "forge-2.0",
+          "submittedAt": "2026-10-12T21:38:23.091Z",
+          "comparisonCohortSha": "dea7654978225e3ae1f2c4ec774a19e554903094dcb8686eae7870ea284339af",
+          "operatorVerified": true,
+          "runMeta": {
+            "buildId": "cloud-52efd288-20e8-4f9b-8028-99ffc7725260",
+            "engineEvents": 0,
+            "finishedAt": "2026-10-12T19:30:39.272Z",
+            "repairRounds": 0,
+            "startedAt": "2026-10-12T17:56:28.371Z"
+          }
+        }
+      ],
+      "source_aggregation": "Publisher median of two; read from headline table"
+    },
+    {
+      "model": {
+        "id": "full100-code-97e4bce8db8ed7155ac5",
+        "name": "z-ai/glm-5.4",
+        "provider": "Z.ai",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 0.4483,
+      "source_id": "leanzero-forge20-current",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "LeanZero Forge native agent; source comparison group retained",
+        "split": "Forge2.0 Jira app upgrade; two independent builds",
+        "tool_access": "As published in source protocol",
+        "budget": "undisclosed unless recorded in row"
+      },
+      "source_builds": [
+        {
+          "_id": "brun-971c3ade-194b-4730-a597-7759ff8bb0b4",
+          "model": "z-ai/glm-5.4",
+          "provider": "openrouter",
+          "score": 0.544,
+          "scorerVersion": "forge-2.0",
+          "submittedAt": "2026-12-02T19:49:04.146Z",
+          "comparisonCohortSha": "754591e5d73713753022ae416205fcc23a04e1325e1e1954bf1859764ff2d2c4",
+          "operatorVerified": true,
+          "runMeta": {
+            "buildId": "cloud-09c854eb-5ce5-4d21-9e2a-daccea27c168",
+            "engineEvents": 0,
+            "finishedAt": "2026-12-02T19:44:07.282Z",
+            "repairRounds": 0,
+            "startedAt": "2026-12-02T18:46:15.463Z",
+            "wrapUpNudge": 2
+          }
+        },
+        {
+          "_id": "brun-0dce4e65-a892-4f6c-ab92-f4b95e4ceeed",
+          "model": "z-ai/glm-5.4",
+          "provider": "openrouter",
+          "score": 0.3525,
+          "scorerVersion": "forge-2.0",
+          "submittedAt": "2026-12-02T19:48:39.303Z",
+          "comparisonCohortSha": "754591e5d73713753022ae416205fcc23a04e1325e1e1954bf1859764ff2d2c4",
+          "operatorVerified": true,
+          "runMeta": {
+            "buildId": "cloud-61f3990e-8f84-41d9-b743-9a48f8addfd1",
+            "engineEvents": 0,
+            "finishedAt": "2026-12-02T19:27:16.604Z",
+            "repairRounds": 0,
+            "startedAt": "2026-12-02T18:46:14.055Z",
+            "wrapUpNudge": 2
+          }
+        }
+      ],
+      "source_aggregation": "Publisher median of two; read from headline table"
+    },
+    {
+      "model": {
+        "id": "full100-code-8f965451c2b7f6f9220e",
+        "name": "google/gemini-4-hydrogen",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 0.471,
+      "source_id": "leanzero-forge20-current",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "LeanZero Forge native agent; source comparison group retained",
+        "split": "Forge2.0 Jira app upgrade; two independent builds",
+        "tool_access": "As published in source protocol",
+        "budget": "undisclosed unless recorded in row"
+      },
+      "source_builds": [
+        {
+          "_id": "brun-95b97532-a28e-4fd4-a73b-bbfc3ac61e39",
+          "model": "google/gemini-4-hydrogen",
+          "provider": "openrouter",
+          "score": 0.5032,
+          "scorerVersion": "forge-2.0",
+          "submittedAt": "2026-11-13T21:25:25.297Z",
+          "comparisonCohortSha": "0d4c2709bbcc9fc1150523439eef2bc4883f3d42839315f48a66284c54d137a2",
+          "operatorVerified": true,
+          "runMeta": {
+            "buildId": "cloud-9f6a91bc-ebae-4e08-b365-4166b30af6d7",
+            "engineEvents": 0,
+            "finishedAt": "2026-11-13T21:01:56.954Z",
+            "repairRounds": 0,
+            "startedAt": "2026-11-13T20:29:57.360Z",
+            "wrapUpNudge": 2
+          }
+        },
+        {
+          "_id": "brun-d165dd75-aeab-4a22-b70e-50f37974109f",
+          "model": "google/gemini-4-hydrogen",
+          "provider": "openrouter",
+          "score": 0.4389,
+          "scorerVersion": "forge-2.0",
+          "submittedAt": "2026-11-13T21:25:40.640Z",
+          "comparisonCohortSha": "0d4c2709bbcc9fc1150523439eef2bc4883f3d42839315f48a66284c54d137a2",
+          "operatorVerified": true,
+          "runMeta": {
+            "buildId": "cloud-15a041f5-66dd-4cc0-bdcd-dcd09340bcaf",
+            "engineEvents": 0,
+            "finishedAt": "2026-11-13T21:24:05.322Z",
+            "repairRounds": 0,
+            "startedAt": "2026-11-13T20:30:00.350Z",
+            "wrapUpNudge": 2
+          }
+        }
+      ],
+      "source_aggregation": "Publisher median of two; read from headline table"
+    },
+    {
+      "model": {
+        "id": "full100-code-96db21f5a8a171dbed1f",
+        "name": "x-ai/grok-4.7",
+        "provider": "SpaceXAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 0.3248,
+      "source_id": "leanzero-forge20-current",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "LeanZero Forge native agent; source comparison group retained",
+        "split": "Forge2.0 Jira app upgrade; two independent builds",
+        "tool_access": "As published in source protocol",
+        "budget": "undisclosed unless recorded in row"
+      },
+      "source_builds": [
+        {
+          "_id": "brun-51d2298c-2dd0-4309-8b99-7d830acfe3dc",
+          "model": "x-ai/grok-4.7",
+          "provider": "openrouter",
+          "score": 0.4682,
+          "scorerVersion": "forge-2.0",
+          "submittedAt": "2026-10-15T05:56:26.069Z",
+          "comparisonCohortSha": "dea7654978225e3ae1f2c4ec774a19e554903094dcb8686eae7870ea284339af",
+          "operatorVerified": true,
+          "runMeta": {
+            "buildId": "cloud-387fe513-813e-4145-88db-b84121c82e53",
+            "engineEvents": 0,
+            "finishedAt": "2026-10-15T03:40:22.840Z",
+            "repairRounds": 0,
+            "startedAt": "2026-10-15T02:47:43.477Z"
+          }
+        },
+        {
+          "_id": "brun-8f272ae4-48d7-4a15-8d66-b11edc96e10a",
+          "model": "x-ai/grok-4.7",
+          "provider": "openrouter",
+          "score": 0.1815,
+          "scorerVersion": "forge-2.0",
+          "submittedAt": "2026-10-15T05:56:36.626Z",
+          "comparisonCohortSha": "dea7654978225e3ae1f2c4ec774a19e554903094dcb8686eae7870ea284339af",
+          "operatorVerified": true,
+          "runMeta": {
+            "buildId": "cloud-a99c0a03-47f2-4f18-ad8e-6d9e5f7622bb",
+            "engineEvents": 0,
+            "finishedAt": "2026-10-15T05:40:29.318Z",
+            "repairRounds": 0,
+            "startedAt": "2026-10-15T03:40:24.099Z"
+          }
+        }
+      ],
+      "source_aggregation": "Publisher median of two; read from headline table"
+    },
+    {
+      "model": {
+        "id": "full100-code-ce47c3238ddd47f3c9a0",
+        "name": "openai/gpt-6.1-terra",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 0.4279,
+      "source_id": "leanzero-forge20-current",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "LeanZero Forge native agent; source comparison group retained",
+        "split": "Forge2.0 Jira app upgrade; two independent builds",
+        "tool_access": "As published in source protocol",
+        "budget": "undisclosed unless recorded in row"
+      },
+      "source_builds": [
+        {
+          "_id": "brun-0784b6a8-f437-41a6-8383-64e04956c1cb",
+          "model": "openai/gpt-6.1-terra",
+          "provider": "openrouter",
+          "score": 0.4384,
+          "scorerVersion": "forge-2.0",
+          "submittedAt": "2026-10-27T09:19:46.688Z",
+          "comparisonCohortSha": "15e32a4a4902427ec29738bc3c645fc52ebda7141e33cd8d16954d3322f6ae76",
+          "operatorVerified": true,
+          "runMeta": {
+            "buildId": "cloud-a851ff9a-742f-4b33-bc4a-1b3f7f382ae1",
+            "engineEvents": 0,
+            "finishedAt": "2026-10-27T09:18:34.474Z",
+            "repairRounds": 0,
+            "startedAt": "2026-10-27T08:36:37.973Z"
+          }
+        },
+        {
+          "_id": "brun-7850e0e4-ea02-4ab8-8697-562a9abc4f85",
+          "model": "openai/gpt-6.1-terra",
+          "provider": "openrouter",
+          "score": 0.4174,
+          "scorerVersion": "forge-2.0",
+          "submittedAt": "2026-10-27T09:19:32.016Z",
+          "comparisonCohortSha": "15e32a4a4902427ec29738bc3c645fc52ebda7141e33cd8d16954d3322f6ae76",
+          "operatorVerified": true,
+          "runMeta": {
+            "buildId": "cloud-d20fe5dc-227d-4e71-a3b0-fcdd6bc86bc7",
+            "engineEvents": 0,
+            "finishedAt": "2026-10-27T08:36:36.824Z",
+            "repairRounds": 0,
+            "startedAt": "2026-10-27T07:10:42.838Z"
+          }
+        }
+      ],
+      "source_aggregation": "Publisher median of two; read from headline table"
+    },
+    {
+      "model": {
+        "id": "full100-code-acc42483684781b44fe2",
+        "name": "meta/muse-wonder",
+        "provider": "Meta",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 0.3285,
+      "source_id": "leanzero-forge20-current",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "LeanZero Forge native agent; source comparison group retained",
+        "split": "Forge2.0 Jira app upgrade; two independent builds",
+        "tool_access": "As published in source protocol",
+        "budget": "undisclosed unless recorded in row"
+      },
+      "source_builds": [
+        {
+          "_id": "brun-790c0f24-e2fe-4365-ab5e-5b8224251f49",
+          "model": "meta/muse-wonder",
+          "provider": "openrouter",
+          "score": 0.4203,
+          "scorerVersion": "forge-2.0",
+          "submittedAt": "2026-10-15T18:04:31.160Z",
+          "comparisonCohortSha": "80ce6ac1cbce506dad7ef88f92a78a5a87b9e50d7645c0e697566722a7075598",
+          "operatorVerified": true,
+          "runMeta": {
+            "buildId": "cloud-ce82246d-1718-4fb1-9d0c-0a98f6c9ff76",
+            "engineEvents": 0,
+            "finishedAt": "2026-10-15T17:06:42.749Z",
+            "repairRounds": 0,
+            "startedAt": "2026-10-15T16:22:41.901Z"
+          }
+        },
+        {
+          "_id": "brun-1ffb977c-395d-44f8-8cae-fcb27f3f337b",
+          "model": "meta/muse-wonder",
+          "provider": "openrouter",
+          "score": 0.2366,
+          "scorerVersion": "forge-2.0",
+          "submittedAt": "2026-10-15T18:04:43.534Z",
+          "comparisonCohortSha": "80ce6ac1cbce506dad7ef88f92a78a5a87b9e50d7645c0e697566722a7075598",
+          "operatorVerified": true,
+          "runMeta": {
+            "buildId": "cloud-5ac1c993-af26-46f6-8c8f-ed58a58099bb",
+            "engineEvents": 0,
+            "finishedAt": "2026-10-15T17:39:22.432Z",
+            "repairRounds": 0,
+            "startedAt": "2026-10-15T17:06:48.259Z"
+          }
+        }
+      ],
+      "source_aggregation": "Publisher median of two; read from headline table"
+    },
+    {
+      "model": {
+        "id": "full100-code-5e249e20b1a5588f199e",
+        "name": "qwen/qwen4-max",
+        "provider": "Alibaba",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 0.378,
+      "source_id": "leanzero-forge20-current",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "LeanZero Forge native agent; source comparison group retained",
+        "split": "Forge2.0 Jira app upgrade; two independent builds",
+        "tool_access": "As published in source protocol",
+        "budget": "undisclosed unless recorded in row"
+      },
+      "source_builds": [
+        {
+          "_id": "brun-5462575b-a38f-4ac5-bbd6-e63431d8b603",
+          "model": "qwen/qwen4-max",
+          "provider": "openrouter",
+          "score": 0.4087,
+          "scorerVersion": "forge-2.0",
+          "submittedAt": "2026-11-16T13:58:04.996Z",
+          "comparisonCohortSha": "e0ab4feccb547abd89ec5f8c39f6351483f8298a4158633db4c9c2200662f68d",
+          "operatorVerified": true,
+          "runMeta": {
+            "buildId": "cloud-eeea0c32-49b9-43ff-adf9-c89914e64445",
+            "engineEvents": 0,
+            "finishedAt": "2026-11-16T13:31:20.041Z",
+            "repairRounds": 0,
+            "startedAt": "2026-11-16T12:07:33.269Z",
+            "wrapUpNudge": 2
+          }
+        },
+        {
+          "_id": "brun-7eb6f33e-8316-45dc-9e7e-8af03896fed2",
+          "model": "qwen/qwen4-max",
+          "provider": "openrouter",
+          "score": 0.3473,
+          "scorerVersion": "forge-2.0",
+          "submittedAt": "2026-11-16T13:57:44.434Z",
+          "comparisonCohortSha": "e0ab4feccb547abd89ec5f8c39f6351483f8298a4158633db4c9c2200662f68d",
+          "operatorVerified": true,
+          "runMeta": {
+            "buildId": "cloud-801f6964-ac89-4b1c-b694-b2c51ac10337",
+            "engineEvents": 0,
+            "finishedAt": "2026-11-16T13:57:25.530Z",
+            "repairRounds": 0,
+            "startedAt": "2026-11-16T12:07:31.147Z",
+            "wrapUpNudge": 2
+          }
+        }
+      ],
+      "source_aggregation": "Publisher median of two; read from headline table"
+    },
+    {
+      "model": {
+        "id": "full100-code-98961a65917c211cef95",
+        "name": "qwen/qwen4-35b-a3b",
+        "provider": "Alibaba",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 0.2293,
+      "source_id": "leanzero-forge20-current",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "LeanZero Forge native agent; source comparison group retained",
+        "split": "Forge2.0 Jira app upgrade; two independent builds",
+        "tool_access": "As published in source protocol",
+        "budget": "undisclosed unless recorded in row"
+      },
+      "source_builds": [
+        {
+          "_id": "brun-422fd52b-cd41-494e-b696-b4616cf17c0b",
+          "model": "qwen/qwen4-35b-a3b",
+          "provider": "openrouter",
+          "score": 0.2985,
+          "scorerVersion": "forge-2.0",
+          "submittedAt": "2026-12-08T16:41:45.350Z",
+          "comparisonCohortSha": "765bd133ca00a3436fbad1d85c783ebc1dc4622071b96a75df26df41ccb99cf1",
+          "operatorVerified": true,
+          "runMeta": {
+            "buildId": "cloud-4497b3ed-7f3a-494f-a899-707be539315d",
+            "engineEvents": 0,
+            "finishedAt": "2026-12-08T16:17:34.975Z",
+            "repairRounds": 0,
+            "startedAt": "2026-12-08T14:40:47.980Z",
+            "wrapUpNudge": 2
+          }
+        },
+        {
+          "_id": "brun-4c614d75-220e-4e06-9ffd-d7e1b5d0713e",
+          "model": "qwen/qwen4-35b-a3b",
+          "provider": "openrouter",
+          "score": 0.1602,
+          "scorerVersion": "forge-2.0",
+          "submittedAt": "2026-12-08T16:41:12.740Z",
+          "comparisonCohortSha": "765bd133ca00a3436fbad1d85c783ebc1dc4622071b96a75df26df41ccb99cf1",
+          "operatorVerified": true,
+          "runMeta": {
+            "buildId": "cloud-b47a3f1f-17a0-436b-8ff9-7c4707461d58",
+            "engineEvents": 0,
+            "finishedAt": "2026-12-08T16:40:42.541Z",
+            "repairRounds": 0,
+            "startedAt": "2026-12-08T14:40:44.891Z",
+            "wrapUpNudge": 2
+          }
+        }
+      ],
+      "source_aggregation": "Publisher median of two; read from headline table"
+    },
+    {
+      "model": {
+        "id": "full100-code-2fec22c6943ffbfadc39",
+        "name": "openai/gpt-6-luna",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 0.2389,
+      "source_id": "leanzero-forge20-current",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "LeanZero Forge native agent; source comparison group retained",
+        "split": "Forge2.0 Jira app upgrade; two independent builds",
+        "tool_access": "As published in source protocol",
+        "budget": "undisclosed unless recorded in row"
+      },
+      "source_builds": [
+        {
+          "_id": "brun-47d215ef-4f56-4259-ab8f-712b1ea09b85",
+          "model": "openai/gpt-6-luna",
+          "provider": "openrouter",
+          "score": 0.258,
+          "scorerVersion": "forge-2.0",
+          "submittedAt": "2026-10-12T23:39:33.548Z",
+          "comparisonCohortSha": "dea7654978225e3ae1f2c4ec774a19e554903094dcb8686eae7870ea284339af",
+          "operatorVerified": true,
+          "runMeta": {
+            "buildId": "cloud-5ce637c1-48ee-4fb9-ae55-6cbdfaef67ce",
+            "engineEvents": 0,
+            "finishedAt": "2026-10-12T22:56:57.967Z",
+            "repairRounds": 0,
+            "startedAt": "2026-10-12T21:55:51.538Z"
+          }
+        },
+        {
+          "_id": "brun-6f7f82fd-dd4f-4ca1-8c0f-cbffeab37a23",
+          "model": "openai/gpt-6-luna",
+          "provider": "openrouter",
+          "score": 0.2197,
+          "scorerVersion": "forge-2.0",
+          "submittedAt": "2026-10-12T23:39:24.321Z",
+          "comparisonCohortSha": "dea7654978225e3ae1f2c4ec774a19e554903094dcb8686eae7870ea284339af",
+          "operatorVerified": true,
+          "runMeta": {
+            "buildId": "cloud-9d83cfba-185c-4209-b1c8-e4be19d37cda",
+            "engineEvents": 0,
+            "finishedAt": "2026-10-12T21:55:50.375Z",
+            "repairRounds": 0,
+            "startedAt": "2026-10-12T20:52:08.363Z"
+          }
+        }
+      ],
+      "source_aggregation": "Publisher median of two; read from headline table"
+    },
+    {
+      "model": {
+        "id": "full100-code-d5811f6e5f1f4d749474",
+        "name": "anthropic/claude-haiku-5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 0.0621,
+      "source_id": "leanzero-forge20-current",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "LeanZero Forge native agent; source comparison group retained",
+        "split": "Forge2.0 Jira app upgrade; two independent builds",
+        "tool_access": "As published in source protocol",
+        "budget": "undisclosed unless recorded in row"
+      },
+      "source_builds": [
+        {
+          "_id": "brun-33fa7fda-e134-43d2-ac4c-4df12977fef1",
+          "model": "anthropic/claude-haiku-5.5",
+          "provider": "openrouter",
+          "score": 0.0632,
+          "scorerVersion": "forge-2.0",
+          "submittedAt": "2026-10-14T14:21:50.802Z",
+          "comparisonCohortSha": "dea7654978225e3ae1f2c4ec774a19e554903094dcb8686eae7870ea284339af",
+          "operatorVerified": true,
+          "runMeta": {
+            "buildId": "cloud-db8cbe60-b5ff-405a-b8e4-550494e1b956",
+            "engineEvents": 0,
+            "finishedAt": "2026-10-14T13:13:01.814Z",
+            "repairRounds": 0,
+            "startedAt": "2026-10-14T11:17:37.437Z"
+          }
+        },
+        {
+          "_id": "brun-264129bd-7058-4270-9cd8-1521c6493eb0",
+          "model": "anthropic/claude-haiku-5.5",
+          "provider": "openrouter",
+          "score": 0.061,
+          "scorerVersion": "forge-2.0",
+          "submittedAt": "2026-10-14T14:22:00.636Z",
+          "comparisonCohortSha": "dea7654978225e3ae1f2c4ec774a19e554903094dcb8686eae7870ea284339af",
+          "operatorVerified": true,
+          "runMeta": {
+            "buildId": "cloud-99f32025-b3d4-40cc-8df8-cdc3c6805d9c",
+            "engineEvents": 0,
+            "finishedAt": "2026-10-14T13:52:32.037Z",
+            "repairRounds": 0,
+            "startedAt": "2026-10-14T13:13:02.954Z"
+          }
+        }
+      ],
+      "source_aggregation": "Publisher median of two; read from headline table"
+    }
+  ]
+}

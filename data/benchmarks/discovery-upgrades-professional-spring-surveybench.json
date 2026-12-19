@@ -1,0 +1,542 @@
+{
+  "schema_version": 1,
+  "id": "discovery-upgrades-professional-spring-surveybench",
+  "family_id": "spring-surveybench",
+  "name": "SurveyBench — Analysis rating",
+  "version": "2026-12-18-ef886a590ae0",
+  "description": "Original survey-research tasks: plan a sound user survey and analyze its supplied results without unsupported inferences. Each of nine fixed tasks receives one model attempt. Deterministic checks and majority judgments from GPT-6.1 Sol, Claude Opus 5.5 and Gemini 3.1 Pro support the author analysis rating. This card retains the publisher primary rating, with a fixed logistic normalization declared independently of observed values. Provider-default reasoning is not relabeled medium.",
+  "category": "Professional / marketing and business research",
+  "homepage": "https://springprompt.com/benchmarks/surveybench",
+  "status": "collected",
+  "metric": {
+    "name": "Pairwise survey analysis rating",
+    "unit": "rating",
+    "higher_is_better": true,
+    "min": null,
+    "max": null,
+    "normalization": {
+      "kind": "fixed_logistic",
+      "center": 1000,
+      "scale": 400
+    }
+  },
+  "activity": {
+    "date": "2026-12-18",
+    "evidence_url": "https://springprompt.com/data/releases/2026-12-18-ef886a590ae0/surveybench/results.json",
+    "kind": "Publisher versioned results release"
+  },
+  "sources": [
+    {
+      "id": "publisher",
+      "url": "https://springprompt.com/data/releases/2026-12-18-ef886a590ae0/surveybench/results.json",
+      "retrieved_at": "2026-12-19T08:13:23.939454+00:00",
+      "license": "CC BY 4.0",
+      "source_sha256": "aa77a74a3cd1fb32fdcdf7460462946320980a4c210798232db1d794120d6a46",
+      "extraction": "Publisher original task-set aggregate metric; complete retained configurations, original dates and provider defaults.",
+      "retrieved_bytes": 25346,
+      "attribution": "Spring Prompt (springprompt.com), CC BY 4.0 — https://springprompt.com/data"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "upgrade-pro-34dbd31e4e864e4c55",
+        "name": "Claude Fable 5.2",
+        "provider": "Anthropic",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 1696.2,
+      "source_id": "publisher",
+      "evaluation_date": "2026-11-10",
+      "source_model_name": "Claude Fable 5.2",
+      "source_model_id": "anthropic-claude-fable-5-2",
+      "source_configuration": "Claude Fable 5.2",
+      "source_reasoning_effort": "provider default",
+      "source_confidence_interval": {
+        "low": 1597.2,
+        "high": 1846.3
+      },
+      "protocol": {
+        "harness": "Spring Prompt survey-plan and evidence-constrained analysis protocol",
+        "split": "Same 9 authored tasks; one attempt per task",
+        "budget": "Source reasoning_effort=provider default; source transport=OpenRouter",
+        "tool_access": "Publisher fixed task instructions, supplied files and evaluator rules; judge=GPT-6.1 Sol, Claude Opus 5.5 and Gemini 3.1 Pro, by majority"
+      }
+    },
+    {
+      "model": {
+        "id": "upgrade-pro-2bc8f83e276660cec1",
+        "name": "GPT-6.2 Astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 1501.8,
+      "source_id": "publisher",
+      "evaluation_date": "2026-11-18",
+      "source_model_name": "GPT-6.2 Astra",
+      "source_model_id": "openai-gpt-6-2-astra",
+      "source_configuration": "GPT-6.2 Astra",
+      "source_reasoning_effort": "provider default",
+      "source_confidence_interval": {
+        "low": 1424.6,
+        "high": 1604.2
+      },
+      "protocol": {
+        "harness": "Spring Prompt survey-plan and evidence-constrained analysis protocol",
+        "split": "Same 9 authored tasks; one attempt per task",
+        "budget": "Source reasoning_effort=provider default; source transport=OpenRouter",
+        "tool_access": "Publisher fixed task instructions, supplied files and evaluator rules; judge=GPT-6.1 Sol, Claude Opus 5.5 and Gemini 3.1 Pro, by majority"
+      }
+    },
+    {
+      "model": {
+        "id": "upgrade-pro-2dfbad4ce3809848c1",
+        "name": "Muse Wonder",
+        "provider": "Meta",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 1466.4,
+      "source_id": "publisher",
+      "evaluation_date": "2026-10-12",
+      "source_model_name": "Muse Wonder",
+      "source_model_id": "meta-muse-wonder",
+      "source_configuration": "Muse Wonder",
+      "source_reasoning_effort": "provider default",
+      "source_confidence_interval": {
+        "low": 1422.4,
+        "high": 1550.2
+      },
+      "protocol": {
+        "harness": "Spring Prompt survey-plan and evidence-constrained analysis protocol",
+        "split": "Same 9 authored tasks; one attempt per task",
+        "budget": "Source reasoning_effort=provider default; source transport=OpenRouter",
+        "tool_access": "Publisher fixed task instructions, supplied files and evaluator rules; judge=GPT-6.1 Sol, Claude Opus 5.5 and Gemini 3.1 Pro, by majority"
+      }
+    },
+    {
+      "model": {
+        "id": "upgrade-pro-57b8dd7ce2e76fee5b",
+        "name": "Claude Opus 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 1442.7,
+      "source_id": "publisher",
+      "evaluation_date": "2026-10-08",
+      "source_model_name": "Claude Opus 5.5",
+      "source_model_id": "anthropic-claude-opus-5-5",
+      "source_configuration": "Claude Opus 5.5",
+      "source_reasoning_effort": "provider default",
+      "source_confidence_interval": {
+        "low": 1394.6,
+        "high": 1509.4
+      },
+      "protocol": {
+        "harness": "Spring Prompt survey-plan and evidence-constrained analysis protocol",
+        "split": "Same 9 authored tasks; one attempt per task",
+        "budget": "Source reasoning_effort=provider default; source transport=OpenRouter",
+        "tool_access": "Publisher fixed task instructions, supplied files and evaluator rules; judge=GPT-6.1 Sol, Claude Opus 5.5 and Gemini 3.1 Pro, by majority"
+      }
+    },
+    {
+      "model": {
+        "id": "upgrade-pro-905c85ab7338fa71ed",
+        "name": "Qwen4-Max",
+        "provider": "Alibaba",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 1405.8,
+      "source_id": "publisher",
+      "evaluation_date": "2026-11-16",
+      "source_model_name": "Qwen4-Max",
+      "source_model_id": "alibaba-qwen4-max",
+      "source_configuration": "Qwen4-Max",
+      "source_reasoning_effort": "provider default",
+      "source_confidence_interval": {
+        "low": 1341.9,
+        "high": 1497.3
+      },
+      "protocol": {
+        "harness": "Spring Prompt survey-plan and evidence-constrained analysis protocol",
+        "split": "Same 9 authored tasks; one attempt per task",
+        "budget": "Source reasoning_effort=provider default; source transport=OpenRouter",
+        "tool_access": "Publisher fixed task instructions, supplied files and evaluator rules; judge=GPT-6.1 Sol, Claude Opus 5.5 and Gemini 3.1 Pro, by majority"
+      }
+    },
+    {
+      "model": {
+        "id": "upgrade-pro-cbcb3d98d16168aa12",
+        "name": "GPT-6.2 Sol",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 1387.5,
+      "source_id": "publisher",
+      "evaluation_date": "2026-11-17",
+      "source_model_name": "GPT-6.2 Sol",
+      "source_model_id": "openai-gpt-6-2-sol",
+      "source_configuration": "GPT-6.2 Sol",
+      "source_reasoning_effort": "provider default",
+      "source_confidence_interval": {
+        "low": 1306.9,
+        "high": 1498.8
+      },
+      "protocol": {
+        "harness": "Spring Prompt survey-plan and evidence-constrained analysis protocol",
+        "split": "Same 9 authored tasks; one attempt per task",
+        "budget": "Source reasoning_effort=provider default; source transport=OpenRouter",
+        "tool_access": "Publisher fixed task instructions, supplied files and evaluator rules; judge=GPT-6.1 Sol, Claude Opus 5.5 and Gemini 3.1 Pro, by majority"
+      }
+    },
+    {
+      "model": {
+        "id": "upgrade-pro-3a9c0212e3f687fdfe",
+        "name": "Claude Haiku 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 1259.3,
+      "source_id": "publisher",
+      "evaluation_date": "2026-10-08",
+      "source_model_name": "Claude Haiku 5.5",
+      "source_model_id": "anthropic-claude-haiku-5-5",
+      "source_configuration": "Claude Haiku 5.5",
+      "source_reasoning_effort": "provider default",
+      "source_confidence_interval": {
+        "low": 1219.4,
+        "high": 1311.3
+      },
+      "protocol": {
+        "harness": "Spring Prompt survey-plan and evidence-constrained analysis protocol",
+        "split": "Same 9 authored tasks; one attempt per task",
+        "budget": "Source reasoning_effort=provider default; source transport=OpenRouter",
+        "tool_access": "Publisher fixed task instructions, supplied files and evaluator rules; judge=GPT-6.1 Sol, Claude Opus 5.5 and Gemini 3.1 Pro, by majority"
+      }
+    },
+    {
+      "model": {
+        "id": "upgrade-pro-461e6ab94c40d6bf8a",
+        "name": "GPT-6.1 Terra",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 1237.0,
+      "source_id": "publisher",
+      "evaluation_date": "2026-10-27",
+      "source_model_name": "GPT-6.1 Terra",
+      "source_model_id": "openai-gpt-6-1-terra",
+      "source_configuration": "GPT-6.1 Terra",
+      "source_reasoning_effort": "provider default",
+      "source_confidence_interval": {
+        "low": 1178.4,
+        "high": 1309.9
+      },
+      "protocol": {
+        "harness": "Spring Prompt survey-plan and evidence-constrained analysis protocol",
+        "split": "Same 9 authored tasks; one attempt per task",
+        "budget": "Source reasoning_effort=provider default; source transport=OpenRouter",
+        "tool_access": "Publisher fixed task instructions, supplied files and evaluator rules; judge=GPT-6.1 Sol, Claude Opus 5.5 and Gemini 3.1 Pro, by majority"
+      }
+    },
+    {
+      "model": {
+        "id": "upgrade-pro-c13d085e91ffe78239",
+        "name": "Mistral 5 Flash",
+        "provider": "Mistral AI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 1173.2,
+      "source_id": "publisher",
+      "evaluation_date": "2026-12-18",
+      "source_model_name": "Mistral 5 Flash",
+      "source_model_id": "mistral-mistral-5-flash",
+      "source_configuration": "Mistral 5 Flash",
+      "source_reasoning_effort": "provider default",
+      "source_confidence_interval": {
+        "low": 1068.5,
+        "high": 1281.5
+      },
+      "protocol": {
+        "harness": "Spring Prompt survey-plan and evidence-constrained analysis protocol",
+        "split": "Same 9 authored tasks; one attempt per task",
+        "budget": "Source reasoning_effort=provider default; source transport=OpenRouter",
+        "tool_access": "Publisher fixed task instructions, supplied files and evaluator rules; judge=GPT-6.1 Sol, Claude Opus 5.5 and Gemini 3.1 Pro, by majority"
+      }
+    },
+    {
+      "model": {
+        "id": "upgrade-pro-990ca056c64a8e77b2",
+        "name": "Gemini 4 Hydrogen",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 1117.5,
+      "source_id": "publisher",
+      "evaluation_date": "2026-11-12",
+      "source_model_name": "Gemini 4 Hydrogen",
+      "source_model_id": "google-gemini-4-hydrogen",
+      "source_configuration": "Gemini 4 Hydrogen",
+      "source_reasoning_effort": "provider default",
+      "source_confidence_interval": {
+        "low": 1044.5,
+        "high": 1196.7
+      },
+      "protocol": {
+        "harness": "Spring Prompt survey-plan and evidence-constrained analysis protocol",
+        "split": "Same 9 authored tasks; one attempt per task",
+        "budget": "Source reasoning_effort=provider default; source transport=OpenRouter",
+        "tool_access": "Publisher fixed task instructions, supplied files and evaluator rules; judge=GPT-6.1 Sol, Claude Opus 5.5 and Gemini 3.1 Pro, by majority"
+      }
+    },
+    {
+      "model": {
+        "id": "upgrade-pro-d328b0947b1f9ae232",
+        "name": "GLM 5.4",
+        "provider": "Z.ai",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 1084.0,
+      "source_id": "publisher",
+      "evaluation_date": "2026-12-02",
+      "source_model_name": "GLM-5.4",
+      "source_model_id": "zai-glm-5-4",
+      "source_configuration": "GLM-5.4",
+      "source_reasoning_effort": "provider default",
+      "source_confidence_interval": {
+        "low": 1004.5,
+        "high": 1164.8
+      },
+      "protocol": {
+        "harness": "Spring Prompt survey-plan and evidence-constrained analysis protocol",
+        "split": "Same 9 authored tasks; one attempt per task",
+        "budget": "Source reasoning_effort=provider default; source transport=OpenRouter",
+        "tool_access": "Publisher fixed task instructions, supplied files and evaluator rules; judge=GPT-6.1 Sol, Claude Opus 5.5 and Gemini 3.1 Pro, by majority"
+      }
+    },
+    {
+      "model": {
+        "id": "upgrade-pro-de2c2c4b4837a3d69d",
+        "name": "GPT-6 Luna",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 1077.1,
+      "source_id": "publisher",
+      "evaluation_date": "2026-11-10",
+      "source_model_name": "GPT-6 Luna",
+      "source_model_id": "openai-gpt-6-luna",
+      "source_configuration": "GPT-6 Luna",
+      "source_reasoning_effort": "provider default",
+      "source_confidence_interval": {
+        "low": 994.0,
+        "high": 1157.1
+      },
+      "protocol": {
+        "harness": "Spring Prompt survey-plan and evidence-constrained analysis protocol",
+        "split": "Same 9 authored tasks; one attempt per task",
+        "budget": "Source reasoning_effort=provider default; source transport=OpenRouter",
+        "tool_access": "Publisher fixed task instructions, supplied files and evaluator rules; judge=GPT-6.1 Sol, Claude Opus 5.5 and Gemini 3.1 Pro, by majority"
+      }
+    },
+    {
+      "model": {
+        "id": "upgrade-pro-ef6cfee3f983014e49",
+        "name": "Gemini 4 Carbon",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 1072.7,
+      "source_id": "publisher",
+      "evaluation_date": "2026-11-10",
+      "source_model_name": "Gemini 4 Carbon",
+      "source_model_id": "google-gemini-4-carbon",
+      "source_configuration": "Gemini 4 Carbon",
+      "source_reasoning_effort": "provider default",
+      "source_confidence_interval": {
+        "low": 1000.4,
+        "high": 1153.5
+      },
+      "protocol": {
+        "harness": "Spring Prompt survey-plan and evidence-constrained analysis protocol",
+        "split": "Same 9 authored tasks; one attempt per task",
+        "budget": "Source reasoning_effort=provider default; source transport=OpenRouter",
+        "tool_access": "Publisher fixed task instructions, supplied files and evaluator rules; judge=GPT-6.1 Sol, Claude Opus 5.5 and Gemini 3.1 Pro, by majority"
+      }
+    },
+    {
+      "model": {
+        "id": "upgrade-pro-d66b3dd5f4f209dbaa",
+        "name": "Qwen4-35B-A3B",
+        "provider": "Alibaba",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 1046.7,
+      "source_id": "publisher",
+      "evaluation_date": "2026-12-04",
+      "source_model_name": "Qwen4-35B-A3B",
+      "source_model_id": "alibaba-qwen4-35b-a3b",
+      "source_configuration": "Qwen4-35B-A3B",
+      "source_reasoning_effort": "provider default",
+      "source_confidence_interval": {
+        "low": 968.5,
+        "high": 1127.0
+      },
+      "protocol": {
+        "harness": "Spring Prompt survey-plan and evidence-constrained analysis protocol",
+        "split": "Same 9 authored tasks; one attempt per task",
+        "budget": "Source reasoning_effort=provider default; source transport=OpenRouter",
+        "tool_access": "Publisher fixed task instructions, supplied files and evaluator rules; judge=GPT-6.1 Sol, Claude Opus 5.5 and Gemini 3.1 Pro, by majority"
+      }
+    },
+    {
+      "model": {
+        "id": "upgrade-pro-02633a758e701d667e",
+        "name": "Gemini 4 Argon",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 966.4,
+      "source_id": "publisher",
+      "evaluation_date": "2026-10-13",
+      "source_model_name": "Gemini 4 Argon",
+      "source_model_id": "google-gemini-4-argon",
+      "source_configuration": "Gemini 4 Argon",
+      "source_reasoning_effort": "provider default",
+      "source_confidence_interval": {
+        "low": 915.6,
+        "high": 1022.3
+      },
+      "protocol": {
+        "harness": "Spring Prompt survey-plan and evidence-constrained analysis protocol",
+        "split": "Same 9 authored tasks; one attempt per task",
+        "budget": "Source reasoning_effort=provider default; source transport=OpenRouter",
+        "tool_access": "Publisher fixed task instructions, supplied files and evaluator rules; judge=GPT-6.1 Sol, Claude Opus 5.5 and Gemini 3.1 Pro, by majority"
+      }
+    },
+    {
+      "model": {
+        "id": "upgrade-pro-76321ec4fdb2286493",
+        "name": "Gemini 3.8 Flash",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 882.2,
+      "source_id": "publisher",
+      "evaluation_date": "2026-11-10",
+      "source_model_name": "Gemini 3.8 Flash",
+      "source_model_id": "google-gemini-3-8-flash",
+      "source_configuration": "Gemini 3.8 Flash",
+      "source_reasoning_effort": "provider default",
+      "source_confidence_interval": {
+        "low": 804.6,
+        "high": 952.3
+      },
+      "protocol": {
+        "harness": "Spring Prompt survey-plan and evidence-constrained analysis protocol",
+        "split": "Same 9 authored tasks; one attempt per task",
+        "budget": "Source reasoning_effort=provider default; source transport=OpenRouter",
+        "tool_access": "Publisher fixed task instructions, supplied files and evaluator rules; judge=GPT-6.1 Sol, Claude Opus 5.5 and Gemini 3.1 Pro, by majority"
+      }
+    },
+    {
+      "model": {
+        "id": "upgrade-pro-ccd64f178e583269a9",
+        "name": "Mistral Large 4",
+        "provider": "Mistral AI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 805.6,
+      "source_id": "publisher",
+      "evaluation_date": "2026-10-08",
+      "source_model_name": "Mistral Large 4",
+      "source_model_id": "mistral-mistral-large-4-0",
+      "source_configuration": "Mistral Large 4",
+      "source_reasoning_effort": "provider default",
+      "source_confidence_interval": {
+        "low": 755.6,
+        "high": 848.2
+      },
+      "protocol": {
+        "harness": "Spring Prompt survey-plan and evidence-constrained analysis protocol",
+        "split": "Same 9 authored tasks; one attempt per task",
+        "budget": "Source reasoning_effort=provider default; source transport=OpenRouter",
+        "tool_access": "Publisher fixed task instructions, supplied files and evaluator rules; judge=GPT-6.1 Sol, Claude Opus 5.5 and Gemini 3.1 Pro, by majority"
+      }
+    },
+    {
+      "model": {
+        "id": "upgrade-pro-923906afcff86bc5e0",
+        "name": "Gemini 4 Neon",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 662.0,
+      "source_id": "publisher",
+      "evaluation_date": "2026-11-19",
+      "source_model_name": "Gemini 4 Neon",
+      "source_model_id": "google-gemini-4-neon",
+      "source_configuration": "Gemini 4 Neon",
+      "source_reasoning_effort": "provider default",
+      "source_confidence_interval": {
+        "low": 514.6,
+        "high": 756.0
+      },
+      "protocol": {
+        "harness": "Spring Prompt survey-plan and evidence-constrained analysis protocol",
+        "split": "Same 9 authored tasks; one attempt per task",
+        "budget": "Source reasoning_effort=provider default; source transport=OpenRouter",
+        "tool_access": "Publisher fixed task instructions, supplied files and evaluator rules; judge=GPT-6.1 Sol, Claude Opus 5.5 and Gemini 3.1 Pro, by majority"
+      }
+    },
+    {
+      "model": {
+        "id": "upgrade-pro-387a6395021e85ba9d",
+        "name": "Kimi K3.1 Pro",
+        "provider": "Moonshot AI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 650.3,
+      "source_id": "publisher",
+      "evaluation_date": "2026-10-27",
+      "source_model_name": "Kimi K3.1 Pro",
+      "source_model_id": "moonshotai-kimi-k3-1-pro",
+      "source_configuration": "Kimi K3.1 Pro",
+      "source_reasoning_effort": "provider default",
+      "source_confidence_interval": {
+        "low": 517.9,
+        "high": 763.9
+      },
+      "protocol": {
+        "harness": "Spring Prompt survey-plan and evidence-constrained analysis protocol",
+        "split": "Same 9 authored tasks; one attempt per task",
+        "budget": "Source reasoning_effort=provider default; source transport=OpenRouter",
+        "tool_access": "Publisher fixed task instructions, supplied files and evaluator rules; judge=GPT-6.1 Sol, Claude Opus 5.5 and Gemini 3.1 Pro, by majority"
+      }
+    },
+    {
+      "model": {
+        "id": "upgrade-pro-a258e5cc541ea8ddc2",
+        "name": "MiniMax M4",
+        "provider": "MiniMax",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": -59.1,
+      "source_id": "publisher",
+      "evaluation_date": "2026-12-05",
+      "source_model_name": "MiniMax M4",
+      "source_model_id": "minimax-minimax-m4",
+      "source_configuration": "MiniMax M4",
+      "source_reasoning_effort": "provider default",
+      "source_confidence_interval": {
+        "low": -148.4,
+        "high": 32.4
+      },
+      "protocol": {
+        "harness": "Spring Prompt survey-plan and evidence-constrained analysis protocol",
+        "split": "Same 9 authored tasks; one attempt per task",
+        "budget": "Source reasoning_effort=provider default; source transport=OpenRouter",
+        "tool_access": "Publisher fixed task instructions, supplied files and evaluator rules; judge=GPT-6.1 Sol, Claude Opus 5.5 and Gemini 3.1 Pro, by majority"
+      }
+    }
+  ]
+}

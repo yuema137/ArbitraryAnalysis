@@ -1,0 +1,147 @@
+{
+  "schema_version": 1,
+  "id": "epoch-mirrorcode-runs-20261219",
+  "family_id": "mirrorcode",
+  "name": "MirrorCode — Epoch AI runs",
+  "version": "Epoch AI benchmark_runs snapshot 2026-12-19; Inspect task version 0.1.202 only (the version covering the most default models)",
+  "description": "MirrorCode, Epoch AI's own-run benchmark in which an agent must reimplement an existing program so that it reproduces the original's behaviour on held-out test cases. Value is Epoch's published per-run score (solve_at_100 scorer, the \"Best score (across scorers)\" column) from the benchmark_runs table, copied unrounded. Every successful run in Epoch's published table is kept with its Inspect task version recorded per observation; Epoch presents these patch versions in one leaderboard. Epoch's \"DeepSeek V4.1 Flash\" row (release date 2026-09-09) is not the 1214 release and is kept under a separate id. GPT-6.3 Astra, Gemini 4 Carbon and DeepSeek V4.1 Flash 1214 are absent from the source.",
+  "category": "Coding",
+  "homepage": "https://epoch.ai/benchmarks/mirrorcode",
+  "status": "collected",
+  "metric": {
+    "name": "solve_at_100 (fraction of programs fully reproduced)",
+    "unit": "fraction",
+    "higher_is_better": true,
+    "min": 0,
+    "max": 1
+  },
+  "activity": {
+    "date": "2026-12-12",
+    "evidence_url": "https://epoch.ai/data/benchmark_runs/mirrorcode.csv",
+    "kind": "latest published run start date in source table"
+  },
+  "sources": [
+    {
+      "id": "epoch-mirrorcode-runs",
+      "url": "https://epoch.ai/data/benchmark_runs/mirrorcode.csv",
+      "retrieved_at": "2026-12-19T20:59:05+00:00",
+      "license": "CC-BY-4.0 (Epoch AI: \"Epoch AI's data is free to use, distribute, and reproduce provided the source and authors are credited under the Creative Commons Attribution license\"; benchmark questions remain property of their creators)",
+      "source_sha256": "1a8a35978706fbe7fda82d7a8c8ec08719854b2a85bb11dc66e080df159b7cb4",
+      "retrieved_bytes": 86101,
+      "attribution": "Epoch AI, 'Capabilities & benchmarking'. Published online at epoch.ai. Retrieved from https://epoch.ai/benchmarks (CC BY 4.0)"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "gpt-6-2-sol",
+        "name": "GPT-6.2 Sol (max)",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "GPT-6.2 Sol (gpt-6.2-sol_max)",
+      "value": 0.7,
+      "source_id": "epoch-mirrorcode-runs",
+      "evaluation_date": "2026-11-27",
+      "protocol": {
+        "harness": "Epoch AI Inspect implementation of MirrorCode (native benchmark run)",
+        "split": "MirrorCode; Inspect task version 0.1.202",
+        "tool_access": "Agentic coding environment as defined by Epoch MirrorCode task",
+        "budget": "Source model version gpt-6.2-sol_max; effort as published in the model-version suffix"
+      },
+      "source_model_id": "gpt-6.2-sol_max",
+      "source_run_id": "AysxiyQVs8SxyfUpr6ASfJ",
+      "source_scores_field": "solve_at_100:0.7±0.11",
+      "source_task_version": "0.1.202"
+    },
+    {
+      "model": {
+        "id": "qwen4-max-xhigh-epoch",
+        "name": "Qwen4-Max (xhigh)",
+        "provider": "Alibaba",
+        "reasoning_effort": "xhigh"
+      },
+      "source_model_name": "Qwen4-Max (qwen4-max_xhigh)",
+      "value": 0.4777777777777778,
+      "source_id": "epoch-mirrorcode-runs",
+      "evaluation_date": "2026-11-21",
+      "protocol": {
+        "harness": "Epoch AI Inspect implementation of MirrorCode (native benchmark run)",
+        "split": "MirrorCode; Inspect task version 0.1.202",
+        "tool_access": "Agentic coding environment as defined by Epoch MirrorCode task",
+        "budget": "Source model version qwen4-max_xhigh; effort as published in the model-version suffix"
+      },
+      "source_model_id": "qwen4-max_xhigh",
+      "source_run_id": "44TVnFtXhLtSszbkuZaduk",
+      "source_scores_field": "solve_at_100:0.48±0.11",
+      "source_task_version": "0.1.202"
+    },
+    {
+      "model": {
+        "id": "gemini-4-neon",
+        "name": "Gemini 4 Neon (xhigh)",
+        "provider": "Google",
+        "reasoning_effort": "xhigh"
+      },
+      "source_model_name": "Gemini 4 Neon (gemini-4-neon_xhigh)",
+      "value": 0.6111111111111112,
+      "source_id": "epoch-mirrorcode-runs",
+      "evaluation_date": "2026-11-19",
+      "protocol": {
+        "harness": "Epoch AI Inspect implementation of MirrorCode (native benchmark run)",
+        "split": "MirrorCode; Inspect task version 0.1.202",
+        "tool_access": "Agentic coding environment as defined by Epoch MirrorCode task",
+        "budget": "Source model version gemini-4-neon_xhigh; effort as published in the model-version suffix"
+      },
+      "source_model_id": "gemini-4-neon_xhigh",
+      "source_run_id": "4pEFntTpg9QGnuJyumkKdp",
+      "source_scores_field": "solve_at_100:0.61±0.12",
+      "source_task_version": "0.1.202"
+    },
+    {
+      "model": {
+        "id": "kimi-k3-1-pro-max-epoch",
+        "name": "Kimi K3.1 Pro (max)",
+        "provider": "Kimi",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "Kimi K3.1 Pro (kimi-k3.1-pro-together_max)",
+      "value": 0.43333333333333335,
+      "source_id": "epoch-mirrorcode-runs",
+      "evaluation_date": "2026-11-17",
+      "protocol": {
+        "harness": "Epoch AI Inspect implementation of MirrorCode (native benchmark run)",
+        "split": "MirrorCode; Inspect task version 0.1.202",
+        "tool_access": "Agentic coding environment as defined by Epoch MirrorCode task",
+        "budget": "Source model version kimi-k3.1-pro-together_max; effort as published in the model-version suffix"
+      },
+      "source_model_id": "kimi-k3.1-pro-together_max",
+      "source_run_id": "S2mVtBattZSe5WZPkXNicA",
+      "source_scores_field": "solve_at_100:0.43±0.1",
+      "source_task_version": "0.1.202",
+      "source_notes": "For the Together API"
+    },
+    {
+      "model": {
+        "id": "claude-fable-5-2",
+        "name": "Claude Fable 5.2 (max)",
+        "provider": "Anthropic",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "Claude Fable 5.2 (claude-fable-5-2_max)",
+      "value": 0.9888888888888889,
+      "source_id": "epoch-mirrorcode-runs",
+      "evaluation_date": "2026-11-06",
+      "protocol": {
+        "harness": "Epoch AI Inspect implementation of MirrorCode (native benchmark run)",
+        "split": "MirrorCode; Inspect task version 0.1.202",
+        "tool_access": "Agentic coding environment as defined by Epoch MirrorCode task",
+        "budget": "Source model version claude-fable-5-2_max; effort as published in the model-version suffix"
+      },
+      "source_model_id": "claude-fable-5-2_max",
+      "source_run_id": "fable52-max-mc-fixup-e3-28g8wg5nj2387he1",
+      "source_scores_field": "solve_at_100:0.99±0.01",
+      "source_task_version": "0.1.202"
+    }
+  ]
+}

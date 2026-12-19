@@ -1,0 +1,565 @@
+{
+  "schema_version": 1,
+  "id": "public-r1-epoch-otis-mock-aime-2024-2025-v1-1-6",
+  "family_id": "otis-mock-aime",
+  "name": "OTIS Mock AIME 2024-2025 — Epoch AI runs",
+  "version": "Inspect task version 1.1.6; Epoch AI benchmark_runs snapshot 2026-12-19",
+  "description": "OTIS Mock AIME 2024-2025 integer-answer competition mathematics, run by Epoch AI with a custom Inspect implementation, zero-shot chain-of-thought, API-default temperature. Value is the native benchmark_runs mean_score (model_extracted_exact_match). Only Inspect task version 1.1.6 rows (used for every current default row) are kept. The benchmark is close to saturated for current frontier releases. DeepSeek V4.1 Flash 1214 is absent. Rows whose source model version ends in '_none' (no thinking) are omitted when the same model also has an unsuffixed row, because both would carry undisclosed effort for one release. Fractions are copied unrounded from the mean_score column; Epoch's per-run stderr and Scores field are preserved per observation.",
+  "category": "Mathematics",
+  "homepage": "https://epoch.ai/benchmarks",
+  "status": "collected",
+  "metric": {
+    "name": "Model-extracted exact-match accuracy (native mean_score)",
+    "unit": "fraction",
+    "higher_is_better": true,
+    "min": 0,
+    "max": 1
+  },
+  "activity": {
+    "date": "2026-12-18",
+    "evidence_url": "https://epoch.ai/data/benchmark_runs/otis-mock-aime-2024-2025.csv",
+    "kind": "latest published run start date in source table"
+  },
+  "sources": [
+    {
+      "id": "epoch-runs",
+      "url": "https://epoch.ai/data/benchmark_runs/otis-mock-aime-2024-2025.csv",
+      "retrieved_at": "2026-12-19T20:34:30+00:00",
+      "license": "CC-BY-4.0 (Epoch AI benchmarking hub: \"free to use, distribute, and reproduce provided the source and authors are credited\"; benchmark questions remain property of their creators)",
+      "source_sha256": "62433aa3602257a478ff9ab3fae8216fc9168850b4b5acda616512cd9c912866",
+      "retrieved_bytes": 800374,
+      "attribution": "Epoch AI, 'Capabilities & benchmarking'. Published online at epoch.ai. Retrieved from https://epoch.ai/benchmarks/use-this-data (CC BY 4.0)"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "gpt-6-3-astra",
+        "name": "GPT-6.3 Astra (max)",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "GPT-6.3 Astra (max)",
+      "value": 1.0,
+      "source_id": "epoch-runs",
+      "evaluation_date": "2026-12-11",
+      "protocol": {
+        "harness": "Epoch AI Inspect implementation (native benchmark run)",
+        "split": "OTIS Mock AIME 2024-2025; Inspect task version 1.1.6",
+        "tool_access": "No tools; single model API call per sample",
+        "budget": "Source model version gpt-6.3-astra_max; effort as published in the model-version suffix"
+      },
+      "source_model_id": "gpt-6.3-astra_max",
+      "source_run_id": "mn3ULH3NFWkMLeegb46cG4",
+      "source_scores_field": "model_extracted_exact_match:1±0",
+      "source_stderr": 0.0
+    },
+    {
+      "model": {
+        "id": "muse-ember-1-1-max",
+        "name": "Muse Ember 1.1 (max)",
+        "provider": "Meta AI",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "Muse Ember 1.1 (max)",
+      "value": 0.9972222222222222,
+      "source_id": "epoch-runs",
+      "evaluation_date": "2026-12-10",
+      "protocol": {
+        "harness": "Epoch AI Inspect implementation (native benchmark run)",
+        "split": "OTIS Mock AIME 2024-2025; Inspect task version 1.1.6",
+        "tool_access": "No tools; single model API call per sample",
+        "budget": "Source model version muse-ember-1.1_max; effort as published in the model-version suffix"
+      },
+      "source_model_id": "muse-ember-1.1_max",
+      "source_run_id": "BG8YL9AucYUkjJNigaui3q",
+      "source_scores_field": "model_extracted_exact_match:1±0",
+      "source_stderr": 0.002777777777777778
+    },
+    {
+      "model": {
+        "id": "epoch-hy4-fp8-modal-high",
+        "name": "Tencent Hy4 (FP8, high)",
+        "provider": "Tencent",
+        "reasoning_effort": "high"
+      },
+      "source_model_name": "Tencent Hy4 (FP8, high)",
+      "value": 1.0,
+      "source_id": "epoch-runs",
+      "evaluation_date": "2026-12-09",
+      "protocol": {
+        "harness": "Epoch AI Inspect implementation (native benchmark run)",
+        "split": "OTIS Mock AIME 2024-2025; Inspect task version 1.1.6",
+        "tool_access": "No tools; single model API call per sample",
+        "budget": "Source model version hy4-fp8-modal_high; effort as published in the model-version suffix"
+      },
+      "source_model_id": "hy4-fp8-modal_high",
+      "source_run_id": "RYgAkNQUPTJdSUwmUJuqKj",
+      "source_scores_field": "model_extracted_exact_match:1±0",
+      "source_stderr": 0.0
+    },
+    {
+      "model": {
+        "id": "epoch-qwen4-35b-a3b-xhigh",
+        "name": "Qwen4-35B-A3B (xhigh)",
+        "provider": "Alibaba",
+        "reasoning_effort": "xhigh"
+      },
+      "source_model_name": "Qwen4-35B-A3B (xhigh)",
+      "value": 0.9666666666666667,
+      "source_id": "epoch-runs",
+      "evaluation_date": "2026-12-08",
+      "protocol": {
+        "harness": "Epoch AI Inspect implementation (native benchmark run)",
+        "split": "OTIS Mock AIME 2024-2025; Inspect task version 1.1.6",
+        "tool_access": "No tools; single model API call per sample",
+        "budget": "Source model version Qwen4-35B-A3B_xhigh; effort as published in the model-version suffix"
+      },
+      "source_model_id": "Qwen4-35B-A3B_xhigh",
+      "source_run_id": "mhHE7HfJ2kcHVfZSBGdrbE",
+      "source_scores_field": "model_extracted_exact_match:0.97±0.02",
+      "source_stderr": 0.015590239111558088
+    },
+    {
+      "model": {
+        "id": "amazon-ergo",
+        "name": "Amazon Ergo",
+        "provider": "Amazon",
+        "reasoning_effort": "undisclosed"
+      },
+      "source_model_name": "Amazon Ergo",
+      "value": 0.9722222222222222,
+      "source_id": "epoch-runs",
+      "evaluation_date": "2026-12-02",
+      "protocol": {
+        "harness": "Epoch AI Inspect implementation (native benchmark run)",
+        "split": "OTIS Mock AIME 2024-2025; Inspect task version 1.1.6",
+        "tool_access": "No tools; single model API call per sample",
+        "budget": "Source model version Ergo; effort as published in the model-version suffix"
+      },
+      "source_model_id": "Ergo",
+      "source_run_id": "79Q2QUT6JgPFvfsiHdjtoW",
+      "source_scores_field": "model_extracted_exact_match:0.97±0.01",
+      "source_stderr": 0.0136981857122379
+    },
+    {
+      "model": {
+        "id": "gpt-6-2-sol",
+        "name": "GPT-6.2 Sol (max)",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "GPT-6.2 Sol (max)",
+      "value": 1.0,
+      "source_id": "epoch-runs",
+      "evaluation_date": "2026-11-27",
+      "protocol": {
+        "harness": "Epoch AI Inspect implementation (native benchmark run)",
+        "split": "OTIS Mock AIME 2024-2025; Inspect task version 1.1.6",
+        "tool_access": "No tools; single model API call per sample",
+        "budget": "Source model version gpt-6.2-sol_max; effort as published in the model-version suffix"
+      },
+      "source_model_id": "gpt-6.2-sol_max",
+      "source_run_id": "ZA6kkyfAkRdACfwiGPgab8",
+      "source_scores_field": "model_extracted_exact_match:1±0",
+      "source_stderr": 0.0
+    },
+    {
+      "model": {
+        "id": "epoch-qwen4-max-xhigh",
+        "name": "Qwen4-Max (xhigh)",
+        "provider": "Alibaba",
+        "reasoning_effort": "xhigh"
+      },
+      "source_model_name": "Qwen4-Max (xhigh)",
+      "value": 1.0,
+      "source_id": "epoch-runs",
+      "evaluation_date": "2026-11-20",
+      "protocol": {
+        "harness": "Epoch AI Inspect implementation (native benchmark run)",
+        "split": "OTIS Mock AIME 2024-2025; Inspect task version 1.1.6",
+        "tool_access": "No tools; single model API call per sample",
+        "budget": "Source model version qwen4-max_xhigh; effort as published in the model-version suffix"
+      },
+      "source_model_id": "qwen4-max_xhigh",
+      "source_run_id": "KLBQVMFLGR3k2FuoHcKho8",
+      "source_scores_field": "model_extracted_exact_match:1±0",
+      "source_stderr": 0.0
+    },
+    {
+      "model": {
+        "id": "gemini-4-neon",
+        "name": "Gemini 4 Neon (xhigh)",
+        "provider": "Google",
+        "reasoning_effort": "xhigh"
+      },
+      "source_model_name": "Gemini 4 Neon (xhigh)",
+      "value": 1.0,
+      "source_id": "epoch-runs",
+      "evaluation_date": "2026-11-19",
+      "protocol": {
+        "harness": "Epoch AI Inspect implementation (native benchmark run)",
+        "split": "OTIS Mock AIME 2024-2025; Inspect task version 1.1.6",
+        "tool_access": "No tools; single model API call per sample",
+        "budget": "Source model version gemini-4-neon_xhigh; effort as published in the model-version suffix"
+      },
+      "source_model_id": "gemini-4-neon_xhigh",
+      "source_run_id": "YsAqrfCM6uNnSuhZn6VWg5",
+      "source_scores_field": "model_extracted_exact_match:1±0",
+      "source_stderr": 0.0
+    },
+    {
+      "model": {
+        "id": "gemini-4-hydrogen-xhigh",
+        "name": "Gemini 4 Hydrogen (xhigh)",
+        "provider": "Google DeepMind",
+        "reasoning_effort": "xhigh"
+      },
+      "source_model_name": "Gemini 4 Hydrogen (xhigh)",
+      "value": 1.0,
+      "source_id": "epoch-runs",
+      "evaluation_date": "2026-11-13",
+      "protocol": {
+        "harness": "Epoch AI Inspect implementation (native benchmark run)",
+        "split": "OTIS Mock AIME 2024-2025; Inspect task version 1.1.6",
+        "tool_access": "No tools; single model API call per sample",
+        "budget": "Source model version gemini-4-hydrogen_xhigh; effort as published in the model-version suffix"
+      },
+      "source_model_id": "gemini-4-hydrogen_xhigh",
+      "source_run_id": "4UjF9rJBYSXuztFtjTmPWS",
+      "source_scores_field": "model_extracted_exact_match:1±0",
+      "source_stderr": 0.0
+    },
+    {
+      "model": {
+        "id": "claude-fable-5-2",
+        "name": "Claude Fable 5.2 (max)",
+        "provider": "Anthropic",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "Claude Fable 5.2 (max)",
+      "value": 0.9972222222222222,
+      "source_id": "epoch-runs",
+      "evaluation_date": "2026-11-06",
+      "protocol": {
+        "harness": "Epoch AI Inspect implementation (native benchmark run)",
+        "split": "OTIS Mock AIME 2024-2025; Inspect task version 1.1.6",
+        "tool_access": "No tools; single model API call per sample",
+        "budget": "Source model version claude-fable-5-2_max; effort as published in the model-version suffix"
+      },
+      "source_model_id": "claude-fable-5-2_max",
+      "source_run_id": "4veMhrYab8ERKihtdVPbTR",
+      "source_scores_field": "model_extracted_exact_match:1±0",
+      "source_stderr": 0.002777777777777778
+    },
+    {
+      "model": {
+        "id": "kimi-k3-1-pro-max-public-r1-epoch-otis-moc",
+        "name": "Kimi K3.1 Pro (max)",
+        "provider": "Kimi",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "Kimi K3.1 Pro (Together, max)",
+      "value": 1.0,
+      "source_id": "epoch-runs",
+      "evaluation_date": "2026-11-06",
+      "protocol": {
+        "harness": "Epoch AI Inspect implementation (native benchmark run)",
+        "split": "OTIS Mock AIME 2024-2025; Inspect task version 1.1.6",
+        "tool_access": "No tools; single model API call per sample",
+        "budget": "Source model version kimi-k3.1-pro-together_max; effort as published in the model-version suffix"
+      },
+      "source_model_id": "kimi-k3.1-pro-together_max",
+      "source_run_id": "8Qe2qf4Eg77PMfp2Eh7V6K",
+      "source_scores_field": "model_extracted_exact_match:1±0",
+      "source_stderr": 0.0,
+      "source_notes": "For the Together API"
+    },
+    {
+      "model": {
+        "id": "gemini-4-carbon",
+        "name": "Gemini 4 Carbon (high)",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "source_model_name": "Gemini 4 Carbon (high)",
+      "value": 1.0,
+      "source_id": "epoch-runs",
+      "evaluation_date": "2026-11-02",
+      "protocol": {
+        "harness": "Epoch AI Inspect implementation (native benchmark run)",
+        "split": "OTIS Mock AIME 2024-2025; Inspect task version 1.1.6",
+        "tool_access": "No tools; single model API call per sample",
+        "budget": "Source model version gemini-4-carbon_high; effort as published in the model-version suffix"
+      },
+      "source_model_id": "gemini-4-carbon_high",
+      "source_run_id": "GF3Y2ANv3WPhb8Rq28HAit",
+      "source_scores_field": "model_extracted_exact_match:1±0",
+      "source_stderr": 0.0
+    },
+    {
+      "model": {
+        "id": "epoch-mistral-large-4-0-oss-high",
+        "name": "Mistral Large 4 (high)",
+        "provider": "Mistral AI",
+        "reasoning_effort": "high"
+      },
+      "source_model_name": "Mistral Large 4 (high)",
+      "value": 0.9944444444444445,
+      "source_id": "epoch-runs",
+      "evaluation_date": "2026-11-02",
+      "protocol": {
+        "harness": "Epoch AI Inspect implementation (native benchmark run)",
+        "split": "OTIS Mock AIME 2024-2025; Inspect task version 1.1.6",
+        "tool_access": "No tools; single model API call per sample",
+        "budget": "Source model version mistral-large-4-0-oss_high; effort as published in the model-version suffix"
+      },
+      "source_model_id": "mistral-large-4-0-oss_high",
+      "source_run_id": "gmJrht9jW92sRXiYyfSqEP",
+      "source_scores_field": "model_extracted_exact_match:0.99±0",
+      "source_stderr": 0.003883473863441843
+    },
+    {
+      "model": {
+        "id": "epoch-gpt-6-2-astra-max",
+        "name": "GPT-6.2 Astra (max)",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "GPT-6.2 Astra (max)",
+      "value": 1.0,
+      "source_id": "epoch-runs",
+      "evaluation_date": "2026-10-27",
+      "protocol": {
+        "harness": "Epoch AI Inspect implementation (native benchmark run)",
+        "split": "OTIS Mock AIME 2024-2025; Inspect task version 1.1.6",
+        "tool_access": "No tools; single model API call per sample",
+        "budget": "Source model version gpt-6.2-astra_max; effort as published in the model-version suffix"
+      },
+      "source_model_id": "gpt-6.2-astra_max",
+      "source_run_id": "J455wFSNJfJKkdiG4vqWoq",
+      "source_scores_field": "model_extracted_exact_match:1±0",
+      "source_stderr": 0.0
+    },
+    {
+      "model": {
+        "id": "gpt-6-1-terra",
+        "name": "GPT-6.1 Terra (max)",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "GPT-6.1 Terra (max)",
+      "value": 1.0,
+      "source_id": "epoch-runs",
+      "evaluation_date": "2026-10-26",
+      "protocol": {
+        "harness": "Epoch AI Inspect implementation (native benchmark run)",
+        "split": "OTIS Mock AIME 2024-2025; Inspect task version 1.1.6",
+        "tool_access": "No tools; single model API call per sample",
+        "budget": "Source model version gpt-6.1-terra_max; effort as published in the model-version suffix"
+      },
+      "source_model_id": "gpt-6.1-terra_max",
+      "source_run_id": "YnwukT2gyJHGKzPNPU9hry",
+      "source_scores_field": "model_extracted_exact_match:1±0",
+      "source_stderr": 0.0
+    },
+    {
+      "model": {
+        "id": "epoch-gemini-4-argon-high",
+        "name": "Gemini 4 Argon (high)",
+        "provider": "Google DeepMind",
+        "reasoning_effort": "high"
+      },
+      "source_model_name": "Gemini 4 Argon (high)",
+      "value": 1.0,
+      "source_id": "epoch-runs",
+      "evaluation_date": "2026-10-13",
+      "protocol": {
+        "harness": "Epoch AI Inspect implementation (native benchmark run)",
+        "split": "OTIS Mock AIME 2024-2025; Inspect task version 1.1.6",
+        "tool_access": "No tools; single model API call per sample",
+        "budget": "Source model version gemini-4-argon_high; effort as published in the model-version suffix"
+      },
+      "source_model_id": "gemini-4-argon_high",
+      "source_run_id": "43f36RTDoJGxXWQDVvTLJj",
+      "source_scores_field": "model_extracted_exact_match:1±0",
+      "source_stderr": 0.0
+    },
+    {
+      "model": {
+        "id": "muse-wonder-max",
+        "name": "Muse Wonder (max)",
+        "provider": "Meta AI",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "Muse Wonder (max)",
+      "value": 0.9944444444444445,
+      "source_id": "epoch-runs",
+      "evaluation_date": "2026-10-12",
+      "protocol": {
+        "harness": "Epoch AI Inspect implementation (native benchmark run)",
+        "split": "OTIS Mock AIME 2024-2025; Inspect task version 1.1.6",
+        "tool_access": "No tools; single model API call per sample",
+        "budget": "Source model version muse-wonder-1.0_max; effort as published in the model-version suffix"
+      },
+      "source_model_id": "muse-wonder-1.0_max",
+      "source_run_id": "AFigcTGzpgZgMi6j2fpboa",
+      "source_scores_field": "model_extracted_exact_match:0.99±0",
+      "source_stderr": 0.003883473863441843
+    },
+    {
+      "model": {
+        "id": "epoch-claude-haiku-5-5-xhigh",
+        "name": "Claude Haiku 5.5 (xhigh)",
+        "provider": "Anthropic",
+        "reasoning_effort": "xhigh"
+      },
+      "source_model_name": "Claude Haiku 5.5 (xhigh)",
+      "value": 0.9888888888888889,
+      "source_id": "epoch-runs",
+      "evaluation_date": "2026-10-07",
+      "protocol": {
+        "harness": "Epoch AI Inspect implementation (native benchmark run)",
+        "split": "OTIS Mock AIME 2024-2025; Inspect task version 1.1.6",
+        "tool_access": "No tools; single model API call per sample",
+        "budget": "Source model version claude-haiku-5-5_xhigh; effort as published in the model-version suffix"
+      },
+      "source_model_id": "claude-haiku-5-5_xhigh",
+      "source_run_id": "iiEPrSjWXHH6Zq9CK4Zmcr",
+      "source_scores_field": "model_extracted_exact_match:0.99±0.01",
+      "source_stderr": 0.005362818328685681
+    },
+    {
+      "model": {
+        "id": "epoch-claude-haiku-5-5-high",
+        "name": "Claude Haiku 5.5 (high)",
+        "provider": "Anthropic",
+        "reasoning_effort": "high"
+      },
+      "source_model_name": "Claude Haiku 5.5 (high)",
+      "value": 0.9722222222222222,
+      "source_id": "epoch-runs",
+      "evaluation_date": "2026-10-07",
+      "protocol": {
+        "harness": "Epoch AI Inspect implementation (native benchmark run)",
+        "split": "OTIS Mock AIME 2024-2025; Inspect task version 1.1.6",
+        "tool_access": "No tools; single model API call per sample",
+        "budget": "Source model version claude-haiku-5-5_high; effort as published in the model-version suffix"
+      },
+      "source_model_id": "claude-haiku-5-5_high",
+      "source_run_id": "LycbwGumF6Q7ySpmGY94XW",
+      "source_scores_field": "model_extracted_exact_match:0.97±0.01",
+      "source_stderr": 0.013109441770118595
+    },
+    {
+      "model": {
+        "id": "claude-sonnet-5-5",
+        "name": "Claude Sonnet 5.5 (max)",
+        "provider": "Anthropic",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "Claude Sonnet 5.5 (max)",
+      "value": 1.0,
+      "source_id": "epoch-runs",
+      "evaluation_date": "2026-09-29",
+      "protocol": {
+        "harness": "Epoch AI Inspect implementation (native benchmark run)",
+        "split": "OTIS Mock AIME 2024-2025; Inspect task version 1.1.6",
+        "tool_access": "No tools; single model API call per sample",
+        "budget": "Source model version claude-sonnet-5-5_max; effort as published in the model-version suffix"
+      },
+      "source_model_id": "claude-sonnet-5-5_max",
+      "source_run_id": "bSEaZLPehiNVDQL7HP9EJS",
+      "source_scores_field": "model_extracted_exact_match:1±0",
+      "source_stderr": 0.0
+    },
+    {
+      "model": {
+        "id": "gpt-6-luna",
+        "name": "GPT-6 Luna (max)",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "GPT-6 Luna (max)",
+      "value": 0.9888888888888889,
+      "source_id": "epoch-runs",
+      "evaluation_date": "2026-09-22",
+      "protocol": {
+        "harness": "Epoch AI Inspect implementation (native benchmark run)",
+        "split": "OTIS Mock AIME 2024-2025; Inspect task version 1.1.6",
+        "tool_access": "No tools; single model API call per sample",
+        "budget": "Source model version gpt-6-luna_max; effort as published in the model-version suffix"
+      },
+      "source_model_id": "gpt-6-luna_max",
+      "source_run_id": "4uDz9b6SosxDSZf7swMD9D",
+      "source_scores_field": "model_extracted_exact_match:0.99±0.01",
+      "source_stderr": 0.006674027922425511
+    },
+    {
+      "model": {
+        "id": "grok-4-7-xhigh",
+        "name": "Grok 4.7 (xhigh)",
+        "provider": "xAI",
+        "reasoning_effort": "xhigh"
+      },
+      "source_model_name": "Grok 4.7 (xhigh)",
+      "value": 0.9805555555555555,
+      "source_id": "epoch-runs",
+      "evaluation_date": "2026-09-22",
+      "protocol": {
+        "harness": "Epoch AI Inspect implementation (native benchmark run)",
+        "split": "OTIS Mock AIME 2024-2025; Inspect task version 1.1.6",
+        "tool_access": "No tools; single model API call per sample",
+        "budget": "Source model version grok-4.7_xhigh; effort as published in the model-version suffix"
+      },
+      "source_model_id": "grok-4.7_xhigh",
+      "source_run_id": "Jhgwm7QpspGcvm7DUVqUDg",
+      "source_scores_field": "model_extracted_exact_match:0.98±0.01",
+      "source_stderr": 0.014299486306926387
+    },
+    {
+      "model": {
+        "id": "claude-opus-5-5",
+        "name": "Claude Opus 5.5 (max)",
+        "provider": "Anthropic",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "Claude Opus 5.5 (max)",
+      "value": 1.0,
+      "source_id": "epoch-runs",
+      "evaluation_date": "2026-09-22",
+      "protocol": {
+        "harness": "Epoch AI Inspect implementation (native benchmark run)",
+        "split": "OTIS Mock AIME 2024-2025; Inspect task version 1.1.6",
+        "tool_access": "No tools; single model API call per sample",
+        "budget": "Source model version claude-opus-5-5_max; effort as published in the model-version suffix"
+      },
+      "source_model_id": "claude-opus-5-5_max",
+      "source_run_id": "LSfona7P3jCAnZFXJ2YA7F",
+      "source_scores_field": "model_extracted_exact_match:1±0",
+      "source_stderr": 0.0
+    },
+    {
+      "model": {
+        "id": "epoch-gemini-3-8-flash-high",
+        "name": "Gemini 3.8 Flash (high)",
+        "provider": "Google DeepMind",
+        "reasoning_effort": "high"
+      },
+      "source_model_name": "Gemini 3.8 Flash (high)",
+      "value": 0.9888888888888889,
+      "source_id": "epoch-runs",
+      "evaluation_date": "2026-09-02",
+      "protocol": {
+        "harness": "Epoch AI Inspect implementation (native benchmark run)",
+        "split": "OTIS Mock AIME 2024-2025; Inspect task version 1.1.6",
+        "tool_access": "No tools; single model API call per sample",
+        "budget": "Source model version gemini-3.8-flash_high; effort as published in the model-version suffix"
+      },
+      "source_model_id": "gemini-3.8-flash_high",
+      "source_run_id": "NeYuqgQyWtFWAHEjQYPm5Z",
+      "source_scores_field": "model_extracted_exact_match:0.99±0.01",
+      "source_stderr": 0.008724007409153888
+    }
+  ]
+}

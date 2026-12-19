@@ -1,0 +1,162 @@
+{
+  "schema_version": 1,
+  "id": "orgworld-v1-workday-pass1",
+  "family_id": "orgworld",
+  "name": "ORGWorld — Workday Pass@1 (56 workdays)",
+  "version": "arXiv:2612.04464v1 Table 3",
+  "description": "ORGWorld simulates a 15-person company with 9 enterprise systems; an agent works a full simulated workday with an assistance track (requests, unannounced work, handbook rules) and a coordination track (projects with colleagues) running concurrently. Main metric: workday Pass@1, the share of the 56 workdays where both tracks pass in the same run. All models use the same minimal agent loop and tools at their listed default effort. 'DeepSeek-V4.1-Flash' without a release date is omitted (not identifiable as Flash 1214); the dated 1017 release is kept separately.",
+  "category": "Office / Enterprise workflow",
+  "homepage": "https://arxiv.org/abs/2612.04464",
+  "status": "collected",
+  "metric": {
+    "name": "Workday Pass@1",
+    "unit": "percentage_points",
+    "higher_is_better": true,
+    "min": 0,
+    "max": 100
+  },
+  "activity": {
+    "date": "2026-12-02",
+    "evidence_url": "https://arxiv.org/abs/2612.04464",
+    "kind": "paper_publication"
+  },
+  "sources": [
+    {
+      "id": "arxiv-2612-04464-v1-html",
+      "url": "https://arxiv.org/html/2612.04464v1",
+      "retrieved_at": "2026-12-19T20:59:26+00:00",
+      "license": "CC BY 4.0 (arXiv paper licence)",
+      "source_sha256": "cdd8d44da7cc607375b5d267e4c2113394dfdabdf0cb54ed9e230b4087da393d",
+      "retrieved_bytes": 1968128,
+      "attribution": "ORGWorld Team, arXiv:2612.04464 (CC BY 4.0)"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "orgworld-claude-fable-5-2-high",
+        "name": "Claude Fable 5.2 (high)",
+        "provider": "Anthropic",
+        "reasoning_effort": "high"
+      },
+      "source_model_name": "Claude Fable 5.2 (high)",
+      "value": 69.6,
+      "source_id": "arxiv-2612-04464-v1-html",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "ORGWorld minimal agent loop (full history, no compression), same 106 tools for all models",
+        "split": "56 simulated workdays (assistance + coordination tracks concurrently), one scored run per environment",
+        "tool_access": "Simulated enterprise systems (Slack, Sheets, email, etc.) via 106 tools incl. clock",
+        "budget": "Simulated 9-hour workday ending 18:00; model default effort as shown in Table 3"
+      }
+    },
+    {
+      "model": {
+        "id": "orgworld-gemini-4-carbon-medium",
+        "name": "Gemini 4 Carbon (medium)",
+        "provider": "Google",
+        "reasoning_effort": "medium"
+      },
+      "source_model_name": "Gemini 4 Carbon (medium)",
+      "value": 55.4,
+      "source_id": "arxiv-2612-04464-v1-html",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "ORGWorld minimal agent loop (full history, no compression), same 106 tools for all models",
+        "split": "56 simulated workdays (assistance + coordination tracks concurrently), one scored run per environment",
+        "tool_access": "Simulated enterprise systems (Slack, Sheets, email, etc.) via 106 tools incl. clock",
+        "budget": "Simulated 9-hour workday ending 18:00; model default effort as shown in Table 3"
+      }
+    },
+    {
+      "model": {
+        "id": "orgworld-claude-opus-5-5-medium",
+        "name": "Claude Opus 5.5 (medium)",
+        "provider": "Anthropic",
+        "reasoning_effort": "medium"
+      },
+      "source_model_name": "Claude Opus 5.5 (medium)",
+      "value": 19.6,
+      "source_id": "arxiv-2612-04464-v1-html",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "ORGWorld minimal agent loop (full history, no compression), same 106 tools for all models",
+        "split": "56 simulated workdays (assistance + coordination tracks concurrently), one scored run per environment",
+        "tool_access": "Simulated enterprise systems (Slack, Sheets, email, etc.) via 106 tools incl. clock",
+        "budget": "Simulated 9-hour workday ending 18:00; model default effort as shown in Table 3"
+      }
+    },
+    {
+      "model": {
+        "id": "orgworld-kimi-k3-1-pro-max",
+        "name": "Kimi K3.1 Pro (max)",
+        "provider": "Kimi",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "Kimi-K3.1-Pro (max)",
+      "value": 48.2,
+      "source_id": "arxiv-2612-04464-v1-html",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "ORGWorld minimal agent loop (full history, no compression), same 106 tools for all models",
+        "split": "56 simulated workdays (assistance + coordination tracks concurrently), one scored run per environment",
+        "tool_access": "Simulated enterprise systems (Slack, Sheets, email, etc.) via 106 tools incl. clock",
+        "budget": "Simulated 9-hour workday ending 18:00; model default effort as shown in Table 3"
+      }
+    },
+    {
+      "model": {
+        "id": "orgworld-gpt-6-2-astra-medium",
+        "name": "GPT-6.2 Astra (medium)",
+        "provider": "OpenAI",
+        "reasoning_effort": "medium"
+      },
+      "source_model_name": "GPT-6.2 Astra (medium)",
+      "value": 23.2,
+      "source_id": "arxiv-2612-04464-v1-html",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "ORGWorld minimal agent loop (full history, no compression), same 106 tools for all models",
+        "split": "56 simulated workdays (assistance + coordination tracks concurrently), one scored run per environment",
+        "tool_access": "Simulated enterprise systems (Slack, Sheets, email, etc.) via 106 tools incl. clock",
+        "budget": "Simulated 9-hour workday ending 18:00; model default effort as shown in Table 3"
+      }
+    },
+    {
+      "model": {
+        "id": "orgworld-gemini-3-8-flash-medium",
+        "name": "Gemini 3.8 Flash (medium)",
+        "provider": "Google",
+        "reasoning_effort": "medium"
+      },
+      "source_model_name": "Gemini 3.8 Flash (medium)",
+      "value": 3.6,
+      "source_id": "arxiv-2612-04464-v1-html",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "ORGWorld minimal agent loop (full history, no compression), same 106 tools for all models",
+        "split": "56 simulated workdays (assistance + coordination tracks concurrently), one scored run per environment",
+        "tool_access": "Simulated enterprise systems (Slack, Sheets, email, etc.) via 106 tools incl. clock",
+        "budget": "Simulated 9-hour workday ending 18:00; model default effort as shown in Table 3"
+      }
+    },
+    {
+      "model": {
+        "id": "orgworld-mimo-v2-6-pro-undisclosed",
+        "name": "MiMo-V2.6-Pro",
+        "provider": "Xiaomi",
+        "reasoning_effort": "undisclosed"
+      },
+      "source_model_name": "MiMo-V2.6-Pro (default)",
+      "value": 12.5,
+      "source_id": "arxiv-2612-04464-v1-html",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "ORGWorld minimal agent loop (full history, no compression), same 106 tools for all models",
+        "split": "56 simulated workdays (assistance + coordination tracks concurrently), one scored run per environment",
+        "tool_access": "Simulated enterprise systems (Slack, Sheets, email, etc.) via 106 tools incl. clock",
+        "budget": "Simulated 9-hour workday ending 18:00; model default effort as shown in Table 3"
+      }
+    }
+  ]
+}

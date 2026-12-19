@@ -1,0 +1,298 @@
+{
+  "schema_version": 1,
+  "id": "furniture-assembly-1-0-1",
+  "family_id": "furniture-assembly",
+  "name": "Furniture Assembly 1.0.1",
+  "version": "1.0.1",
+  "description": "Official Epoch raw accuracy on120 IKEA assembly questions. ECI-rescaled performance is not used. Task revisions remain separate.",
+  "category": "General and multimodal reasoning",
+  "homepage": "https://epoch.ai/data/benchmark_runs/furniture-assembly.csv",
+  "status": "collected",
+  "metric": {
+    "name": "Best score (across scorers)",
+    "unit": "fraction",
+    "higher_is_better": true,
+    "min": 0,
+    "max": 1
+  },
+  "activity": {
+    "date": "2026-12-14",
+    "evidence_url": "https://epoch.ai/data/benchmark_runs/furniture-assembly.csv",
+    "kind": "Dated primary paper version or score record"
+  },
+  "sources": [
+    {
+      "id": "primary",
+      "url": "https://epoch.ai/data/benchmark_runs/furniture-assembly.csv",
+      "retrieved_at": "2026-12-19T05:58:15.459403+00:00",
+      "license": "unknown",
+      "source_sha256": "4277a4bd69f126ee93601832570e6754153b3510b16a849c4d5f4326267f63cd",
+      "retrieved_bytes": 79661,
+      "attribution": "Source: epoch.ai"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "furniture-assembly-7f7bd162277c",
+        "name": "GPT-6.3 Astra (max)",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "value": 0.8916666666666667,
+      "source_id": "primary",
+      "evaluation_date": "2026-12-11",
+      "protocol": {
+        "harness": "Epoch Furniture Assembly native protocol",
+        "split": "120 questions; task version1.0.1",
+        "tool_access": "As published in primary source",
+        "budget": "Published model identifier gpt-6.3-astra_max"
+      },
+      "source_model_id": "gpt-6.3-astra_max",
+      "source_row_id": "Y6mYeUHY3FT4Nhjjd6sRtc",
+      "source_notes": ""
+    },
+    {
+      "model": {
+        "id": "furniture-assembly-5419deec6dcc",
+        "name": "Qwen4-35B-A3B (xhigh)",
+        "provider": "Alibaba",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 0.2916666666666667,
+      "source_id": "primary",
+      "evaluation_date": "2026-12-08",
+      "protocol": {
+        "harness": "Epoch Furniture Assembly native protocol",
+        "split": "120 questions; task version1.0.1",
+        "tool_access": "As published in primary source",
+        "budget": "Published model identifier Qwen4-35B-A3B_xhigh"
+      },
+      "source_model_id": "Qwen4-35B-A3B_xhigh",
+      "source_row_id": "3RCeYgRG2KGKor2PbrrUzG",
+      "source_notes": ""
+    },
+    {
+      "model": {
+        "id": "furniture-assembly-ec8b7c6cb9bb",
+        "name": "GLM-5.4 (max)",
+        "provider": "Zhipu AI",
+        "reasoning_effort": "max"
+      },
+      "value": 0.23333333333333334,
+      "source_id": "primary",
+      "evaluation_date": "2026-12-03",
+      "protocol": {
+        "harness": "Epoch Furniture Assembly native protocol",
+        "split": "120 questions; task version1.0.1",
+        "tool_access": "As published in primary source",
+        "budget": "Published model identifier glm-5.4_max"
+      },
+      "source_model_id": "glm-5.4_max",
+      "source_row_id": "XXmgPUoYCR4wfao87v8Fmo",
+      "source_notes": ""
+    },
+    {
+      "model": {
+        "id": "furniture-assembly-db95f5676cc1",
+        "name": "GPT-6.2 Sol (max)",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "value": 0.9083333333333333,
+      "source_id": "primary",
+      "evaluation_date": "2026-11-27",
+      "protocol": {
+        "harness": "Epoch Furniture Assembly native protocol",
+        "split": "120 questions; task version1.0.1",
+        "tool_access": "As published in primary source",
+        "budget": "Published model identifier gpt-6.2-sol_max"
+      },
+      "source_model_id": "gpt-6.2-sol_max",
+      "source_row_id": "93DuzfVqt2cCFSshduufMX",
+      "source_notes": ""
+    },
+    {
+      "model": {
+        "id": "furniture-assembly-51402e3cbe3a",
+        "name": "Qwen4-Max (xhigh)",
+        "provider": "Alibaba",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 0.3416666666666667,
+      "source_id": "primary",
+      "evaluation_date": "2026-11-20",
+      "protocol": {
+        "harness": "Epoch Furniture Assembly native protocol",
+        "split": "120 questions; task version1.0.1",
+        "tool_access": "As published in primary source",
+        "budget": "Published model identifier qwen4-max_xhigh"
+      },
+      "source_model_id": "qwen4-max_xhigh",
+      "source_row_id": "kMmqVC2ykQbP458ZheJkuv",
+      "source_notes": ""
+    },
+    {
+      "model": {
+        "id": "furniture-assembly-0e6067ba7f3d",
+        "name": "Gemini 4 Neon (xhigh)",
+        "provider": "Google",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 0.8916666666666667,
+      "source_id": "primary",
+      "evaluation_date": "2026-11-19",
+      "protocol": {
+        "harness": "Epoch Furniture Assembly native protocol",
+        "split": "120 questions; task version1.0.1",
+        "tool_access": "As published in primary source",
+        "budget": "Published model identifier gemini-4-neon_xhigh"
+      },
+      "source_model_id": "gemini-4-neon_xhigh",
+      "source_row_id": "YPjCpLePrMUYrSLAUtKcVb",
+      "source_notes": ""
+    },
+    {
+      "model": {
+        "id": "furniture-assembly-e1cc31446b23",
+        "name": "Gemini 4 Hydrogen (xhigh)",
+        "provider": "Google",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 0.575,
+      "source_id": "primary",
+      "evaluation_date": "2026-11-13",
+      "protocol": {
+        "harness": "Epoch Furniture Assembly native protocol",
+        "split": "120 questions; task version1.0.1",
+        "tool_access": "As published in primary source",
+        "budget": "Published model identifier gemini-4-hydrogen_xhigh"
+      },
+      "source_model_id": "gemini-4-hydrogen_xhigh",
+      "source_row_id": "gJMGUs7E6wPwrgqQ9i4KaU",
+      "source_notes": ""
+    },
+    {
+      "model": {
+        "id": "furniture-assembly-93bdd6ee7f72",
+        "name": "Kimi K3.1 Pro",
+        "provider": "Moonshot AI",
+        "reasoning_effort": "max",
+        "source_display_name": "Kimi K3.1 Pro (Together, max)",
+        "name_mapping_basis": "Only explicit source setting/hosting label removed, or provider-explicit Claude prefix expanded; checkpoint unchanged."
+      },
+      "value": 0.5583333333333333,
+      "source_id": "primary",
+      "evaluation_date": "2026-11-06",
+      "protocol": {
+        "harness": "Epoch Furniture Assembly native protocol",
+        "split": "120 questions; task version1.0.1",
+        "tool_access": "As published in primary source",
+        "budget": "Published model identifier kimi-k3.1-pro-together_max"
+      },
+      "source_model_id": "kimi-k3.1-pro-together_max",
+      "source_row_id": "UNKjzcpUBaxGsrr7zZZZWC",
+      "source_notes": "For the Together API"
+    },
+    {
+      "model": {
+        "id": "furniture-assembly-21b23033eec8",
+        "name": "Claude Fable 5.2 (max)",
+        "provider": "Anthropic",
+        "reasoning_effort": "max"
+      },
+      "value": 0.9,
+      "source_id": "primary",
+      "evaluation_date": "2026-11-06",
+      "protocol": {
+        "harness": "Epoch Furniture Assembly native protocol",
+        "split": "120 questions; task version1.0.1",
+        "tool_access": "As published in primary source",
+        "budget": "Published model identifier claude-fable-5-2_max"
+      },
+      "source_model_id": "claude-fable-5-2_max",
+      "source_row_id": "Ni7GWbAUVJxRFdButwPzSS",
+      "source_notes": ""
+    },
+    {
+      "model": {
+        "id": "furniture-assembly-d9241dc1855e",
+        "name": "Gemini 4 Carbon (high)",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "value": 0.775,
+      "source_id": "primary",
+      "evaluation_date": "2026-11-03",
+      "protocol": {
+        "harness": "Epoch Furniture Assembly native protocol",
+        "split": "120 questions; task version1.0.1",
+        "tool_access": "As published in primary source",
+        "budget": "Published model identifier gemini-4-carbon_high"
+      },
+      "source_model_id": "gemini-4-carbon_high",
+      "source_row_id": "QtRN54kxbyiDYtfUxsU2DS",
+      "source_notes": ""
+    },
+    {
+      "model": {
+        "id": "furniture-assembly-f61f1a13fd8d",
+        "name": "GPT-6.2 Astra (max)",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "value": 0.8916666666666667,
+      "source_id": "primary",
+      "evaluation_date": "2026-10-27",
+      "protocol": {
+        "harness": "Epoch Furniture Assembly native protocol",
+        "split": "120 questions; task version1.0.1",
+        "tool_access": "As published in primary source",
+        "budget": "Published model identifier gpt-6.2-astra_max"
+      },
+      "source_model_id": "gpt-6.2-astra_max",
+      "source_row_id": "YWwmXc47wsUBGk6KtAV3tr",
+      "source_notes": ""
+    },
+    {
+      "model": {
+        "id": "furniture-assembly-63b9d0cff408",
+        "name": "GPT-6.1 Terra (max)",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "value": 0.7916666666666666,
+      "source_id": "primary",
+      "evaluation_date": "2026-10-26",
+      "protocol": {
+        "harness": "Epoch Furniture Assembly native protocol",
+        "split": "120 questions; task version1.0.1",
+        "tool_access": "As published in primary source",
+        "budget": "Published model identifier gpt-6.1-terra_max"
+      },
+      "source_model_id": "gpt-6.1-terra_max",
+      "source_row_id": "HXVXUbvUJFGTDHeKh4XCiP",
+      "source_notes": ""
+    },
+    {
+      "model": {
+        "id": "furniture-assembly-35ce2c70e2fa",
+        "name": "Gemini 4 Argon (high)",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "value": 0.725,
+      "source_id": "primary",
+      "evaluation_date": "2026-10-13",
+      "protocol": {
+        "harness": "Epoch Furniture Assembly native protocol",
+        "split": "120 questions; task version1.0.1",
+        "tool_access": "As published in primary source",
+        "budget": "Published model identifier gemini-4-argon_high"
+      },
+      "source_model_id": "gemini-4-argon_high",
+      "source_row_id": "bRw53PXBsZXrvWau95hb23",
+      "source_notes": ""
+    }
+  ]
+}

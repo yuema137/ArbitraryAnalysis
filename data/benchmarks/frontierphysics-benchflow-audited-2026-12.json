@@ -1,0 +1,362 @@
+{
+  "schema_version": 1,
+  "id": "frontierphysics-benchflow-audited-2026-12",
+  "family_id": "frontierphysics",
+  "name": "FrontierPhysics — audited leaderboard (overall pass@1)",
+  "version": "56-task set; audited leaderboard 2026-12-02 (arXiv 2611.06910)",
+  "description": "FrontierPhysics (BenchFlow; arXiv 2611.06910): agents perform end-to-end physics research on 56 physicist-authored tasks across 9 domains. A run passes only if every deterministic verifier test passes and every rubric blocker is met by a reviewer agent. Overall = share of passing trials averaged over the 56 tasks, 3 trials each. Each configuration pairs a model at a stated effort with an agent harness (Claude Code, Codex, Antigravity, Grok Build, Muse Code); harnesses differ by provider. Values and 95% half-widths read from the authors' audited leaderboard page; effort parsed from the source configuration keys.",
+  "category": "Physics",
+  "homepage": "https://www.benchflow.ai/frontierphysics",
+  "status": "collected",
+  "metric": {
+    "name": "Overall pass rate (pass@1 averaged over 3 trials)",
+    "unit": "percentage_points",
+    "higher_is_better": true,
+    "min": 0,
+    "max": 100
+  },
+  "activity": {
+    "date": "2026-12-02",
+    "evidence_url": "https://www.benchflow.ai/frontierphysics",
+    "kind": "official_leaderboard_audit"
+  },
+  "sources": [
+    {
+      "id": "frontierphysics-benchflow-leaderboard",
+      "url": "https://www.benchflow.ai/frontierphysics",
+      "retrieved_at": "2026-12-19T20:30:31+00:00",
+      "license": "unknown (no terms or results license published on the site; robots.txt allows all; BenchFlow harness repo is Apache-2.0)",
+      "source_sha256": "5b068ea0e5c86457929643f850dfcc8f28e30fa6a5cb3685593f46d4c75abfa9",
+      "retrieved_bytes": 478369,
+      "attribution": "Source: benchflow.ai"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "claude-fable-5-2",
+        "name": "Claude Fable 5.2 (max)",
+        "provider": "Anthropic",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "Claude Fable 5.2",
+      "value": 33.3,
+      "source_id": "frontierphysics-benchflow-leaderboard",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Claude Code",
+        "split": "FrontierPhysics 56 tasks x 3 trials (168 runs per configuration); audited leaderboard of 2026-12-02",
+        "tool_access": "Claude Code agent harness with task environment (data/code/simulator); source papers blocked except where a task permits reading",
+        "budget": "Per-run time limit (not numerically disclosed on leaderboard); effort from source configuration key"
+      },
+      "source_configuration_key": "claude-fable-5.2-max-claude-code",
+      "reported_ci95_half_width": 7.1
+    },
+    {
+      "model": {
+        "id": "claude-opus-5-5",
+        "name": "Claude Opus 5.5 (max)",
+        "provider": "Anthropic",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "Claude Opus 5.5",
+      "value": 27.4,
+      "source_id": "frontierphysics-benchflow-leaderboard",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Claude Code",
+        "split": "FrontierPhysics 56 tasks x 3 trials (168 runs per configuration); audited leaderboard of 2026-12-02",
+        "tool_access": "Claude Code agent harness with task environment (data/code/simulator); source papers blocked except where a task permits reading",
+        "budget": "Per-run time limit (not numerically disclosed on leaderboard); effort from source configuration key"
+      },
+      "source_configuration_key": "opus-5.5-max-claude-code-benchflow-0.7.8",
+      "reported_ci95_half_width": 6.7
+    },
+    {
+      "model": {
+        "id": "claude-sonnet-5-5",
+        "name": "Claude Sonnet 5.5 (max)",
+        "provider": "Anthropic",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "Claude Sonnet 5.5",
+      "value": 27.4,
+      "source_id": "frontierphysics-benchflow-leaderboard",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Claude Code",
+        "split": "FrontierPhysics 56 tasks x 3 trials (168 runs per configuration); audited leaderboard of 2026-12-02",
+        "tool_access": "Claude Code agent harness with task environment (data/code/simulator); source papers blocked except where a task permits reading",
+        "budget": "Per-run time limit (not numerically disclosed on leaderboard); effort from source configuration key"
+      },
+      "source_configuration_key": "claude-sonnet-5.5-max-claude-code",
+      "reported_ci95_half_width": 6.7
+    },
+    {
+      "model": {
+        "id": "frontierphysics-gpt-6-2-astra-max",
+        "name": "GPT-6.2 Astra (max)",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "GPT-6.2 Astra",
+      "value": 26.8,
+      "source_id": "frontierphysics-benchflow-leaderboard",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Codex",
+        "split": "FrontierPhysics 56 tasks x 3 trials (168 runs per configuration); audited leaderboard of 2026-12-02",
+        "tool_access": "Codex agent harness with task environment (data/code/simulator); source papers blocked except where a task permits reading",
+        "budget": "Per-run time limit (not numerically disclosed on leaderboard); effort from source configuration key"
+      },
+      "source_configuration_key": "gpt-6.2-astra-max-codex-benchflow-0.7.11-chatgpt",
+      "reported_ci95_half_width": 6.7
+    },
+    {
+      "model": {
+        "id": "gemini-4-neon-high",
+        "name": "Gemini 4 Neon (high)",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "source_model_name": "Gemini 4 Neon",
+      "value": 23.2,
+      "source_id": "frontierphysics-benchflow-leaderboard",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Antigravity",
+        "split": "FrontierPhysics 56 tasks x 3 trials (168 runs per configuration); audited leaderboard of 2026-12-02",
+        "tool_access": "Antigravity agent harness with task environment (data/code/simulator); source papers blocked except where a task permits reading",
+        "budget": "Per-run time limit (not numerically disclosed on leaderboard); effort from source configuration key"
+      },
+      "source_configuration_key": "gemini-4-neon-high-antigravity",
+      "reported_ci95_half_width": 6.4
+    },
+    {
+      "model": {
+        "id": "gpt-6-2-sol",
+        "name": "GPT-6.2 Sol (max)",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "GPT-6.2 Sol",
+      "value": 21.4,
+      "source_id": "frontierphysics-benchflow-leaderboard",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Codex",
+        "split": "FrontierPhysics 56 tasks x 3 trials (168 runs per configuration); audited leaderboard of 2026-12-02",
+        "tool_access": "Codex agent harness with task environment (data/code/simulator); source papers blocked except where a task permits reading",
+        "budget": "Per-run time limit (not numerically disclosed on leaderboard); effort from source configuration key"
+      },
+      "source_configuration_key": "gpt-6.2-sol-max-codex-benchflow-0.7.11-chatgpt",
+      "reported_ci95_half_width": 6.2
+    },
+    {
+      "model": {
+        "id": "gemini-4-carbon",
+        "name": "Gemini 4 Carbon (high)",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "source_model_name": "Gemini 4 Carbon",
+      "value": 19.0,
+      "source_id": "frontierphysics-benchflow-leaderboard",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Antigravity",
+        "split": "FrontierPhysics 56 tasks x 3 trials (168 runs per configuration); audited leaderboard of 2026-12-02",
+        "tool_access": "Antigravity agent harness with task environment (data/code/simulator); source papers blocked except where a task permits reading",
+        "budget": "Per-run time limit (not numerically disclosed on leaderboard); effort from source configuration key"
+      },
+      "source_configuration_key": "gemini-4-carbon-high-antigravity",
+      "reported_ci95_half_width": 5.9
+    },
+    {
+      "model": {
+        "id": "gpt-6-1-terra",
+        "name": "GPT-6.1 Terra (max)",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "GPT-6.1 Terra",
+      "value": 14.3,
+      "source_id": "frontierphysics-benchflow-leaderboard",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Codex",
+        "split": "FrontierPhysics 56 tasks x 3 trials (168 runs per configuration); audited leaderboard of 2026-12-02",
+        "tool_access": "Codex agent harness with task environment (data/code/simulator); source papers blocked except where a task permits reading",
+        "budget": "Per-run time limit (not numerically disclosed on leaderboard); effort from source configuration key"
+      },
+      "source_configuration_key": "gpt-6.1-terra-max-codex-benchflow-0.7.8-chatgpt",
+      "reported_ci95_half_width": 5.3
+    },
+    {
+      "model": {
+        "id": "frontierphysics-gemini-4-argon-high",
+        "name": "Gemini 4 Argon (high)",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "source_model_name": "Gemini 4 Argon",
+      "value": 8.3,
+      "source_id": "frontierphysics-benchflow-leaderboard",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Antigravity",
+        "split": "FrontierPhysics 56 tasks x 3 trials (168 runs per configuration); audited leaderboard of 2026-12-02",
+        "tool_access": "Antigravity agent harness with task environment (data/code/simulator); source papers blocked except where a task permits reading",
+        "budget": "Per-run time limit (not numerically disclosed on leaderboard); effort from source configuration key"
+      },
+      "source_configuration_key": "gemini-4-argon-high-antigravity",
+      "reported_ci95_half_width": 4.2
+    },
+    {
+      "model": {
+        "id": "kimi-k3-1-pro-max-frontierphysics-benchflo",
+        "name": "Kimi K3.1 Pro (max)",
+        "provider": "Kimi",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "Kimi K3.1 Pro",
+      "value": 6.5,
+      "source_id": "frontierphysics-benchflow-leaderboard",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Claude Code",
+        "split": "FrontierPhysics 56 tasks x 3 trials (168 runs per configuration); audited leaderboard of 2026-12-02",
+        "tool_access": "Claude Code agent harness with task environment (data/code/simulator); source papers blocked except where a task permits reading",
+        "budget": "Per-run time limit (not numerically disclosed on leaderboard); effort from source configuration key"
+      },
+      "source_configuration_key": "kimi-k3.1-pro-highspeed-max-claude-code",
+      "reported_ci95_half_width": 3.7,
+      "source_model_route": "kimi-k3.1-pro-highspeed (Moonshot high-speed serving variant; Moonshot model list: 'same intelligence, about 2-3x the speed')",
+      "source_model_route_evidence": {
+        "url": "https://platform.kimi.ai/docs/models.md",
+        "source_sha256": "a0839ee7af045b2d8b712528dcc3bcdf9efbbb0ee1b336d973370132a6308e00",
+        "retrieved_bytes": 2810
+      }
+    },
+    {
+      "model": {
+        "id": "grok-4-7",
+        "name": "Grok 4.7 (xhigh)",
+        "provider": "SpaceXAI",
+        "reasoning_effort": "xhigh"
+      },
+      "source_model_name": "Grok 4.7",
+      "value": 4.2,
+      "source_id": "frontierphysics-benchflow-leaderboard",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Grok Build",
+        "split": "FrontierPhysics 56 tasks x 3 trials (168 runs per configuration); audited leaderboard of 2026-12-02",
+        "tool_access": "Grok Build agent harness with task environment (data/code/simulator); source papers blocked except where a task permits reading",
+        "budget": "Per-run time limit (not numerically disclosed on leaderboard); effort from source configuration key"
+      },
+      "source_configuration_key": "grok-4.7-xhigh-grok-build-benchflow-0.7.8",
+      "reported_ci95_half_width": 3.0
+    },
+    {
+      "model": {
+        "id": "claude-haiku-5-5",
+        "name": "Claude Haiku 5.5 (max)",
+        "provider": "Anthropic",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "Claude Haiku 5.5",
+      "value": 4.2,
+      "source_id": "frontierphysics-benchflow-leaderboard",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Claude Code",
+        "split": "FrontierPhysics 56 tasks x 3 trials (168 runs per configuration); audited leaderboard of 2026-12-02",
+        "tool_access": "Claude Code agent harness with task environment (data/code/simulator); source papers blocked except where a task permits reading",
+        "budget": "Per-run time limit (not numerically disclosed on leaderboard); effort from source configuration key"
+      },
+      "source_configuration_key": "haiku-5.5-max-claude-code-benchflow-0.7.8",
+      "reported_ci95_half_width": 3.0
+    },
+    {
+      "model": {
+        "id": "inkling-2-small-max",
+        "name": "Inkling 2 Small (max)",
+        "provider": "Thinking Machines",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "Inkling 2 Small",
+      "value": 3.0,
+      "source_id": "frontierphysics-benchflow-leaderboard",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Claude Code",
+        "split": "FrontierPhysics 56 tasks x 3 trials (168 runs per configuration); audited leaderboard of 2026-12-02",
+        "tool_access": "Claude Code agent harness with task environment (data/code/simulator); source papers blocked except where a task permits reading",
+        "budget": "Per-run time limit (not numerically disclosed on leaderboard); effort from source configuration key"
+      },
+      "source_configuration_key": "inkling-2-small-max-claude-code",
+      "reported_ci95_half_width": 2.6
+    },
+    {
+      "model": {
+        "id": "frontierphysics-mimo-v2-6-pro-max",
+        "name": "MiMo V2.6 Pro (max)",
+        "provider": "Xiaomi",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "MiMo V2.6 Pro",
+      "value": 1.2,
+      "source_id": "frontierphysics-benchflow-leaderboard",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Claude Code",
+        "split": "FrontierPhysics 56 tasks x 3 trials (168 runs per configuration); audited leaderboard of 2026-12-02",
+        "tool_access": "Claude Code agent harness with task environment (data/code/simulator); source papers blocked except where a task permits reading",
+        "budget": "Per-run time limit (not numerically disclosed on leaderboard); effort from source configuration key"
+      },
+      "source_configuration_key": "mimo-v2.6-pro-max-claude-code-benchflow-0.7.8",
+      "reported_ci95_half_width": 1.6
+    },
+    {
+      "model": {
+        "id": "frontierphysics-gemini-3-8-flash-high",
+        "name": "Gemini 3.8 Flash (high)",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "source_model_name": "Gemini 3.8 Flash",
+      "value": 0.0,
+      "source_id": "frontierphysics-benchflow-leaderboard",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Antigravity",
+        "split": "FrontierPhysics 56 tasks x 3 trials (168 runs per configuration); audited leaderboard of 2026-12-02",
+        "tool_access": "Antigravity agent harness with task environment (data/code/simulator); source papers blocked except where a task permits reading",
+        "budget": "Per-run time limit (not numerically disclosed on leaderboard); effort from source configuration key"
+      },
+      "source_configuration_key": "gemini-3.8-flash-high-antigravity-benchflow-0.7.9.dev0",
+      "reported_ci95_half_width": 0.0
+    },
+    {
+      "model": {
+        "id": "frontierphysics-mistral-large-4-max",
+        "name": "Mistral Large 4 (max)",
+        "provider": "Mistral",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "Mistral Large 4",
+      "value": 0.0,
+      "source_id": "frontierphysics-benchflow-leaderboard",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Claude Code",
+        "split": "FrontierPhysics 56 tasks x 3 trials (168 runs per configuration); audited leaderboard of 2026-12-02",
+        "tool_access": "Claude Code agent harness with task environment (data/code/simulator); source papers blocked except where a task permits reading",
+        "budget": "Per-run time limit (not numerically disclosed on leaderboard); effort from source configuration key"
+      },
+      "source_configuration_key": "mistral-large-4-max-claude-code",
+      "reported_ci95_half_width": 0.0
+    }
+  ]
+}

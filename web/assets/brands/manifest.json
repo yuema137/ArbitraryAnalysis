@@ -1,0 +1,275 @@
+{
+  "openai": {
+    "path": "web/assets/brands/openai.svg",
+    "source_url": "https://openai.com/favicon.svg",
+    "official_page": "https://openai.com/brand/",
+    "mime_type": "image/svg+xml",
+    "retrieved_at": "2026-12-19T05:31:01.878295+00:00",
+    "sha256": "ed615b8fd9703863918daae6106396a42926fd167abc1bcad4aca860ff0f7ba6"
+  },
+  "claude": {
+    "path": "web/assets/brands/claude.svg",
+    "source_url": "https://claude.com/icon.svg",
+    "official_page": "https://claude.com/",
+    "mime_type": "image/svg+xml",
+    "retrieved_at": "2026-12-19T05:31:01.759095+00:00",
+    "sha256": "b150888bc7257af83e3b85d3c2be4294f88986026f8168f6c12fc1fde6697350"
+  },
+  "gemini": {
+    "path": "web/assets/brands/gemini.png",
+    "source_url": "https://www.gstatic.com/lamda/images/gemini_sparkle_4g_512_lt_f94943af3be039176192d.png",
+    "official_page": "https://gemini.google/",
+    "mime_type": "image/png",
+    "retrieved_at": "2026-12-19T05:31:01.822056+00:00",
+    "sha256": "5e7cfecaa53f4f65a313fe89b0f389548126544a78fad8489510c70ae641a4a1"
+  },
+  "deepseek": {
+    "path": "web/assets/brands/deepseek.svg",
+    "source_url": "https://api-docs.deepseek.com/img/favicon.svg",
+    "official_page": "https://api-docs.deepseek.com/",
+    "mime_type": "image/svg+xml",
+    "retrieved_at": "2026-12-19T05:31:02.062570+00:00",
+    "sha256": "0bf5e13ce954f13423a692f083f5cb0f4bcfde35c8b812f64efe89dabfdaed20"
+  },
+  "kimi": {
+    "path": "web/assets/brands/kimi.png",
+    "source_url": "https://www.kimi.com/pwa-192.png",
+    "official_page": "https://www.kimi.com/",
+    "mime_type": "image/png",
+    "retrieved_at": "2026-12-19T05:31:01.787704+00:00",
+    "sha256": "6c14f9c3062e953b3ed57ae3e19db931c1c1bba38d4d8d55550544f31d55e469"
+  },
+  "qwen": {
+    "path": "web/assets/brands/qwen.ico",
+    "source_url": "https://qwen.ai/favicon.ico",
+    "official_page": "https://qwen.ai/",
+    "mime_type": "image/x-icon",
+    "retrieved_at": "2026-12-19T05:31:02.248854+00:00",
+    "sha256": "a4f6d6a61279420641a637ec7bf77769057fd0da4057e67e954650c4e337d452"
+  },
+  "meta": {
+    "path": "web/assets/brands/meta.svg",
+    "source_url": "https://static.xx.fbcdn.net/rsrc.php/yf/r/-7pQO6hUGK_.svg",
+    "official_page": "https://about.meta.com/",
+    "mime_type": "image/svg+xml",
+    "retrieved_at": "2026-12-19T05:31:01.780075+00:00",
+    "sha256": "9c354dc7d40f7862df2dfb34df05ae08c3e956d55a450379803d6cac6878a63e"
+  },
+  "zai": {
+    "path": "web/assets/brands/zai.svg",
+    "source_url": "https://z-cdn.chatglm.cn/z-ai/static/logo.svg",
+    "official_page": "https://z.ai/",
+    "mime_type": "image/svg+xml",
+    "retrieved_at": "2026-12-19T05:31:02.099593+00:00",
+    "sha256": "07a45e8e35b0b631ed2c68cd1cb041f9721b1ceeb0bd0e34f1459b0304a741c7"
+  },
+  "xai": {
+    "path": "web/assets/brands/xai.svg",
+    "source_url": "https://grok.com/images/favicon.svg",
+    "official_page": "https://grok.com/",
+    "mime_type": "image/svg+xml",
+    "retrieved_at": "2026-12-19T05:31:01.844905+00:00",
+    "sha256": "c3db0dfaf760b702b8490c6cbefe07fd8bfe00db43cae6a0acccf768f44d6179"
+  },
+  "nvidia": {
+    "path": "web/assets/brands/nvidia.ico",
+    "source_url": "https://build.nvidia.com/favicon.ico?favicon.40e0a499ra0f3.ico",
+    "official_page": "https://build.nvidia.com/",
+    "mime_type": "image/x-icon",
+    "retrieved_at": "2026-12-19T05:31:01.951048+00:00",
+    "sha256": "079b4b022fe1608beb4d86317f0415b79e1bc9f5f35bd8449632f26f0b35f4b6"
+  },
+  "amazon": {
+    "path": "web/assets/brands/amazon.png",
+    "source_url": "https://a0.awsstatic.com/libra-css/images/site/touch-icon-ipad-144-smile.png",
+    "official_page": "https://aws.amazon.com/",
+    "mime_type": "image/png",
+    "retrieved_at": "2026-12-19T05:31:01.813885+00:00",
+    "sha256": "f80d3ec6c5b2adee55267ecfcf2fc4131aa8551a546b7a1971b5e465c05c2403"
+  },
+  "minimax": {
+    "path": "web/assets/brands/minimax.ico",
+    "source_url": "https://www.minimax.io/favicon.ico",
+    "official_page": "https://www.minimax.io/",
+    "mime_type": "image/x-icon",
+    "retrieved_at": "2026-12-19T05:31:01.943336+00:00",
+    "sha256": "43ce4c9b9e627b391a116cd5da09e4c062d9c4e3d585509c65a4a3d16f386256"
+  },
+  "xiaomi": {
+    "path": "web/assets/brands/xiaomi.ico",
+    "source_url": "https://cdn.cnbj1.fds.api.mi-img.com/aife/mimo-blog-fe/doc_build/mimo.ico",
+    "official_page": "https://mimo.xiaomi.com/",
+    "mime_type": "image/x-icon",
+    "retrieved_at": "2026-12-19T05:31:01.948136+00:00",
+    "sha256": "fc3c0ff6c811da899f3a2f42f36944b7fcc0cb0a57e4ceba32770e5e9a88a2e5"
+  },
+  "thinking-machines": {
+    "path": "web/assets/brands/thinking-machines.png",
+    "source_url": "https://thinkingmachines.ai/images/apple-touch-icon.png",
+    "official_page": "https://thinkingmachines.ai/",
+    "mime_type": "image/png",
+    "retrieved_at": "2026-12-19T05:31:01.974087+00:00",
+    "sha256": "ef907e01669290064ce1db3d7902203fb2786dc110d2c496a8a02ad912d32e7e"
+  },
+  "cognition": {
+    "path": "web/assets/brands/cognition.svg",
+    "source_url": "https://cognition.com/icon.svg?icon.3dp9d-eigztrd.svg",
+    "official_page": "https://cognition.ai/",
+    "mime_type": "image/svg+xml",
+    "retrieved_at": "2026-12-19T05:31:01.956518+00:00",
+    "sha256": "207432b78c80378b659deff5114d06e7def680ec6f5b2265a0ac714a9f82beda"
+  },
+  "cohere": {
+    "path": "web/assets/brands/cohere.png",
+    "source_url": "https://cohere.com/apple-touch-icon.png",
+    "official_page": "https://cohere.com/",
+    "mime_type": "image/png",
+    "retrieved_at": "2026-12-19T05:31:01.991123+00:00",
+    "sha256": "3403a04361a061b7e765e85e746b961a601a73015d4569baef9e781ec89a0286"
+  },
+  "ibm": {
+    "path": "web/assets/brands/ibm.png",
+    "source_url": "https://www.ibm.com/content/dam/adobe-cms/default-images/icon-512x512.png",
+    "official_page": "https://www.ibm.com/",
+    "mime_type": "image/png",
+    "retrieved_at": "2026-12-19T05:31:02.002095+00:00",
+    "sha256": "8bedbb977f9f12d30e87141f9d96ed4bc1d4c98d91052ab10b543b60554ba255"
+  },
+  "upstage": {
+    "path": "web/assets/brands/upstage.svg",
+    "source_url": "https://cdn.prod.website-files.com/6743d5190bb2b52f38e99e37/6748713db65988aab4e2dbf7_G.WEB.svg",
+    "official_page": "https://www.upstage.ai/",
+    "mime_type": "image/svg+xml",
+    "retrieved_at": "2026-12-19T05:31:02.022095+00:00",
+    "sha256": "b1e56323951892332bdc7bce41968301ee0887c08f67c33f738c0db224ca8958"
+  },
+  "liquid": {
+    "path": "web/assets/brands/liquid.png",
+    "source_url": "https://www.liquid.ai/icon.png?icon.2h77kbzw1i4d2.png",
+    "official_page": "https://www.liquid.ai/",
+    "mime_type": "image/png",
+    "retrieved_at": "2026-12-19T05:31:02.085335+00:00",
+    "sha256": "30e5f9d94551a520884effacbd68da5ba148807221dd65504887806ef5623dcf"
+  },
+  "tencent": {
+    "path": "web/assets/brands/tencent.png",
+    "source_url": "https://www.tencent.com/wp-content/uploads/2024/05/cropped-04_Tencent_Graphics2-192x192.png",
+    "official_page": "https://www.tencent.com/",
+    "mime_type": "image/png",
+    "retrieved_at": "2026-12-19T05:31:02.402474+00:00",
+    "sha256": "bced6d0760a09ce97eb3e787e491a3eb3654a395ec31c65855cf9b93f3cae62e"
+  },
+  "allenai": {
+    "path": "web/assets/brands/allenai.png",
+    "source_url": "https://allenai.org/icon.png?56c26b049606f4e5",
+    "official_page": "https://allenai.org/",
+    "mime_type": "image/png",
+    "retrieved_at": "2026-12-19T05:31:02.130562+00:00",
+    "sha256": "c6e6363ecc4666b2ad84cb2d811bc4963283d8c4f21ccb618f88b2281314534a"
+  },
+  "inception": {
+    "path": "web/assets/brands/inception.png",
+    "source_url": "https://framerusercontent.com/images/u3lyX8mBY8mLYJQ0zOr4Y0ucwe4.png",
+    "official_page": "https://www.inceptionlabs.ai/",
+    "mime_type": "image/png",
+    "retrieved_at": "2026-12-19T05:31:02.105823+00:00",
+    "sha256": "eb576fbfc4d4a8b3c93c8269ec52ec8ec70872d8c51558c085db04074dcc255d"
+  },
+  "reka": {
+    "path": "web/assets/brands/reka.jpg",
+    "source_url": "https://reka.ai/_framer/framerusercontent.com/images/XekAjHcWv2prUE9pJiSj61CD54.jpg",
+    "official_page": "https://reka.ai/",
+    "mime_type": "image/jpeg",
+    "retrieved_at": "2026-12-19T05:31:02.138676+00:00",
+    "sha256": "e1cec73d781195d9de74015cf52d2f99c1dafc12e98c0e94868100efbf6f6752"
+  },
+  "stepfun": {
+    "path": "web/assets/brands/stepfun.svg",
+    "source_url": "https://www.stepfun.com/step_favicon.svg",
+    "official_page": "https://www.stepfun.com/",
+    "mime_type": "image/svg+xml",
+    "retrieved_at": "2026-12-19T05:31:03.283163+00:00",
+    "sha256": "155d5901d2974785f178e186f3a461e80d4406b1907c6ae4d27936f6e301cfa1"
+  },
+  "nous": {
+    "path": "web/assets/brands/nous.png",
+    "source_url": "https://nousresearch.com/assets/nous-web/favicon.png",
+    "official_page": "https://nousresearch.com/",
+    "mime_type": "image/png",
+    "retrieved_at": "2026-12-19T05:31:02.158393+00:00",
+    "sha256": "88d85717651a6c44dfdd25fd485c5e4a25a3ef09411dedef4429c8840cc9e500"
+  },
+  "perplexity": {
+    "path": "web/assets/brands/perplexity.svg",
+    "source_url": "https://www.perplexity.ai/favicon.svg",
+    "official_page": "https://www.perplexity.ai/",
+    "mime_type": "image/svg+xml",
+    "retrieved_at": "2026-12-19T05:31:02.118327+00:00",
+    "sha256": "00180a688c194d684a69b247769cdf24a7720712256dbe0f334f97e8a15821e4"
+  },
+  "baidu": {
+    "path": "web/assets/brands/baidu.ico",
+    "source_url": "https://www.baidu.com/favicon.ico",
+    "official_page": "https://www.baidu.com/",
+    "mime_type": "image/x-icon",
+    "retrieved_at": "2026-12-19T05:31:02.809908+00:00",
+    "sha256": "c70088079fe9441a726c66ce0e73ae38315ec80051d3dd542c41b82fa0a1993a"
+  },
+  "bytedance": {
+    "path": "web/assets/brands/bytedance.ico",
+    "source_url": "https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/favicon_1/favicon.ico",
+    "official_page": "https://seed.bytedance.com/",
+    "mime_type": "image/x-icon",
+    "retrieved_at": "2026-12-19T05:31:02.423294+00:00",
+    "sha256": "734fbc134328bc3a82165d7bc0b53aef8fd32f26446f7209a388c3a0869f0d2b"
+  },
+  "cursor": {
+    "path": "web/assets/brands/cursor.svg",
+    "source_url": "https://cursor.com/marketing-static/favicon-light.svg",
+    "official_page": "https://cursor.com/",
+    "mime_type": "image/svg+xml",
+    "retrieved_at": "2026-12-19T05:31:02.267927+00:00",
+    "sha256": "78f169abca311d70e18ada789ccf1a55b4ca0306822f21a9ab0c2658ed88dbe0"
+  },
+  "github": {
+    "path": "web/assets/brands/github.svg",
+    "source_url": "https://github.githubassets.com/favicons/favicon.svg",
+    "official_page": "https://github.com/",
+    "mime_type": "image/svg+xml",
+    "retrieved_at": "2026-12-19T05:31:02.207218+00:00",
+    "sha256": "6a9577cd4f7fa6b75bde1025af85b944e9dd1388373b55ccba6e9f80ac2eae60"
+  },
+  "anthropic": {
+    "path": "web/assets/brands/anthropic.png",
+    "source_url": "https://www.anthropic.com/images/icons/apple-touch-icon.png",
+    "official_page": "https://www.anthropic.com/",
+    "mime_type": "image/png",
+    "retrieved_at": "2026-12-19T05:31:02.325830+00:00",
+    "sha256": "40e3900fcb3ad237af6869dbd40e77efc8eb23549c478125b40e563ac74423cb"
+  },
+  "mistral": {
+    "path": "web/assets/brands/mistral.svg",
+    "source_url": "https://mistral.ai/",
+    "official_page": "https://mistral.ai/",
+    "mime_type": "image/svg+xml",
+    "retrieved_at": "2026-12-19T05:33:48.992091+00:00",
+    "sha256": "fcc1e2b4b630bf7eab2c12b5228d8e788f8394bba7db3cfcb2bb3d8d7cba9986",
+    "source_element": "[data-search-logo] svg"
+  },
+  "huggingface": {
+    "path": "web/assets/brands/huggingface.svg",
+    "source_url": "https://huggingface.co/front/assets/huggingface_logo-noborder.svg",
+    "official_page": "https://huggingface.co/",
+    "mime_type": "image/svg+xml",
+    "retrieved_at": "2026-12-19T05:33:49.760245+00:00",
+    "sha256": "3613c73f07ccae19118bfe6d2f8cd127183d08cf99468a708e090953e116ed0a"
+  },
+  "google": {
+    "path": "web/assets/brands/google.ico",
+    "source_url": "https://www.google.com/favicon.ico",
+    "official_page": "https://www.google.com/",
+    "mime_type": "image/x-icon",
+    "retrieved_at": "2026-12-19T05:34:59.827099+00:00",
+    "sha256": "6da5620880159634213e197fafca1dde0272153be3e4590818533fab8d040770"
+  }
+}

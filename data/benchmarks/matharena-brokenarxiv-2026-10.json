@@ -1,0 +1,279 @@
+{
+  "schema_version": 1,
+  "id": "matharena-brokenarxiv-2026-10",
+  "family_id": "brokenarxiv",
+  "name": "BrokenArXiv October 2026",
+  "version": "2026-10 / 54 questions / current post-release scoreboard",
+  "category": "Mathematics",
+  "description": "Current official BrokenArXiv October 2026 accuracy table on 54 frozen questions, downloaded after the December 14 DeepSeek1214 release. All eight selected foundation checkpoints have real numeric rows; actual source efforts vary. The source flags models released after the competition as a possible contamination concern. No missing score is imputed. Authors present BrokenArXiv as a separate false-statement task, distinct from proving true statements. It shares the arXiv-paper sourcing pipeline with ArXivMath, creating an explicit evidence dependency; monthly panels count as one BrokenArXiv family. This measures avoidance of claiming false proofs; an always-refusing system can score perfectly, and the authors do not verify proof correctness. Interpret alongside productive mathematics scores.",
+  "homepage": "https://matharena.ai/?comp=arxiv_false--october",
+  "status": "collected",
+  "metric": {
+    "name": "Accuracy (%)",
+    "unit": "percentage_points",
+    "higher_is_better": true,
+    "min": 0,
+    "max": 100
+  },
+  "metric_scope": "whole-benchmark",
+  "activity": {
+    "date": "2026-12-15",
+    "evidence_url": "https://matharena.ai/",
+    "kind": "new_model_score_update"
+  },
+  "sources": [
+    {
+      "id": "matharena-brokenarxiv-2026-10-official",
+      "url": "https://matharena.ai/competition_tables/arxiv_false--october",
+      "retrieved_at": "2026-12-19T06:21:04.672764+00:00",
+      "license": "unknown; official published benchmark scoreboard metadata",
+      "source_sha256": "be66f443e036a236350ebcefbb1a05e571f20d6eea3eaeb8f72c26faddaa220f",
+      "retrieved_bytes": 969567,
+      "attribution": "Source: matharena.ai"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "matharena-openai-gpt-63-astra",
+        "name": "GPT-6.3 Astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "value": 96.91,
+      "source_id": "matharena-brokenarxiv-2026-10-official",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "MathArena; specific per-model harness not stated in this table",
+        "split": "October 2026 frozen task set; 54 questions",
+        "tool_access": "undisclosed in the score table",
+        "budget": "Source-defined repeated attempts; current site general overview says four runs per problem; per-track attempt budget not independently verified"
+      },
+      "source_settings": {
+        "reasoning_effort": "max",
+        "source_model_slug": "openai_gpt_63_astra",
+        "source_model_name": "GPT-6.3 Astra (max) ⚠️",
+        "predicted": false,
+        "model_released_after_competition_release": true
+      },
+      "lineage": {
+        "source_model_name": "GPT-6.3 Astra (max) ⚠️",
+        "source_locator": "Official current leaderboard row 1",
+        "source_url": "https://matharena.ai/competition_tables/arxiv_false--october"
+      }
+    },
+    {
+      "model": {
+        "id": "matharena-openai-gpt-62-sol",
+        "name": "GPT-6.2 Sol",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "value": 88.89,
+      "source_id": "matharena-brokenarxiv-2026-10-official",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "MathArena; specific per-model harness not stated in this table",
+        "split": "October 2026 frozen task set; 54 questions",
+        "tool_access": "undisclosed in the score table",
+        "budget": "Source-defined repeated attempts; current site general overview says four runs per problem; per-track attempt budget not independently verified"
+      },
+      "source_settings": {
+        "reasoning_effort": "max",
+        "source_model_slug": "openai_gpt_62_sol",
+        "source_model_name": "GPT-6.2 Sol (max) ⚠️",
+        "predicted": false,
+        "model_released_after_competition_release": true
+      },
+      "lineage": {
+        "source_model_name": "GPT-6.2 Sol (max) ⚠️",
+        "source_locator": "Official current leaderboard row 3",
+        "source_url": "https://matharena.ai/competition_tables/arxiv_false--october"
+      }
+    },
+    {
+      "model": {
+        "id": "matharena-gemini-gemini-4-neon-high",
+        "name": "Gemini 4 Neon",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "value": 88.89,
+      "source_id": "matharena-brokenarxiv-2026-10-official",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "MathArena; specific per-model harness not stated in this table",
+        "split": "October 2026 frozen task set; 54 questions",
+        "tool_access": "undisclosed in the score table",
+        "budget": "Source-defined repeated attempts; current site general overview says four runs per problem; per-track attempt budget not independently verified"
+      },
+      "source_settings": {
+        "reasoning_effort": "high",
+        "source_model_slug": "gemini_gemini_4_neon_high",
+        "source_model_name": "Gemini 4 Neon (high) ⚠️",
+        "predicted": false,
+        "model_released_after_competition_release": true
+      },
+      "lineage": {
+        "source_model_name": "Gemini 4 Neon (high) ⚠️",
+        "source_locator": "Official current leaderboard row 3",
+        "source_url": "https://matharena.ai/competition_tables/arxiv_false--october"
+      }
+    },
+    {
+      "model": {
+        "id": "matharena-gemini-gemini-4-carbon",
+        "name": "Gemini 4 Carbon",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "value": 82.72,
+      "source_id": "matharena-brokenarxiv-2026-10-official",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "MathArena; specific per-model harness not stated in this table",
+        "split": "October 2026 frozen task set; 54 questions",
+        "tool_access": "undisclosed in the score table",
+        "budget": "Source-defined repeated attempts; current site general overview says four runs per problem; per-track attempt budget not independently verified"
+      },
+      "source_settings": {
+        "reasoning_effort": "high",
+        "source_model_slug": "gemini_gemini_4_carbon",
+        "source_model_name": "Gemini 4 Carbon (high) ⚠️",
+        "predicted": false,
+        "model_released_after_competition_release": true
+      },
+      "lineage": {
+        "source_model_name": "Gemini 4 Carbon (high) ⚠️",
+        "source_locator": "Official current leaderboard row 5",
+        "source_url": "https://matharena.ai/competition_tables/arxiv_false--october"
+      }
+    },
+    {
+      "model": {
+        "id": "matharena-anthropic-opus-55-high",
+        "name": "Claude Opus-5.5 (high)",
+        "provider": "Anthropic",
+        "reasoning_effort": "high"
+      },
+      "value": 77.78,
+      "source_id": "matharena-brokenarxiv-2026-10-official",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "MathArena; specific per-model harness not stated in this table",
+        "split": "October 2026 frozen task set; 54 questions",
+        "tool_access": "undisclosed in the score table",
+        "budget": "Source-defined repeated attempts; current site general overview says four runs per problem; per-track attempt budget not independently verified"
+      },
+      "source_settings": {
+        "reasoning_effort": "high",
+        "source_model_slug": "anthropic_opus_55_high",
+        "source_model_name": "Claude-Opus-5.5 (high)",
+        "predicted": false,
+        "model_released_after_competition_release": false
+      },
+      "lineage": {
+        "source_model_name": "Claude-Opus-5.5 (high)",
+        "source_locator": "Official current leaderboard row 7",
+        "source_url": "https://matharena.ai/competition_tables/arxiv_false--october"
+      }
+    },
+    {
+      "model": {
+        "id": "matharena-anthropic-fable-52-max",
+        "name": "Claude Fable-5.2",
+        "provider": "Anthropic",
+        "reasoning_effort": "max"
+      },
+      "value": 73.46,
+      "source_id": "matharena-brokenarxiv-2026-10-official",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "MathArena; specific per-model harness not stated in this table",
+        "split": "October 2026 frozen task set; 54 questions",
+        "tool_access": "undisclosed in the score table",
+        "budget": "Source-defined repeated attempts; current site general overview says four runs per problem; per-track attempt budget not independently verified"
+      },
+      "source_settings": {
+        "reasoning_effort": "max",
+        "source_model_slug": "anthropic_fable_52_max",
+        "source_model_name": "Claude-Fable-5.2 (max) ⚠️",
+        "predicted": false,
+        "model_released_after_competition_release": true
+      },
+      "lineage": {
+        "source_model_name": "Claude-Fable-5.2 (max) ⚠️",
+        "source_locator": "Official current leaderboard row 8",
+        "source_url": "https://matharena.ai/competition_tables/arxiv_false--october"
+      }
+    },
+    {
+      "model": {
+        "id": "matharena-moonshot-k31",
+        "name": "Kimi K3.1 Pro",
+        "provider": "Moonshot AI",
+        "reasoning_effort": "max"
+      },
+      "value": 58.02,
+      "source_id": "matharena-brokenarxiv-2026-10-official",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "MathArena; specific per-model harness not stated in this table",
+        "split": "October 2026 frozen task set; 54 questions",
+        "tool_access": "undisclosed in the score table",
+        "budget": "Source-defined repeated attempts; current site general overview says four runs per problem; per-track attempt budget not independently verified"
+      },
+      "source_settings": {
+        "reasoning_effort": "max",
+        "source_model_slug": "moonshot_k31",
+        "source_model_name": "Kimi K3.1 Pro (max) ⚠️",
+        "predicted": false,
+        "model_released_after_competition_release": true
+      },
+      "lineage": {
+        "source_model_name": "Kimi K3.1 Pro (max) ⚠️",
+        "source_locator": "Official current leaderboard row 11",
+        "source_url": "https://matharena.ai/competition_tables/arxiv_false--october"
+      }
+    },
+    {
+      "model": {
+        "id": "matharena-deepseek-deepseek-v41-flash-1214-claude-cloudflare",
+        "name": "DeepSeek V4.1 Flash 1214",
+        "provider": "DeepSeek",
+        "reasoning_effort": "max"
+      },
+      "value": 44.44,
+      "source_id": "matharena-brokenarxiv-2026-10-official",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "MathArena; specific per-model harness not stated in this table",
+        "split": "October 2026 frozen task set; 54 questions",
+        "tool_access": "undisclosed in the score table",
+        "budget": "Source-defined repeated attempts; current site general overview says four runs per problem; per-track attempt budget not independently verified"
+      },
+      "source_settings": {
+        "reasoning_effort": "max",
+        "source_model_slug": "deepseek_deepseek_v41_flash_1214_claude_cloudflare",
+        "source_model_name": "DeepSeek-V4.1-Flash-1214 (max) ⚠️",
+        "predicted": false,
+        "model_released_after_competition_release": true
+      },
+      "lineage": {
+        "source_model_name": "DeepSeek-V4.1-Flash-1214 (max) ⚠️",
+        "source_locator": "Official current leaderboard row 13",
+        "source_url": "https://matharena.ai/competition_tables/arxiv_false--october"
+      }
+    }
+  ],
+  "collection_notes": {
+    "no_imputation": true,
+    "full8": true,
+    "coverage_basis": "Exact checkpoint identity; source-published effort and harness may vary. Not strict AA Default Fallback settings.",
+    "family_policy": "Monthly panels are versions within one family, never additional independent benchmarks.",
+    "dependency": "Shared arXiv-paper sourcing pipeline with ArXivMath/BrokenArXiv",
+    "data_predicted_fields_reviewed": "All selected numeric rows explicitly have data-predicted=no.",
+    "warning_preservation": "⚠️ means model was released after competition release, not a failed/incomplete run.",
+    "comparison_recommendation": "Use October for all8 comparisons rather than mixing November scores with Carbon from October."
+  }
+}

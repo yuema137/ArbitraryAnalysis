@@ -1,0 +1,189 @@
+{
+  "id": "tracked-frontier-models",
+  "source_release_date": "2026-12-19",
+  "retrieved_at": "2026-12-19T01:47:36.781279+00:00",
+  "source_sha256": "03640c8ec2b2d768e798a2796479e30437cb60090854952cc08a93cd939c5449",
+  "notice": "The roughly thirty commonly used model releases this project tracks (names, providers and published effort settings). Cards keep scores only for these releases. Scores come only from benchmark cards.",
+  "models": [
+    {
+      "id": "claude-fable-5-2",
+      "name": "Claude Fable 5.2 (max)",
+      "provider": "Anthropic",
+      "effort": "max"
+    },
+    {
+      "id": "gpt-6-3-astra",
+      "name": "GPT-6.3 Astra (max)",
+      "provider": "OpenAI",
+      "effort": "max"
+    },
+    {
+      "id": "gemini-4-neon",
+      "name": "Gemini 4 Neon (xhigh)",
+      "provider": "Google",
+      "effort": "xhigh"
+    },
+    {
+      "id": "claude-opus-5-5",
+      "name": "Claude Opus 5.5 (max)",
+      "provider": "Anthropic",
+      "effort": "max"
+    },
+    {
+      "id": "gemini-4-carbon",
+      "name": "Gemini 4 Carbon (high)",
+      "provider": "Google",
+      "effort": "high"
+    },
+    {
+      "id": "gpt-6-2-sol",
+      "name": "GPT-6.2 Sol (max)",
+      "provider": "OpenAI",
+      "effort": "max"
+    },
+    {
+      "id": "claude-sonnet-5-5",
+      "name": "Claude Sonnet 5.5 (max)",
+      "provider": "Anthropic",
+      "effort": "max"
+    },
+    {
+      "id": "gemini-4-hydrogen",
+      "name": "Gemini 4 Hydrogen (xhigh)",
+      "provider": "Google",
+      "effort": "xhigh"
+    },
+    {
+      "id": "gpt-6-1-terra",
+      "name": "GPT-6.1 Terra (max)",
+      "provider": "OpenAI",
+      "effort": "max"
+    },
+    {
+      "id": "kimi-k3-1-pro",
+      "name": "Kimi K3.1 Pro",
+      "provider": "Kimi",
+      "effort": "undisclosed"
+    },
+    {
+      "id": "minimax-m4",
+      "name": "MiniMax-M4 (max)",
+      "provider": "MiniMax",
+      "effort": "max"
+    },
+    {
+      "id": "muse-wonder",
+      "name": "Muse Wonder (max)",
+      "provider": "Meta",
+      "effort": "max"
+    },
+    {
+      "id": "qwen4-max",
+      "name": "Qwen4 Max",
+      "provider": "Alibaba",
+      "effort": "undisclosed"
+    },
+    {
+      "id": "deepseek-v4-1-flash",
+      "name": "DeepSeek V4.1 Flash 1214 (max)",
+      "provider": "DeepSeek",
+      "effort": "max"
+    },
+    {
+      "id": "glm-5-4",
+      "name": "GLM-5.4 (max)",
+      "provider": "Z.ai",
+      "effort": "max"
+    },
+    {
+      "id": "muse-ember-1-1",
+      "name": "Muse Ember 1.1 (max)",
+      "provider": "Meta",
+      "effort": "max"
+    },
+    {
+      "id": "mistral-5-0-flash",
+      "name": "Mistral 5 Flash (max)",
+      "provider": "Mistral",
+      "effort": "max"
+    },
+    {
+      "id": "amazon-ergo",
+      "name": "Amazon Ergo",
+      "provider": "Amazon",
+      "effort": "undisclosed"
+    },
+    {
+      "id": "claude-haiku-5-5",
+      "name": "Claude Haiku 5.5 (max)",
+      "provider": "Anthropic",
+      "effort": "max"
+    },
+    {
+      "id": "grok-4-7",
+      "name": "Grok 4.7 (xhigh)",
+      "provider": "SpaceXAI",
+      "effort": "xhigh"
+    },
+    {
+      "id": "tencent-hy4",
+      "name": "Tencent Hy4",
+      "provider": "Tencent",
+      "effort": "undisclosed"
+    },
+    {
+      "id": "inkling-2-small",
+      "name": "Inkling 2 Small",
+      "provider": "Thinking Machines",
+      "effort": "undisclosed"
+    },
+    {
+      "id": "gpt-6-luna",
+      "name": "GPT-6 Luna (max)",
+      "provider": "OpenAI",
+      "effort": "max"
+    },
+    {
+      "id": "qwen4-35b-a3b",
+      "name": "Qwen4 35B A3B (xhigh)",
+      "provider": "Alibaba",
+      "effort": "xhigh"
+    },
+    {
+      "id": "nemotron-3-5-super-vl",
+      "name": "Nemotron 3.5 Super VL",
+      "provider": "NVIDIA",
+      "effort": "undisclosed"
+    },
+    {
+      "id": "gpt-6-2-astra",
+      "name": "GPT-6.2 Astra",
+      "provider": "OpenAI",
+      "effort": "undisclosed"
+    },
+    {
+      "id": "gemini-4-argon",
+      "name": "Gemini 4 Argon",
+      "provider": "Google",
+      "effort": "undisclosed"
+    },
+    {
+      "id": "gemini-3-8-flash",
+      "name": "Gemini 3.8 Flash",
+      "provider": "Google",
+      "effort": "undisclosed"
+    },
+    {
+      "id": "mistral-large-4",
+      "name": "Mistral Large 4",
+      "provider": "Mistral",
+      "effort": "undisclosed"
+    },
+    {
+      "id": "mimo-v2-6-pro",
+      "name": "MiMo V2.6 Pro",
+      "provider": "Xiaomi",
+      "effort": "undisclosed"
+    }
+  ]
+}

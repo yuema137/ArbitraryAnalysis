@@ -1,0 +1,226 @@
+{
+  "schema_version": 1,
+  "id": "complexconstraints-native-full-pass-20261219",
+  "family_id": "complexconstraints",
+  "name": "ComplexConstraints — native full pass",
+  "version": "Current publisher main leaderboard retrieved2026-12-19",
+  "description": "Published full-pass rate for entangled instruction constraints. A trial fully passes only when every rubric criterion is satisfied. One whole family; criterion-average and use-case slices are not additional benchmarks.",
+  "category": "Instruction following",
+  "homepage": "https://surgehq.ai/benchmarks/complex-constraints",
+  "status": "collected",
+  "metric": {
+    "name": "strict full-task pass rate",
+    "unit": "percent",
+    "higher_is_better": true,
+    "min": 0,
+    "max": 100
+  },
+  "activity": {
+    "date": null,
+    "evidence_url": "https://surgehq.ai/benchmarks/complex-constraints",
+    "kind": "current_primary_benchmark_specific_table_verified"
+  },
+  "sources": [
+    {
+      "id": "complexconstraints-native-board",
+      "url": "https://surgehq.ai/benchmarks/complex-constraints",
+      "retrieved_at": "2026-12-19T07:03:55.857659+00:00",
+      "license": "Apache-2.0 repository code; aggregate score reuse terms unspecified",
+      "source_sha256": "08a417f0a1d7173c68954fda36693478af2bc809fd0b8a26106986b81cb43b1e",
+      "retrieved_bytes": 6614,
+      "attribution": "surgehq.ai (Apache-2.0 repository code)"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "complexconstraints-native-full-pass-20261219-complexconstraints-claude-fable-5-2-adaptive-max",
+        "name": "Claude Fable 5.2",
+        "provider": "Anthropic",
+        "reasoning_effort": "adaptive/max"
+      },
+      "value": 64.5,
+      "source_id": "complexconstraints-native-board",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Surge publisher OpenHands SDK harness",
+        "split": "75 expert-authored prompts with interdependent rubric criteria",
+        "tool_access": "Text workspace with terminal,file-editor,task-tracker; no browsing in current released harness",
+        "budget": "Ten attempts per task;60-minute agent phase;200 turns;2 CPUs and4GB RAM per current primary README",
+        "serving_fallback": "undisclosed"
+      },
+      "source_configuration": {
+        "checkpoint": "Claude Fable 5.2",
+        "source_display_name": "Claude Fable 5.2 (Adaptive/Max)",
+        "effort": "adaptive/max",
+        "origin": "Native benchmark publisher",
+        "source_native_protocol": true
+      },
+      "source_model_name": "Claude Fable 5.2 (Adaptive/Max)"
+    },
+    {
+      "model": {
+        "id": "complexconstraints-native-full-pass-20261219-complexconstraints-gpt-6-3-astra-max",
+        "name": "GPT-6.3 Astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "value": 77.9,
+      "source_id": "complexconstraints-native-board",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Surge publisher OpenHands SDK harness",
+        "split": "75 expert-authored prompts with interdependent rubric criteria",
+        "tool_access": "Text workspace with terminal,file-editor,task-tracker; no browsing in current released harness",
+        "budget": "Ten attempts per task;60-minute agent phase;200 turns;2 CPUs and4GB RAM per current primary README",
+        "serving_fallback": "undisclosed"
+      },
+      "source_configuration": {
+        "checkpoint": "GPT-6.3 Astra",
+        "source_display_name": "GPT 6.3 Astra (Max reasoning)",
+        "effort": "max",
+        "origin": "Native benchmark publisher",
+        "source_native_protocol": true
+      },
+      "source_model_name": "GPT 6.3 Astra (Max reasoning)"
+    },
+    {
+      "model": {
+        "id": "complexconstraints-native-full-pass-20261219-complexconstraints-gemini-4-neon-high",
+        "name": "Gemini 4 Neon",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "value": 72.9,
+      "source_id": "complexconstraints-native-board",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Surge publisher OpenHands SDK harness",
+        "split": "75 expert-authored prompts with interdependent rubric criteria",
+        "tool_access": "Text workspace with terminal,file-editor,task-tracker; no browsing in current released harness",
+        "budget": "Ten attempts per task;60-minute agent phase;200 turns;2 CPUs and4GB RAM per current primary README",
+        "serving_fallback": "undisclosed"
+      },
+      "source_configuration": {
+        "checkpoint": "Gemini 4 Neon",
+        "source_display_name": "Gemini 4 Neon (High reasoning)",
+        "effort": "high",
+        "origin": "Native benchmark publisher",
+        "source_native_protocol": true
+      },
+      "source_model_name": "Gemini 4 Neon (High reasoning)"
+    },
+    {
+      "model": {
+        "id": "complexconstraints-native-full-pass-20261219-complexconstraints-claude-opus-5-5-adaptive-max",
+        "name": "Claude Opus 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "adaptive/max"
+      },
+      "value": 64.4,
+      "source_id": "complexconstraints-native-board",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Surge publisher OpenHands SDK harness",
+        "split": "75 expert-authored prompts with interdependent rubric criteria",
+        "tool_access": "Text workspace with terminal,file-editor,task-tracker; no browsing in current released harness",
+        "budget": "Ten attempts per task;60-minute agent phase;200 turns;2 CPUs and4GB RAM per current primary README",
+        "serving_fallback": "undisclosed"
+      },
+      "source_configuration": {
+        "checkpoint": "Claude Opus 5.5",
+        "source_display_name": "Claude Opus 5.5 (Adaptive/Max)",
+        "effort": "adaptive/max",
+        "origin": "Native benchmark publisher",
+        "source_native_protocol": true
+      },
+      "source_model_name": "Claude Opus 5.5 (Adaptive/Max)"
+    },
+    {
+      "model": {
+        "id": "complexconstraints-native-full-pass-20261219-complexconstraints-gemini-4-carbon-high",
+        "name": "Gemini 4 Carbon",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "value": 70.9,
+      "source_id": "complexconstraints-native-board",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Surge publisher OpenHands SDK harness",
+        "split": "75 expert-authored prompts with interdependent rubric criteria",
+        "tool_access": "Text workspace with terminal,file-editor,task-tracker; no browsing in current released harness",
+        "budget": "Ten attempts per task;60-minute agent phase;200 turns;2 CPUs and4GB RAM per current primary README",
+        "serving_fallback": "undisclosed"
+      },
+      "source_configuration": {
+        "checkpoint": "Gemini 4 Carbon",
+        "source_display_name": "Gemini 4 Carbon (High reasoning)",
+        "effort": "high",
+        "origin": "Native benchmark publisher",
+        "source_native_protocol": true
+      },
+      "source_model_name": "Gemini 4 Carbon (High reasoning)"
+    },
+    {
+      "model": {
+        "id": "complexconstraints-native-full-pass-20261219-complexconstraints-gpt-6-2-sol-max",
+        "name": "GPT-6.2 Sol",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "value": 69.5,
+      "source_id": "complexconstraints-native-board",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Surge publisher OpenHands SDK harness",
+        "split": "75 expert-authored prompts with interdependent rubric criteria",
+        "tool_access": "Text workspace with terminal,file-editor,task-tracker; no browsing in current released harness",
+        "budget": "Ten attempts per task;60-minute agent phase;200 turns;2 CPUs and4GB RAM per current primary README",
+        "serving_fallback": "undisclosed"
+      },
+      "source_configuration": {
+        "checkpoint": "GPT-6.2 Sol",
+        "source_display_name": "GPT 6.2 Sol (Max reasoning)",
+        "effort": "max",
+        "origin": "Native benchmark publisher",
+        "source_native_protocol": true
+      },
+      "source_model_name": "GPT 6.2 Sol (Max reasoning)"
+    },
+    {
+      "model": {
+        "id": "complexconstraints-native-full-pass-20261219-complexconstraints-deepseek-v4-1-flash-1214-max",
+        "name": "DeepSeek V4.1 Flash 1214",
+        "provider": "DeepSeek",
+        "reasoning_effort": "max"
+      },
+      "value": 57.8,
+      "source_id": "complexconstraints-native-board",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Surge publisher OpenHands SDK harness",
+        "split": "75 expert-authored prompts with interdependent rubric criteria",
+        "tool_access": "Text workspace with terminal,file-editor,task-tracker; no browsing in current released harness",
+        "budget": "Ten attempts per task;60-minute agent phase;200 turns;2 CPUs and4GB RAM per current primary README",
+        "serving_fallback": "undisclosed"
+      },
+      "source_configuration": {
+        "checkpoint": "DeepSeek V4.1 Flash 1214",
+        "source_display_name": "DeepSeek V4.1 Flash 1214 (Max reasoning)",
+        "effort": "max",
+        "origin": "Native benchmark publisher",
+        "source_native_protocol": true
+      },
+      "source_model_name": "DeepSeek V4.1 Flash 1214 (Max reasoning)"
+    }
+  ],
+  "coverage_notes": [
+    "Seven exact default checkpoints. The main leaderboard has older Kimi K3, not Kimi K3.1 Pro.",
+    "Other benchmarks embedded below the main board contain Kimi K3.1 Pro. Those footer observations are excluded from this benchmark.",
+    "Actual provider reasoning settings are retained, including adaptive/max. No uniform effort is inferred.",
+    "Current publisher README describes the harness; older abstract and stale README performance prose are not numeric score sources.",
+    "Current primary v1.1 README reports1,558criteria and OpenHands agent harness; older discovery descriptions mention1,559and single completion. The current source protocol is retained.",
+    "Full pass requires all criteria satisfied. Trials with exceptions are excluded by source scoring; no error trial is filled by this card."
+  ]
+}

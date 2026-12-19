@@ -1,0 +1,11 @@
+{
+  "_comment": "Single source of truth for where the public site and its GitHub community features live. Values starting with TODO must be filled after the repository is public: enable Discussions, create the 'Indices' category (announcement-style recommended), install the giscus app, then copy repo_id and category_id from https://giscus.app.",
+  "repository": "yuema137/ArbitraryAnalysis",
+  "site_url": "https://yuema137.github.io/arbitraryanalysis/",
+  "publish_issue_template": "publish-index.yml",
+  "giscus": {
+    "repo_id": "TODO_GISCUS_REPO_ID",
+    "category": "Indices",
+    "category_id": "TODO_GISCUS_CATEGORY_ID"
+  }
+}

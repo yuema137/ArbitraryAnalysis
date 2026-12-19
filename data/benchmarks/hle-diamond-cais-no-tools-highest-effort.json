@@ -1,0 +1,356 @@
+{
+  "schema_version": 1,
+  "id": "hle-diamond-cais-no-tools-highest-effort",
+  "family_id": "humanitys-last-exam",
+  "name": "Humanity's Last Exam — HLE-Diamond, no tools, highest available effort",
+  "version": "HLE-Diamond (1,000 questions; released 2026-09-22)",
+  "description": "Official HLE-Diamond results published by the Center for AI Safety and Scale AI (HLE authors) on agi.safe.ai, 'See reasoning max' view: 'Models are evaluated using the highest reasoning effort available, capped at 256k output tokens where the provider allows it.' Values from the server-rendered results table in the page HTML; per-model effort/cap from the configuration map in the page bundle (e.g. Gemini 4 Carbon's highest available is high; Gemini 4 Neon xhigh-256k). Closed-book, no tools. Results reproduced with permission of Center for AI Safety, Inc. (non-profit, educational use with attribution under the CAIS website terms).",
+  "category": "Language / knowledge",
+  "homepage": "https://agi.safe.ai/blog/hle-diamond",
+  "status": "collected",
+  "metric": {
+    "name": "Accuracy",
+    "unit": "percentage_points",
+    "higher_is_better": true,
+    "min": 0,
+    "max": 100
+  },
+  "activity": {
+    "date": "2026-12-11",
+    "evidence_url": "https://agi.safe.ai/blog/hle-diamond",
+    "kind": "official_results_update (latest listed model release date)"
+  },
+  "sources": [
+    {
+      "id": "cais-hle-diamond-blog",
+      "url": "https://agi.safe.ai/blog/hle-diamond",
+      "retrieved_at": "2026-12-19T20:32:03+00:00",
+      "license": "CAIS website terms: content may be copied/distributed solely for not-for-profit or educational purposes with attribution 'Reproduced with permission of Center for AI Safety, Inc'; other uses need written permission. HLE dataset/code: MIT.",
+      "source_sha256": "c5e25274a3e12dc681c463a0b0586f20e5c78f7877bc2087ac6c0f41f6cb9e67",
+      "retrieved_bytes": 128838,
+      "attribution": "Reproduced with permission of Center for AI Safety, Inc"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "claude-fable-5-2",
+        "name": "Claude Fable 5.2 (max)",
+        "provider": "Anthropic",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "Claude Fable 5.2",
+      "value": 77.9,
+      "source_id": "cais-hle-diamond-blog",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "CAIS/Scale HLE closed-book evaluation (no tools)",
+        "split": "HLE-Diamond, 1,000 questions (500 reasoning + 500 knowledge)",
+        "tool_access": "none (closed-book)",
+        "budget": "Highest available reasoning effort per model, output capped at 256k where the provider allows (128k for OpenAI/Anthropic API); source config claude-fable-5-2-max-128k"
+      },
+      "source_configuration": "claude-fable-5-2-max-128k",
+      "reported_model_release_date": "2026-11-09"
+    },
+    {
+      "model": {
+        "id": "gpt-6-3-astra",
+        "name": "GPT-6.3 Astra (max)",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "GPT-6.3 Astra",
+      "value": 74.1,
+      "source_id": "cais-hle-diamond-blog",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "CAIS/Scale HLE closed-book evaluation (no tools)",
+        "split": "HLE-Diamond, 1,000 questions (500 reasoning + 500 knowledge)",
+        "tool_access": "none (closed-book)",
+        "budget": "Highest available reasoning effort per model, output capped at 256k where the provider allows (128k for OpenAI/Anthropic API); source config gpt-6.3-astra-max-128k"
+      },
+      "source_configuration": "gpt-6.3-astra-max-128k",
+      "reported_model_release_date": "2026-12-11"
+    },
+    {
+      "model": {
+        "id": "hle-diamond-gpt-6-2-astra-max",
+        "name": "GPT-6.2 Astra (max)",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "GPT-6.2 Astra",
+      "value": 72.3,
+      "source_id": "cais-hle-diamond-blog",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "CAIS/Scale HLE closed-book evaluation (no tools)",
+        "split": "HLE-Diamond, 1,000 questions (500 reasoning + 500 knowledge)",
+        "tool_access": "none (closed-book)",
+        "budget": "Highest available reasoning effort per model, output capped at 256k where the provider allows (128k for OpenAI/Anthropic API); source config gpt-6.2-astra-max-128k"
+      },
+      "source_configuration": "gpt-6.2-astra-max-128k",
+      "reported_model_release_date": "2026-11-17"
+    },
+    {
+      "model": {
+        "id": "gemini-4-neon",
+        "name": "Gemini 4 Neon (xhigh)",
+        "provider": "Google",
+        "reasoning_effort": "xhigh"
+      },
+      "source_model_name": "Gemini 4 Neon",
+      "value": 68.4,
+      "source_id": "cais-hle-diamond-blog",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "CAIS/Scale HLE closed-book evaluation (no tools)",
+        "split": "HLE-Diamond, 1,000 questions (500 reasoning + 500 knowledge)",
+        "tool_access": "none (closed-book)",
+        "budget": "Highest available reasoning effort per model, output capped at 256k where the provider allows (128k for OpenAI/Anthropic API); source config gemini-4-neon-xhigh-256k"
+      },
+      "source_configuration": "gemini-4-neon-xhigh-256k",
+      "reported_model_release_date": "2026-11-18"
+    },
+    {
+      "model": {
+        "id": "gemini-4-carbon",
+        "name": "Gemini 4 Carbon (high)",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "source_model_name": "Gemini 4 Carbon",
+      "value": 63.6,
+      "source_id": "cais-hle-diamond-blog",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "CAIS/Scale HLE closed-book evaluation (no tools)",
+        "split": "HLE-Diamond, 1,000 questions (500 reasoning + 500 knowledge)",
+        "tool_access": "none (closed-book)",
+        "budget": "Highest available reasoning effort per model, output capped at 256k where the provider allows (128k for OpenAI/Anthropic API); source config gemini-4-carbon-high-128k"
+      },
+      "source_configuration": "gemini-4-carbon-high-128k",
+      "reported_model_release_date": "2026-10-28"
+    },
+    {
+      "model": {
+        "id": "gpt-6-2-sol",
+        "name": "GPT-6.2 Sol (max)",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "GPT-6.2 Sol",
+      "value": 62.7,
+      "source_id": "cais-hle-diamond-blog",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "CAIS/Scale HLE closed-book evaluation (no tools)",
+        "split": "HLE-Diamond, 1,000 questions (500 reasoning + 500 knowledge)",
+        "tool_access": "none (closed-book)",
+        "budget": "Highest available reasoning effort per model, output capped at 256k where the provider allows (128k for OpenAI/Anthropic API); source config gpt-6.2-sol-max-128k"
+      },
+      "source_configuration": "gpt-6.2-sol-max-128k",
+      "reported_model_release_date": "2026-11-17"
+    },
+    {
+      "model": {
+        "id": "claude-opus-5-5",
+        "name": "Claude Opus 5.5 (max)",
+        "provider": "Anthropic",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "Claude Opus 5.5",
+      "value": 60.9,
+      "source_id": "cais-hle-diamond-blog",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "CAIS/Scale HLE closed-book evaluation (no tools)",
+        "split": "HLE-Diamond, 1,000 questions (500 reasoning + 500 knowledge)",
+        "tool_access": "none (closed-book)",
+        "budget": "Highest available reasoning effort per model, output capped at 256k where the provider allows (128k for OpenAI/Anthropic API); source config claude-opus-5-5-max-128k"
+      },
+      "source_configuration": "claude-opus-5-5-max-128k",
+      "reported_model_release_date": "2026-09-22"
+    },
+    {
+      "model": {
+        "id": "hle-diamond-gemini-4-argon-high",
+        "name": "Gemini 4 Argon (high)",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "source_model_name": "Gemini 4 Argon",
+      "value": 56.9,
+      "source_id": "cais-hle-diamond-blog",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "CAIS/Scale HLE closed-book evaluation (no tools)",
+        "split": "HLE-Diamond, 1,000 questions (500 reasoning + 500 knowledge)",
+        "tool_access": "none (closed-book)",
+        "budget": "Highest available reasoning effort per model, output capped at 256k where the provider allows (128k for OpenAI/Anthropic API); source config gemini-4-argon-high-128k"
+      },
+      "source_configuration": "gemini-4-argon-high-128k",
+      "reported_model_release_date": "2026-10-13"
+    },
+    {
+      "model": {
+        "id": "gemini-4-hydrogen",
+        "name": "Gemini 4 Hydrogen (xhigh)",
+        "provider": "Google",
+        "reasoning_effort": "xhigh"
+      },
+      "source_model_name": "Gemini 4 Hydrogen",
+      "value": 56.4,
+      "source_id": "cais-hle-diamond-blog",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "CAIS/Scale HLE closed-book evaluation (no tools)",
+        "split": "HLE-Diamond, 1,000 questions (500 reasoning + 500 knowledge)",
+        "tool_access": "none (closed-book)",
+        "budget": "Highest available reasoning effort per model, output capped at 256k where the provider allows (128k for OpenAI/Anthropic API); source config gemini-4-hydrogen-xhigh-256k"
+      },
+      "source_configuration": "gemini-4-hydrogen-xhigh-256k",
+      "reported_model_release_date": "2026-11-12"
+    },
+    {
+      "model": {
+        "id": "claude-sonnet-5-5",
+        "name": "Claude Sonnet 5.5 (max)",
+        "provider": "Anthropic",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "Claude Sonnet 5.5",
+      "value": 43.3,
+      "source_id": "cais-hle-diamond-blog",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "CAIS/Scale HLE closed-book evaluation (no tools)",
+        "split": "HLE-Diamond, 1,000 questions (500 reasoning + 500 knowledge)",
+        "tool_access": "none (closed-book)",
+        "budget": "Highest available reasoning effort per model, output capped at 256k where the provider allows (128k for OpenAI/Anthropic API); source config claude-sonnet-5-5-max-128k"
+      },
+      "source_configuration": "claude-sonnet-5-5-max-128k",
+      "reported_model_release_date": "2026-09-28"
+    },
+    {
+      "model": {
+        "id": "muse-wonder",
+        "name": "Muse Wonder (max)",
+        "provider": "Meta",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "Muse Wonder",
+      "value": 40.6,
+      "source_id": "cais-hle-diamond-blog",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "CAIS/Scale HLE closed-book evaluation (no tools)",
+        "split": "HLE-Diamond, 1,000 questions (500 reasoning + 500 knowledge)",
+        "tool_access": "none (closed-book)",
+        "budget": "Highest available reasoning effort per model, output capped at 256k where the provider allows (128k for OpenAI/Anthropic API); source config muse-wonder-max-256k"
+      },
+      "source_configuration": "muse-wonder-max-256k",
+      "reported_model_release_date": "2026-10-12"
+    },
+    {
+      "model": {
+        "id": "kimi-k3-1-pro-max-hle-diamond-cais-no-tool",
+        "name": "Kimi K3.1 Pro (max)",
+        "provider": "Kimi",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "Kimi K3.1 Pro",
+      "value": 38.7,
+      "source_id": "cais-hle-diamond-blog",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "CAIS/Scale HLE closed-book evaluation (no tools)",
+        "split": "HLE-Diamond, 1,000 questions (500 reasoning + 500 knowledge)",
+        "tool_access": "none (closed-book)",
+        "budget": "Highest available reasoning effort per model, output capped at 256k where the provider allows (128k for OpenAI/Anthropic API); source config kimi-k3.1-pro-max-256k"
+      },
+      "source_configuration": "kimi-k3.1-pro-max-256k",
+      "reported_model_release_date": "2026-10-23"
+    },
+    {
+      "model": {
+        "id": "hle-diamond-gemini-3-8-flash-high",
+        "name": "Gemini 3.8 Flash (high)",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "source_model_name": "Gemini 3.8 Flash",
+      "value": 33.3,
+      "source_id": "cais-hle-diamond-blog",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "CAIS/Scale HLE closed-book evaluation (no tools)",
+        "split": "HLE-Diamond, 1,000 questions (500 reasoning + 500 knowledge)",
+        "tool_access": "none (closed-book)",
+        "budget": "Highest available reasoning effort per model, output capped at 256k where the provider allows (128k for OpenAI/Anthropic API); source config gemini-3.8-flash-high-128k"
+      },
+      "source_configuration": "gemini-3.8-flash-high-128k",
+      "reported_model_release_date": "2026-09-02"
+    },
+    {
+      "model": {
+        "id": "inkling-2-small-max",
+        "name": "Inkling 2 Small (max)",
+        "provider": "Thinking Machines",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "Inkling 2 Small",
+      "value": 26.6,
+      "source_id": "cais-hle-diamond-blog",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "CAIS/Scale HLE closed-book evaluation (no tools)",
+        "split": "HLE-Diamond, 1,000 questions (500 reasoning + 500 knowledge)",
+        "tool_access": "none (closed-book)",
+        "budget": "Highest available reasoning effort per model, output capped at 256k where the provider allows (128k for OpenAI/Anthropic API); source config inkling-2-small-max-256k"
+      },
+      "source_configuration": "inkling-2-small-max-256k",
+      "reported_model_release_date": "2026-11-09"
+    },
+    {
+      "model": {
+        "id": "grok-4-7",
+        "name": "Grok 4.7 (xhigh)",
+        "provider": "SpaceXAI",
+        "reasoning_effort": "xhigh"
+      },
+      "source_model_name": "Grok 4.7",
+      "value": 25.0,
+      "source_id": "cais-hle-diamond-blog",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "CAIS/Scale HLE closed-book evaluation (no tools)",
+        "split": "HLE-Diamond, 1,000 questions (500 reasoning + 500 knowledge)",
+        "tool_access": "none (closed-book)",
+        "budget": "Highest available reasoning effort per model, output capped at 256k where the provider allows (128k for OpenAI/Anthropic API); source config grok-4-7-xhigh"
+      },
+      "source_configuration": "grok-4-7-xhigh",
+      "reported_model_release_date": "2026-09-21"
+    },
+    {
+      "model": {
+        "id": "claude-haiku-5-5",
+        "name": "Claude Haiku 5.5 (max)",
+        "provider": "Anthropic",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "Claude Haiku 5.5",
+      "value": 19.4,
+      "source_id": "cais-hle-diamond-blog",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "CAIS/Scale HLE closed-book evaluation (no tools)",
+        "split": "HLE-Diamond, 1,000 questions (500 reasoning + 500 knowledge)",
+        "tool_access": "none (closed-book)",
+        "budget": "Highest available reasoning effort per model, output capped at 256k where the provider allows (128k for OpenAI/Anthropic API); source config claude-haiku-5-5-max-128k"
+      },
+      "source_configuration": "claude-haiku-5-5-max-128k",
+      "reported_model_release_date": "2026-10-07"
+    }
+  ]
+}

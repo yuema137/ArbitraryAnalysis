@@ -1,0 +1,224 @@
+{
+  "schema_version": 1,
+  "id": "matharena-arxivlean-2026-11",
+  "family_id": "arxivlean",
+  "name": "ArXivLean November 2026",
+  "version": "2026-11 / 50 Lean statements",
+  "category": "Mathematics",
+  "description": "Official monthly ArXivLean results. Exact model checkpoint and published settings remain attached to every row.",
+  "homepage": "https://matharena.ai/competition_tables/arxivlean--november",
+  "status": "collected",
+  "metric": {
+    "name": "Accuracy (%)",
+    "unit": "points",
+    "higher_is_better": true,
+    "min": 0,
+    "max": 100
+  },
+  "metric_scope": "whole-benchmark",
+  "release_date": null,
+  "maintenance_status": "not_reviewed",
+  "activity": {
+    "date": null,
+    "evidence_url": null,
+    "kind": "current_official_board_no_dated_activity_found"
+  },
+  "sources": [
+    {
+      "id": "matharena-arxivlean-2026-11-primary",
+      "url": "https://matharena.ai/competition_tables/arxivlean--november",
+      "retrieved_at": "2026-12-19T05:56:35.459727+00:00",
+      "license": "unknown",
+      "source_sha256": "3f2c1ba925519397944bba8df3a6a8923728a6e497315f8b73a415dc0c437a74",
+      "retrieved_bytes": 441536,
+      "attribution": "Source: matharena.ai"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "published-38d1ff5be80ee15b45850618",
+        "name": "GPT-6.3 Astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "value": 94.0,
+      "source_id": "matharena-arxivlean-2026-11-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "MathArena vendor-native CLI harness",
+        "split": "2026-11 / 50 Lean statements",
+        "tool_access": "Mathlib and Tau Ceti",
+        "budget": "one attempt; 12-hour and $100 limits"
+      },
+      "lineage": {
+        "source_model_name": "GPT-6.3 Astra (max) ⚠️",
+        "source_locator": "Official table row 1",
+        "source_url": "https://matharena.ai/competition_tables/arxivlean--november"
+      }
+    },
+    {
+      "model": {
+        "id": "published-3fb766c67f72e2255b3a8063",
+        "name": "Gemini 4 Neon",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "value": 48.0,
+      "source_id": "matharena-arxivlean-2026-11-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "MathArena vendor-native CLI harness",
+        "split": "2026-11 / 50 Lean statements",
+        "tool_access": "Mathlib and Tau Ceti",
+        "budget": "one attempt; 12-hour and $100 limits"
+      },
+      "lineage": {
+        "source_model_name": "Gemini 4 Neon (high) ⚠️",
+        "source_locator": "Official table row 2",
+        "source_url": "https://matharena.ai/competition_tables/arxivlean--november"
+      }
+    },
+    {
+      "model": {
+        "id": "published-9289a9f56ea10fe73d3e6325",
+        "name": "GPT-6.2 Astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "value": 44.0,
+      "source_id": "matharena-arxivlean-2026-11-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "MathArena vendor-native CLI harness",
+        "split": "2026-11 / 50 Lean statements",
+        "tool_access": "Mathlib and Tau Ceti",
+        "budget": "one attempt; 12-hour and $100 limits"
+      },
+      "lineage": {
+        "source_model_name": "GPT-6.2 Astra (max) ⚠️",
+        "source_locator": "Official table row 3",
+        "source_url": "https://matharena.ai/competition_tables/arxivlean--november"
+      }
+    },
+    {
+      "model": {
+        "id": "published-e72bebc4c85b2bd03f67057e",
+        "name": "GPT-6.2 Sol",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "value": 32.0,
+      "source_id": "matharena-arxivlean-2026-11-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "MathArena vendor-native CLI harness",
+        "split": "2026-11 / 50 Lean statements",
+        "tool_access": "Mathlib and Tau Ceti",
+        "budget": "one attempt; 12-hour and $100 limits"
+      },
+      "lineage": {
+        "source_model_name": "GPT-6.2 Sol (max) ⚠️",
+        "source_locator": "Official table row 4",
+        "source_url": "https://matharena.ai/competition_tables/arxivlean--november"
+      }
+    },
+    {
+      "model": {
+        "id": "published-3433579522f73d93c10a14e8",
+        "name": "Claude Fable 5.2",
+        "provider": "Anthropic",
+        "reasoning_effort": "max"
+      },
+      "value": 10.0,
+      "source_id": "matharena-arxivlean-2026-11-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "MathArena vendor-native CLI harness",
+        "split": "2026-11 / 50 Lean statements",
+        "tool_access": "Mathlib and Tau Ceti",
+        "budget": "one attempt; 12-hour and $100 limits"
+      },
+      "lineage": {
+        "source_model_name": "Claude-Fable-5.2 (max) ⚠️",
+        "source_locator": "Official table row 5",
+        "source_url": "https://matharena.ai/competition_tables/arxivlean--november"
+      }
+    },
+    {
+      "model": {
+        "id": "published-671af91a0ba32e0096044b53",
+        "name": "Claude Opus 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "max"
+      },
+      "value": 4.0,
+      "source_id": "matharena-arxivlean-2026-11-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "MathArena vendor-native CLI harness",
+        "split": "2026-11 / 50 Lean statements",
+        "tool_access": "Mathlib and Tau Ceti",
+        "budget": "one attempt; 12-hour and $100 limits"
+      },
+      "lineage": {
+        "source_model_name": "Claude-Opus-5.5 (max)",
+        "source_locator": "Official table row 6",
+        "source_url": "https://matharena.ai/competition_tables/arxivlean--november"
+      }
+    },
+    {
+      "model": {
+        "id": "published-bf0533bbae77ba7f4c11d629",
+        "name": "DeepSeek V4.1 Flash 1214",
+        "provider": "DeepSeek",
+        "reasoning_effort": "max"
+      },
+      "value": 0.0,
+      "source_id": "matharena-arxivlean-2026-11-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "MathArena vendor-native CLI harness",
+        "split": "2026-11 / 50 Lean statements",
+        "tool_access": "Mathlib and Tau Ceti",
+        "budget": "one attempt; 12-hour and $100 limits"
+      },
+      "lineage": {
+        "source_model_name": "DeepSeek-V4.1-Flash-1214 (max) ⚠️",
+        "source_locator": "Official table row 7",
+        "source_url": "https://matharena.ai/competition_tables/arxivlean--november"
+      }
+    },
+    {
+      "model": {
+        "id": "published-44b19cb2066ea5bdee537be1",
+        "name": "Kimi K3.1 Pro",
+        "provider": "Moonshot AI",
+        "reasoning_effort": "max"
+      },
+      "value": 0.0,
+      "source_id": "matharena-arxivlean-2026-11-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "MathArena vendor-native CLI harness",
+        "split": "2026-11 / 50 Lean statements",
+        "tool_access": "Mathlib and Tau Ceti",
+        "budget": "one attempt; 12-hour and $100 limits"
+      },
+      "lineage": {
+        "source_model_name": "Kimi K3.1 Pro (max)",
+        "source_locator": "Official table row 7",
+        "source_url": "https://matharena.ai/competition_tables/arxivlean--november"
+      }
+    }
+  ],
+  "collection_notes": {
+    "no_imputation": true,
+    "settings_policy": "Source-published effort and harness retained; undisclosed is not max. Exact release/checkpoint identity remains mandatory.",
+    "coverage_policy": "Partial coverage is reported explicitly. Source variants and task subsets do not create independent benchmark families.",
+    "details": [
+      "Monthly version of an existing family; never count each month as a separate independent benchmark.",
+      "Missing Gemini4 Carbon:7/8 current default checkpoints, not full8."
+    ]
+  }
+}

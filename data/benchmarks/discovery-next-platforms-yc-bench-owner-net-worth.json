@@ -1,0 +1,520 @@
+{
+  "schema_version": 1,
+  "id": "discovery-next-platforms-yc-bench-owner-net-worth",
+  "family_id": "yc-bench",
+  "name": "YC-Bench",
+  "version": "Owner one-year startup leaderboard; current public snapshot 2026-12-19",
+  "description": "Long-horizon startup management in a business simulator, scored by final net worth after a simulated year. Each published result averages three seeds from the same initial capital.",
+  "category": "Professional / long-horizon business simulation",
+  "homepage": "https://collinear-ai.github.io/yc-bench/",
+  "status": "collected",
+  "metric": {
+    "name": "Average final net worth",
+    "unit": "USD",
+    "higher_is_better": true,
+    "min": null,
+    "max": null,
+    "normalization": {
+      "kind": "fixed_logistic",
+      "center": 200000,
+      "scale": 200000
+    }
+  },
+  "activity": {
+    "date": null,
+    "evidence_url": null,
+    "kind": "dated_activity_not_verified"
+  },
+  "sources": [
+    {
+      "id": "yc-owner-table",
+      "url": "https://collinear-ai.github.io/yc-bench/",
+      "retrieved_at": "2026-12-19T08:04:32.799950+00:00",
+      "license": "CC BY-SA 4.0 (share-alike applies to derived data)",
+      "source_sha256": "ee2550804dbd4972b73f8648890a7bf5e2094e76938adf4bea7f736d758167d2",
+      "retrieved_bytes": 75543,
+      "attribution": "YC-Bench © 2026 Collinear AI, CC BY-SA 4.0"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "discovery-next-platforms-e2489f71b70d50454e81",
+        "name": "Claude Fable 5.2",
+        "provider": "Anthropic",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 3445495.0,
+      "source_id": "yc-owner-table",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "YC-Bench native startup simulator and CLI agent",
+        "split": "One simulated startup year; mean over 3 seeds",
+        "tool_access": "Publisher business-simulation CLI",
+        "budget": "Starting capital USD 200000; native agent settings and effort undisclosed",
+        "repeats": 3
+      },
+      "source_configuration": {
+        "source_checkpoint": "Claude Fable 5.2",
+        "source_display": "Claude Fable 5.2 Anthropic",
+        "source_effort": "undisclosed",
+        "bankrupt_seeds": "0/3"
+      },
+      "source_caveat": "Final net worth has no verified finite hard range. Fixed logistic utility center 200000 / scale 200000 is anchored to the source starting capital: half utility at break-even and a scale of one initial-capital unit. It is not a probability, not fitted to current wealth extrema, and does not change published USD values."
+    },
+    {
+      "model": {
+        "id": "discovery-next-platforms-813eb33acab32d02f9df",
+        "name": "Gemini 4 Carbon",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 3425290.0,
+      "source_id": "yc-owner-table",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "YC-Bench native startup simulator and CLI agent",
+        "split": "One simulated startup year; mean over 3 seeds",
+        "tool_access": "Publisher business-simulation CLI",
+        "budget": "Starting capital USD 200000; native agent settings and effort undisclosed",
+        "repeats": 3
+      },
+      "source_configuration": {
+        "source_checkpoint": "Gemini 4 Carbon",
+        "source_display": "Gemini 4 Carbon Google",
+        "source_effort": "undisclosed",
+        "bankrupt_seeds": "0/3"
+      },
+      "source_caveat": "Final net worth has no verified finite hard range. Fixed logistic utility center 200000 / scale 200000 is anchored to the source starting capital: half utility at break-even and a scale of one initial-capital unit. It is not a probability, not fitted to current wealth extrema, and does not change published USD values."
+    },
+    {
+      "model": {
+        "id": "discovery-next-platforms-81c3cc7a73e5d4bbc346",
+        "name": "Gemini 4 Neon",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 3380954.0,
+      "source_id": "yc-owner-table",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "YC-Bench native startup simulator and CLI agent",
+        "split": "One simulated startup year; mean over 3 seeds",
+        "tool_access": "Publisher business-simulation CLI",
+        "budget": "Starting capital USD 200000; native agent settings and effort undisclosed",
+        "repeats": 3
+      },
+      "source_configuration": {
+        "source_checkpoint": "Gemini 4 Neon",
+        "source_display": "Gemini 4 Neon Google",
+        "source_effort": "undisclosed",
+        "bankrupt_seeds": "0/3"
+      },
+      "source_caveat": "Final net worth has no verified finite hard range. Fixed logistic utility center 200000 / scale 200000 is anchored to the source starting capital: half utility at break-even and a scale of one initial-capital unit. It is not a probability, not fitted to current wealth extrema, and does not change published USD values."
+    },
+    {
+      "model": {
+        "id": "discovery-next-platforms-460922747b05dbe1de1c",
+        "name": "GPT-6.3 Astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 3233134.0,
+      "source_id": "yc-owner-table",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "YC-Bench native startup simulator and CLI agent",
+        "split": "One simulated startup year; mean over 3 seeds",
+        "tool_access": "Publisher business-simulation CLI",
+        "budget": "Starting capital USD 200000; native agent settings and effort undisclosed",
+        "repeats": 3
+      },
+      "source_configuration": {
+        "source_checkpoint": "GPT-6.3 Astra",
+        "source_display": "GPT-6.3 Astra OpenAI",
+        "source_effort": "undisclosed",
+        "bankrupt_seeds": "0/3"
+      },
+      "source_caveat": "Final net worth has no verified finite hard range. Fixed logistic utility center 200000 / scale 200000 is anchored to the source starting capital: half utility at break-even and a scale of one initial-capital unit. It is not a probability, not fitted to current wealth extrema, and does not change published USD values."
+    },
+    {
+      "model": {
+        "id": "discovery-next-platforms-ee5450469103d6aa5857",
+        "name": "Claude Opus 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 2873725.0,
+      "source_id": "yc-owner-table",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "YC-Bench native startup simulator and CLI agent",
+        "split": "One simulated startup year; mean over 3 seeds",
+        "tool_access": "Publisher business-simulation CLI",
+        "budget": "Starting capital USD 200000; native agent settings and effort undisclosed",
+        "repeats": 3
+      },
+      "source_configuration": {
+        "source_checkpoint": "Claude Opus 5.5",
+        "source_display": "Claude Opus 5.5 Anthropic",
+        "source_effort": "undisclosed",
+        "bankrupt_seeds": "0/3"
+      },
+      "source_caveat": "Final net worth has no verified finite hard range. Fixed logistic utility center 200000 / scale 200000 is anchored to the source starting capital: half utility at break-even and a scale of one initial-capital unit. It is not a probability, not fitted to current wealth extrema, and does not change published USD values."
+    },
+    {
+      "model": {
+        "id": "discovery-next-platforms-04e1aed1deb0af812fb4",
+        "name": "Kimi K3.1 Pro",
+        "provider": "Moonshot AI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 2386003.0,
+      "source_id": "yc-owner-table",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "YC-Bench native startup simulator and CLI agent",
+        "split": "One simulated startup year; mean over 3 seeds",
+        "tool_access": "Publisher business-simulation CLI",
+        "budget": "Starting capital USD 200000; native agent settings and effort undisclosed",
+        "repeats": 3
+      },
+      "source_configuration": {
+        "source_checkpoint": "Kimi K3.1 Pro",
+        "source_display": "Kimi K3.1 Pro Moonshot AI",
+        "source_effort": "undisclosed",
+        "bankrupt_seeds": "0/3"
+      },
+      "source_caveat": "Final net worth has no verified finite hard range. Fixed logistic utility center 200000 / scale 200000 is anchored to the source starting capital: half utility at break-even and a scale of one initial-capital unit. It is not a probability, not fitted to current wealth extrema, and does not change published USD values."
+    },
+    {
+      "model": {
+        "id": "discovery-next-platforms-44b6d75cb32cc692fa5e",
+        "name": "GPT-6.2 Sol",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 1394548.0,
+      "source_id": "yc-owner-table",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "YC-Bench native startup simulator and CLI agent",
+        "split": "One simulated startup year; mean over 3 seeds",
+        "tool_access": "Publisher business-simulation CLI",
+        "budget": "Starting capital USD 200000; native agent settings and effort undisclosed",
+        "repeats": 3
+      },
+      "source_configuration": {
+        "source_checkpoint": "GPT-6.2 Sol",
+        "source_display": "GPT-6.2 Sol OpenAI",
+        "source_effort": "undisclosed",
+        "bankrupt_seeds": "0/3"
+      },
+      "source_caveat": "Final net worth has no verified finite hard range. Fixed logistic utility center 200000 / scale 200000 is anchored to the source starting capital: half utility at break-even and a scale of one initial-capital unit. It is not a probability, not fitted to current wealth extrema, and does not change published USD values."
+    },
+    {
+      "model": {
+        "id": "discovery-next-platforms-0c7e80916bd167b3035e",
+        "name": "Grok 4.7",
+        "provider": "xAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 1666389.0,
+      "source_id": "yc-owner-table",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "YC-Bench native startup simulator and CLI agent",
+        "split": "One simulated startup year; mean over 3 seeds",
+        "tool_access": "Publisher business-simulation CLI",
+        "budget": "Starting capital USD 200000; native agent settings and effort undisclosed",
+        "repeats": 3
+      },
+      "source_configuration": {
+        "source_checkpoint": "Grok4.7",
+        "source_display": "Grok 4.7 xAI",
+        "source_effort": "undisclosed",
+        "bankrupt_seeds": "0/3"
+      },
+      "source_caveat": "Final net worth has no verified finite hard range. Fixed logistic utility center 200000 / scale 200000 is anchored to the source starting capital: half utility at break-even and a scale of one initial-capital unit. It is not a probability, not fitted to current wealth extrema, and does not change published USD values."
+    },
+    {
+      "model": {
+        "id": "discovery-next-platforms-20c6087a85c85b50a166",
+        "name": "GLM-5.4",
+        "provider": "Z.ai",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 1532045.0,
+      "source_id": "yc-owner-table",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "YC-Bench native startup simulator and CLI agent",
+        "split": "One simulated startup year; mean over 3 seeds",
+        "tool_access": "Publisher business-simulation CLI",
+        "budget": "Starting capital USD 200000; native agent settings and effort undisclosed",
+        "repeats": 3
+      },
+      "source_configuration": {
+        "source_checkpoint": "GLM-5.4",
+        "source_display": "GLM-5.4 Zhipu AI",
+        "source_effort": "undisclosed",
+        "bankrupt_seeds": "0/3"
+      },
+      "source_caveat": "Final net worth has no verified finite hard range. Fixed logistic utility center 200000 / scale 200000 is anchored to the source starting capital: half utility at break-even and a scale of one initial-capital unit. It is not a probability, not fitted to current wealth extrema, and does not change published USD values."
+    },
+    {
+      "model": {
+        "id": "discovery-next-platforms-27ec99d2fd5bc6a63032",
+        "name": "Gemini 4 Hydrogen",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 3293106.0,
+      "source_id": "yc-owner-table",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "YC-Bench native startup simulator and CLI agent",
+        "split": "One simulated startup year; mean over 3 seeds",
+        "tool_access": "Publisher business-simulation CLI",
+        "budget": "Starting capital USD 200000; native agent settings and effort undisclosed",
+        "repeats": 3
+      },
+      "source_configuration": {
+        "source_checkpoint": "Gemini 4 Hydrogen",
+        "source_display": "Gemini 4 Hydrogen Google",
+        "source_effort": "undisclosed",
+        "bankrupt_seeds": "0/3"
+      },
+      "source_caveat": "Final net worth has no verified finite hard range. Fixed logistic utility center 200000 / scale 200000 is anchored to the source starting capital: half utility at break-even and a scale of one initial-capital unit. It is not a probability, not fitted to current wealth extrema, and does not change published USD values."
+    },
+    {
+      "model": {
+        "id": "discovery-next-platforms-cd8c554957be3c85cb7e",
+        "name": "Tencent Hy4",
+        "provider": "Tencent",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 3199349.0,
+      "source_id": "yc-owner-table",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "YC-Bench native startup simulator and CLI agent",
+        "split": "One simulated startup year; mean over 3 seeds",
+        "tool_access": "Publisher business-simulation CLI",
+        "budget": "Starting capital USD 200000; native agent settings and effort undisclosed",
+        "repeats": 3
+      },
+      "source_configuration": {
+        "source_checkpoint": "Tencent HY4",
+        "source_display": "Tencent HY4 Tencent",
+        "source_effort": "undisclosed",
+        "bankrupt_seeds": "0/3"
+      },
+      "source_caveat": "Final net worth has no verified finite hard range. Fixed logistic utility center 200000 / scale 200000 is anchored to the source starting capital: half utility at break-even and a scale of one initial-capital unit. It is not a probability, not fitted to current wealth extrema, and does not change published USD values."
+    },
+    {
+      "model": {
+        "id": "discovery-next-platforms-f9d4cceb8e94a1a2e1ca",
+        "name": "Qwen4 Max",
+        "provider": "Alibaba",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 2487230.0,
+      "source_id": "yc-owner-table",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "YC-Bench native startup simulator and CLI agent",
+        "split": "One simulated startup year; mean over 3 seeds",
+        "tool_access": "Publisher business-simulation CLI",
+        "budget": "Starting capital USD 200000; native agent settings and effort undisclosed",
+        "repeats": 3
+      },
+      "source_configuration": {
+        "source_checkpoint": "Qwen 4 Max",
+        "source_display": "Qwen 4 Max Alibaba",
+        "source_effort": "undisclosed",
+        "bankrupt_seeds": "0/3"
+      },
+      "source_caveat": "Final net worth has no verified finite hard range. Fixed logistic utility center 200000 / scale 200000 is anchored to the source starting capital: half utility at break-even and a scale of one initial-capital unit. It is not a probability, not fitted to current wealth extrema, and does not change published USD values."
+    },
+    {
+      "model": {
+        "id": "discovery-next-platforms-106e7bb0570c137f7a86",
+        "name": "MiniMax-M4",
+        "provider": "MiniMax",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 2031203.0,
+      "source_id": "yc-owner-table",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "YC-Bench native startup simulator and CLI agent",
+        "split": "One simulated startup year; mean over 3 seeds",
+        "tool_access": "Publisher business-simulation CLI",
+        "budget": "Starting capital USD 200000; native agent settings and effort undisclosed",
+        "repeats": 3
+      },
+      "source_configuration": {
+        "source_checkpoint": "MiniMax M4",
+        "source_display": "MiniMax M4 MiniMax",
+        "source_effort": "undisclosed",
+        "bankrupt_seeds": "0/3"
+      },
+      "source_caveat": "Final net worth has no verified finite hard range. Fixed logistic utility center 200000 / scale 200000 is anchored to the source starting capital: half utility at break-even and a scale of one initial-capital unit. It is not a probability, not fitted to current wealth extrema, and does not change published USD values."
+    },
+    {
+      "model": {
+        "id": "discovery-next-platforms-d40f0f209fe735a41003",
+        "name": "Claude Sonnet 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 1741315.0,
+      "source_id": "yc-owner-table",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "YC-Bench native startup simulator and CLI agent",
+        "split": "One simulated startup year; mean over 3 seeds",
+        "tool_access": "Publisher business-simulation CLI",
+        "budget": "Starting capital USD 200000; native agent settings and effort undisclosed",
+        "repeats": 3
+      },
+      "source_configuration": {
+        "source_checkpoint": "Claude Sonnet 5.5",
+        "source_display": "Claude Sonnet 5.5 Anthropic",
+        "source_effort": "undisclosed",
+        "bankrupt_seeds": "0/3"
+      },
+      "source_caveat": "Final net worth has no verified finite hard range. Fixed logistic utility center 200000 / scale 200000 is anchored to the source starting capital: half utility at break-even and a scale of one initial-capital unit. It is not a probability, not fitted to current wealth extrema, and does not change published USD values."
+    },
+    {
+      "model": {
+        "id": "discovery-next-platforms-ae99ed919b12a36a5081",
+        "name": "Claude Haiku 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 1170559.0,
+      "source_id": "yc-owner-table",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "YC-Bench native startup simulator and CLI agent",
+        "split": "One simulated startup year; mean over 3 seeds",
+        "tool_access": "Publisher business-simulation CLI",
+        "budget": "Starting capital USD 200000; native agent settings and effort undisclosed",
+        "repeats": 3
+      },
+      "source_configuration": {
+        "source_checkpoint": "Claude Haiku 5.5",
+        "source_display": "Claude Haiku 5.5 Anthropic",
+        "source_effort": "undisclosed",
+        "bankrupt_seeds": "0/3"
+      },
+      "source_caveat": "Final net worth has no verified finite hard range. Fixed logistic utility center 200000 / scale 200000 is anchored to the source starting capital: half utility at break-even and a scale of one initial-capital unit. It is not a probability, not fitted to current wealth extrema, and does not change published USD values."
+    },
+    {
+      "model": {
+        "id": "discovery-next-platforms-5b6d6115301a2581c712",
+        "name": "GPT-6.1 Terra",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 1154352.0,
+      "source_id": "yc-owner-table",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "YC-Bench native startup simulator and CLI agent",
+        "split": "One simulated startup year; mean over 3 seeds",
+        "tool_access": "Publisher business-simulation CLI",
+        "budget": "Starting capital USD 200000; native agent settings and effort undisclosed",
+        "repeats": 3
+      },
+      "source_configuration": {
+        "source_checkpoint": "GPT-6.1 Terra",
+        "source_display": "GPT-6.1 Terra OpenAI",
+        "source_effort": "undisclosed",
+        "bankrupt_seeds": "0/3"
+      },
+      "source_caveat": "Final net worth has no verified finite hard range. Fixed logistic utility center 200000 / scale 200000 is anchored to the source starting capital: half utility at break-even and a scale of one initial-capital unit. It is not a probability, not fitted to current wealth extrema, and does not change published USD values."
+    },
+    {
+      "model": {
+        "id": "discovery-next-platforms-c6fd271167f1006f0f81",
+        "name": "Muse Wonder",
+        "provider": "Meta",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 1061978.0,
+      "source_id": "yc-owner-table",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "YC-Bench native startup simulator and CLI agent",
+        "split": "One simulated startup year; mean over 3 seeds",
+        "tool_access": "Publisher business-simulation CLI",
+        "budget": "Starting capital USD 200000; native agent settings and effort undisclosed",
+        "repeats": 3
+      },
+      "source_configuration": {
+        "source_checkpoint": "Muse Wonder",
+        "source_display": "Muse Wonder Meta",
+        "source_effort": "undisclosed",
+        "bankrupt_seeds": "0/3"
+      },
+      "source_caveat": "Final net worth has no verified finite hard range. Fixed logistic utility center 200000 / scale 200000 is anchored to the source starting capital: half utility at break-even and a scale of one initial-capital unit. It is not a probability, not fitted to current wealth extrema, and does not change published USD values."
+    },
+    {
+      "model": {
+        "id": "discovery-next-platforms-9f7eac0ca3691e96ebe9",
+        "name": "Inkling 2 Small",
+        "provider": "Thinking Machines",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 1043747.0,
+      "source_id": "yc-owner-table",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "YC-Bench native startup simulator and CLI agent",
+        "split": "One simulated startup year; mean over 3 seeds",
+        "tool_access": "Publisher business-simulation CLI",
+        "budget": "Starting capital USD 200000; native agent settings and effort undisclosed",
+        "repeats": 3
+      },
+      "source_configuration": {
+        "source_checkpoint": "Inkling 2 Small",
+        "source_display": "Inkling 2 Small Thinking Machines",
+        "source_effort": "undisclosed",
+        "bankrupt_seeds": "0/3"
+      },
+      "source_caveat": "Final net worth has no verified finite hard range. Fixed logistic utility center 200000 / scale 200000 is anchored to the source starting capital: half utility at break-even and a scale of one initial-capital unit. It is not a probability, not fitted to current wealth extrema, and does not change published USD values."
+    },
+    {
+      "model": {
+        "id": "discovery-next-platforms-2da3435cdbe248822ce6",
+        "name": "GPT-6 Luna",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 331093.0,
+      "source_id": "yc-owner-table",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "YC-Bench native startup simulator and CLI agent",
+        "split": "One simulated startup year; mean over 3 seeds",
+        "tool_access": "Publisher business-simulation CLI",
+        "budget": "Starting capital USD 200000; native agent settings and effort undisclosed",
+        "repeats": 3
+      },
+      "source_configuration": {
+        "source_checkpoint": "GPT-6 Luna",
+        "source_display": "GPT-6 Luna OpenAI",
+        "source_effort": "undisclosed",
+        "bankrupt_seeds": "1/3"
+      },
+      "source_caveat": "Final net worth has no verified finite hard range. Fixed logistic utility center 200000 / scale 200000 is anchored to the source starting capital: half utility at break-even and a scale of one initial-capital unit. It is not a probability, not fitted to current wealth extrema, and does not change published USD values."
+    }
+  ],
+  "normalization_evidence": {
+    "url": "https://collinear-ai.github.io/yc-bench/",
+    "definition": "Owner states USD 200000 initial capital and three-seed average net worth. Fixed logistic center and scale each equal that starting capital; no finite raw limits invented."
+  }
+}

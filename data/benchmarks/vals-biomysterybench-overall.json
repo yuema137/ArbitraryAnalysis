@@ -1,0 +1,751 @@
+{
+  "schema_version": 1,
+  "id": "vals-biomysterybench-overall",
+  "family_id": "biomysterybench",
+  "name": "BioMysteryBench (Vals overall)",
+  "version": "1 / published overall snapshot 2026-12-12",
+  "description": "Official Vals BioMysteryBench overall accuracy. Anthropic's benchmark of whether AI agents can solve real-world bioinformatics mysteries from raw data Published update date is not an individual evaluation date; all model effort fields are retained.",
+  "category": "Science",
+  "homepage": "https://www.vals.ai/benchmarks/biomysterybench",
+  "status": "collected",
+  "metric": {
+    "name": "official_overall_accuracy",
+    "unit": "percentage_points",
+    "higher_is_better": true,
+    "min": 0,
+    "max": 100
+  },
+  "activity": {
+    "date": "2026-12-12",
+    "evidence_url": "https://www.vals.ai/benchmarks/biomysterybench",
+    "kind": "published_score_update"
+  },
+  "sources": [
+    {
+      "id": "vals-biomysterybench-overall-2026-12-12",
+      "url": "https://www.vals.ai/_astro/benchmark_view_biomysterybench.DcVxwt0u.js?dpl=dpl_7eTECw6swbe3o56QbgHXtaY4pq3S",
+      "retrieved_at": "2026-12-19T05:10:09.030706+00:00",
+      "license": "unknown; official site reserves rights; redistribution terms require review",
+      "source_sha256": "1adac45af62d803b631c1360caf02a34177f6fae7ea4436713b0e93af045b9c8",
+      "leaderboard_url": "https://www.vals.ai/benchmarks/biomysterybench",
+      "retrieved_bytes": 98412,
+      "attribution": "Source: vals.ai"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "vals-anthropic-claude-fable-5-2-compute-effort-high",
+        "name": "anthropic/claude-fable-5-2 (compute_effort=high)",
+        "provider": "Anthropic",
+        "reasoning_effort": "high",
+        "source_model_key": "anthropic/claude-fable-5-2",
+        "source_effort_field": "compute_effort"
+      },
+      "value": 83.704,
+      "source_id": "vals-biomysterybench-overall-2026-12-12",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Terminus 2",
+        "split": "Official overall leaderboard; source-defined task set",
+        "tool_access": "Source-defined benchmark affordances; see methodology",
+        "budget": "max_output_tokens=128000; measured tasks=90"
+      },
+      "source_settings": {
+        "temperature": null,
+        "top_p": null,
+        "max_output_tokens": 128000,
+        "reasoning": null,
+        "reasoning_effort": null,
+        "verbosity": null,
+        "compute_effort": "high",
+        "harness": "Terminus 2"
+      },
+      "source_updated_date": "2026-12-12",
+      "uncertainty": {
+        "stderr": 3.658,
+        "unit": "percentage_points"
+      }
+    },
+    {
+      "model": {
+        "id": "claude-sonnet-5-5",
+        "name": "Claude Sonnet 5.5 (max)",
+        "provider": "Anthropic",
+        "reasoning_effort": "max",
+        "source_model_key": "anthropic/claude-sonnet-5-5",
+        "source_effort_field": "compute_effort"
+      },
+      "value": 81.111,
+      "source_id": "vals-biomysterybench-overall-2026-12-12",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Terminus 2",
+        "split": "Official overall leaderboard; source-defined task set",
+        "tool_access": "Source-defined benchmark affordances; see methodology",
+        "budget": "max_output_tokens=128000; measured tasks=90"
+      },
+      "source_settings": {
+        "temperature": 1,
+        "top_p": null,
+        "max_output_tokens": 128000,
+        "reasoning": null,
+        "reasoning_effort": null,
+        "verbosity": null,
+        "compute_effort": "max",
+        "harness": "Terminus 2"
+      },
+      "source_updated_date": "2026-12-12",
+      "uncertainty": {
+        "stderr": 3.8,
+        "unit": "percentage_points"
+      }
+    },
+    {
+      "model": {
+        "id": "vals-openai-gpt-6-2-astra-reasoning-effort-max",
+        "name": "openai/gpt-6.2-astra (reasoning_effort=max)",
+        "provider": "OpenAI",
+        "reasoning_effort": "max",
+        "source_model_key": "openai/gpt-6.2-astra",
+        "source_effort_field": "reasoning_effort"
+      },
+      "value": 80.741,
+      "source_id": "vals-biomysterybench-overall-2026-12-12",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Terminus 2",
+        "split": "Official overall leaderboard; source-defined task set",
+        "tool_access": "Source-defined benchmark affordances; see methodology",
+        "budget": "max_output_tokens=128000; measured tasks=90"
+      },
+      "source_settings": {
+        "temperature": null,
+        "top_p": null,
+        "max_output_tokens": 128000,
+        "reasoning": null,
+        "reasoning_effort": "max",
+        "verbosity": null,
+        "compute_effort": null,
+        "harness": "Terminus 2"
+      },
+      "source_updated_date": "2026-12-12",
+      "uncertainty": {
+        "stderr": 4.045,
+        "unit": "percentage_points"
+      }
+    },
+    {
+      "model": {
+        "id": "gemini-4-neon",
+        "name": "Gemini 4 Neon (xhigh)",
+        "provider": "Google",
+        "reasoning_effort": "xhigh",
+        "source_model_key": "google/gemini-4-neon",
+        "source_effort_field": "reasoning_effort"
+      },
+      "value": 80,
+      "source_id": "vals-biomysterybench-overall-2026-12-12",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Terminus 2",
+        "split": "Official overall leaderboard; source-defined task set",
+        "tool_access": "Source-defined benchmark affordances; see methodology",
+        "budget": "max_output_tokens=1048576; measured tasks=90"
+      },
+      "source_settings": {
+        "temperature": null,
+        "top_p": null,
+        "max_output_tokens": 1048576,
+        "reasoning": null,
+        "reasoning_effort": "xhigh",
+        "verbosity": null,
+        "compute_effort": null,
+        "harness": "Terminus 2"
+      },
+      "source_updated_date": "2026-12-12",
+      "uncertainty": {
+        "stderr": 4.039,
+        "unit": "percentage_points"
+      }
+    },
+    {
+      "model": {
+        "id": "claude-opus-5-5",
+        "name": "Claude Opus 5.5 (max)",
+        "provider": "Anthropic",
+        "reasoning_effort": "max",
+        "source_model_key": "anthropic/claude-opus-5-5",
+        "source_effort_field": "compute_effort"
+      },
+      "value": 79.259,
+      "source_id": "vals-biomysterybench-overall-2026-12-12",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Terminus 2",
+        "split": "Official overall leaderboard; source-defined task set",
+        "tool_access": "Source-defined benchmark affordances; see methodology",
+        "budget": "max_output_tokens=128000; measured tasks=90"
+      },
+      "source_settings": {
+        "temperature": 1,
+        "top_p": null,
+        "max_output_tokens": 128000,
+        "reasoning": null,
+        "reasoning_effort": null,
+        "verbosity": null,
+        "compute_effort": "max",
+        "harness": "Terminus 2"
+      },
+      "source_updated_date": "2026-12-12",
+      "uncertainty": {
+        "stderr": 4.1,
+        "unit": "percentage_points"
+      }
+    },
+    {
+      "model": {
+        "id": "gpt-6-3-astra",
+        "name": "GPT-6.3 Astra (max)",
+        "provider": "OpenAI",
+        "reasoning_effort": "max",
+        "source_model_key": "openai/gpt-6.3-astra",
+        "source_effort_field": "reasoning_effort"
+      },
+      "value": 79.259,
+      "source_id": "vals-biomysterybench-overall-2026-12-12",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Terminus 2",
+        "split": "Official overall leaderboard; source-defined task set",
+        "tool_access": "Source-defined benchmark affordances; see methodology",
+        "budget": "max_output_tokens=128000; measured tasks=None"
+      },
+      "source_settings": {
+        "temperature": null,
+        "top_p": null,
+        "max_output_tokens": 128000,
+        "reasoning": null,
+        "reasoning_effort": "max",
+        "verbosity": null,
+        "compute_effort": null,
+        "harness": "Terminus 2"
+      },
+      "source_updated_date": "2026-12-12",
+      "uncertainty": {
+        "stderr": 4.066,
+        "unit": "percentage_points"
+      }
+    },
+    {
+      "model": {
+        "id": "gpt-6-2-sol",
+        "name": "GPT-6.2 Sol (max)",
+        "provider": "OpenAI",
+        "reasoning_effort": "max",
+        "source_model_key": "openai/gpt-6.2-sol",
+        "source_effort_field": "reasoning_effort"
+      },
+      "value": 77.778,
+      "source_id": "vals-biomysterybench-overall-2026-12-12",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Terminus 2",
+        "split": "Official overall leaderboard; source-defined task set",
+        "tool_access": "Source-defined benchmark affordances; see methodology",
+        "budget": "max_output_tokens=128000; measured tasks=90"
+      },
+      "source_settings": {
+        "temperature": null,
+        "top_p": null,
+        "max_output_tokens": 128000,
+        "reasoning": null,
+        "reasoning_effort": "max",
+        "verbosity": null,
+        "compute_effort": null,
+        "harness": "Terminus 2"
+      },
+      "source_updated_date": "2026-12-12",
+      "uncertainty": {
+        "stderr": 4.279,
+        "unit": "percentage_points"
+      }
+    },
+    {
+      "model": {
+        "id": "vals-google-gemini-4-argon-reasoning-effort-high",
+        "name": "google/gemini-4-argon (reasoning_effort=high)",
+        "provider": "Google",
+        "reasoning_effort": "high",
+        "source_model_key": "google/gemini-4-argon",
+        "source_effort_field": "reasoning_effort"
+      },
+      "value": 76.296,
+      "source_id": "vals-biomysterybench-overall-2026-12-12",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Terminus 2",
+        "split": "Official overall leaderboard; source-defined task set",
+        "tool_access": "Source-defined benchmark affordances; see methodology",
+        "budget": "max_output_tokens=262144; measured tasks=90"
+      },
+      "source_settings": {
+        "temperature": 1,
+        "top_p": null,
+        "max_output_tokens": 262144,
+        "reasoning": null,
+        "reasoning_effort": "high",
+        "verbosity": null,
+        "compute_effort": null,
+        "harness": "Terminus 2"
+      },
+      "source_updated_date": "2026-12-12",
+      "uncertainty": {
+        "stderr": 4.156,
+        "unit": "percentage_points"
+      }
+    },
+    {
+      "model": {
+        "id": "vals-kimi-kimi-k3-1-pro-reasoning-effort-max",
+        "name": "kimi/kimi-k3.1-pro (reasoning_effort=max)",
+        "provider": "Moonshot AI",
+        "reasoning_effort": "max",
+        "source_model_key": "kimi/kimi-k3.1-pro",
+        "source_effort_field": "reasoning_effort"
+      },
+      "value": 75.556,
+      "source_id": "vals-biomysterybench-overall-2026-12-12",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Terminus 2",
+        "split": "Official overall leaderboard; source-defined task set",
+        "tool_access": "Source-defined benchmark affordances; see methodology",
+        "budget": "max_output_tokens=262144; measured tasks=90"
+      },
+      "source_settings": {
+        "temperature": 1,
+        "top_p": 0.95,
+        "max_output_tokens": 262144,
+        "reasoning": null,
+        "reasoning_effort": "max",
+        "verbosity": null,
+        "compute_effort": null,
+        "harness": "Terminus 2"
+      },
+      "source_updated_date": "2026-12-12",
+      "uncertainty": {
+        "stderr": 4.004,
+        "unit": "percentage_points"
+      }
+    },
+    {
+      "model": {
+        "id": "claude-haiku-5-5",
+        "name": "Claude Haiku 5.5 (max)",
+        "provider": "Anthropic",
+        "reasoning_effort": "max",
+        "source_model_key": "anthropic/claude-haiku-5-5",
+        "source_effort_field": "compute_effort"
+      },
+      "value": 70.37,
+      "source_id": "vals-biomysterybench-overall-2026-12-12",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Terminus 2",
+        "split": "Official overall leaderboard; source-defined task set",
+        "tool_access": "Source-defined benchmark affordances; see methodology",
+        "budget": "max_output_tokens=128000; measured tasks=90"
+      },
+      "source_settings": {
+        "temperature": null,
+        "top_p": null,
+        "max_output_tokens": 128000,
+        "reasoning": null,
+        "reasoning_effort": null,
+        "verbosity": null,
+        "compute_effort": "max",
+        "harness": "Terminus 2"
+      },
+      "source_updated_date": "2026-12-12",
+      "uncertainty": {
+        "stderr": 4.389,
+        "unit": "percentage_points"
+      }
+    },
+    {
+      "model": {
+        "id": "vals-thinkingmachines-inkling-2-small-reasoning-effort-0-99",
+        "name": "thinkingmachines/inkling-2-small (reasoning_effort=0.99)",
+        "provider": "Thinkingmachines",
+        "reasoning_effort": "0.99",
+        "source_model_key": "thinkingmachines/inkling-2-small",
+        "source_effort_field": "reasoning_effort"
+      },
+      "value": 70,
+      "source_id": "vals-biomysterybench-overall-2026-12-12",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Terminus 2",
+        "split": "Official overall leaderboard; source-defined task set",
+        "tool_access": "Source-defined benchmark affordances; see methodology",
+        "budget": "max_output_tokens=1024000; measured tasks=None"
+      },
+      "source_settings": {
+        "temperature": 1,
+        "top_p": 1,
+        "max_output_tokens": 1024000,
+        "reasoning": null,
+        "reasoning_effort": "0.99",
+        "verbosity": null,
+        "compute_effort": null,
+        "harness": "Terminus 2"
+      },
+      "source_updated_date": "2026-12-12",
+      "uncertainty": {
+        "stderr": 4.215,
+        "unit": "percentage_points"
+      }
+    },
+    {
+      "model": {
+        "id": "grok-4-7",
+        "name": "Grok 4.7 (xhigh)",
+        "provider": "SpaceXAI",
+        "reasoning_effort": "xhigh",
+        "source_model_key": "grok/grok-4.7",
+        "source_effort_field": "reasoning_effort"
+      },
+      "value": 69.259,
+      "source_id": "vals-biomysterybench-overall-2026-12-12",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Terminus 2",
+        "split": "Official overall leaderboard; source-defined task set",
+        "tool_access": "Source-defined benchmark affordances; see methodology",
+        "budget": "max_output_tokens=None; measured tasks=90"
+      },
+      "source_settings": {
+        "temperature": 0.7,
+        "top_p": 0.95,
+        "max_output_tokens": null,
+        "reasoning": null,
+        "reasoning_effort": "xhigh",
+        "verbosity": null,
+        "compute_effort": null,
+        "harness": "Terminus 2"
+      },
+      "source_updated_date": "2026-12-12",
+      "uncertainty": {
+        "stderr": 4.476,
+        "unit": "percentage_points"
+      }
+    },
+    {
+      "model": {
+        "id": "minimax-m4",
+        "name": "MiniMax-M4 (max)",
+        "provider": "MiniMax",
+        "reasoning_effort": "max",
+        "source_model_key": "minimax/MiniMax-M4",
+        "source_effort_field": "compute_effort"
+      },
+      "value": 67.778,
+      "source_id": "vals-biomysterybench-overall-2026-12-12",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Terminus 2",
+        "split": "Official overall leaderboard; source-defined task set",
+        "tool_access": "Source-defined benchmark affordances; see methodology",
+        "budget": "max_output_tokens=262144; measured tasks=90"
+      },
+      "source_settings": {
+        "temperature": 1,
+        "top_p": 0.95,
+        "max_output_tokens": 262144,
+        "reasoning": null,
+        "reasoning_effort": null,
+        "verbosity": null,
+        "compute_effort": "max",
+        "harness": "Terminus 2"
+      },
+      "source_updated_date": "2026-12-12",
+      "uncertainty": {
+        "stderr": 4.421,
+        "unit": "percentage_points"
+      }
+    },
+    {
+      "model": {
+        "id": "muse-wonder",
+        "name": "Muse Wonder (max)",
+        "provider": "Meta",
+        "reasoning_effort": "max",
+        "source_model_key": "meta/muse-wonder",
+        "source_effort_field": "reasoning_effort"
+      },
+      "value": 67.037,
+      "source_id": "vals-biomysterybench-overall-2026-12-12",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Terminus 2",
+        "split": "Official overall leaderboard; source-defined task set",
+        "tool_access": "Source-defined benchmark affordances; see methodology",
+        "budget": "max_output_tokens=131072; measured tasks=90"
+      },
+      "source_settings": {
+        "temperature": 1,
+        "top_p": null,
+        "max_output_tokens": 131072,
+        "reasoning": null,
+        "reasoning_effort": "max",
+        "verbosity": null,
+        "compute_effort": null,
+        "harness": "Terminus 2"
+      },
+      "source_updated_date": "2026-12-12",
+      "uncertainty": {
+        "stderr": 4.546,
+        "unit": "percentage_points"
+      }
+    },
+    {
+      "model": {
+        "id": "vals-mistralai-mistral-large-4-reasoning-effort-high",
+        "name": "mistralai/mistral-large-4 (reasoning_effort=high)",
+        "provider": "Mistral AI",
+        "reasoning_effort": "high",
+        "source_model_key": "mistralai/mistral-large-4",
+        "source_effort_field": "reasoning_effort"
+      },
+      "value": 67.037,
+      "source_id": "vals-biomysterybench-overall-2026-12-12",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Terminus 2",
+        "split": "Official overall leaderboard; source-defined task set",
+        "tool_access": "Source-defined benchmark affordances; see methodology",
+        "budget": "max_output_tokens=256000; measured tasks=90"
+      },
+      "source_settings": {
+        "temperature": 1,
+        "top_p": 0.95,
+        "max_output_tokens": 256000,
+        "reasoning": null,
+        "reasoning_effort": "high",
+        "verbosity": null,
+        "compute_effort": null,
+        "harness": "Terminus 2"
+      },
+      "source_updated_date": "2026-12-12",
+      "uncertainty": {
+        "stderr": 4.13,
+        "unit": "percentage_points"
+      }
+    },
+    {
+      "model": {
+        "id": "vals-google-gemini-3-8-flash-reasoning-effort-high",
+        "name": "google/gemini-3.8-flash (reasoning_effort=high)",
+        "provider": "Google",
+        "reasoning_effort": "high",
+        "source_model_key": "google/gemini-3.8-flash",
+        "source_effort_field": "reasoning_effort"
+      },
+      "value": 62.222,
+      "source_id": "vals-biomysterybench-overall-2026-12-12",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Terminus 2",
+        "split": "Official overall leaderboard; source-defined task set",
+        "tool_access": "Source-defined benchmark affordances; see methodology",
+        "budget": "max_output_tokens=65536; measured tasks=None"
+      },
+      "source_settings": {
+        "temperature": 1,
+        "top_p": null,
+        "max_output_tokens": 65536,
+        "reasoning": null,
+        "reasoning_effort": "high",
+        "verbosity": null,
+        "compute_effort": null,
+        "harness": "Terminus 2"
+      },
+      "source_updated_date": "2026-12-12",
+      "uncertainty": {
+        "stderr": 4.318,
+        "unit": "percentage_points"
+      }
+    },
+    {
+      "model": {
+        "id": "gpt-6-luna",
+        "name": "GPT-6 Luna (max)",
+        "provider": "OpenAI",
+        "reasoning_effort": "max",
+        "source_model_key": "openai/gpt-6-luna",
+        "source_effort_field": "reasoning_effort"
+      },
+      "value": 61.481,
+      "source_id": "vals-biomysterybench-overall-2026-12-12",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Terminus 2",
+        "split": "Official overall leaderboard; source-defined task set",
+        "tool_access": "Source-defined benchmark affordances; see methodology",
+        "budget": "max_output_tokens=128000; measured tasks=90"
+      },
+      "source_settings": {
+        "temperature": null,
+        "top_p": null,
+        "max_output_tokens": 128000,
+        "reasoning": null,
+        "reasoning_effort": "max",
+        "verbosity": null,
+        "compute_effort": null,
+        "harness": "Terminus 2"
+      },
+      "source_updated_date": "2026-12-12",
+      "uncertainty": {
+        "stderr": 4.528,
+        "unit": "percentage_points"
+      }
+    }
+  ],
+  "provenance": {
+    "collection_method": "Downloaded official public score-data module; parsed JSON.parse payload without executing source code.",
+    "source_module_key": "biomysterybench",
+    "source_updated_date": "2026-12-12",
+    "reported_total_models": 39,
+    "source_task_series": "overall",
+    "base_model_mappings": [
+      {
+        "source_model_key": "anthropic/claude-sonnet-5-5",
+        "base_model_id": "claude-sonnet-5-5",
+        "effort_field": "compute_effort",
+        "effort": "max",
+        "source_provider": "Anthropic",
+        "mapping_basis": "Exact source model identity, explicit matching effort; reviewed provider spelling alias only where needed."
+      },
+      {
+        "source_model_key": "google/gemini-4-neon",
+        "base_model_id": "gemini-4-neon",
+        "effort_field": "reasoning_effort",
+        "effort": "xhigh",
+        "source_provider": "Google",
+        "mapping_basis": "Exact source model identity, explicit matching effort; reviewed provider spelling alias only where needed."
+      },
+      {
+        "source_model_key": "anthropic/claude-opus-5-5",
+        "base_model_id": "claude-opus-5-5",
+        "effort_field": "compute_effort",
+        "effort": "max",
+        "source_provider": "Anthropic",
+        "mapping_basis": "Exact source model identity, explicit matching effort; reviewed provider spelling alias only where needed."
+      },
+      {
+        "source_model_key": "openai/gpt-6.3-astra",
+        "base_model_id": "gpt-6-3-astra",
+        "effort_field": "reasoning_effort",
+        "effort": "max",
+        "source_provider": "OpenAI",
+        "mapping_basis": "Exact source model identity, explicit matching effort; reviewed provider spelling alias only where needed."
+      },
+      {
+        "source_model_key": "openai/gpt-6.2-sol",
+        "base_model_id": "gpt-6-2-sol",
+        "effort_field": "reasoning_effort",
+        "effort": "max",
+        "source_provider": "OpenAI",
+        "mapping_basis": "Exact source model identity, explicit matching effort; reviewed provider spelling alias only where needed."
+      },
+      {
+        "source_model_key": "meta/muse-wonder-full",
+        "base_model_id": "muse-wonder-full",
+        "effort_field": "reasoning_effort",
+        "effort": "max",
+        "source_provider": "Meta",
+        "mapping_basis": "Exact source model identity, explicit matching effort; reviewed provider spelling alias only where needed."
+      },
+      {
+        "source_model_key": "anthropic/claude-haiku-5-5",
+        "base_model_id": "claude-haiku-5-5",
+        "effort_field": "compute_effort",
+        "effort": "max",
+        "source_provider": "Anthropic",
+        "mapping_basis": "Exact source model identity, explicit matching effort; reviewed provider spelling alias only where needed."
+      },
+      {
+        "source_model_key": "grok/grok-4.7",
+        "base_model_id": "grok-4-7",
+        "effort_field": "reasoning_effort",
+        "effort": "xhigh",
+        "source_provider": "SpaceXAI",
+        "mapping_basis": "Exact source model identity, explicit matching effort; reviewed provider spelling alias only where needed."
+      },
+      {
+        "source_model_key": "minimax/MiniMax-M4",
+        "base_model_id": "minimax-m4",
+        "effort_field": "compute_effort",
+        "effort": "max",
+        "source_provider": "MiniMax",
+        "mapping_basis": "Exact source model identity, explicit matching effort; reviewed provider spelling alias only where needed."
+      },
+      {
+        "source_model_key": "meta/muse-wonder",
+        "base_model_id": "muse-wonder",
+        "effort_field": "reasoning_effort",
+        "effort": "max",
+        "source_provider": "Meta",
+        "mapping_basis": "Exact source model identity, explicit matching effort; reviewed provider spelling alias only where needed."
+      },
+      {
+        "source_model_key": "openai/gpt-6-luna",
+        "base_model_id": "gpt-6-luna",
+        "effort_field": "reasoning_effort",
+        "effort": "max",
+        "source_provider": "OpenAI",
+        "mapping_basis": "Exact source model identity, explicit matching effort; reviewed provider spelling alias only where needed."
+      }
+    ],
+    "unmerged_base_like_configurations": [
+      {
+        "source_model_key": "anthropic/claude-fable-5-2",
+        "effort": "high",
+        "effort_field": "compute_effort",
+        "provider": "Anthropic",
+        "reason": "Exact checkpoint/effort/provider equivalence not established; retained as distinct source configuration."
+      },
+      {
+        "source_model_key": "kimi/kimi-k3.1-pro",
+        "effort": "max",
+        "effort_field": "reasoning_effort",
+        "provider": "Moonshot AI",
+        "reason": "Exact checkpoint/effort/provider equivalence not established; retained as distinct source configuration."
+      },
+      {
+        "source_model_key": "thinkingmachines/inkling-2-small",
+        "effort": "0.99",
+        "effort_field": "reasoning_effort",
+        "provider": "Thinkingmachines",
+        "reason": "Exact checkpoint/effort/provider equivalence not established; retained as distinct source configuration."
+      },
+      {
+        "source_model_key": "deepseek/deepseek-v4.1-flash",
+        "effort": "high",
+        "effort_field": "reasoning_effort",
+        "provider": "DeepSeek",
+        "reason": "Exact checkpoint/effort/provider equivalence not established; retained as distinct source configuration."
+      },
+      {
+        "source_model_key": "reflection/Beam-1.0",
+        "effort": "undisclosed",
+        "effort_field": null,
+        "provider": "Reflection",
+        "reason": "Exact checkpoint/effort/provider equivalence not established; retained as distinct source configuration."
+      }
+    ],
+    "normalization_note": "Preserve published percentage-point accuracy; normalized using documented percentage bounds 0–100. Do not impute missing configurations.",
+    "coverage_note": "Exact configuration overlap, not family-only matches. Fable 5.2 high is never merged with AA max. A generic DeepSeek revision is not merged with 1214."
+  }
+}

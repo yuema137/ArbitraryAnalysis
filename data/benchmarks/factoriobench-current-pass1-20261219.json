@@ -1,0 +1,231 @@
+{
+  "schema_version": 1,
+  "id": "factoriobench-current-pass1-20261219",
+  "family_id": "factoriobench",
+  "name": "FactorioBench — pass@1",
+  "version": "Current41-task author/Harbor board checked2026-12-19",
+  "description": "Published binary success averaged across attempts on41Factorio worlds. Native harnesses, pause-while-thinking clock and6-hour wall-clock backstop. Task categories are not separate benchmarks. Only the eight default models' published figures are cited here, with credit; see the source for the full leaderboard.",
+  "category": "Systems planning",
+  "homepage": "https://olamlabs.ai/research/factorio-bench",
+  "status": "collected",
+  "metric": {
+    "name": "pass@1 (avg@2)",
+    "unit": "percent",
+    "higher_is_better": true,
+    "min": 0,
+    "max": 100
+  },
+  "activity": {
+    "date": null,
+    "evidence_url": "https://olamlabs.ai/research/factorio-bench",
+    "kind": "current_primary_aggregate_table_verified"
+  },
+  "sources": [
+    {
+      "id": "factorio-author",
+      "url": "https://olamlabs.ai/research/factorio-bench",
+      "retrieved_at": "2026-12-19T07:02:08.862880+00:00",
+      "license": "Quoted figures only. Terms restrict scraping the platform, not citing figures.",
+      "source_sha256": "aa176d0e7df78cb8e8ab4828e993c3bd115237444767978894abf3ded9de5cc6",
+      "retrieved_bytes": 1924,
+      "attribution": "Source: olamlabs.ai"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "factoriobench-current-pass1-20261219-gpt-6-3-astra-max",
+        "name": "GPT-6.3 Astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "value": 79.3,
+      "source_id": "factorio-author",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Codex",
+        "split": "41Factorio2.0 worlds",
+        "tool_access": "Publisher native tools; see primary methodology",
+        "budget": "Nominal2attempts/task;6-hour wall-clock backstop;pause-while-thinking clock",
+        "serving_fallback": "undisclosed"
+      },
+      "source_configuration": {
+        "checkpoint": "GPT-6.3 Astra",
+        "effort": "max",
+        "origin": "Native benchmark publisher",
+        "source_native_protocol": true
+      },
+      "native_standard_error": "±3.2",
+      "native_attempt_count_if_reported": "82",
+      "source_model_name": "GPT-6.3 Astra"
+    },
+    {
+      "model": {
+        "id": "factoriobench-current-pass1-20261219-claude-fable-5-2-high",
+        "name": "Claude Fable 5.2",
+        "provider": "Anthropic",
+        "reasoning_effort": "high"
+      },
+      "value": 45.1,
+      "source_id": "factorio-author",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Claude Code",
+        "split": "41Factorio2.0 worlds",
+        "tool_access": "Publisher native tools; see primary methodology",
+        "budget": "Nominal2attempts/task;6-hour wall-clock backstop;pause-while-thinking clock",
+        "serving_fallback": "undisclosed"
+      },
+      "source_configuration": {
+        "checkpoint": "Claude Fable 5.2",
+        "effort": "high",
+        "origin": "Native benchmark publisher",
+        "source_native_protocol": true
+      },
+      "native_standard_error": "±3.7",
+      "native_attempt_count_if_reported": "82",
+      "source_model_name": "Claude Fable 5.2"
+    },
+    {
+      "model": {
+        "id": "factoriobench-current-pass1-20261219-gemini-4-neon-xhigh",
+        "name": "Gemini 4 Neon",
+        "provider": "Google",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 36.6,
+      "source_id": "factorio-author",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Antigravity CLI",
+        "split": "41Factorio2.0 worlds",
+        "tool_access": "Publisher native tools; see primary methodology",
+        "budget": "Nominal2attempts/task;6-hour wall-clock backstop;pause-while-thinking clock",
+        "serving_fallback": "undisclosed"
+      },
+      "source_configuration": {
+        "checkpoint": "Gemini 4 Neon",
+        "effort": "xhigh",
+        "origin": "Native benchmark publisher",
+        "source_native_protocol": true
+      },
+      "native_standard_error": "±3.9",
+      "native_attempt_count_if_reported": "82",
+      "source_model_name": "Gemini 4 Neon"
+    },
+    {
+      "model": {
+        "id": "factoriobench-current-pass1-20261219-gpt-6-2-sol-xhigh",
+        "name": "GPT-6.2 Sol",
+        "provider": "OpenAI",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 33.8,
+      "source_id": "factorio-author",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Codex",
+        "split": "41Factorio2.0 worlds",
+        "tool_access": "Publisher native tools; see primary methodology",
+        "budget": "Nominal2attempts/task;6-hour wall-clock backstop;pause-while-thinking clock",
+        "serving_fallback": "undisclosed"
+      },
+      "source_configuration": {
+        "checkpoint": "GPT-6.2 Sol",
+        "effort": "xhigh",
+        "origin": "Native benchmark publisher",
+        "source_native_protocol": true
+      },
+      "native_standard_error": "±2.4",
+      "native_attempt_count_if_reported": "80",
+      "source_model_name": "GPT-6.2 Sol"
+    },
+    {
+      "model": {
+        "id": "factoriobench-current-pass1-20261219-claude-opus-5-5-high",
+        "name": "Claude Opus 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "high"
+      },
+      "value": 25.6,
+      "source_id": "factorio-author",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Claude Code",
+        "split": "41Factorio2.0 worlds",
+        "tool_access": "Publisher native tools; see primary methodology",
+        "budget": "Nominal2attempts/task;6-hour wall-clock backstop;pause-while-thinking clock",
+        "serving_fallback": "undisclosed"
+      },
+      "source_configuration": {
+        "checkpoint": "Claude Opus 5.5",
+        "effort": "high",
+        "origin": "Native benchmark publisher",
+        "source_native_protocol": true
+      },
+      "native_standard_error": "±3.2",
+      "native_attempt_count_if_reported": "82",
+      "source_model_name": "Claude Opus 5.5"
+    },
+    {
+      "model": {
+        "id": "factoriobench-current-pass1-20261219-kimi-k3-1-pro-max",
+        "name": "Kimi K3.1 Pro",
+        "provider": "Moonshot AI",
+        "reasoning_effort": "max"
+      },
+      "value": 4.9,
+      "source_id": "factorio-author",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Kimi Code",
+        "split": "41Factorio2.0 worlds",
+        "tool_access": "Publisher native tools; see primary methodology",
+        "budget": "Nominal2attempts/task;6-hour wall-clock backstop;pause-while-thinking clock",
+        "serving_fallback": "undisclosed"
+      },
+      "source_configuration": {
+        "checkpoint": "Kimi K3.1 Pro",
+        "effort": "max",
+        "origin": "Native benchmark publisher",
+        "source_native_protocol": true
+      },
+      "native_standard_error": "±1.7",
+      "native_attempt_count_if_reported": null,
+      "source_model_name": "Kimi K3.1 Pro"
+    },
+    {
+      "model": {
+        "id": "factoriobench-current-pass1-20261219-deepseek-v4-1-flash-1214-high",
+        "name": "DeepSeek v4.1 Flash (1214)",
+        "provider": "DeepSeek",
+        "reasoning_effort": "high"
+      },
+      "value": 2.4,
+      "source_id": "factorio-author",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Claude Code",
+        "split": "41Factorio2.0 worlds",
+        "tool_access": "Publisher native tools; see primary methodology",
+        "budget": "Nominal2attempts/task;6-hour wall-clock backstop;pause-while-thinking clock",
+        "serving_fallback": "undisclosed"
+      },
+      "source_configuration": {
+        "checkpoint": "DeepSeek v4.1 Flash (1214)",
+        "effort": "high",
+        "origin": "Native benchmark publisher",
+        "source_native_protocol": true
+      },
+      "native_standard_error": "±1.2",
+      "native_attempt_count_if_reported": null,
+      "source_model_name": "DeepSeek v4.1 Flash (1214)"
+    }
+  ],
+  "coverage_notes": [
+    "Seven exact defaults; author explicitly omits Carbon because throughput/concurrency prevented suitable runs.",
+    "Latest author and owner Harbor tables both report Kimi max4.9%; older cached0% is not used.",
+    "Nominal2attempts/task; source cost table reports80attempts for Sol versus82for five other selected western models. Source percentages are preserved; missing attempts are not filled.",
+    "Harbor submission dates are stale for explicit1214row. Do not interpret them as evaluation dates."
+  ]
+}

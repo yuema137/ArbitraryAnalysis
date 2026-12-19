@@ -1,0 +1,121 @@
+# Checks every pull request and every push to main.
+#
+# The `classify` job sorts a PR into one of the three contribution kinds in CONTRIBUTING.md
+# (benchmark data, published index, feature or fix) and enforces the index rules: index PRs
+# may only touch indices/, and people may only publish or edit their own index.
+# Data and index checks always run because any change can shift rankings. Browser tests are
+# skipped for index-only PRs, which cannot change site code.
+
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  classify:
+    runs-on: ubuntu-latest
+    outputs:
+      kind: ${{ steps.classify.outputs.kind }}
+      index_slugs: ${{ steps.classify.outputs.index_slugs }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - id: classify
+        name: Classify the change and check index ownership
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha || github.event.before }}
+          AUTHOR: ${{ github.event.pull_request.user.login || github.actor }}
+        run: |
+          set -euo pipefail
+          if [ -z "${BASE_SHA}" ] || [ "${BASE_SHA}" = "0000000000000000000000000000000000000000" ]; then
+            BASE_SHA="$(git rev-list --max-parents=0 HEAD | tail -1)"
+          fi
+          git diff --name-status "${BASE_SHA}...HEAD" | node scripts/classify_pr.cjs --author "${AUTHOR}" >> "$GITHUB_OUTPUT"
+          cat "$GITHUB_OUTPUT"
+
+  data:
+    needs: classify
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Validate benchmark cards and build the catalog
+        run: python3 scripts/benchmark_cards.py > "$RUNNER_TEMP/coverage.json"
+      - name: Source policy (excluded hosts, quote-only limits, credits)
+        run: python3 scripts/check_sources.py
+      - name: Python tests
+        run: python3 -m unittest discover -s tests -p 'test_*.py'
+      - name: Script tests
+        run: |
+          node tests/custom_index.cjs
+          node tests/validate_indices.cjs
+          node tests/classify_pr.cjs
+          node tests/community_stats.cjs
+          node tests/index_from_issue.cjs
+      - name: Validate published indices
+        env:
+          STRICT: ${{ needs.classify.outputs.index_slugs }}
+        run: |
+          if [ -n "${STRICT}" ]; then
+            node scripts/validate_indices.cjs --strict ${STRICT}
+          else
+            node scripts/validate_indices.cjs
+          fi
+      - name: Summarize coverage
+        run: |
+          python3 - "$RUNNER_TEMP/coverage.json" >> "$GITHUB_STEP_SUMMARY" <<'EOF'
+          import json, sys
+          report = json.loads(open(sys.argv[1]).read().strip().splitlines()[-1])
+          print("### Catalog")
+          for key in ("cards", "benchmark_families", "model_configurations", "observations", "complete_default_benchmark_families", "catalog_sha256"):
+              print(f"- **{key}**: {report.get(key)}")
+          EOF
+
+  browser:
+    needs: classify
+    if: needs.classify.outputs.kind != 'index'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium
+      - name: Build the preview
+        run: |
+          python3 scripts/benchmark_cards.py > /dev/null
+          python3 scripts/build_preview.py
+      - name: Browser tests
+        run: |
+          python3 -m http.server 8765 --bind 127.0.0.1 --directory preview > /dev/null 2>&1 &
+          for attempt in $(seq 1 30); do curl -sf -o /dev/null http://127.0.0.1:8765/ && break; sleep 0.5; done
+          for test in preview custom_index_preview brand_preview partial_preview partial_solver solve_lifecycle effort_labels extended_models publish_preview community_gallery; do
+            echo "::group::${test}"
+            node "tests/${test}.cjs"
+            echo "::endgroup::"
+          done

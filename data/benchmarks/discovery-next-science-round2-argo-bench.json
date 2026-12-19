@@ -1,0 +1,446 @@
+{
+  "schema_version": 1,
+  "id": "discovery-next-science-round2-argo-bench",
+  "family_id": "argo-bench",
+  "name": "Argo-Bench",
+  "version": "v1.4.3 /210 tasks / solved rate",
+  "description": "Data-science agents work in one simulated enterprise and file business decisions. This imports the author task-solved percentage over all210 tasks, where solved means a task score of atleast95. The author mean task-score metric is retained only as provenance, since forecast grades can be negative and a hard zero floor would be invalid. Different business areas, versions and metrics remain one family. Six exact current default releases and Grok4.7 are published; KimiK3 and DeepSeek1017 do not fill missing current checkpoint cells.",
+  "category": "Data analysis / professional work",
+  "homepage": "https://argo-bench.com/",
+  "status": "collected",
+  "metric": {
+    "name": "tasks solved at score>=95",
+    "unit": "percentage_points",
+    "higher_is_better": true,
+    "min": 0,
+    "max": 100
+  },
+  "metric_scope": "whole-benchmark",
+  "activity": {
+    "date": null,
+    "evidence_url": null,
+    "kind": "current_primary_score_table_without_dated_update"
+  },
+  "sources": [
+    {
+      "id": "argo-primary",
+      "url": "https://argo-bench.com/",
+      "retrieved_at": "2026-12-19T08:11:22.878295+00:00",
+      "license": "Released warehouseCC-BY4.0; task/agentcodeApache2.0. Minimal published aggregate scorefacts; citeTomitsukaetal.,Argo-Bench,arXiv2610.02122.",
+      "source_sha256": "08124f63fde03001f8566c49e3347d80e2f63a2548bdbc1ab5ac762e3922aa6a",
+      "retrieved_bytes": 4208,
+      "attribution": "argo-bench.com, licensed CC BY 4.0"
+    },
+    {
+      "id": "science-round3-cohort28",
+      "url": "https://argo-bench.com/",
+      "retrieved_at": "2026-12-19T08:15:52.739041+00:00",
+      "license": "Released warehouseCC-BY4.0; task/agentcodeApache2.0. Minimal published aggregate scorefacts; citeTomitsukaetal.,Argo-Bench,arXiv2610.02122.",
+      "source_sha256": "f41fa24eed7661d08a08bdea396d1cd34bad3e4eaa953aab2bba789262f0234b",
+      "retrieved_bytes": 2554,
+      "attribution": "argo-bench.com, licensed CC BY 4.0"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "discovery-next-science-round2-argo-claude-fable-5-2-xhigh",
+        "name": "Claude Fable 5.2",
+        "provider": "Anthropic",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 40.5,
+      "source_id": "argo-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "TextQL Argo-Bench reference data agent; exact software build undisclosed in aggregate leaderboard",
+        "split": "All210 tasks; v1.4.3 answer-key corrections applied to all retained runs",
+        "tool_access": "Warehouse SQL, sandboxed Python data-science libraries and mission-control submission tools",
+        "budget": "Source-native run budget; exact per-row time limit undisclosed in aggregate leaderboard"
+      },
+      "source_settings": {
+        "source_display_model_and_effort": "Claude Fable 5.2 Extra high",
+        "source_mean_task_score_not_used": 70.0,
+        "source_solved_display": "40.5%",
+        "solved_threshold": 95,
+        "tasks": 210,
+        "selection": "Author by-model table; highest published effort selected independent of score.",
+        "fallback_route": "undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "discovery-next-science-round2-argo-gpt-6-3-astra-xhigh",
+        "name": "GPT-6.3 Astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 39.0,
+      "source_id": "argo-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "TextQL Argo-Bench reference data agent; exact software build undisclosed in aggregate leaderboard",
+        "split": "All210 tasks; v1.4.3 answer-key corrections applied to all retained runs",
+        "tool_access": "Warehouse SQL, sandboxed Python data-science libraries and mission-control submission tools",
+        "budget": "Source-native run budget; exact per-row time limit undisclosed in aggregate leaderboard"
+      },
+      "source_settings": {
+        "source_display_model_and_effort": "GPT-6.3 Astra Extra high",
+        "source_mean_task_score_not_used": 66.8,
+        "source_solved_display": "39.0%",
+        "solved_threshold": 95,
+        "tasks": 210,
+        "selection": "Author by-model table; highest published effort selected independent of score.",
+        "fallback_route": "undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "discovery-next-science-round2-argo-gemini-4-neon-high",
+        "name": "Gemini 4 Neon",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "value": 39.0,
+      "source_id": "argo-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "TextQL Argo-Bench reference data agent; exact software build undisclosed in aggregate leaderboard",
+        "split": "All210 tasks; v1.4.3 answer-key corrections applied to all retained runs",
+        "tool_access": "Warehouse SQL, sandboxed Python data-science libraries and mission-control submission tools",
+        "budget": "Source-native run budget; exact per-row time limit undisclosed in aggregate leaderboard"
+      },
+      "source_settings": {
+        "source_display_model_and_effort": "Gemini 4 Neon High",
+        "source_mean_task_score_not_used": 64.4,
+        "source_solved_display": "39.0%",
+        "solved_threshold": 95,
+        "tasks": 210,
+        "selection": "Author by-model table; highest published effort selected independent of score.",
+        "fallback_route": "undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "discovery-next-science-round2-argo-gemini-4-carbon-high",
+        "name": "Gemini 4 Carbon",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "value": 38.6,
+      "source_id": "argo-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "TextQL Argo-Bench reference data agent; exact software build undisclosed in aggregate leaderboard",
+        "split": "All210 tasks; v1.4.3 answer-key corrections applied to all retained runs",
+        "tool_access": "Warehouse SQL, sandboxed Python data-science libraries and mission-control submission tools",
+        "budget": "Source-native run budget; exact per-row time limit undisclosed in aggregate leaderboard"
+      },
+      "source_settings": {
+        "source_display_model_and_effort": "Gemini 4 Carbon High",
+        "source_mean_task_score_not_used": 62.2,
+        "source_solved_display": "38.6%",
+        "solved_threshold": 95,
+        "tasks": 210,
+        "selection": "Author by-model table; highest published effort selected independent of score.",
+        "fallback_route": "undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "discovery-next-science-round2-argo-gpt-6-2-sol-xhigh",
+        "name": "GPT-6.2 Sol",
+        "provider": "OpenAI",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 30.0,
+      "source_id": "argo-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "TextQL Argo-Bench reference data agent; exact software build undisclosed in aggregate leaderboard",
+        "split": "All210 tasks; v1.4.3 answer-key corrections applied to all retained runs",
+        "tool_access": "Warehouse SQL, sandboxed Python data-science libraries and mission-control submission tools",
+        "budget": "Source-native run budget; exact per-row time limit undisclosed in aggregate leaderboard"
+      },
+      "source_settings": {
+        "source_display_model_and_effort": "GPT-6.2 Sol Extra high",
+        "source_mean_task_score_not_used": 58.6,
+        "source_solved_display": "30.0%",
+        "solved_threshold": 95,
+        "tasks": 210,
+        "selection": "Author by-model table; highest published effort selected independent of score.",
+        "fallback_route": "undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "discovery-next-science-round2-argo-claude-opus-5-5-xhigh",
+        "name": "Claude Opus 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 32.9,
+      "source_id": "argo-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "TextQL Argo-Bench reference data agent; exact software build undisclosed in aggregate leaderboard",
+        "split": "All210 tasks; v1.4.3 answer-key corrections applied to all retained runs",
+        "tool_access": "Warehouse SQL, sandboxed Python data-science libraries and mission-control submission tools",
+        "budget": "Source-native run budget; exact per-row time limit undisclosed in aggregate leaderboard"
+      },
+      "source_settings": {
+        "source_display_model_and_effort": "Claude Opus 5.5 Extra high",
+        "source_mean_task_score_not_used": 58.3,
+        "source_solved_display": "32.9%",
+        "solved_threshold": 95,
+        "tasks": 210,
+        "selection": "Author by-model table; highest published effort selected independent of score.",
+        "fallback_route": "undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "discovery-next-science-round2-argo-grok-4-7-xhigh",
+        "name": "Grok 4.7",
+        "provider": "xAI",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 19.5,
+      "source_id": "argo-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "TextQL Argo-Bench reference data agent; exact software build undisclosed in aggregate leaderboard",
+        "split": "All210 tasks; v1.4.3 answer-key corrections applied to all retained runs",
+        "tool_access": "Warehouse SQL, sandboxed Python data-science libraries and mission-control submission tools",
+        "budget": "Source-native run budget; exact per-row time limit undisclosed in aggregate leaderboard"
+      },
+      "source_settings": {
+        "source_display_model_and_effort": "Grok 4.7 Extra high",
+        "source_mean_task_score_not_used": 38.4,
+        "source_solved_display": "19.5%",
+        "solved_threshold": 95,
+        "tasks": 210,
+        "selection": "Author by-model table; highest published effort selected independent of score.",
+        "fallback_route": "undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "science-round3-argo-bench-claude-sonnet-5-5-xhigh",
+        "name": "Claude Sonnet 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 26.2,
+      "source_id": "science-round3-cohort28",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "TextQL Argo-Bench reference data agent; exact software build undisclosed in aggregate leaderboard",
+        "split": "All210 tasks; v1.4.3 answer-key corrections applied to all retained runs",
+        "tool_access": "Warehouse SQL, sandboxed Python data-science libraries and mission-control submission tools",
+        "budget": "Source-native run budget; exact per-row time limit undisclosed in aggregate leaderboard"
+      },
+      "source_settings": {
+        "source_published_aggregate_row": [
+          "10",
+          "Claude Sonnet 5.5 Extra high",
+          "49.7",
+          "26.2%",
+          "$3.80",
+          "86,147",
+          "77"
+        ],
+        "cohort_checkpoint_id": "claude-sonnet-5-5",
+        "identity_review": "Exact released checkpoint name; punctuation-only spacing normalization explicitly reviewed where applicable. No model revision or effort inferred.",
+        "selection": "All source-published effort rows for this exact AA28 checkpoint are preserved when available in this same native table.",
+        "fallback_route": "undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "science-round3-argo-bench-gpt-6-1-terra-xhigh",
+        "name": "GPT-6.1 Terra",
+        "provider": "OpenAI",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 23.8,
+      "source_id": "science-round3-cohort28",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "TextQL Argo-Bench reference data agent; exact software build undisclosed in aggregate leaderboard",
+        "split": "All210 tasks; v1.4.3 answer-key corrections applied to all retained runs",
+        "tool_access": "Warehouse SQL, sandboxed Python data-science libraries and mission-control submission tools",
+        "budget": "Source-native run budget; exact per-row time limit undisclosed in aggregate leaderboard"
+      },
+      "source_settings": {
+        "source_published_aggregate_row": [
+          "12",
+          "GPT-6.1 Terra Extra high",
+          "44.0",
+          "23.8%",
+          "$0.27",
+          "18,185",
+          "28"
+        ],
+        "cohort_checkpoint_id": "gpt-6-1-terra",
+        "identity_review": "Exact released checkpoint name; punctuation-only spacing normalization explicitly reviewed where applicable. No model revision or effort inferred.",
+        "selection": "All source-published effort rows for this exact AA28 checkpoint are preserved when available in this same native table.",
+        "fallback_route": "undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "science-round3-argo-bench-muse-ember-1-1-xhigh",
+        "name": "Muse Ember 1.1",
+        "provider": "Meta",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 17.1,
+      "source_id": "science-round3-cohort28",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "TextQL Argo-Bench reference data agent; exact software build undisclosed in aggregate leaderboard",
+        "split": "All210 tasks; v1.4.3 answer-key corrections applied to all retained runs",
+        "tool_access": "Warehouse SQL, sandboxed Python data-science libraries and mission-control submission tools",
+        "budget": "Source-native run budget; exact per-row time limit undisclosed in aggregate leaderboard"
+      },
+      "source_settings": {
+        "source_published_aggregate_row": [
+          "14",
+          "Muse Ember 1.1 Extra high",
+          "38.0",
+          "17.1%",
+          "$0.14",
+          "91,014",
+          "133"
+        ],
+        "cohort_checkpoint_id": "muse-ember-1-1",
+        "identity_review": "Exact released checkpoint name; punctuation-only spacing normalization explicitly reviewed where applicable. No model revision or effort inferred.",
+        "selection": "All source-published effort rows for this exact AA28 checkpoint are preserved when available in this same native table.",
+        "fallback_route": "undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "science-round3-argo-bench-muse-wonder-xhigh",
+        "name": "Muse Wonder",
+        "provider": "Meta",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 17.6,
+      "source_id": "science-round3-cohort28",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "TextQL Argo-Bench reference data agent; exact software build undisclosed in aggregate leaderboard",
+        "split": "All210 tasks; v1.4.3 answer-key corrections applied to all retained runs",
+        "tool_access": "Warehouse SQL, sandboxed Python data-science libraries and mission-control submission tools",
+        "budget": "Source-native run budget; exact per-row time limit undisclosed in aggregate leaderboard"
+      },
+      "source_settings": {
+        "source_published_aggregate_row": [
+          "15",
+          "Muse Wonder Extra high",
+          "37.3",
+          "17.6%",
+          "$7.31",
+          "80,117",
+          "144"
+        ],
+        "cohort_checkpoint_id": "muse-wonder",
+        "identity_review": "Exact released checkpoint name; punctuation-only spacing normalization explicitly reviewed where applicable. No model revision or effort inferred.",
+        "selection": "All source-published effort rows for this exact AA28 checkpoint are preserved when available in this same native table.",
+        "fallback_route": "undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "science-round3-argo-bench-claude-haiku-5-5-xhigh",
+        "name": "Claude Haiku 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 10.5,
+      "source_id": "science-round3-cohort28",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "TextQL Argo-Bench reference data agent; exact software build undisclosed in aggregate leaderboard",
+        "split": "All210 tasks; v1.4.3 answer-key corrections applied to all retained runs",
+        "tool_access": "Warehouse SQL, sandboxed Python data-science libraries and mission-control submission tools",
+        "budget": "Source-native run budget; exact per-row time limit undisclosed in aggregate leaderboard"
+      },
+      "source_settings": {
+        "source_published_aggregate_row": [
+          "22",
+          "Claude Haiku 5.5 Extra high",
+          "23.0",
+          "10.5%",
+          "$1.02",
+          "145,211",
+          "72"
+        ],
+        "cohort_checkpoint_id": "claude-haiku-5-5",
+        "identity_review": "Exact released checkpoint name; punctuation-only spacing normalization explicitly reviewed where applicable. No model revision or effort inferred.",
+        "selection": "All source-published effort rows for this exact AA28 checkpoint are preserved when available in this same native table.",
+        "fallback_route": "undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "science-round3-argo-bench-gpt-6-luna-xhigh",
+        "name": "GPT-6 Luna",
+        "provider": "OpenAI",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 5.7,
+      "source_id": "science-round3-cohort28",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "TextQL Argo-Bench reference data agent; exact software build undisclosed in aggregate leaderboard",
+        "split": "All210 tasks; v1.4.3 answer-key corrections applied to all retained runs",
+        "tool_access": "Warehouse SQL, sandboxed Python data-science libraries and mission-control submission tools",
+        "budget": "Source-native run budget; exact per-row time limit undisclosed in aggregate leaderboard"
+      },
+      "source_settings": {
+        "source_published_aggregate_row": [
+          "26",
+          "GPT-6 Luna Extra high",
+          "12.8",
+          "5.7%",
+          "$0.057",
+          "41,611",
+          "39"
+        ],
+        "cohort_checkpoint_id": "gpt-6-luna",
+        "identity_review": "Exact released checkpoint name; punctuation-only spacing normalization explicitly reviewed where applicable. No model revision or effort inferred.",
+        "selection": "All source-published effort rows for this exact AA28 checkpoint are preserved when available in this same native table.",
+        "fallback_route": "undisclosed"
+      }
+    }
+  ],
+  "collection_notes": {
+    "selected_checkpoint_coverage": 6,
+    "full8": false,
+    "missing_selected_checkpoints": [
+      "Kimi K3.1 Pro",
+      "DeepSeek V4.1 Flash1214"
+    ],
+    "extra_tracked_model_coverage": {
+      "Grok4.7": true,
+      "GLM5.4": false
+    },
+    "no_imputation": true,
+    "details": [
+      "Current author changelog labels v1.4.3November but containsAstra6.3releasedDecember; publication/update date leftundisclosed ratherthancopy inconsistentmonth.",
+      "Source-native model efforts retained; Extra high maps toxhigh, notmax.",
+      "Same210-task corpus across allrows. No subtask/source/version countinflation.",
+      "Native solved percentage has true0–100bounds independent of possible negative raw taskgrades."
+    ],
+    "cohort28_expansion": {
+      "retrieved_at": "2026-12-19T08:15:52.739041+00:00",
+      "added_actual_rows": 6,
+      "cohort": "data/cohorts/tracked-models.json",
+      "no_imputation": true,
+      "scope": "Additional checkpoint/effort rows in the same original family and protocol. Original default-eight coverage is unchanged."
+    }
+  }
+}

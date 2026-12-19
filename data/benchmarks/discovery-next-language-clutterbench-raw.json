@@ -1,0 +1,437 @@
+{
+  "schema_version": 1,
+  "id": "discovery-next-language-clutterbench-raw",
+  "family_id": "clutterbench",
+  "name": "ClutterBench — Raw prompt clutter share",
+  "version": "consensus-v4; live published raw-prompt board built December14,2026",
+  "description": "Author-run graphic design benchmark. Every model creates one HTML graphic from each of six identical blog posts. The published consensus-v4 grader labels drawn area keep/shrink/remove; clutter is red area plus half orange area, lower is better. This card uses only the original raw-prompt protocol, preserves every published effort configuration for the seven exact default releases and Grok 4.7 present, and does not select a best-scoring run. Kimi K3.1 Pro is absent. The same benchmark simple-prompt variant is not counted as a separate family. Per-row harness identifiers and evaluation dates are not disclosed. The grader is subjective and calibrated to one author; missing content is reported separately, so an uncluttered graphic need not be a complete graphic.",
+  "category": "Design and visual communication",
+  "homepage": "https://clutterbench.adamholter.chatgpt.site/",
+  "status": "collected",
+  "metric": {
+    "name": "Published mean clutter share over six graphics",
+    "unit": "% of drawn area",
+    "higher_is_better": false,
+    "min": 0,
+    "max": 100
+  },
+  "activity": {
+    "date": "2026-12-14",
+    "kind": "source_published_board_build",
+    "evidence_url": "https://clutterbench.adamholter.chatgpt.site/data.json"
+  },
+  "sources": [
+    {
+      "id": "live-published-board",
+      "url": "https://clutterbench.adamholter.chatgpt.site/data.json",
+      "retrieved_at": "2026-12-19T08:06:01.389493+00:00",
+      "license": "unknown; aggregate published score metadata",
+      "source_sha256": "8706667bd66e55c68fb8a29964976d45a388bf9e6f00632a808381846f8c4efb",
+      "source_response_sha256": "22df9a026c1bab2d667c1c1eca1aaa21b65bdd5e4af1de20f938a16cc0b3bd81",
+      "snapshot_kind": "Minimal aggregate extraction from original author live JSON; source response digest preserved",
+      "retrieved_bytes": 18143,
+      "attribution": "Source: clutterbench.adamholter.chatgpt.site"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "clutterbench-raw-sol62-xhigh",
+        "name": "GPT-6.2 Sol",
+        "provider": "OpenAI",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 16.3,
+      "source_id": "live-published-board",
+      "source_model_name": "GPT-6.2 Sol (xhigh)",
+      "protocol": {
+        "harness": "Publisher coding-agent harness; source repository documents Claude and Codex CLIs; this live table does not identify the harness for each model.",
+        "split": "Six common scored AfterQuery blog-post graphic tasks; raw prompt; showcase task excluded",
+        "tool_access": "Browser for publisher visual assets and local HTML preview; source article page and existing figures prohibited by source protocol",
+        "budget": "Provider effort as published; completion and wall-clock budgets undisclosed"
+      },
+      "source_sample_count": 6,
+      "source_missing_content_count": 0
+    },
+    {
+      "model": {
+        "id": "clutterbench-raw-astra63",
+        "name": "GPT-6.3 Astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "low"
+      },
+      "value": 16.6,
+      "source_id": "live-published-board",
+      "source_model_name": "GPT-6.3 Astra (low)",
+      "protocol": {
+        "harness": "Publisher coding-agent harness; source repository documents Claude and Codex CLIs; this live table does not identify the harness for each model.",
+        "split": "Six common scored AfterQuery blog-post graphic tasks; raw prompt; showcase task excluded",
+        "tool_access": "Browser for publisher visual assets and local HTML preview; source article page and existing figures prohibited by source protocol",
+        "budget": "Provider effort as published; completion and wall-clock budgets undisclosed"
+      },
+      "source_sample_count": 6,
+      "source_missing_content_count": 0
+    },
+    {
+      "model": {
+        "id": "clutterbench-raw-sol62",
+        "name": "GPT-6.2 Sol",
+        "provider": "OpenAI",
+        "reasoning_effort": "low"
+      },
+      "value": 17,
+      "source_id": "live-published-board",
+      "source_model_name": "GPT-6.2 Sol (low)",
+      "protocol": {
+        "harness": "Publisher coding-agent harness; source repository documents Claude and Codex CLIs; this live table does not identify the harness for each model.",
+        "split": "Six common scored AfterQuery blog-post graphic tasks; raw prompt; showcase task excluded",
+        "tool_access": "Browser for publisher visual assets and local HTML preview; source article page and existing figures prohibited by source protocol",
+        "budget": "Provider effort as published; completion and wall-clock budgets undisclosed"
+      },
+      "source_sample_count": 6,
+      "source_missing_content_count": 0
+    },
+    {
+      "model": {
+        "id": "clutterbench-raw-sol62-high",
+        "name": "GPT-6.2 Sol",
+        "provider": "OpenAI",
+        "reasoning_effort": "high"
+      },
+      "value": 17,
+      "source_id": "live-published-board",
+      "source_model_name": "GPT-6.2 Sol (high)",
+      "protocol": {
+        "harness": "Publisher coding-agent harness; source repository documents Claude and Codex CLIs; this live table does not identify the harness for each model.",
+        "split": "Six common scored AfterQuery blog-post graphic tasks; raw prompt; showcase task excluded",
+        "tool_access": "Browser for publisher visual assets and local HTML preview; source article page and existing figures prohibited by source protocol",
+        "budget": "Provider effort as published; completion and wall-clock budgets undisclosed"
+      },
+      "source_sample_count": 6,
+      "source_missing_content_count": 0
+    },
+    {
+      "model": {
+        "id": "clutterbench-raw-sol62-medium",
+        "name": "GPT-6.2 Sol",
+        "provider": "OpenAI",
+        "reasoning_effort": "medium"
+      },
+      "value": 17.2,
+      "source_id": "live-published-board",
+      "source_model_name": "GPT-6.2 Sol (medium)",
+      "protocol": {
+        "harness": "Publisher coding-agent harness; source repository documents Claude and Codex CLIs; this live table does not identify the harness for each model.",
+        "split": "Six common scored AfterQuery blog-post graphic tasks; raw prompt; showcase task excluded",
+        "tool_access": "Browser for publisher visual assets and local HTML preview; source article page and existing figures prohibited by source protocol",
+        "budget": "Provider effort as published; completion and wall-clock budgets undisclosed"
+      },
+      "source_sample_count": 6,
+      "source_missing_content_count": 0
+    },
+    {
+      "model": {
+        "id": "clutterbench-raw-astra63-xhigh",
+        "name": "GPT-6.3 Astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 19.7,
+      "source_id": "live-published-board",
+      "source_model_name": "GPT-6.3 Astra (xhigh)",
+      "protocol": {
+        "harness": "Publisher coding-agent harness; source repository documents Claude and Codex CLIs; this live table does not identify the harness for each model.",
+        "split": "Six common scored AfterQuery blog-post graphic tasks; raw prompt; showcase task excluded",
+        "tool_access": "Browser for publisher visual assets and local HTML preview; source article page and existing figures prohibited by source protocol",
+        "budget": "Provider effort as published; completion and wall-clock budgets undisclosed"
+      },
+      "source_sample_count": 6,
+      "source_missing_content_count": 0
+    },
+    {
+      "model": {
+        "id": "clutterbench-raw-astra63-medium",
+        "name": "GPT-6.3 Astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "medium"
+      },
+      "value": 23.3,
+      "source_id": "live-published-board",
+      "source_model_name": "GPT-6.3 Astra (medium)",
+      "protocol": {
+        "harness": "Publisher coding-agent harness; source repository documents Claude and Codex CLIs; this live table does not identify the harness for each model.",
+        "split": "Six common scored AfterQuery blog-post graphic tasks; raw prompt; showcase task excluded",
+        "tool_access": "Browser for publisher visual assets and local HTML preview; source article page and existing figures prohibited by source protocol",
+        "budget": "Provider effort as published; completion and wall-clock budgets undisclosed"
+      },
+      "source_sample_count": 6,
+      "source_missing_content_count": 0
+    },
+    {
+      "model": {
+        "id": "clutterbench-raw-astra63-max",
+        "name": "GPT-6.3 Astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "value": 23.3,
+      "source_id": "live-published-board",
+      "source_model_name": "GPT-6.3 Astra (max)",
+      "protocol": {
+        "harness": "Publisher coding-agent harness; source repository documents Claude and Codex CLIs; this live table does not identify the harness for each model.",
+        "split": "Six common scored AfterQuery blog-post graphic tasks; raw prompt; showcase task excluded",
+        "tool_access": "Browser for publisher visual assets and local HTML preview; source article page and existing figures prohibited by source protocol",
+        "budget": "Provider effort as published; completion and wall-clock budgets undisclosed"
+      },
+      "source_sample_count": 6,
+      "source_missing_content_count": 0
+    },
+    {
+      "model": {
+        "id": "clutterbench-raw-astra63-high",
+        "name": "GPT-6.3 Astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "high"
+      },
+      "value": 28.5,
+      "source_id": "live-published-board",
+      "source_model_name": "GPT-6.3 Astra (high)",
+      "protocol": {
+        "harness": "Publisher coding-agent harness; source repository documents Claude and Codex CLIs; this live table does not identify the harness for each model.",
+        "split": "Six common scored AfterQuery blog-post graphic tasks; raw prompt; showcase task excluded",
+        "tool_access": "Browser for publisher visual assets and local HTML preview; source article page and existing figures prohibited by source protocol",
+        "budget": "Provider effort as published; completion and wall-clock budgets undisclosed"
+      },
+      "source_sample_count": 6,
+      "source_missing_content_count": 0
+    },
+    {
+      "model": {
+        "id": "clutterbench-raw-opus",
+        "name": "Claude Opus 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "low"
+      },
+      "value": 31.3,
+      "source_id": "live-published-board",
+      "source_model_name": "Claude Opus 5.5 (low)",
+      "protocol": {
+        "harness": "Publisher coding-agent harness; source repository documents Claude and Codex CLIs; this live table does not identify the harness for each model.",
+        "split": "Six common scored AfterQuery blog-post graphic tasks; raw prompt; showcase task excluded",
+        "tool_access": "Browser for publisher visual assets and local HTML preview; source article page and existing figures prohibited by source protocol",
+        "budget": "Provider effort as published; completion and wall-clock budgets undisclosed"
+      },
+      "source_sample_count": 6,
+      "source_missing_content_count": 0
+    },
+    {
+      "model": {
+        "id": "clutterbench-raw-fable",
+        "name": "Claude Fable 5.2",
+        "provider": "Anthropic",
+        "reasoning_effort": "low"
+      },
+      "value": 31.6,
+      "source_id": "live-published-board",
+      "source_model_name": "Claude Fable 5.2 (low)",
+      "protocol": {
+        "harness": "Publisher coding-agent harness; source repository documents Claude and Codex CLIs; this live table does not identify the harness for each model.",
+        "split": "Six common scored AfterQuery blog-post graphic tasks; raw prompt; showcase task excluded",
+        "tool_access": "Browser for publisher visual assets and local HTML preview; source article page and existing figures prohibited by source protocol",
+        "budget": "Provider effort as published; completion and wall-clock budgets undisclosed"
+      },
+      "source_sample_count": 6,
+      "source_missing_content_count": 1
+    },
+    {
+      "model": {
+        "id": "clutterbench-raw-grok-high",
+        "name": "Grok 4.7",
+        "provider": "xAI",
+        "reasoning_effort": "high"
+      },
+      "value": 33.8,
+      "source_id": "live-published-board",
+      "source_model_name": "Grok 4.7 (high)",
+      "protocol": {
+        "harness": "Publisher coding-agent harness; source repository documents Claude and Codex CLIs; this live table does not identify the harness for each model.",
+        "split": "Six common scored AfterQuery blog-post graphic tasks; raw prompt; showcase task excluded",
+        "tool_access": "Browser for publisher visual assets and local HTML preview; source article page and existing figures prohibited by source protocol",
+        "budget": "Provider effort as published; completion and wall-clock budgets undisclosed"
+      },
+      "source_sample_count": 6,
+      "source_missing_content_count": 1
+    },
+    {
+      "model": {
+        "id": "clutterbench-raw-opus-xhigh",
+        "name": "Claude Opus 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 41.7,
+      "source_id": "live-published-board",
+      "source_model_name": "Claude Opus 5.5 (xhigh)",
+      "protocol": {
+        "harness": "Publisher coding-agent harness; source repository documents Claude and Codex CLIs; this live table does not identify the harness for each model.",
+        "split": "Six common scored AfterQuery blog-post graphic tasks; raw prompt; showcase task excluded",
+        "tool_access": "Browser for publisher visual assets and local HTML preview; source article page and existing figures prohibited by source protocol",
+        "budget": "Provider effort as published; completion and wall-clock budgets undisclosed"
+      },
+      "source_sample_count": 6,
+      "source_missing_content_count": 0
+    },
+    {
+      "model": {
+        "id": "clutterbench-raw-grok",
+        "name": "Grok 4.7",
+        "provider": "xAI",
+        "reasoning_effort": "low"
+      },
+      "value": 42.5,
+      "source_id": "live-published-board",
+      "source_model_name": "Grok 4.7 (low)",
+      "protocol": {
+        "harness": "Publisher coding-agent harness; source repository documents Claude and Codex CLIs; this live table does not identify the harness for each model.",
+        "split": "Six common scored AfterQuery blog-post graphic tasks; raw prompt; showcase task excluded",
+        "tool_access": "Browser for publisher visual assets and local HTML preview; source article page and existing figures prohibited by source protocol",
+        "budget": "Provider effort as published; completion and wall-clock budgets undisclosed"
+      },
+      "source_sample_count": 6,
+      "source_missing_content_count": 1
+    },
+    {
+      "model": {
+        "id": "clutterbench-raw-grok-xhigh",
+        "name": "Grok 4.7",
+        "provider": "xAI",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 46.4,
+      "source_id": "live-published-board",
+      "source_model_name": "Grok 4.7 (xhigh)",
+      "protocol": {
+        "harness": "Publisher coding-agent harness; source repository documents Claude and Codex CLIs; this live table does not identify the harness for each model.",
+        "split": "Six common scored AfterQuery blog-post graphic tasks; raw prompt; showcase task excluded",
+        "tool_access": "Browser for publisher visual assets and local HTML preview; source article page and existing figures prohibited by source protocol",
+        "budget": "Provider effort as published; completion and wall-clock budgets undisclosed"
+      },
+      "source_sample_count": 6,
+      "source_missing_content_count": 1
+    },
+    {
+      "model": {
+        "id": "clutterbench-raw-opus-medium",
+        "name": "Claude Opus 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "medium"
+      },
+      "value": 47.9,
+      "source_id": "live-published-board",
+      "source_model_name": "Claude Opus 5.5 (medium)",
+      "protocol": {
+        "harness": "Publisher coding-agent harness; source repository documents Claude and Codex CLIs; this live table does not identify the harness for each model.",
+        "split": "Six common scored AfterQuery blog-post graphic tasks; raw prompt; showcase task excluded",
+        "tool_access": "Browser for publisher visual assets and local HTML preview; source article page and existing figures prohibited by source protocol",
+        "budget": "Provider effort as published; completion and wall-clock budgets undisclosed"
+      },
+      "source_sample_count": 6,
+      "source_missing_content_count": 1
+    },
+    {
+      "model": {
+        "id": "clutterbench-raw-opus-high",
+        "name": "Claude Opus 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "high"
+      },
+      "value": 48.9,
+      "source_id": "live-published-board",
+      "source_model_name": "Claude Opus 5.5 (high)",
+      "protocol": {
+        "harness": "Publisher coding-agent harness; source repository documents Claude and Codex CLIs; this live table does not identify the harness for each model.",
+        "split": "Six common scored AfterQuery blog-post graphic tasks; raw prompt; showcase task excluded",
+        "tool_access": "Browser for publisher visual assets and local HTML preview; source article page and existing figures prohibited by source protocol",
+        "budget": "Provider effort as published; completion and wall-clock budgets undisclosed"
+      },
+      "source_sample_count": 6,
+      "source_missing_content_count": 0
+    },
+    {
+      "model": {
+        "id": "clutterbench-raw-dsflash1214",
+        "name": "DeepSeek V4.1 Flash 1214",
+        "provider": "DeepSeek",
+        "reasoning_effort": "low"
+      },
+      "value": 50.2,
+      "source_id": "live-published-board",
+      "source_model_name": "DeepSeek V4.1 Flash 1214 (low)",
+      "protocol": {
+        "harness": "Publisher coding-agent harness; source repository documents Claude and Codex CLIs; this live table does not identify the harness for each model.",
+        "split": "Six common scored AfterQuery blog-post graphic tasks; raw prompt; showcase task excluded",
+        "tool_access": "Browser for publisher visual assets and local HTML preview; source article page and existing figures prohibited by source protocol",
+        "budget": "Provider effort as published; completion and wall-clock budgets undisclosed"
+      },
+      "source_sample_count": 6,
+      "source_missing_content_count": 0
+    },
+    {
+      "model": {
+        "id": "clutterbench-raw-grok-medium",
+        "name": "Grok 4.7",
+        "provider": "xAI",
+        "reasoning_effort": "medium"
+      },
+      "value": 53.9,
+      "source_id": "live-published-board",
+      "source_model_name": "Grok 4.7 (medium)",
+      "protocol": {
+        "harness": "Publisher coding-agent harness; source repository documents Claude and Codex CLIs; this live table does not identify the harness for each model.",
+        "split": "Six common scored AfterQuery blog-post graphic tasks; raw prompt; showcase task excluded",
+        "tool_access": "Browser for publisher visual assets and local HTML preview; source article page and existing figures prohibited by source protocol",
+        "budget": "Provider effort as published; completion and wall-clock budgets undisclosed"
+      },
+      "source_sample_count": 6,
+      "source_missing_content_count": 1
+    },
+    {
+      "model": {
+        "id": "clutterbench-raw-neon-high",
+        "name": "Gemini 4 Neon",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "value": 70.4,
+      "source_id": "live-published-board",
+      "source_model_name": "Gemini 4 Neon (high)",
+      "protocol": {
+        "harness": "Publisher coding-agent harness; source repository documents Claude and Codex CLIs; this live table does not identify the harness for each model.",
+        "split": "Six common scored AfterQuery blog-post graphic tasks; raw prompt; showcase task excluded",
+        "tool_access": "Browser for publisher visual assets and local HTML preview; source article page and existing figures prohibited by source protocol",
+        "budget": "Provider effort as published; completion and wall-clock budgets undisclosed"
+      },
+      "source_sample_count": 6,
+      "source_missing_content_count": 0
+    },
+    {
+      "model": {
+        "id": "clutterbench-raw-carbon-high",
+        "name": "Gemini 4 Carbon",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "value": 71.1,
+      "source_id": "live-published-board",
+      "source_model_name": "Gemini 4 Carbon (high)",
+      "protocol": {
+        "harness": "Publisher coding-agent harness; source repository documents Claude and Codex CLIs; this live table does not identify the harness for each model.",
+        "split": "Six common scored AfterQuery blog-post graphic tasks; raw prompt; showcase task excluded",
+        "tool_access": "Browser for publisher visual assets and local HTML preview; source article page and existing figures prohibited by source protocol",
+        "budget": "Provider effort as published; completion and wall-clock budgets undisclosed"
+      },
+      "source_sample_count": 6,
+      "source_missing_content_count": 0
+    }
+  ]
+}

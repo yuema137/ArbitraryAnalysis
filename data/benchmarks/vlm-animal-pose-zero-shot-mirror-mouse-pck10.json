@@ -1,0 +1,212 @@
+{
+  "schema_version": 1,
+  "id": "vlm-animal-pose-zero-shot-mirror-mouse-pck10",
+  "family_id": "vlm-animal-pose-zero-shot",
+  "name": "VLM zero-shot animal keypoint localization — Mirror-mouse PCK@10%",
+  "version": "arXiv 2612.13460v2 Table S1 (runs 30 Nov–2 Dec 2026)",
+  "description": "Kawakita (arXiv 2612.13460, \"Vision–language models as zero-shot annotators for animal pose estimation\"): 13 general-purpose vision–language models localize anatomical keypoints zero-shot from one unannotated image and written keypoint definitions. This card is the Mirror-mouse benchmark. Value is PCK@10% (% of eligible keypoints within 10% of the dataset reference length of the human label); omitted, null or malformed coordinates count as incorrect. The 95% cluster-bootstrap CI is kept per observation. All frontier models ran at a low reasoning setting (Table S5); Gemma 4 31B and Qwen 3.8 27B ran with reasoning disabled (recorded as undisclosed effort). GPT-6.3 Astra, Kimi K3.1 Pro and DeepSeek V4.1 Flash 1214 are not evaluated.",
+  "category": "Multimodal (vision: keypoint localization)",
+  "homepage": "https://arxiv.org/abs/2612.13460",
+  "status": "collected",
+  "metric": {
+    "name": "PCK@10% (percentage of correct keypoints)",
+    "unit": "percentage_points",
+    "higher_is_better": true,
+    "min": 0,
+    "max": 100
+  },
+  "activity": {
+    "date": "2026-12-10",
+    "evidence_url": "https://arxiv.org/abs/2612.13460",
+    "kind": "arXiv v2 date"
+  },
+  "sources": [
+    {
+      "id": "arxiv-2612-13460",
+      "url": "https://arxiv.org/html/2612.13460",
+      "retrieved_at": "2026-12-19T21:11:49+00:00",
+      "license": "CC-BY-4.0 (arXiv licence for 2612.13460)",
+      "source_sha256": "75565d1d788f3d90c0c3eddfe2a5b4aaaf1e5324f928c1f4726205c8ae127cfa",
+      "retrieved_bytes": 328806,
+      "attribution": "Kawakita G., Vision–language models as zero-shot annotators for animal pose estimation, arXiv:2612.13460 (CC BY 4.0)"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "gemini-4-neon-low-vlm-pose",
+        "name": "Gemini 4 Neon (low)",
+        "provider": "Google",
+        "reasoning_effort": "low"
+      },
+      "source_model_name": "Gemini 4 Neon",
+      "value": 95.1,
+      "source_id": "arxiv-2612-13460",
+      "evaluation_date": "2026-12-02",
+      "protocol": {
+        "harness": "Zero-shot single-image prompt with written keypoint definitions, JSON coordinates; OpenAI models via OpenAI API, others via OpenRouter with a fixed provider",
+        "split": "Mirror-mouse (100 test frames, locomotion; tolerance 10% of nose-to-tail-base length)",
+        "tool_access": "None",
+        "budget": "Low reasoning setting; 4,096-token output limit for OpenRouter models; default sampling"
+      },
+      "source_ci95": [
+        93.1,
+        97.7
+      ]
+    },
+    {
+      "model": {
+        "id": "vlm-pose-gpt-6-2-astra-low",
+        "name": "GPT-6.2 Astra (low)",
+        "provider": "OpenAI",
+        "reasoning_effort": "low"
+      },
+      "source_model_name": "GPT-6.2 Astra",
+      "value": 76.9,
+      "source_id": "arxiv-2612-13460",
+      "evaluation_date": "2026-12-02",
+      "protocol": {
+        "harness": "Zero-shot single-image prompt with written keypoint definitions, JSON coordinates; OpenAI models via OpenAI API, others via OpenRouter with a fixed provider",
+        "split": "Mirror-mouse (100 test frames, locomotion; tolerance 10% of nose-to-tail-base length)",
+        "tool_access": "None",
+        "budget": "Low reasoning setting; 4,096-token output limit for OpenRouter models; default sampling"
+      },
+      "source_ci95": [
+        73.1,
+        80.5
+      ]
+    },
+    {
+      "model": {
+        "id": "gemini-4-carbon-low-vlm-pose",
+        "name": "Gemini 4 Carbon (low)",
+        "provider": "Google",
+        "reasoning_effort": "low"
+      },
+      "source_model_name": "Gemini 4 Carbon",
+      "value": 92.7,
+      "source_id": "arxiv-2612-13460",
+      "evaluation_date": "2026-12-02",
+      "protocol": {
+        "harness": "Zero-shot single-image prompt with written keypoint definitions, JSON coordinates; OpenAI models via OpenAI API, others via OpenRouter with a fixed provider",
+        "split": "Mirror-mouse (100 test frames, locomotion; tolerance 10% of nose-to-tail-base length)",
+        "tool_access": "None",
+        "budget": "Low reasoning setting; 4,096-token output limit for OpenRouter models; default sampling"
+      },
+      "source_ci95": [
+        91.1,
+        94.2
+      ]
+    },
+    {
+      "model": {
+        "id": "gpt-6-2-sol-low-vlm-pose",
+        "name": "GPT-6.2 Sol (low)",
+        "provider": "OpenAI",
+        "reasoning_effort": "low"
+      },
+      "source_model_name": "GPT-6.2 Sol",
+      "value": 59.6,
+      "source_id": "arxiv-2612-13460",
+      "evaluation_date": "2026-12-02",
+      "protocol": {
+        "harness": "Zero-shot single-image prompt with written keypoint definitions, JSON coordinates; OpenAI models via OpenAI API, others via OpenRouter with a fixed provider",
+        "split": "Mirror-mouse (100 test frames, locomotion; tolerance 10% of nose-to-tail-base length)",
+        "tool_access": "None",
+        "budget": "Low reasoning setting; 4,096-token output limit for OpenRouter models; default sampling"
+      },
+      "source_ci95": [
+        53.4,
+        63.0
+      ]
+    },
+    {
+      "model": {
+        "id": "claude-fable-5-2-low-vlm-pose",
+        "name": "Claude Fable 5.2 (low)",
+        "provider": "Anthropic",
+        "reasoning_effort": "low"
+      },
+      "source_model_name": "Claude Fable 5.2",
+      "value": 55.0,
+      "source_id": "arxiv-2612-13460",
+      "evaluation_date": "2026-12-02",
+      "protocol": {
+        "harness": "Zero-shot single-image prompt with written keypoint definitions, JSON coordinates; OpenAI models via OpenAI API, others via OpenRouter with a fixed provider",
+        "split": "Mirror-mouse (100 test frames, locomotion; tolerance 10% of nose-to-tail-base length)",
+        "tool_access": "None",
+        "budget": "Low reasoning setting; 4,096-token output limit for OpenRouter models; default sampling"
+      },
+      "source_ci95": [
+        51.6,
+        58.3
+      ]
+    },
+    {
+      "model": {
+        "id": "gpt-6-1-terra-low-vlm-pose",
+        "name": "GPT-6.1 Terra (low)",
+        "provider": "OpenAI",
+        "reasoning_effort": "low"
+      },
+      "source_model_name": "GPT-6.1 Terra",
+      "value": 37.9,
+      "source_id": "arxiv-2612-13460",
+      "evaluation_date": "2026-12-02",
+      "protocol": {
+        "harness": "Zero-shot single-image prompt with written keypoint definitions, JSON coordinates; OpenAI models via OpenAI API, others via OpenRouter with a fixed provider",
+        "split": "Mirror-mouse (100 test frames, locomotion; tolerance 10% of nose-to-tail-base length)",
+        "tool_access": "None",
+        "budget": "Low reasoning setting; 4,096-token output limit for OpenRouter models; default sampling"
+      },
+      "source_ci95": [
+        32.2,
+        42.0
+      ]
+    },
+    {
+      "model": {
+        "id": "claude-opus-5-5-low-vlm-pose",
+        "name": "Claude Opus 5.5 (low)",
+        "provider": "Anthropic",
+        "reasoning_effort": "low"
+      },
+      "source_model_name": "Claude Opus 5.5",
+      "value": 58.2,
+      "source_id": "arxiv-2612-13460",
+      "evaluation_date": "2026-12-02",
+      "protocol": {
+        "harness": "Zero-shot single-image prompt with written keypoint definitions, JSON coordinates; OpenAI models via OpenAI API, others via OpenRouter with a fixed provider",
+        "split": "Mirror-mouse (100 test frames, locomotion; tolerance 10% of nose-to-tail-base length)",
+        "tool_access": "None",
+        "budget": "Low reasoning setting; 4,096-token output limit for OpenRouter models; default sampling"
+      },
+      "source_ci95": [
+        54.9,
+        61.9
+      ]
+    },
+    {
+      "model": {
+        "id": "gpt-6-luna-low-vlm-pose",
+        "name": "GPT-6 Luna (low)",
+        "provider": "OpenAI",
+        "reasoning_effort": "low"
+      },
+      "source_model_name": "GPT-6 Luna",
+      "value": 43.5,
+      "source_id": "arxiv-2612-13460",
+      "evaluation_date": "2026-12-02",
+      "protocol": {
+        "harness": "Zero-shot single-image prompt with written keypoint definitions, JSON coordinates; OpenAI models via OpenAI API, others via OpenRouter with a fixed provider",
+        "split": "Mirror-mouse (100 test frames, locomotion; tolerance 10% of nose-to-tail-base length)",
+        "tool_access": "None",
+        "budget": "Low reasoning setting; 4,096-token output limit for OpenRouter models; default sampling"
+      },
+      "source_ci95": [
+        39.6,
+        47.8
+      ]
+    }
+  ]
+}

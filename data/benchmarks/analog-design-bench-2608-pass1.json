@@ -1,0 +1,266 @@
+{
+  "schema_version": 1,
+  "id": "analog-design-bench-2608-pass1",
+  "family_id": "analog-design-bench",
+  "name": "Analog Design Bench 2608 — Pass@1",
+  "version": "Analog Design Bench 2608, official 50-task set (v2); leaderboard snapshot 2026-12-19",
+  "description": "Analog Design Bench evaluates agents on hours-long analog and mixed-signal (AMS) circuit design tasks with SPICE simulation; 50 official tasks. Value is the published Pass@1 (%) from the official leaderboard; cost, output tokens, steps and agent time are kept per observation. Effort is taken from the bracketed setting next to each model id; \"thinking\" is recorded as undisclosed effort. DeepSeek V4.1 Flash 1017/0910 rows are not the 1214 release. Claude Fable 5.2, GPT-6.3 Astra and Gemini 4 Carbon are absent. Benchmark data and website content are CC BY-NC 4.0 (non-commercial).",
+  "category": "Science / engineering (circuit design)",
+  "homepage": "https://analog-design-bench.tokenzhang.com/",
+  "status": "collected",
+  "metric": {
+    "name": "Pass@1",
+    "unit": "percentage_points",
+    "higher_is_better": true,
+    "min": 0,
+    "max": 100
+  },
+  "activity": {
+    "date": "2026-11-12",
+    "evidence_url": "https://github.com/Arcadia-1/analog-design-bench",
+    "kind": "repository last push (GitHub pushed_at)"
+  },
+  "sources": [
+    {
+      "id": "analog-design-bench-site",
+      "url": "https://analog-design-bench.tokenzhang.com/",
+      "retrieved_at": "2026-12-19T21:06:05+00:00",
+      "license": "CC-BY-NC-4.0 for benchmark data, tables and website content (repository LICENSE: \"reference results, measurements, tables, and other benchmark data; documentation, figures, and website content\" are under CC BY-NC 4.0; software Apache-2.0)",
+      "source_sha256": "d813a8a5dd62018740dad6841b6ecc09da9a9521298c8e5f237b22a2bb65ce62",
+      "retrieved_bytes": 147041,
+      "attribution": "Analog Design Bench contributors, analog-design-bench.tokenzhang.com (CC BY-NC 4.0)"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "analog-bench-gpt-6-2-astra-max",
+        "name": "GPT-6.2 Astra (max)",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "gpt-6.2-astra [ max ]",
+      "value": 100.0,
+      "source_id": "analog-design-bench-site",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Analog Design Bench official agent harness (SPICE simulation environment)",
+        "split": "Analog Design Bench 2608, 50 official tasks (v2)",
+        "tool_access": "Agentic; circuit simulation tools per official task environment",
+        "budget": "Effort as published in brackets (max); hours-long tasks"
+      },
+      "source_rank": "1",
+      "source_cost_usd": 2.37,
+      "source_output_tokens": "19k",
+      "source_steps": 28,
+      "source_agent_time": "18m"
+    },
+    {
+      "model": {
+        "id": "gpt-6-2-sol",
+        "name": "GPT-6.2 Sol (max)",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "gpt-6.2-sol [ max ]",
+      "value": 100.0,
+      "source_id": "analog-design-bench-site",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Analog Design Bench official agent harness (SPICE simulation environment)",
+        "split": "Analog Design Bench 2608, 50 official tasks (v2)",
+        "tool_access": "Agentic; circuit simulation tools per official task environment",
+        "budget": "Effort as published in brackets (max); hours-long tasks"
+      },
+      "source_rank": "2",
+      "source_cost_usd": 0.83,
+      "source_output_tokens": "27k",
+      "source_steps": 34,
+      "source_agent_time": "36m"
+    },
+    {
+      "model": {
+        "id": "gemini-4-neon",
+        "name": "Gemini 4 Neon (xhigh)",
+        "provider": "Google",
+        "reasoning_effort": "xhigh"
+      },
+      "source_model_name": "gemini-4-neon [ xhigh ]",
+      "value": 98.7,
+      "source_id": "analog-design-bench-site",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Analog Design Bench official agent harness (SPICE simulation environment)",
+        "split": "Analog Design Bench 2608, 50 official tasks (v2)",
+        "tool_access": "Agentic; circuit simulation tools per official task environment",
+        "budget": "Effort as published in brackets (xhigh); hours-long tasks"
+      },
+      "source_rank": "3",
+      "source_cost_usd": 3.13,
+      "source_output_tokens": "112k",
+      "source_steps": 45,
+      "source_agent_time": "30m"
+    },
+    {
+      "model": {
+        "id": "claude-opus-5-5",
+        "name": "Claude Opus 5.5 (max)",
+        "provider": "Anthropic",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "claude-opus-5-5 [ max ]",
+      "value": 97.3,
+      "source_id": "analog-design-bench-site",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Analog Design Bench official agent harness (SPICE simulation environment)",
+        "split": "Analog Design Bench 2608, 50 official tasks (v2)",
+        "tool_access": "Agentic; circuit simulation tools per official task environment",
+        "budget": "Effort as published in brackets (max); hours-long tasks"
+      },
+      "source_rank": "5",
+      "source_cost_usd": 14.2,
+      "source_output_tokens": "203k",
+      "source_steps": 61,
+      "source_agent_time": "1h 03m"
+    },
+    {
+      "model": {
+        "id": "minimax-m4",
+        "name": "MiniMax-M4 (max)",
+        "provider": "MiniMax",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "minimax-m4 [ max ]",
+      "value": 88.7,
+      "source_id": "analog-design-bench-site",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Analog Design Bench official agent harness (SPICE simulation environment)",
+        "split": "Analog Design Bench 2608, 50 official tasks (v2)",
+        "tool_access": "Agentic; circuit simulation tools per official task environment",
+        "budget": "Effort as published in brackets (max); hours-long tasks"
+      },
+      "source_rank": "6",
+      "source_cost_usd": 1.67,
+      "source_output_tokens": "213k",
+      "source_steps": 73,
+      "source_agent_time": "1h 06m"
+    },
+    {
+      "model": {
+        "id": "kimi-k3-1-pro-max-analog-bench",
+        "name": "Kimi K3.1 Pro (max)",
+        "provider": "Kimi",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "kimi-k3.1-pro [ max ]",
+      "value": 88.0,
+      "source_id": "analog-design-bench-site",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Analog Design Bench official agent harness (SPICE simulation environment)",
+        "split": "Analog Design Bench 2608, 50 official tasks (v2)",
+        "tool_access": "Agentic; circuit simulation tools per official task environment",
+        "budget": "Effort as published in brackets (max); hours-long tasks"
+      },
+      "source_rank": "7",
+      "source_cost_usd": 3.54,
+      "source_output_tokens": "76k",
+      "source_steps": 97,
+      "source_agent_time": "34m"
+    },
+    {
+      "model": {
+        "id": "deepseek-v4-1-flash",
+        "name": "DeepSeek V4.1 Flash 1214 (max)",
+        "provider": "DeepSeek",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "deepseek-v4-1-flash-1214 [ max ]",
+      "value": 80.0,
+      "source_id": "analog-design-bench-site",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Analog Design Bench official agent harness (SPICE simulation environment)",
+        "split": "Analog Design Bench 2608, 50 official tasks (v2)",
+        "tool_access": "Agentic; circuit simulation tools per official task environment",
+        "budget": "Effort as published in brackets (max); hours-long tasks"
+      },
+      "source_rank": "8",
+      "source_cost_usd": 0.25,
+      "source_output_tokens": "256k",
+      "source_steps": 104,
+      "source_agent_time": "1h 12m"
+    },
+    {
+      "model": {
+        "id": "analog-bench-gemini-4-argon-high",
+        "name": "Gemini 4 Argon (high)",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "source_model_name": "gemini-4-argon [ high ]",
+      "value": 64.7,
+      "source_id": "analog-design-bench-site",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Analog Design Bench official agent harness (SPICE simulation environment)",
+        "split": "Analog Design Bench 2608, 50 official tasks (v2)",
+        "tool_access": "Agentic; circuit simulation tools per official task environment",
+        "budget": "Effort as published in brackets (high); hours-long tasks"
+      },
+      "source_rank": "13",
+      "source_cost_usd": 2.21,
+      "source_output_tokens": "83k",
+      "source_steps": 33,
+      "source_agent_time": "32m"
+    },
+    {
+      "model": {
+        "id": "analog-bench-mimo-v2-6-pro",
+        "name": "MiMo V2.6 Pro (thinking)",
+        "provider": "Xiaomi",
+        "reasoning_effort": "undisclosed"
+      },
+      "source_model_name": "mimo-v2-6-pro [ thinking ]",
+      "value": 42.0,
+      "source_id": "analog-design-bench-site",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Analog Design Bench official agent harness (SPICE simulation environment)",
+        "split": "Analog Design Bench 2608, 50 official tasks (v2)",
+        "tool_access": "Agentic; circuit simulation tools per official task environment",
+        "budget": "Effort as published in brackets (thinking); hours-long tasks"
+      },
+      "source_rank": "19",
+      "source_cost_usd": 0.38,
+      "source_output_tokens": "217k",
+      "source_steps": 86,
+      "source_agent_time": "1h 40m"
+    },
+    {
+      "model": {
+        "id": "nemotron-3-5-super-vl",
+        "name": "Nemotron 3.5 Super VL",
+        "provider": "NVIDIA",
+        "reasoning_effort": "undisclosed"
+      },
+      "source_model_name": "nemotron-3-5-super-vl",
+      "value": 5.3,
+      "source_id": "analog-design-bench-site",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Analog Design Bench official agent harness (SPICE simulation environment)",
+        "split": "Analog Design Bench 2608, 50 official tasks (v2)",
+        "tool_access": "Agentic; circuit simulation tools per official task environment",
+        "budget": "Effort as published in brackets (not shown); hours-long tasks"
+      },
+      "source_rank": "32",
+      "source_cost_usd": 0.52,
+      "source_output_tokens": "186k",
+      "source_steps": 78,
+      "source_agent_time": "1h 48m"
+    }
+  ]
+}

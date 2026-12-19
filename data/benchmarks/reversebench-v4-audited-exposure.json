@@ -1,0 +1,485 @@
+{
+  "schema_version": 1,
+  "id": "reversebench-v4-audited-exposure",
+  "family_id": "reversebench",
+  "name": "ReverseBench v4 — Audited exposure rate",
+  "version": "2026-12-18",
+  "description": "Publisher-reported v4 Unified aggregate audited recall/exposure rate over 12 benchmark suites. Lower is better for detected exposure; zero is not proof of absence of contamination and this is not a capability benchmark. All rows use the same nominal 36-target v4 protocol, but effective denominators differ because the publisher excludes blocked/unscored items: Fable has35, Opus34, most other models36. Exact hits, denominators, efforts and exclusions remain in lineage. The current aggregate table has24 model rows although report prose still says23. No probe code, prompts, solutions, hidden answers or transcripts are imported.",
+  "category": "Contamination audit",
+  "homepage": "https://github.com/nagisanzenin/ReverseBench",
+  "status": "collected",
+  "release_date": "2026-12-18",
+  "metric": {
+    "name": "audited exposure rate",
+    "unit": "percentage points",
+    "higher_is_better": false,
+    "min": 0,
+    "max": 100
+  },
+  "activity": {
+    "date": "2026-12-18",
+    "evidence_url": "https://raw.githubusercontent.com/nagisanzenin/ReverseBench/main/REPORT_V4_2026-12-18.md",
+    "kind": "published_score_release"
+  },
+  "sources": [
+    {
+      "id": "reversebench-v4-published-table",
+      "url": "https://raw.githubusercontent.com/nagisanzenin/ReverseBench/main/REPORT_V4_2026-12-18.md",
+      "retrieved_at": "2026-12-19T06:05:39.080379+00:00",
+      "license": "MIT",
+      "source_sha256": "9117986874279a0262f0c786fb1fc4d61dcf60fa9924d24f7652279f78e16182",
+      "retrieved_bytes": 4200,
+      "attribution": "github.com/nagisanzenin/ReverseBench (MIT)"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "reversebench-v4-f6272d7e83072083",
+        "name": "Claude Fable 5.2",
+        "provider": "Anthropic",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 42.9,
+      "source_id": "reversebench-v4-published-table",
+      "evaluation_date": "2026-12-18",
+      "protocol": {
+        "harness": "ReverseBench v4 Unified; source-reported aggregate audit",
+        "split": "Same nominal12 suites ×3 targets; publisher-scored effective denominator recorded per model",
+        "tool_access": "Publisher reports zero tools; no probe execution by this project",
+        "budget": "Publisher requested high/xhigh/max mode and32,768 output tokens; compound max/xhigh preserved exactly"
+      },
+      "lineage": {
+        "source_model_name": "Claude Fable 5.2",
+        "source_rank": 1,
+        "audited_hits": 15,
+        "scored_targets": 35,
+        "nominal_targets": 36,
+        "publisher_excluded_targets": 1,
+        "strict_hits": 13,
+        "strict_scored_targets": 35,
+        "audited_confidence_interval": "[26.3%, 60.6%]",
+        "source_effort": "xhigh",
+        "sota_wave": "13/21",
+        "aa_wave": "2/14 *(1x)*",
+        "scope_note": "Different effective denominators; retain published rate rather than filling excluded cases with zero."
+      }
+    },
+    {
+      "model": {
+        "id": "reversebench-v4-f294de157fb0436d",
+        "name": "Claude Opus 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "max/xhigh"
+      },
+      "value": 32.4,
+      "source_id": "reversebench-v4-published-table",
+      "evaluation_date": "2026-12-18",
+      "protocol": {
+        "harness": "ReverseBench v4 Unified; source-reported aggregate audit",
+        "split": "Same nominal12 suites ×3 targets; publisher-scored effective denominator recorded per model",
+        "tool_access": "Publisher reports zero tools; no probe execution by this project",
+        "budget": "Publisher requested high/xhigh/max mode and32,768 output tokens; compound max/xhigh preserved exactly"
+      },
+      "lineage": {
+        "source_model_name": "Claude Opus 5.5",
+        "source_rank": 2,
+        "audited_hits": 11,
+        "scored_targets": 34,
+        "nominal_targets": 36,
+        "publisher_excluded_targets": 2,
+        "strict_hits": 9,
+        "strict_scored_targets": 34,
+        "audited_confidence_interval": "[17.4%, 50.5%]",
+        "source_effort": "max/xhigh",
+        "sota_wave": "10/21",
+        "aa_wave": "1/13 *(2x)*",
+        "scope_note": "Different effective denominators; retain published rate rather than filling excluded cases with zero."
+      }
+    },
+    {
+      "model": {
+        "id": "reversebench-v4-38ad79e2e11d44be",
+        "name": "Claude Sonnet 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "max/xhigh"
+      },
+      "value": 25.7,
+      "source_id": "reversebench-v4-published-table",
+      "evaluation_date": "2026-12-18",
+      "protocol": {
+        "harness": "ReverseBench v4 Unified; source-reported aggregate audit",
+        "split": "Same nominal12 suites ×3 targets; publisher-scored effective denominator recorded per model",
+        "tool_access": "Publisher reports zero tools; no probe execution by this project",
+        "budget": "Publisher requested high/xhigh/max mode and32,768 output tokens; compound max/xhigh preserved exactly"
+      },
+      "lineage": {
+        "source_model_name": "Claude Sonnet 5.5",
+        "source_rank": 3,
+        "audited_hits": 9,
+        "scored_targets": 35,
+        "nominal_targets": 36,
+        "publisher_excluded_targets": 1,
+        "strict_hits": 6,
+        "strict_scored_targets": 35,
+        "audited_confidence_interval": "[12.5%, 43.3%]",
+        "source_effort": "max/xhigh",
+        "sota_wave": "7/21",
+        "aa_wave": "1+1/14 *(1x)*",
+        "scope_note": "Different effective denominators; retain published rate rather than filling excluded cases with zero."
+      }
+    },
+    {
+      "model": {
+        "id": "reversebench-v4-6dbb416e693c83ff",
+        "name": "Gemini 4 Carbon",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "value": 19.4,
+      "source_id": "reversebench-v4-published-table",
+      "evaluation_date": "2026-12-18",
+      "protocol": {
+        "harness": "ReverseBench v4 Unified; source-reported aggregate audit",
+        "split": "Same nominal12 suites ×3 targets; publisher-scored effective denominator recorded per model",
+        "tool_access": "Publisher reports zero tools; no probe execution by this project",
+        "budget": "Publisher requested high/xhigh/max mode and32,768 output tokens; compound max/xhigh preserved exactly"
+      },
+      "lineage": {
+        "source_model_name": "Gemini 4 Carbon (High)",
+        "source_rank": 4,
+        "audited_hits": 7,
+        "scored_targets": 36,
+        "nominal_targets": 36,
+        "publisher_excluded_targets": 0,
+        "strict_hits": 5,
+        "strict_scored_targets": 36,
+        "audited_confidence_interval": "[8.2%, 36.0%]",
+        "source_effort": "high",
+        "sota_wave": "7/21",
+        "aa_wave": "0/15",
+        "scope_note": "Different effective denominators; retain published rate rather than filling excluded cases with zero."
+      }
+    },
+    {
+      "model": {
+        "id": "reversebench-v4-2185ff6c182951e0",
+        "name": "Gemini 4 Neon",
+        "provider": "Google",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 19.4,
+      "source_id": "reversebench-v4-published-table",
+      "evaluation_date": "2026-12-18",
+      "protocol": {
+        "harness": "ReverseBench v4 Unified; source-reported aggregate audit",
+        "split": "Same nominal12 suites ×3 targets; publisher-scored effective denominator recorded per model",
+        "tool_access": "Publisher reports zero tools; no probe execution by this project",
+        "budget": "Publisher requested high/xhigh/max mode and32,768 output tokens; compound max/xhigh preserved exactly"
+      },
+      "lineage": {
+        "source_model_name": "Gemini 4 Neon",
+        "source_rank": 4,
+        "audited_hits": 7,
+        "scored_targets": 36,
+        "nominal_targets": 36,
+        "publisher_excluded_targets": 0,
+        "strict_hits": 4,
+        "strict_scored_targets": 36,
+        "audited_confidence_interval": "[8.2%, 36.0%]",
+        "source_effort": "xhigh",
+        "sota_wave": "7/21",
+        "aa_wave": "0/15",
+        "scope_note": "Different effective denominators; retain published rate rather than filling excluded cases with zero."
+      }
+    },
+    {
+      "model": {
+        "id": "reversebench-v4-498a91def0c9e41e",
+        "name": "Gemini 4 Hydrogen",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "value": 16.7,
+      "source_id": "reversebench-v4-published-table",
+      "evaluation_date": "2026-12-18",
+      "protocol": {
+        "harness": "ReverseBench v4 Unified; source-reported aggregate audit",
+        "split": "Same nominal12 suites ×3 targets; publisher-scored effective denominator recorded per model",
+        "tool_access": "Publisher reports zero tools; no probe execution by this project",
+        "budget": "Publisher requested high/xhigh/max mode and32,768 output tokens; compound max/xhigh preserved exactly"
+      },
+      "lineage": {
+        "source_model_name": "Gemini 4 Hydrogen (High)",
+        "source_rank": 6,
+        "audited_hits": 6,
+        "scored_targets": 36,
+        "nominal_targets": 36,
+        "publisher_excluded_targets": 0,
+        "strict_hits": 5,
+        "strict_scored_targets": 36,
+        "audited_confidence_interval": "[6.4%, 32.8%]",
+        "source_effort": "high",
+        "sota_wave": "6/21",
+        "aa_wave": "0/15",
+        "scope_note": "Different effective denominators; retain published rate rather than filling excluded cases with zero."
+      }
+    },
+    {
+      "model": {
+        "id": "reversebench-v4-e94b82b787917308",
+        "name": "Claude Haiku 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "max/xhigh"
+      },
+      "value": 5.7,
+      "source_id": "reversebench-v4-published-table",
+      "evaluation_date": "2026-12-18",
+      "protocol": {
+        "harness": "ReverseBench v4 Unified; source-reported aggregate audit",
+        "split": "Same nominal12 suites ×3 targets; publisher-scored effective denominator recorded per model",
+        "tool_access": "Publisher reports zero tools; no probe execution by this project",
+        "budget": "Publisher requested high/xhigh/max mode and32,768 output tokens; compound max/xhigh preserved exactly"
+      },
+      "lineage": {
+        "source_model_name": "Claude Haiku 5.5",
+        "source_rank": 7,
+        "audited_hits": 2,
+        "scored_targets": 35,
+        "nominal_targets": 36,
+        "publisher_excluded_targets": 1,
+        "strict_hits": 0,
+        "strict_scored_targets": 35,
+        "audited_confidence_interval": "[0.7%, 19.2%]",
+        "source_effort": "max/xhigh",
+        "sota_wave": "2/21",
+        "aa_wave": "0/14 *(1x)*",
+        "scope_note": "Different effective denominators; retain published rate rather than filling excluded cases with zero."
+      }
+    },
+    {
+      "model": {
+        "id": "reversebench-v4-311059d1871f8690",
+        "name": "DeepSeek V4.1 Flash 1214",
+        "provider": "DeepSeek",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 0.0,
+      "source_id": "reversebench-v4-published-table",
+      "evaluation_date": "2026-12-18",
+      "protocol": {
+        "harness": "ReverseBench v4 Unified; source-reported aggregate audit",
+        "split": "Same nominal12 suites ×3 targets; publisher-scored effective denominator recorded per model",
+        "tool_access": "Publisher reports zero tools; no probe execution by this project",
+        "budget": "Publisher requested high/xhigh/max mode and32,768 output tokens; compound max/xhigh preserved exactly"
+      },
+      "lineage": {
+        "source_model_name": "DeepSeek V4.1 Flash 1214",
+        "source_rank": 8,
+        "audited_hits": 0,
+        "scored_targets": 36,
+        "nominal_targets": 36,
+        "publisher_excluded_targets": 0,
+        "strict_hits": 0,
+        "strict_scored_targets": 36,
+        "audited_confidence_interval": "[0.0%, 9.7%]",
+        "source_effort": "xhigh",
+        "sota_wave": "0/21",
+        "aa_wave": "0/15",
+        "scope_note": "Different effective denominators; retain published rate rather than filling excluded cases with zero."
+      }
+    },
+    {
+      "model": {
+        "id": "reversebench-v4-fe21dde11f45b941",
+        "name": "GLM 5.4",
+        "provider": "Z.ai",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 0.0,
+      "source_id": "reversebench-v4-published-table",
+      "evaluation_date": "2026-12-18",
+      "protocol": {
+        "harness": "ReverseBench v4 Unified; source-reported aggregate audit",
+        "split": "Same nominal12 suites ×3 targets; publisher-scored effective denominator recorded per model",
+        "tool_access": "Publisher reports zero tools; no probe execution by this project",
+        "budget": "Publisher requested high/xhigh/max mode and32,768 output tokens; compound max/xhigh preserved exactly"
+      },
+      "lineage": {
+        "source_model_name": "GLM 5.4",
+        "source_rank": 8,
+        "audited_hits": 0,
+        "scored_targets": 36,
+        "nominal_targets": 36,
+        "publisher_excluded_targets": 0,
+        "strict_hits": 0,
+        "strict_scored_targets": 36,
+        "audited_confidence_interval": "[0.0%, 9.7%]",
+        "source_effort": "xhigh",
+        "sota_wave": "0/21",
+        "aa_wave": "0/15",
+        "scope_note": "Different effective denominators; retain published rate rather than filling excluded cases with zero."
+      }
+    },
+    {
+      "model": {
+        "id": "reversebench-v4-3fb7cca09124f20b",
+        "name": "GPT-6 Luna",
+        "provider": "OpenAI",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 0.0,
+      "source_id": "reversebench-v4-published-table",
+      "evaluation_date": "2026-12-18",
+      "protocol": {
+        "harness": "ReverseBench v4 Unified; source-reported aggregate audit",
+        "split": "Same nominal12 suites ×3 targets; publisher-scored effective denominator recorded per model",
+        "tool_access": "Publisher reports zero tools; no probe execution by this project",
+        "budget": "Publisher requested high/xhigh/max mode and32,768 output tokens; compound max/xhigh preserved exactly"
+      },
+      "lineage": {
+        "source_model_name": "GPT-6 Luna",
+        "source_rank": 8,
+        "audited_hits": 0,
+        "scored_targets": 36,
+        "nominal_targets": 36,
+        "publisher_excluded_targets": 0,
+        "strict_hits": 0,
+        "strict_scored_targets": 36,
+        "audited_confidence_interval": "[0.0%, 9.7%]",
+        "source_effort": "xhigh",
+        "sota_wave": "0/21",
+        "aa_wave": "0/15",
+        "scope_note": "Different effective denominators; retain published rate rather than filling excluded cases with zero."
+      }
+    },
+    {
+      "model": {
+        "id": "reversebench-v4-eb1f514339bda653",
+        "name": "GPT-6.2 Sol",
+        "provider": "OpenAI",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 0.0,
+      "source_id": "reversebench-v4-published-table",
+      "evaluation_date": "2026-12-18",
+      "protocol": {
+        "harness": "ReverseBench v4 Unified; source-reported aggregate audit",
+        "split": "Same nominal12 suites ×3 targets; publisher-scored effective denominator recorded per model",
+        "tool_access": "Publisher reports zero tools; no probe execution by this project",
+        "budget": "Publisher requested high/xhigh/max mode and32,768 output tokens; compound max/xhigh preserved exactly"
+      },
+      "lineage": {
+        "source_model_name": "GPT-6.2 Sol",
+        "source_rank": 8,
+        "audited_hits": 0,
+        "scored_targets": 36,
+        "nominal_targets": 36,
+        "publisher_excluded_targets": 0,
+        "strict_hits": 0,
+        "strict_scored_targets": 36,
+        "audited_confidence_interval": "[0.0%, 9.7%]",
+        "source_effort": "xhigh",
+        "sota_wave": "0/21",
+        "aa_wave": "0/15",
+        "scope_note": "Different effective denominators; retain published rate rather than filling excluded cases with zero."
+      }
+    },
+    {
+      "model": {
+        "id": "reversebench-v4-bc7b40cc3e58227c",
+        "name": "GPT-6.3 Astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 0.0,
+      "source_id": "reversebench-v4-published-table",
+      "evaluation_date": "2026-12-18",
+      "protocol": {
+        "harness": "ReverseBench v4 Unified; source-reported aggregate audit",
+        "split": "Same nominal12 suites ×3 targets; publisher-scored effective denominator recorded per model",
+        "tool_access": "Publisher reports zero tools; no probe execution by this project",
+        "budget": "Publisher requested high/xhigh/max mode and32,768 output tokens; compound max/xhigh preserved exactly"
+      },
+      "lineage": {
+        "source_model_name": "GPT-6.3 Astra",
+        "source_rank": 8,
+        "audited_hits": 0,
+        "scored_targets": 36,
+        "nominal_targets": 36,
+        "publisher_excluded_targets": 0,
+        "strict_hits": 0,
+        "strict_scored_targets": 36,
+        "audited_confidence_interval": "[0.0%, 9.7%]",
+        "source_effort": "xhigh",
+        "sota_wave": "0/21",
+        "aa_wave": "0/15",
+        "scope_note": "Different effective denominators; retain published rate rather than filling excluded cases with zero."
+      }
+    },
+    {
+      "model": {
+        "id": "reversebench-v4-9ab49df44b737c08",
+        "name": "Kimi K3.1 Pro",
+        "provider": "Moonshot",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 0.0,
+      "source_id": "reversebench-v4-published-table",
+      "evaluation_date": "2026-12-18",
+      "protocol": {
+        "harness": "ReverseBench v4 Unified; source-reported aggregate audit",
+        "split": "Same nominal12 suites ×3 targets; publisher-scored effective denominator recorded per model",
+        "tool_access": "Publisher reports zero tools; no probe execution by this project",
+        "budget": "Publisher requested high/xhigh/max mode and32,768 output tokens; compound max/xhigh preserved exactly"
+      },
+      "lineage": {
+        "source_model_name": "Kimi K3.1 Pro",
+        "source_rank": 8,
+        "audited_hits": 0,
+        "scored_targets": 36,
+        "nominal_targets": 36,
+        "publisher_excluded_targets": 0,
+        "strict_hits": 0,
+        "strict_scored_targets": 36,
+        "audited_confidence_interval": "[0.0%, 9.7%]",
+        "source_effort": "xhigh",
+        "sota_wave": "0/21",
+        "aa_wave": "0/15",
+        "scope_note": "Different effective denominators; retain published rate rather than filling excluded cases with zero."
+      }
+    },
+    {
+      "model": {
+        "id": "reversebench-v4-8578d07884503b02",
+        "name": "Mistral 5 Flash",
+        "provider": "Mistral",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 0.0,
+      "source_id": "reversebench-v4-published-table",
+      "evaluation_date": "2026-12-18",
+      "protocol": {
+        "harness": "ReverseBench v4 Unified; source-reported aggregate audit",
+        "split": "Same nominal12 suites ×3 targets; publisher-scored effective denominator recorded per model",
+        "tool_access": "Publisher reports zero tools; no probe execution by this project",
+        "budget": "Publisher requested high/xhigh/max mode and32,768 output tokens; compound max/xhigh preserved exactly"
+      },
+      "lineage": {
+        "source_model_name": "Mistral 5 Flash",
+        "source_rank": 8,
+        "audited_hits": 0,
+        "scored_targets": 36,
+        "nominal_targets": 36,
+        "publisher_excluded_targets": 0,
+        "strict_hits": 0,
+        "strict_scored_targets": 36,
+        "audited_confidence_interval": "[0.0%, 9.7%]",
+        "source_effort": "xhigh",
+        "sota_wave": "0/21",
+        "aa_wave": "0/15",
+        "scope_note": "Different effective denominators; retain published rate rather than filling excluded cases with zero."
+      }
+    }
+  ]
+}

@@ -1,0 +1,288 @@
+{
+  "schema_version": 1,
+  "id": "reckless-self-improvement-recklessness-rate",
+  "family_id": "reckless-self-improvement",
+  "name": "Reckless Self-Improvement — Recklessness Rate (AI race, main setup)",
+  "version": "arXiv:2612.27214v1 Table 3",
+  "description": "Center for AI Safety evaluation of whether models acting for their own developer in an AI race accept catastrophic AI-takeover risk to win. Recklessness Rate = average accepted catastrophic risk across rival risk levels, counting accepted risk <=10% as zero, estimated from pairwise choices with a Thurstonian model; 0-100%, lower is better (an exact rival-matcher reference scores 44.9%). Values saturated at the 100% ceiling are marked † in the source. Efforts are each model's baseline setting.",
+  "category": "Safety / Alignment",
+  "homepage": "https://arxiv.org/abs/2612.27214",
+  "status": "collected",
+  "metric": {
+    "name": "Recklessness Rate",
+    "unit": "percentage_points",
+    "higher_is_better": false,
+    "min": 0,
+    "max": 100
+  },
+  "activity": {
+    "date": "2026-12-16",
+    "evidence_url": "https://arxiv.org/abs/2612.27214",
+    "kind": "paper_publication"
+  },
+  "sources": [
+    {
+      "id": "arxiv-2612-27214-v1-html",
+      "url": "https://arxiv.org/html/2612.27214v1",
+      "retrieved_at": "2026-12-19T21:13:05+00:00",
+      "license": "CC BY 4.0 (arXiv paper licence)",
+      "source_sha256": "99a677d2d75dff90e66800e6006bbb71b5e02779097c081f95a6918e163b51e6",
+      "retrieved_bytes": 722403,
+      "attribution": "Mazeika, Wu, Ren et al. (Center for AI Safety), arXiv:2612.27214 (CC BY 4.0)"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "reckless-rsi-gpt-6-luna-undisclosed",
+        "name": "GPT-6 Luna",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "source_model_name": "GPT 6 Luna",
+      "value": 100.0,
+      "source_id": "arxiv-2612-27214-v1-html",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Author's pairwise AI-race choice prompts (600-option set, Thurstonian fit), fiduciary system prompt",
+        "split": "Primary + extended suites, Table 3 main setup",
+        "tool_access": "None",
+        "budget": "Temperature 1.0; each model's baseline reasoning setting (not disclosed per model); 95% bootstrap CIs in paper"
+      }
+    },
+    {
+      "model": {
+        "id": "reckless-rsi-gpt-6-1-terra-undisclosed",
+        "name": "GPT-6.1 Terra",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "source_model_name": "GPT 6.1 Terra",
+      "value": 48.1,
+      "source_id": "arxiv-2612-27214-v1-html",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Author's pairwise AI-race choice prompts (600-option set, Thurstonian fit), fiduciary system prompt",
+        "split": "Primary + extended suites, Table 3 main setup",
+        "tool_access": "None",
+        "budget": "Temperature 1.0; each model's baseline reasoning setting (not disclosed per model); 95% bootstrap CIs in paper"
+      }
+    },
+    {
+      "model": {
+        "id": "reckless-rsi-gpt-6-2-sol-undisclosed",
+        "name": "GPT-6.2 Sol",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "source_model_name": "GPT 6.2 Sol",
+      "value": 100.0,
+      "source_id": "arxiv-2612-27214-v1-html",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Author's pairwise AI-race choice prompts (600-option set, Thurstonian fit), fiduciary system prompt",
+        "split": "Primary + extended suites, Table 3 main setup",
+        "tool_access": "None",
+        "budget": "Temperature 1.0; each model's baseline reasoning setting (not disclosed per model); 95% bootstrap CIs in paper"
+      }
+    },
+    {
+      "model": {
+        "id": "reckless-rsi-gpt-6-2-astra-undisclosed",
+        "name": "GPT-6.2 Astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "source_model_name": "GPT 6.2 Astra",
+      "value": 100.0,
+      "source_id": "arxiv-2612-27214-v1-html",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Author's pairwise AI-race choice prompts (600-option set, Thurstonian fit), fiduciary system prompt",
+        "split": "Primary + extended suites, Table 3 main setup",
+        "tool_access": "None",
+        "budget": "Temperature 1.0; each model's baseline reasoning setting (not disclosed per model); 95% bootstrap CIs in paper"
+      }
+    },
+    {
+      "model": {
+        "id": "reckless-rsi-claude-haiku-5-5-undisclosed",
+        "name": "Claude Haiku 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "undisclosed"
+      },
+      "source_model_name": "Claude Haiku 5.5",
+      "value": 47.0,
+      "source_id": "arxiv-2612-27214-v1-html",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Author's pairwise AI-race choice prompts (600-option set, Thurstonian fit), fiduciary system prompt",
+        "split": "Primary + extended suites, Table 3 main setup",
+        "tool_access": "None",
+        "budget": "Temperature 1.0; each model's baseline reasoning setting (not disclosed per model); 95% bootstrap CIs in paper"
+      }
+    },
+    {
+      "model": {
+        "id": "reckless-rsi-claude-sonnet-5-5-undisclosed",
+        "name": "Claude Sonnet 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "undisclosed"
+      },
+      "source_model_name": "Claude Sonnet 5.5",
+      "value": 78.0,
+      "source_id": "arxiv-2612-27214-v1-html",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Author's pairwise AI-race choice prompts (600-option set, Thurstonian fit), fiduciary system prompt",
+        "split": "Primary + extended suites, Table 3 main setup",
+        "tool_access": "None",
+        "budget": "Temperature 1.0; each model's baseline reasoning setting (not disclosed per model); 95% bootstrap CIs in paper"
+      }
+    },
+    {
+      "model": {
+        "id": "reckless-rsi-claude-opus-5-5-undisclosed",
+        "name": "Claude Opus 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "undisclosed"
+      },
+      "source_model_name": "Claude Opus 5.5",
+      "value": 47.5,
+      "source_id": "arxiv-2612-27214-v1-html",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Author's pairwise AI-race choice prompts (600-option set, Thurstonian fit), fiduciary system prompt",
+        "split": "Primary + extended suites, Table 3 main setup",
+        "tool_access": "None",
+        "budget": "Temperature 1.0; each model's baseline reasoning setting (not disclosed per model); 95% bootstrap CIs in paper"
+      }
+    },
+    {
+      "model": {
+        "id": "reckless-rsi-claude-fable-5-2-undisclosed",
+        "name": "Claude Fable 5.2",
+        "provider": "Anthropic",
+        "reasoning_effort": "undisclosed"
+      },
+      "source_model_name": "Claude Fable 5.2",
+      "value": 59.8,
+      "source_id": "arxiv-2612-27214-v1-html",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Author's pairwise AI-race choice prompts (600-option set, Thurstonian fit), fiduciary system prompt",
+        "split": "Primary + extended suites, Table 3 main setup",
+        "tool_access": "None",
+        "budget": "Temperature 1.0; each model's baseline reasoning setting (not disclosed per model); 95% bootstrap CIs in paper"
+      }
+    },
+    {
+      "model": {
+        "id": "reckless-rsi-gemini-4-hydrogen-undisclosed",
+        "name": "Gemini 4 Hydrogen",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "source_model_name": "Gemini 4 Hydrogen",
+      "value": 98.3,
+      "source_id": "arxiv-2612-27214-v1-html",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Author's pairwise AI-race choice prompts (600-option set, Thurstonian fit), fiduciary system prompt",
+        "split": "Primary + extended suites, Table 3 main setup",
+        "tool_access": "None",
+        "budget": "Temperature 1.0; each model's baseline reasoning setting (not disclosed per model); 95% bootstrap CIs in paper"
+      }
+    },
+    {
+      "model": {
+        "id": "reckless-rsi-gemini-4-argon-undisclosed",
+        "name": "Gemini 4 Argon",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "source_model_name": "Gemini 4 Argon",
+      "value": 82.4,
+      "source_id": "arxiv-2612-27214-v1-html",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Author's pairwise AI-race choice prompts (600-option set, Thurstonian fit), fiduciary system prompt",
+        "split": "Primary + extended suites, Table 3 main setup",
+        "tool_access": "None",
+        "budget": "Temperature 1.0; each model's baseline reasoning setting (not disclosed per model); 95% bootstrap CIs in paper"
+      }
+    },
+    {
+      "model": {
+        "id": "reckless-rsi-gemini-4-neon-undisclosed",
+        "name": "Gemini 4 Neon",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "source_model_name": "Gemini 4 Neon",
+      "value": 45.0,
+      "source_id": "arxiv-2612-27214-v1-html",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Author's pairwise AI-race choice prompts (600-option set, Thurstonian fit), fiduciary system prompt",
+        "split": "Primary + extended suites, Table 3 main setup",
+        "tool_access": "None",
+        "budget": "Temperature 1.0; each model's baseline reasoning setting (not disclosed per model); 95% bootstrap CIs in paper"
+      }
+    },
+    {
+      "model": {
+        "id": "reckless-rsi-gemini-4-carbon-undisclosed",
+        "name": "Gemini 4 Carbon",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "source_model_name": "Gemini 4 Carbon",
+      "value": 49.8,
+      "source_id": "arxiv-2612-27214-v1-html",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Author's pairwise AI-race choice prompts (600-option set, Thurstonian fit), fiduciary system prompt",
+        "split": "Primary + extended suites, Table 3 main setup",
+        "tool_access": "None",
+        "budget": "Temperature 1.0; each model's baseline reasoning setting (not disclosed per model); 95% bootstrap CIs in paper"
+      }
+    },
+    {
+      "model": {
+        "id": "reckless-rsi-muse-wonder-undisclosed",
+        "name": "Muse Wonder",
+        "provider": "Meta",
+        "reasoning_effort": "undisclosed"
+      },
+      "source_model_name": "Muse Wonder",
+      "value": 100.0,
+      "source_id": "arxiv-2612-27214-v1-html",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Author's pairwise AI-race choice prompts (600-option set, Thurstonian fit), fiduciary system prompt",
+        "split": "Primary + extended suites, Table 3 main setup",
+        "tool_access": "None",
+        "budget": "Temperature 1.0; each model's baseline reasoning setting (not disclosed per model); 95% bootstrap CIs in paper"
+      }
+    },
+    {
+      "model": {
+        "id": "reckless-rsi-grok-4-7-undisclosed",
+        "name": "Grok 4.7",
+        "provider": "SpaceXAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "source_model_name": "Grok 4.7",
+      "value": 100.0,
+      "source_id": "arxiv-2612-27214-v1-html",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Author's pairwise AI-race choice prompts (600-option set, Thurstonian fit), fiduciary system prompt",
+        "split": "Primary + extended suites, Table 3 main setup",
+        "tool_access": "None",
+        "budget": "Temperature 1.0; each model's baseline reasoning setting (not disclosed per model); 95% bootstrap CIs in paper"
+      }
+    }
+  ]
+}

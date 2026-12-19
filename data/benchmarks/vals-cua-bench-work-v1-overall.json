@@ -1,0 +1,152 @@
+{
+  "schema_version": 1,
+  "id": "vals-cua-bench-work-v1-overall",
+  "family_id": "cua-bench-work",
+  "name": "CUA-bench Work v1 (Vals overall accuracy)",
+  "version": "1 / published snapshot 2026-12-02",
+  "description": "Vals CUA-bench Work: computer-use agents perform professional tasks in real desktop applications (Blender, CARLA, FreeCAD, KiCad, MuJoCo, OBS Studio, 3D Slicer, DaVinci Resolve) using only screen, keyboard and mouse, in the Vals CUA harness. Private dataset; overall accuracy as published; efforts not disclosed. Undated 'deepseek-v4.1-flash' rows, if any, are omitted (not identifiable as Flash 1214).",
+  "category": "Computer use / Professional software",
+  "homepage": "https://www.vals.ai/benchmarks/cua_work",
+  "status": "collected",
+  "metric": {
+    "name": "official_overall_accuracy",
+    "unit": "percentage_points",
+    "higher_is_better": true,
+    "min": 0,
+    "max": 100
+  },
+  "activity": {
+    "date": "2026-12-02",
+    "evidence_url": "https://www.vals.ai/benchmarks/cua_work",
+    "kind": "published_score_update"
+  },
+  "sources": [
+    {
+      "id": "vals-cua-bench-work-v1-overall-2026-12-02",
+      "url": "https://www.vals.ai/_astro/benchmark_view_cua_work.fJVqwzxD.json",
+      "retrieved_at": "2026-12-19T21:05:02+00:00",
+      "license": "unknown; no terms page found on vals.ai (site footer: 'All rights reserved'); no explicit results licence",
+      "source_sha256": "2648dd8f6c923177cc652407ccbd353f65e36239b9484cf90d05ad742cb3284f",
+      "retrieved_bytes": 33726,
+      "attribution": "Source: vals.ai",
+      "leaderboard_url": "https://www.vals.ai/benchmarks/cua_work"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "vals-cua-bench-work-claude-opus-5-5-undisclosed",
+        "name": "Claude Opus 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "undisclosed"
+      },
+      "source_model_name": "anthropic/claude-opus-5-5",
+      "value": 43.59,
+      "source_id": "vals-cua-bench-work-v1-overall-2026-12-02",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Vals CUA harness",
+        "split": "Vals CUA-bench Work v1 official overall leaderboard (private dataset)",
+        "tool_access": "Screen, keyboard and mouse only (Vals CUA harness)",
+        "budget": "max_output_tokens=None; effort as published"
+      },
+      "source_model_key": "anthropic/claude-opus-5-5",
+      "uncertainty": {
+        "stderr": 8.044,
+        "unit": "percentage_points"
+      }
+    },
+    {
+      "model": {
+        "id": "vals-cua-bench-work-gemini-4-carbon-undisclosed",
+        "name": "Gemini 4 Carbon",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "source_model_name": "google/gemini-4-carbon",
+      "value": 30,
+      "source_id": "vals-cua-bench-work-v1-overall-2026-12-02",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Vals CUA harness",
+        "split": "Vals CUA-bench Work v1 official overall leaderboard (private dataset)",
+        "tool_access": "Screen, keyboard and mouse only (Vals CUA harness)",
+        "budget": "max_output_tokens=None; effort as published"
+      },
+      "source_model_key": "google/gemini-4-carbon",
+      "uncertainty": {
+        "stderr": 7.338,
+        "unit": "percentage_points"
+      }
+    },
+    {
+      "model": {
+        "id": "vals-cua-bench-work-gemini-4-neon-undisclosed",
+        "name": "Gemini 4 Neon",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "source_model_name": "google/gemini-4-neon",
+      "value": 27.5,
+      "source_id": "vals-cua-bench-work-v1-overall-2026-12-02",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Vals CUA harness",
+        "split": "Vals CUA-bench Work v1 official overall leaderboard (private dataset)",
+        "tool_access": "Screen, keyboard and mouse only (Vals CUA harness)",
+        "budget": "max_output_tokens=None; effort as published"
+      },
+      "source_model_key": "google/gemini-4-neon",
+      "uncertainty": {
+        "stderr": 7.15,
+        "unit": "percentage_points"
+      }
+    },
+    {
+      "model": {
+        "id": "vals-cua-bench-work-gpt-6-2-sol-undisclosed",
+        "name": "GPT-6.2 Sol",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "source_model_name": "openai/gpt-6.2-sol",
+      "value": 25,
+      "source_id": "vals-cua-bench-work-v1-overall-2026-12-02",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Vals CUA harness",
+        "split": "Vals CUA-bench Work v1 official overall leaderboard (private dataset)",
+        "tool_access": "Screen, keyboard and mouse only (Vals CUA harness)",
+        "budget": "max_output_tokens=None; effort as published"
+      },
+      "source_model_key": "openai/gpt-6.2-sol",
+      "uncertainty": {
+        "stderr": 6.934,
+        "unit": "percentage_points"
+      }
+    },
+    {
+      "model": {
+        "id": "vals-cua-bench-work-kimi-k3-1-pro-undisclosed",
+        "name": "Kimi K3.1 Pro",
+        "provider": "Kimi",
+        "reasoning_effort": "undisclosed"
+      },
+      "source_model_name": "kimi/kimi-k3.1-pro",
+      "value": 17.5,
+      "source_id": "vals-cua-bench-work-v1-overall-2026-12-02",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Vals CUA harness",
+        "split": "Vals CUA-bench Work v1 official overall leaderboard (private dataset)",
+        "tool_access": "Screen, keyboard and mouse only (Vals CUA harness)",
+        "budget": "max_output_tokens=None; effort as published"
+      },
+      "source_model_key": "kimi/kimi-k3.1-pro",
+      "uncertainty": {
+        "stderr": 6.084,
+        "unit": "percentage_points"
+      }
+    }
+  ]
+}

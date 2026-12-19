@@ -1,0 +1,144 @@
+{
+  "schema_version": 1,
+  "id": "finance-last-exam-gated-score",
+  "family_id": "finance-last-exam",
+  "name": "Finance Last Exam — 28-unit gated score (All)",
+  "version": "arXiv:2612.10511 Table 4 (primary gated score)",
+  "description": "Finance Last Exam: 28 practitioner-built, long-horizon financial work tasks across PE/fundamental research, investment banking, asset management & risk, consulting/CDD and insurance/actuarial (global and China markets), with messy multi-file data rooms and file deliverables. Primary metric: gated score (1/3/5-weighted rubric with 89 hard red-line dealbreaker gates), averaged over Brief and Detailed prompt variants, 3 trials each, judged by a cross-family 3-judge jury. Undated 'DeepSeek-V4.1 Flash' is omitted (not identifiable as 1214); MiniMax M4 was an internal preview checkpoint.",
+  "category": "Finance / Professional work",
+  "homepage": "https://arxiv.org/abs/2612.10511",
+  "status": "collected",
+  "metric": {
+    "name": "Gated score",
+    "unit": "percentage_points",
+    "higher_is_better": true,
+    "min": 0,
+    "max": 100
+  },
+  "activity": {
+    "date": "2026-12-07",
+    "evidence_url": "https://arxiv.org/abs/2612.10511",
+    "kind": "paper_publication"
+  },
+  "sources": [
+    {
+      "id": "arxiv-2612-10511-v1-html",
+      "url": "https://arxiv.org/html/2612.10511",
+      "retrieved_at": "2026-12-19T21:14:16+00:00",
+      "license": "CC BY-NC-SA 4.0 (arXiv paper licence)",
+      "source_sha256": "e928affc7be51fcc4e91be1f728c6e893ae9ad37e5377023c3ef9176a364d332",
+      "retrieved_bytes": 910514,
+      "attribution": "Finance Last Exam authors, arXiv:2612.10511 (CC BY-NC-SA 4.0)"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "finance-last-exam-claude-opus-5-5-max",
+        "name": "Claude Opus 5.5 (max)",
+        "provider": "Anthropic",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "Claude Opus 5.5 (thinking-max)",
+      "value": 50.2,
+      "source_id": "arxiv-2612-10511-v1-html",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Claude Code v2.1",
+        "split": "28 scoring units, Brief and Detailed prompt variants averaged (All = 0.5 Brief + 0.5 Detailed); 3 trials per variant; 3-judge cross-family jury",
+        "tool_access": "File manipulation and shell only, offline, no clarification tool",
+        "budget": "Highest standard reasoning tier per model; 1M context; 128k max output per turn; 6-12h container wall-clock"
+      }
+    },
+    {
+      "model": {
+        "id": "finance-last-exam-gpt-6-2-sol-max",
+        "name": "GPT-6.2 Sol (max)",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "GPT-6.2 Sol (thinking-max)",
+      "value": 45.3,
+      "source_id": "arxiv-2612-10511-v1-html",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Codex CLI v0.167",
+        "split": "28 scoring units, Brief and Detailed prompt variants averaged (All = 0.5 Brief + 0.5 Detailed); 3 trials per variant; 3-judge cross-family jury",
+        "tool_access": "File manipulation and shell only, offline, no clarification tool",
+        "budget": "Highest standard reasoning tier per model; 1M context; 128k max output per turn; 6-12h container wall-clock"
+      }
+    },
+    {
+      "model": {
+        "id": "finance-last-exam-gemini-4-neon-undisclosed",
+        "name": "Gemini 4 Neon",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "source_model_name": "Gemini-4 Neon",
+      "value": 44.3,
+      "source_id": "arxiv-2612-10511-v1-html",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Claude Code v2.1",
+        "split": "28 scoring units, Brief and Detailed prompt variants averaged (All = 0.5 Brief + 0.5 Detailed); 3 trials per variant; 3-judge cross-family jury",
+        "tool_access": "File manipulation and shell only, offline, no clarification tool",
+        "budget": "Highest standard reasoning tier per model; 1M context; 128k max output per turn; 6-12h container wall-clock"
+      }
+    },
+    {
+      "model": {
+        "id": "finance-last-exam-gemini-4-carbon-undisclosed",
+        "name": "Gemini 4 Carbon",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "source_model_name": "Gemini-4 Carbon",
+      "value": 37.0,
+      "source_id": "arxiv-2612-10511-v1-html",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Claude Code v2.1",
+        "split": "28 scoring units, Brief and Detailed prompt variants averaged (All = 0.5 Brief + 0.5 Detailed); 3 trials per variant; 3-judge cross-family jury",
+        "tool_access": "File manipulation and shell only, offline, no clarification tool",
+        "budget": "Highest standard reasoning tier per model; 1M context; 128k max output per turn; 6-12h container wall-clock"
+      }
+    },
+    {
+      "model": {
+        "id": "finance-last-exam-kimi-k3-1-pro-undisclosed",
+        "name": "Kimi K3.1 Pro",
+        "provider": "Kimi",
+        "reasoning_effort": "undisclosed"
+      },
+      "source_model_name": "Kimi K3.1 Pro",
+      "value": 23.8,
+      "source_id": "arxiv-2612-10511-v1-html",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Claude Code v2.1",
+        "split": "28 scoring units, Brief and Detailed prompt variants averaged (All = 0.5 Brief + 0.5 Detailed); 3 trials per variant; 3-judge cross-family jury",
+        "tool_access": "File manipulation and shell only, offline, no clarification tool",
+        "budget": "Highest standard reasoning tier per model; 1M context; 128k max output per turn; 6-12h container wall-clock"
+      }
+    },
+    {
+      "model": {
+        "id": "finance-last-exam-gpt-6-2-astra-max",
+        "name": "GPT-6.2 Astra (max)",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "GPT-6.2 Astra (thinking-max)",
+      "value": 45.5,
+      "source_id": "arxiv-2612-10511-v1-html",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Codex CLI v0.167",
+        "split": "28 scoring units, Brief and Detailed prompt variants averaged (All = 0.5 Brief + 0.5 Detailed); 3 trials per variant; 3-judge cross-family jury",
+        "tool_access": "File manipulation and shell only, offline, no clarification tool",
+        "budget": "Highest standard reasoning tier per model; 1M context; 128k max output per turn; 6-12h container wall-clock"
+      }
+    }
+  ]
+}

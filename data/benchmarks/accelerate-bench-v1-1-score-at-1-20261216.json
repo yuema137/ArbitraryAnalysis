@@ -1,0 +1,226 @@
+{
+  "schema_version": 1,
+  "id": "accelerate-bench-v1-1-score-at-1-20261216",
+  "family_id": "accelerate-bench",
+  "name": "Accelerate Bench v1.1 — Score@1 (official leaderboard)",
+  "version": "Benchmark v1.1; results.json updated 2026-12-16",
+  "description": "Accelerate Bench evaluates coding agents on application-level program optimization of 32 real scientific/HPC source trees. Score@1 averages correctness-gated runtime savings across equally weighted tasks: C x max(0, 1 - candidate time / baseline time). Paper Table 1 agents and GPT-6.3 Astra are single runs per task; five post-paper additions (incl. Gemini 4 Neon and DeepSeek V4.1 Flash 1214) report a 3-run mean, as stated by the authors on the same leaderboard. Harness varies by agent (Codex or Claude Code).",
+  "category": "Coding and software engineering",
+  "homepage": "https://acceleratebench.com/",
+  "status": "collected",
+  "metric": {
+    "name": "Score@1 (correctness-gated runtime savings)",
+    "unit": "percentage_points",
+    "higher_is_better": true,
+    "min": 0,
+    "max": 100
+  },
+  "activity": {
+    "date": "2026-12-16",
+    "evidence_url": "https://acceleratebench.com/",
+    "kind": "official_leaderboard_update"
+  },
+  "sources": [
+    {
+      "id": "accelerate-bench-results-json",
+      "url": "https://raw.githubusercontent.com/AdAstraAbyssoque/accelerate-bench-page/main/dist/assets/results.json",
+      "retrieved_at": "2026-12-19T21:03:30Z",
+      "license": "Apache-2.0 (repository AdAstraAbyssoque/accelerate-bench-page; LICENSING.md: original project material Apache-2.0, third-party assets excluded)",
+      "source_sha256": "285c2cb886bc00f090934a8ce65c300f42bfe3a4c8f9d19278eec8385b7fb671",
+      "retrieved_bytes": 35926,
+      "attribution": "Source: Accelerate Bench (Liu et al., arXiv:2611.20882), github.com/AdAstraAbyssoque/accelerate-bench-page (Apache-2.0)"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "gpt-6-3-astra",
+        "name": "GPT-6.3 Astra (max)",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "GPT-6.3 Astra",
+      "value": 72.0,
+      "source_id": "accelerate-bench-results-json",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Codex",
+        "split": "Accelerate Bench v1.1, 32 CPU program-optimization tasks (snapshot v11-round1-unified-20261116 plus verified post-paper additions)",
+        "tool_access": "Full coding-agent harness in task container; 8 h interaction budget per run",
+        "budget": "Effort max; 1 run per task; pinned physical-core EPYC 9K84 verification"
+      },
+      "reported_geometric_mean_speedup": 6.35,
+      "reported_tasks_at_1_25x_pct": 90.6,
+      "reported_tasks_at_2x_pct": 81.2
+    },
+    {
+      "model": {
+        "id": "accelerate-bench-v1-1-claude-sonnet-5-5-high",
+        "name": "Claude Sonnet 5.5 (high)",
+        "provider": "Anthropic",
+        "reasoning_effort": "high"
+      },
+      "source_model_name": "Claude Sonnet 5.5",
+      "value": 67.4,
+      "source_id": "accelerate-bench-results-json",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Claude Code",
+        "split": "Accelerate Bench v1.1, 32 CPU program-optimization tasks (snapshot v11-round1-unified-20261116 plus verified post-paper additions)",
+        "tool_access": "Full coding-agent harness in task container; 8 h interaction budget per run",
+        "budget": "Effort high; 1 run per task; pinned physical-core EPYC 9K84 verification"
+      },
+      "reported_geometric_mean_speedup": 3.83,
+      "reported_tasks_at_1_25x_pct": 100.0,
+      "reported_tasks_at_2x_pct": 71.9
+    },
+    {
+      "model": {
+        "id": "accelerate-bench-v1-1-gemini-4-neon-high",
+        "name": "Gemini 4 Neon (high)",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "source_model_name": "Gemini-4-Neon",
+      "value": 64.3,
+      "source_id": "accelerate-bench-results-json",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Claude Code",
+        "split": "Accelerate Bench v1.1, 32 CPU program-optimization tasks (snapshot v11-round1-unified-20261116 plus verified post-paper additions)",
+        "tool_access": "Full coding-agent harness in task container; 8 h interaction budget per run",
+        "budget": "Effort high; 3-run mean per task (96 trials); pinned physical-core EPYC 9K84 verification"
+      },
+      "reported_geometric_mean_speedup": 5.43,
+      "reported_tasks_at_1_25x_pct": 82.3,
+      "reported_tasks_at_2x_pct": 67.7
+    },
+    {
+      "model": {
+        "id": "deepseek-v4-1-flash",
+        "name": "DeepSeek V4.1 Flash 1214 (max)",
+        "provider": "DeepSeek",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "DeepSeek-V4.1-Flash-1214",
+      "value": 61.2,
+      "source_id": "accelerate-bench-results-json",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Claude Code",
+        "split": "Accelerate Bench v1.1, 32 CPU program-optimization tasks (snapshot v11-round1-unified-20261116 plus verified post-paper additions)",
+        "tool_access": "Full coding-agent harness in task container; 8 h interaction budget per run",
+        "budget": "Effort max; 3-run mean per task (96 trials); pinned physical-core EPYC 9K84 verification"
+      },
+      "reported_geometric_mean_speedup": 4.17,
+      "reported_tasks_at_1_25x_pct": 80.2,
+      "reported_tasks_at_2x_pct": 70.8
+    },
+    {
+      "model": {
+        "id": "accelerate-bench-v1-1-claude-opus-5-5-high",
+        "name": "Claude Opus 5.5 (high)",
+        "provider": "Anthropic",
+        "reasoning_effort": "high"
+      },
+      "source_model_name": "Claude Opus 5.5",
+      "value": 59.4,
+      "source_id": "accelerate-bench-results-json",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Claude Code",
+        "split": "Accelerate Bench v1.1, 32 CPU program-optimization tasks (snapshot v11-round1-unified-20261116 plus verified post-paper additions)",
+        "tool_access": "Full coding-agent harness in task container; 8 h interaction budget per run",
+        "budget": "Effort high; 1 run per task; pinned physical-core EPYC 9K84 verification"
+      },
+      "reported_geometric_mean_speedup": 3.94,
+      "reported_tasks_at_1_25x_pct": 84.4,
+      "reported_tasks_at_2x_pct": 68.8,
+      "note": "Provider safety system stopped runs on Graph sparsification, PRESTO, VPIC; counted as zero reward by the authors."
+    },
+    {
+      "model": {
+        "id": "accelerate-bench-v1-1-minimax-m4-high",
+        "name": "MiniMax-M4 (high)",
+        "provider": "MiniMax",
+        "reasoning_effort": "high"
+      },
+      "source_model_name": "MiniMax-M4",
+      "value": 49.8,
+      "source_id": "accelerate-bench-results-json",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Claude Code",
+        "split": "Accelerate Bench v1.1, 32 CPU program-optimization tasks (snapshot v11-round1-unified-20261116 plus verified post-paper additions)",
+        "tool_access": "Full coding-agent harness in task container; 8 h interaction budget per run",
+        "budget": "Effort high; 3-run mean per task (96 trials); pinned physical-core EPYC 9K84 verification"
+      },
+      "reported_geometric_mean_speedup": 3.17,
+      "reported_tasks_at_1_25x_pct": 74.0,
+      "reported_tasks_at_2x_pct": 53.1
+    },
+    {
+      "model": {
+        "id": "accelerate-bench-v1-1-glm-5-4-high",
+        "name": "GLM-5.4 (high)",
+        "provider": "Z.ai",
+        "reasoning_effort": "high"
+      },
+      "source_model_name": "GLM-5.4",
+      "value": 47.7,
+      "source_id": "accelerate-bench-results-json",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Claude Code",
+        "split": "Accelerate Bench v1.1, 32 CPU program-optimization tasks (snapshot v11-round1-unified-20261116 plus verified post-paper additions)",
+        "tool_access": "Full coding-agent harness in task container; 8 h interaction budget per run",
+        "budget": "Effort high; 3-run mean per task (96 trials); pinned physical-core EPYC 9K84 verification"
+      },
+      "reported_geometric_mean_speedup": 2.9,
+      "reported_tasks_at_1_25x_pct": 76.0,
+      "reported_tasks_at_2x_pct": 46.9
+    },
+    {
+      "model": {
+        "id": "accelerate-bench-v1-1-tencent-hy4-high",
+        "name": "Tencent Hy4 (high)",
+        "provider": "Tencent",
+        "reasoning_effort": "high"
+      },
+      "source_model_name": "Hy4",
+      "value": 45.0,
+      "source_id": "accelerate-bench-results-json",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Claude Code",
+        "split": "Accelerate Bench v1.1, 32 CPU program-optimization tasks (snapshot v11-round1-unified-20261116 plus verified post-paper additions)",
+        "tool_access": "Full coding-agent harness in task container; 8 h interaction budget per run",
+        "budget": "Effort high; 1 run per task; pinned physical-core EPYC 9K84 verification"
+      },
+      "reported_geometric_mean_speedup": 2.41,
+      "reported_tasks_at_1_25x_pct": 75.0,
+      "reported_tasks_at_2x_pct": 46.9
+    },
+    {
+      "model": {
+        "id": "accelerate-bench-v1-1-gpt-6-1-terra-high",
+        "name": "GPT-6.1 Terra (high)",
+        "provider": "OpenAI",
+        "reasoning_effort": "high"
+      },
+      "source_model_name": "GPT-6.1 Terra",
+      "value": 37.9,
+      "source_id": "accelerate-bench-results-json",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Codex",
+        "split": "Accelerate Bench v1.1, 32 CPU program-optimization tasks (snapshot v11-round1-unified-20261116 plus verified post-paper additions)",
+        "tool_access": "Full coding-agent harness in task container; 8 h interaction budget per run",
+        "budget": "Effort high; 1 run per task; pinned physical-core EPYC 9K84 verification"
+      },
+      "reported_geometric_mean_speedup": 1.92,
+      "reported_tasks_at_1_25x_pct": 75.0,
+      "reported_tasks_at_2x_pct": 25.0
+    }
+  ]
+}

@@ -1,0 +1,842 @@
+{
+  "schema_version": 1,
+  "id": "discovery-next-creative-dubesor-reasoning-chess",
+  "family_id": "dubesor-chess",
+  "name": "Dubesor Chess — Native Reasoning Elo",
+  "version": "Published leaderboard snapshot 2026-12-19",
+  "description": "Native published Elo from full-information Reasoning-mode chess games. Seven exact default releases meet the publisher display rule of at least two games. KimiK3.1Pro has only one game and is excluded even though the raw API contains a seeded provisional rating; KimiK3 is never substituted. Different modes and Lichess puzzles are not added as separate families. Sampling is uneven, initialization depends on move accuracy, and confidence intervals may be wide. Scores and original source eligibility are retained unchanged.",
+  "category": "Game playing and reasoning",
+  "homepage": "https://dubesor.de/chess/chess-leaderboard",
+  "status": "collected",
+  "metric": {
+    "name": "Native Reasoning-mode Elo",
+    "unit": "Elo rating",
+    "higher_is_better": true,
+    "min": null,
+    "max": null,
+    "normalization": {
+      "kind": "fixed_logistic",
+      "center": 1500,
+      "scale": 400
+    }
+  },
+  "activity": {
+    "date": "2026-12-19",
+    "evidence_url": "https://dubesor.de/chess/chess-data.json?v=20261219020509",
+    "kind": "Explicit dated author release or scoreboard update"
+  },
+  "sources": [
+    {
+      "id": "primary",
+      "url": "https://dubesor.de/chess/chess-data.json?v=20261219020509",
+      "retrieved_at": "2026-12-19T08:04:58.883475+00:00",
+      "license": "unknown",
+      "source_sha256": "00f82b9a721d3df0179ec347d3449af1bca6f18b3c744f8766a3236d964ea807",
+      "original_document_sha256": "cb6eb6bea532c5d83f42c00c9a4ee98770101016e0fba35f3c28bb2cde820082",
+      "snapshot_projection": "Exact aggregate eloRatings and lastUpdated fields only; no game replay/puzzle content retained",
+      "retrieved_bytes": 164512,
+      "attribution": "Source: dubesor.de"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "discovery-next-creative-5eb776cb5c799479",
+        "name": "gemini-3.8-flash",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 1939,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Dubesor native full-information Reasoning chess protocol",
+        "split": "Reasoning mode only; native eloRatings entries; publisher at-least2-game eligibility applied; no Continuation or mixed-mode ratings joined",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Effort undisclosed unless literally included in the published model configuration name"
+      },
+      "source_model_id": "gemini-3.8-flash_Reasoning",
+      "source_record": {
+        "name": "gemini-3.8-flash",
+        "mode": "Reasoning",
+        "elo": 1939,
+        "games": 30,
+        "initial_avg_accuracy": 90.75,
+        "initial_elo": 1842,
+        "se": 70.8,
+        "ci": 139
+      }
+    },
+    {
+      "model": {
+        "id": "discovery-next-creative-c7bbe4dee7f3b01c",
+        "name": "grok-4.7",
+        "provider": "xAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 1113,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Dubesor native full-information Reasoning chess protocol",
+        "split": "Reasoning mode only; native eloRatings entries; publisher at-least2-game eligibility applied; no Continuation or mixed-mode ratings joined",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Effort undisclosed unless literally included in the published model configuration name"
+      },
+      "source_model_id": "grok-4.7_Reasoning",
+      "source_record": {
+        "name": "grok-4.7",
+        "mode": "Reasoning",
+        "elo": 1113,
+        "games": 16,
+        "initial_avg_accuracy": 68.41,
+        "initial_elo": 957,
+        "se": 72.8,
+        "ci": 143
+      }
+    },
+    {
+      "model": {
+        "id": "discovery-next-creative-6d57e5a69a2af3e7",
+        "name": "gpt-6-luna",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 1096,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Dubesor native full-information Reasoning chess protocol",
+        "split": "Reasoning mode only; native eloRatings entries; publisher at-least2-game eligibility applied; no Continuation or mixed-mode ratings joined",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Effort undisclosed unless literally included in the published model configuration name"
+      },
+      "source_model_id": "gpt-6-luna_Reasoning",
+      "source_record": {
+        "name": "gpt-6-luna",
+        "mode": "Reasoning",
+        "elo": 1096,
+        "games": 19,
+        "initial_avg_accuracy": 79.68,
+        "initial_elo": 1319,
+        "se": 65.5,
+        "ci": 128
+      }
+    },
+    {
+      "model": {
+        "id": "discovery-next-creative-0fc983d143f6e5af",
+        "name": "claude-sonnet-5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 1349,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Dubesor native full-information Reasoning chess protocol",
+        "split": "Reasoning mode only; native eloRatings entries; publisher at-least2-game eligibility applied; no Continuation or mixed-mode ratings joined",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Effort undisclosed unless literally included in the published model configuration name"
+      },
+      "source_model_id": "claude-sonnet-5.5_Reasoning",
+      "source_record": {
+        "name": "claude-sonnet-5.5",
+        "mode": "Reasoning",
+        "elo": 1349,
+        "games": 20,
+        "initial_avg_accuracy": 75.68,
+        "initial_elo": 1174,
+        "se": 69.2,
+        "ci": 136
+      }
+    },
+    {
+      "model": {
+        "id": "discovery-next-creative-15fd57a91e66a8ec",
+        "name": "claude-opus-5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 1683,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Dubesor native full-information Reasoning chess protocol",
+        "split": "Reasoning mode only; native eloRatings entries; publisher at-least2-game eligibility applied; no Continuation or mixed-mode ratings joined",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Effort undisclosed unless literally included in the published model configuration name"
+      },
+      "source_model_id": "claude-opus-5.5_Reasoning",
+      "source_record": {
+        "name": "claude-opus-5.5",
+        "mode": "Reasoning",
+        "elo": 1683,
+        "games": 26,
+        "initial_avg_accuracy": 89.88,
+        "initial_elo": 1793,
+        "se": 61.4,
+        "ci": 120
+      }
+    },
+    {
+      "model": {
+        "id": "discovery-next-creative-1e7f71266d590e03",
+        "name": "claude-haiku-5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 1214,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Dubesor native full-information Reasoning chess protocol",
+        "split": "Reasoning mode only; native eloRatings entries; publisher at-least2-game eligibility applied; no Continuation or mixed-mode ratings joined",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Effort undisclosed unless literally included in the published model configuration name"
+      },
+      "source_model_id": "claude-haiku-5.5_Reasoning",
+      "source_record": {
+        "name": "claude-haiku-5.5",
+        "mode": "Reasoning",
+        "elo": 1214,
+        "games": 22,
+        "initial_avg_accuracy": 81.35,
+        "initial_elo": 1385,
+        "se": 65.2,
+        "ci": 128
+      }
+    },
+    {
+      "model": {
+        "id": "discovery-next-creative-467deaa960addd28",
+        "name": "muse-wonder",
+        "provider": "Meta",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 1054,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Dubesor native full-information Reasoning chess protocol",
+        "split": "Reasoning mode only; native eloRatings entries; publisher at-least2-game eligibility applied; no Continuation or mixed-mode ratings joined",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Effort undisclosed unless literally included in the published model configuration name"
+      },
+      "source_model_id": "muse-wonder_Reasoning",
+      "source_record": {
+        "name": "muse-wonder",
+        "mode": "Reasoning",
+        "elo": 1054,
+        "games": 2,
+        "initial_avg_accuracy": 71.52,
+        "initial_elo": 1043,
+        "se": 111.3,
+        "ci": 218
+      }
+    },
+    {
+      "model": {
+        "id": "discovery-next-creative-bf121ced9d7c980a",
+        "name": "gemini-4-argon",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 1552,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Dubesor native full-information Reasoning chess protocol",
+        "split": "Reasoning mode only; native eloRatings entries; publisher at-least2-game eligibility applied; no Continuation or mixed-mode ratings joined",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Effort undisclosed unless literally included in the published model configuration name"
+      },
+      "source_model_id": "gemini-4-argon_Reasoning",
+      "source_record": {
+        "name": "gemini-4-argon",
+        "mode": "Reasoning",
+        "elo": 1552,
+        "games": 30,
+        "initial_avg_accuracy": 82.86,
+        "initial_elo": 1449,
+        "se": 61.3,
+        "ci": 120
+      }
+    },
+    {
+      "model": {
+        "id": "discovery-next-creative-197d242da1d44da3",
+        "name": "gemini-4-argon",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "value": 1386,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Dubesor native full-information Reasoning chess protocol",
+        "split": "Reasoning mode only; native eloRatings entries; publisher at-least2-game eligibility applied; no Continuation or mixed-mode ratings joined",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Effort undisclosed unless literally included in the published model configuration name"
+      },
+      "source_model_id": "gemini-4-argon-high_Reasoning",
+      "source_record": {
+        "name": "gemini-4-argon-high",
+        "mode": "Reasoning",
+        "elo": 1386,
+        "games": 4,
+        "initial_avg_accuracy": 80.11,
+        "initial_elo": 1336,
+        "se": 111.9,
+        "ci": 219
+      }
+    },
+    {
+      "model": {
+        "id": "discovery-next-creative-21c2384c6910d7ae",
+        "name": "gpt-6.1-terra",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 1366,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Dubesor native full-information Reasoning chess protocol",
+        "split": "Reasoning mode only; native eloRatings entries; publisher at-least2-game eligibility applied; no Continuation or mixed-mode ratings joined",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Effort undisclosed unless literally included in the published model configuration name"
+      },
+      "source_model_id": "gpt-6.1-terra_Reasoning",
+      "source_record": {
+        "name": "gpt-6.1-terra",
+        "mode": "Reasoning",
+        "elo": 1366,
+        "games": 24,
+        "initial_avg_accuracy": 76,
+        "initial_elo": 1185,
+        "se": 64.5,
+        "ci": 126
+      }
+    },
+    {
+      "model": {
+        "id": "discovery-next-creative-3059f0a645955b7c",
+        "name": "claude-fable-5.2",
+        "provider": "Anthropic",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 1727,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Dubesor native full-information Reasoning chess protocol",
+        "split": "Reasoning mode only; native eloRatings entries; publisher at-least2-game eligibility applied; no Continuation or mixed-mode ratings joined",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Effort undisclosed unless literally included in the published model configuration name"
+      },
+      "source_model_id": "claude-fable-5.2_Reasoning",
+      "source_record": {
+        "name": "claude-fable-5.2",
+        "mode": "Reasoning",
+        "elo": 1727,
+        "games": 18,
+        "initial_avg_accuracy": 85.72,
+        "initial_elo": 1579,
+        "se": 71.9,
+        "ci": 141
+      }
+    },
+    {
+      "model": {
+        "id": "discovery-next-creative-08f72ad6a91d0b66",
+        "name": "gemini-4-carbon",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 1895,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Dubesor native full-information Reasoning chess protocol",
+        "split": "Reasoning mode only; native eloRatings entries; publisher at-least2-game eligibility applied; no Continuation or mixed-mode ratings joined",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Effort undisclosed unless literally included in the published model configuration name"
+      },
+      "source_model_id": "gemini-4-carbon_Reasoning",
+      "source_record": {
+        "name": "gemini-4-carbon",
+        "mode": "Reasoning",
+        "elo": 1895,
+        "games": 22,
+        "initial_avg_accuracy": 93.67,
+        "initial_elo": 2017,
+        "se": 77,
+        "ci": 151
+      }
+    },
+    {
+      "model": {
+        "id": "discovery-next-creative-8705fef306b99933",
+        "name": "gemini-4-hydrogen",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 1759,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Dubesor native full-information Reasoning chess protocol",
+        "split": "Reasoning mode only; native eloRatings entries; publisher at-least2-game eligibility applied; no Continuation or mixed-mode ratings joined",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Effort undisclosed unless literally included in the published model configuration name"
+      },
+      "source_model_id": "gemini-4-hydrogen_Reasoning",
+      "source_record": {
+        "name": "gemini-4-hydrogen",
+        "mode": "Reasoning",
+        "elo": 1759,
+        "games": 20,
+        "initial_avg_accuracy": 85.25,
+        "initial_elo": 1557,
+        "se": 68.4,
+        "ci": 134
+      }
+    },
+    {
+      "model": {
+        "id": "discovery-next-creative-2ce62844201e2dee",
+        "name": "gpt-6.2-sol",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 1545,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Dubesor native full-information Reasoning chess protocol",
+        "split": "Reasoning mode only; native eloRatings entries; publisher at-least2-game eligibility applied; no Continuation or mixed-mode ratings joined",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Effort undisclosed unless literally included in the published model configuration name"
+      },
+      "source_model_id": "gpt-6.2-sol_Reasoning",
+      "source_record": {
+        "name": "gpt-6.2-sol",
+        "mode": "Reasoning",
+        "elo": 1545,
+        "games": 18,
+        "initial_avg_accuracy": 84.69,
+        "initial_elo": 1531,
+        "se": 71.2,
+        "ci": 140
+      }
+    },
+    {
+      "model": {
+        "id": "discovery-next-creative-a647f8e5e8f96055",
+        "name": "gpt-6.2-astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 1715,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Dubesor native full-information Reasoning chess protocol",
+        "split": "Reasoning mode only; native eloRatings entries; publisher at-least2-game eligibility applied; no Continuation or mixed-mode ratings joined",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Effort undisclosed unless literally included in the published model configuration name"
+      },
+      "source_model_id": "gpt-6.2-astra_Reasoning",
+      "source_record": {
+        "name": "gpt-6.2-astra",
+        "mode": "Reasoning",
+        "elo": 1715,
+        "games": 19,
+        "initial_avg_accuracy": 86.83,
+        "initial_elo": 1634,
+        "se": 70.6,
+        "ci": 138
+      }
+    },
+    {
+      "model": {
+        "id": "discovery-next-creative-3de88ce04b86d13e",
+        "name": "gemini-4-neon",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 2093,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Dubesor native full-information Reasoning chess protocol",
+        "split": "Reasoning mode only; native eloRatings entries; publisher at-least2-game eligibility applied; no Continuation or mixed-mode ratings joined",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Effort undisclosed unless literally included in the published model configuration name"
+      },
+      "source_model_id": "gemini-4-neon_Reasoning",
+      "source_record": {
+        "name": "gemini-4-neon",
+        "mode": "Reasoning",
+        "elo": 2093,
+        "games": 20,
+        "initial_avg_accuracy": 93.65,
+        "initial_elo": 2015,
+        "se": 94,
+        "ci": 184
+      }
+    },
+    {
+      "model": {
+        "id": "discovery-next-creative-b4ac9fa2f638cf98",
+        "name": "minimax-m4",
+        "provider": "MiniMax",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 1289,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Dubesor native full-information Reasoning chess protocol",
+        "split": "Reasoning mode only; native eloRatings entries; publisher at-least2-game eligibility applied; no Continuation or mixed-mode ratings joined",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Effort undisclosed unless literally included in the published model configuration name"
+      },
+      "source_model_id": "minimax-m4_Reasoning",
+      "source_record": {
+        "name": "minimax-m4",
+        "mode": "Reasoning",
+        "elo": 1289,
+        "games": 7,
+        "initial_avg_accuracy": 79.02,
+        "initial_elo": 1293,
+        "se": 98.5,
+        "ci": 193
+      }
+    },
+    {
+      "model": {
+        "id": "discovery-next-creative-8e530e7e5a6c7670",
+        "name": "glm-5.4",
+        "provider": "Z.ai",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 1394,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Dubesor native full-information Reasoning chess protocol",
+        "split": "Reasoning mode only; native eloRatings entries; publisher at-least2-game eligibility applied; no Continuation or mixed-mode ratings joined",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Effort undisclosed unless literally included in the published model configuration name"
+      },
+      "source_model_id": "glm-5.4_Reasoning",
+      "source_record": {
+        "name": "glm-5.4",
+        "mode": "Reasoning",
+        "elo": 1394,
+        "games": 7,
+        "initial_avg_accuracy": 80.02,
+        "initial_elo": 1332,
+        "se": 98.5,
+        "ci": 193
+      }
+    },
+    {
+      "model": {
+        "id": "discovery-next-creative-c2e231a9adb1fceb",
+        "name": "qwen4-35b-a3b",
+        "provider": "Alibaba",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 1112,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Dubesor native full-information Reasoning chess protocol",
+        "split": "Reasoning mode only; native eloRatings entries; publisher at-least2-game eligibility applied; no Continuation or mixed-mode ratings joined",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Effort undisclosed unless literally included in the published model configuration name"
+      },
+      "source_model_id": "qwen4-35b-a3b_Reasoning",
+      "source_record": {
+        "name": "qwen4-35b-a3b",
+        "mode": "Reasoning",
+        "elo": 1112,
+        "games": 14,
+        "initial_avg_accuracy": 74.44,
+        "initial_elo": 1133,
+        "se": 82.4,
+        "ci": 162
+      }
+    },
+    {
+      "model": {
+        "id": "discovery-next-creative-3574ab78eba45d5a",
+        "name": "gpt-6.3-astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 1646,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Dubesor native full-information Reasoning chess protocol",
+        "split": "Reasoning mode only; native eloRatings entries; publisher at-least2-game eligibility applied; no Continuation or mixed-mode ratings joined",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Effort undisclosed unless literally included in the published model configuration name"
+      },
+      "source_model_id": "gpt-6.3-astra_Reasoning",
+      "source_record": {
+        "name": "gpt-6.3-astra",
+        "mode": "Reasoning",
+        "elo": 1646,
+        "games": 17,
+        "initial_avg_accuracy": 87.72,
+        "initial_elo": 1678,
+        "se": 68.5,
+        "ci": 134
+      }
+    },
+    {
+      "model": {
+        "id": "discovery-next-creative-6697113cd52e469b",
+        "name": "deepseek-v4.1-flash-1214",
+        "provider": "DeepSeek",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 1725,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Dubesor native full-information Reasoning chess protocol",
+        "split": "Reasoning mode only; native eloRatings entries; publisher at-least2-game eligibility applied; no Continuation or mixed-mode ratings joined",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Effort undisclosed unless literally included in the published model configuration name"
+      },
+      "source_model_id": "deepseek-v4.1-flash-1214_Reasoning",
+      "source_record": {
+        "name": "deepseek-v4.1-flash-1214",
+        "mode": "Reasoning",
+        "elo": 1725,
+        "games": 18,
+        "initial_avg_accuracy": 88.51,
+        "initial_elo": 1719,
+        "se": 74.2,
+        "ci": 145
+      }
+    },
+    {
+      "model": {
+        "id": "discovery-next-creative-5aab19174987ce14",
+        "name": "mistral-5-flash",
+        "provider": "Mistral",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 1283,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Dubesor native full-information Reasoning chess protocol",
+        "split": "Reasoning mode only; native eloRatings entries; publisher at-least2-game eligibility applied; no Continuation or mixed-mode ratings joined",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Effort undisclosed unless literally included in the published model configuration name"
+      },
+      "source_model_id": "mistral-5-flash_Reasoning",
+      "source_record": {
+        "name": "mistral-5-flash",
+        "mode": "Reasoning",
+        "elo": 1283,
+        "games": 10,
+        "initial_avg_accuracy": 76.17,
+        "initial_elo": 1191,
+        "se": 81.3,
+        "ci": 159
+      }
+    }
+  ],
+  "excluded_source_rows": [
+    {
+      "source_id": "deepseek-r1t-chimera_Reasoning",
+      "name": "deepseek-r1t-chimera",
+      "games": 1,
+      "reason": "Publisher display eligibility: at least2games, finite Elo, not source-listed invalid model"
+    },
+    {
+      "source_id": "tng-r1t-chimera_Reasoning",
+      "name": "tng-r1t-chimera",
+      "games": 1,
+      "reason": "Publisher display eligibility: at least2games, finite Elo, not source-listed invalid model"
+    },
+    {
+      "source_id": "lfm-2.5-1.2b-instruct_Reasoning",
+      "name": "lfm-2.5-1.2b-instruct",
+      "games": 1,
+      "reason": "Publisher display eligibility: at least2games, finite Elo, not source-listed invalid model"
+    },
+    {
+      "source_id": "lfm-2.5-1.2b-thinking_Reasoning",
+      "name": "lfm-2.5-1.2b-thinking",
+      "games": 1,
+      "reason": "Publisher display eligibility: at least2games, finite Elo, not source-listed invalid model"
+    },
+    {
+      "source_id": "claude-opus-4.5-thinking_Reasoning",
+      "name": "claude-opus-4.5-thinking",
+      "games": 1,
+      "reason": "Publisher display eligibility: at least2games, finite Elo, not source-listed invalid model"
+    },
+    {
+      "source_id": "trinity-large-preview_Reasoning",
+      "name": "trinity-large-preview",
+      "games": 1,
+      "reason": "Publisher display eligibility: at least2games, finite Elo, not source-listed invalid model"
+    },
+    {
+      "source_id": "aurora-alpha ˟_Reasoning",
+      "name": "aurora-alpha ˟",
+      "games": 1,
+      "reason": "Publisher display eligibility: at least2games, finite Elo, not source-listed invalid model"
+    },
+    {
+      "source_id": "qwen3-max-thinking_Reasoning",
+      "name": "qwen3-max-thinking",
+      "games": 1,
+      "reason": "Publisher display eligibility: at least2games, finite Elo, not source-listed invalid model"
+    },
+    {
+      "source_id": "qwen2.5-vl-72b-instruct_Reasoning",
+      "name": "qwen2.5-vl-72b-instruct",
+      "games": 1,
+      "reason": "Publisher display eligibility: at least2games, finite Elo, not source-listed invalid model"
+    },
+    {
+      "source_id": "olmo-3.1-32b-think_Reasoning",
+      "name": "olmo-3.1-32b-think",
+      "games": 1,
+      "reason": "Publisher display eligibility: at least2games, finite Elo, not source-listed invalid model"
+    },
+    {
+      "source_id": "grok-4.20-multi-agent_Reasoning",
+      "name": "grok-4.20-multi-agent",
+      "games": 1,
+      "reason": "Publisher display eligibility: at least2games, finite Elo, not source-listed invalid model"
+    },
+    {
+      "source_id": "glm-5v-turbo_Reasoning",
+      "name": "glm-5v-turbo",
+      "games": 1,
+      "reason": "Publisher display eligibility: at least2games, finite Elo, not source-listed invalid model"
+    },
+    {
+      "source_id": "claude-opus-4.6-thinking_Reasoning",
+      "name": "claude-opus-4.6-thinking",
+      "games": 1,
+      "reason": "Publisher display eligibility: at least2games, finite Elo, not source-listed invalid model"
+    },
+    {
+      "source_id": "gpt-5.6-terra-pro_Reasoning",
+      "name": "gpt-5.6-terra-pro",
+      "games": 1,
+      "reason": "Publisher display eligibility: at least2games, finite Elo, not source-listed invalid model"
+    },
+    {
+      "source_id": "gpt-5.6-luna-pro_Reasoning",
+      "name": "gpt-5.6-luna-pro",
+      "games": 1,
+      "reason": "Publisher display eligibility: at least2games, finite Elo, not source-listed invalid model"
+    },
+    {
+      "source_id": "gpt-5.6-sol-pro_Reasoning",
+      "name": "gpt-5.6-sol-pro",
+      "games": 1,
+      "reason": "Publisher display eligibility: at least2games, finite Elo, not source-listed invalid model"
+    },
+    {
+      "source_id": "kat-coder-air-v2.5_Reasoning",
+      "name": "kat-coder-air-v2.5",
+      "games": 1,
+      "reason": "Publisher display eligibility: at least2games, finite Elo, not source-listed invalid model"
+    },
+    {
+      "source_id": "kat-coder-pro-v2.5_Reasoning",
+      "name": "kat-coder-pro-v2.5",
+      "games": 1,
+      "reason": "Publisher display eligibility: at least2games, finite Elo, not source-listed invalid model"
+    },
+    {
+      "source_id": "hy-mt2-30b-a3b_Reasoning",
+      "name": "hy-mt2-30b-a3b",
+      "games": 1,
+      "reason": "Publisher display eligibility: at least2games, finite Elo, not source-listed invalid model"
+    },
+    {
+      "source_id": "hy-mt2-1.8b_Reasoning",
+      "name": "hy-mt2-1.8b",
+      "games": 1,
+      "reason": "Publisher display eligibility: at least2games, finite Elo, not source-listed invalid model"
+    },
+    {
+      "source_id": "granite-4.2-8b_Reasoning",
+      "name": "granite-4.2-8b",
+      "games": 1,
+      "reason": "Publisher display eligibility: at least2games, finite Elo, not source-listed invalid model"
+    },
+    {
+      "source_id": "mimo-v2.6-flash_Reasoning",
+      "name": "mimo-v2.6-flash",
+      "games": 1,
+      "reason": "Publisher display eligibility: at least2games, finite Elo, not source-listed invalid model"
+    },
+    {
+      "source_id": "mimo-v2.6-pro_Reasoning",
+      "name": "mimo-v2.6-pro",
+      "games": 1,
+      "reason": "Publisher display eligibility: at least2games, finite Elo, not source-listed invalid model"
+    },
+    {
+      "source_id": "ling-3.1-flash_Reasoning",
+      "name": "ling-3.1-flash",
+      "games": 1,
+      "reason": "Publisher display eligibility: at least2games, finite Elo, not source-listed invalid model"
+    },
+    {
+      "source_id": "step-5-preview_Reasoning",
+      "name": "step-5-preview",
+      "games": 1,
+      "reason": "Publisher display eligibility: at least2games, finite Elo, not source-listed invalid model"
+    },
+    {
+      "source_id": "claude-opus-5.5-max_Reasoning",
+      "name": "claude-opus-5.5-max",
+      "games": 1,
+      "reason": "Publisher display eligibility: at least2games, finite Elo, not source-listed invalid model"
+    },
+    {
+      "source_id": "hy4_Reasoning",
+      "name": "hy4",
+      "games": 5,
+      "reason": "Publisher display eligibility: at least2games, finite Elo, not source-listed invalid model"
+    },
+    {
+      "source_id": "kimi-k3.1-pro_Reasoning",
+      "name": "kimi-k3.1-pro",
+      "games": 1,
+      "reason": "Publisher display eligibility: at least2games, finite Elo, not source-listed invalid model"
+    },
+    {
+      "source_id": "muse-ember-1.1_Reasoning",
+      "name": "muse-ember-1.1",
+      "games": 1,
+      "reason": "Publisher display eligibility: at least2games, finite Elo, not source-listed invalid model"
+    },
+    {
+      "source_id": "nemotron-3-nano-omni-30b-a3b-reasoning_Reasoning",
+      "name": "nemotron-3-nano-omni-30b-a3b-reasoning",
+      "games": 1,
+      "reason": "Publisher display eligibility: at least2games, finite Elo, not source-listed invalid model"
+    }
+  ],
+  "normalization_evidence": "A fixed logistic utility transform uses the declared source baseline as center and a fixed scale of 400 rating units. It is not an empirical win probability, is not fit to observed score ranges, and never depends on requested model order. Original native ratings remain unchanged."
+}

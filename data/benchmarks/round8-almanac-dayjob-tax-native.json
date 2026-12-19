@@ -1,0 +1,474 @@
+{
+  "schema_version": 1,
+  "id": "round8-almanac-dayjob-tax-native",
+  "family_id": "dayjob",
+  "name": "DAYJOB: Tax — Native Surge leaderboard",
+  "version": "50 professional tax assignments / 1,789 files",
+  "description": "Surge AI native leaderboard for 50 professional tax assignments spanning 1,789 files. Metric is the primary panel’s published percentage Score; no composite or cross-domain score is computed. All exact preset releases occur in this single native panel with their literal source reasoning settings. The underlying inference dates are undisclosed; page-publication metadata is not used as an evaluation date. This is the existing DAYJOB family, shared with Accounting, Law and other domain panels.",
+  "category": "Finance",
+  "homepage": "https://surgehq.ai/benchmarks/dayjob-tax",
+  "status": "collected",
+  "metric": {
+    "name": "Published leaderboard Score",
+    "unit": "percent",
+    "higher_is_better": true,
+    "min": 0,
+    "max": 100
+  },
+  "activity": {
+    "date": null,
+    "evidence_url": null,
+    "kind": "unknown"
+  },
+  "sources": [
+    {
+      "id": "surge-native",
+      "url": "https://surgehq.ai/benchmarks/dayjob-tax",
+      "retrieved_at": "2026-12-19T09:16:47.824788+00:00",
+      "license": "unknown",
+      "source_sha256": "71ac587d1d58f9fb7b40e6cffa69c9ec1be3d23f03a89e037107be7b888a97b8",
+      "extraction": "Aggregate-only projection of native HTML; original response digest separately retained in projection. Entire native leaderboard panel, no cross-source join.",
+      "retrieved_bytes": 4431,
+      "attribution": "Source: surgehq.ai"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "round8-almanac-45fcd315b06e6375",
+        "name": "GPT-6.3 Astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "value": 20.7,
+      "source_id": "surge-native",
+      "evaluation_date": null,
+      "source_model_name": "GPT 6.3 Astra (Max reasoning)",
+      "source_raw_configuration": {
+        "source_brand": "GPT",
+        "source_variant_and_reasoning": "6.3 Astra (Max reasoning)",
+        "reasoning": "Max reasoning"
+      },
+      "protocol": {
+        "harness": "Surge AI publisher evaluation; implementation not disclosed in score panel",
+        "split": "DAYJOB: Tax native leaderboard panel",
+        "tool_access": "Publisher evaluation settings; undisclosed in score panel",
+        "budget": "Max reasoning"
+      }
+    },
+    {
+      "model": {
+        "id": "round8-almanac-efddc742eee0b51a",
+        "name": "Claude Fable 5.2",
+        "provider": "Anthropic",
+        "reasoning_effort": "max"
+      },
+      "value": 15.6,
+      "source_id": "surge-native",
+      "evaluation_date": null,
+      "source_model_name": "Claude Fable 5.2 (Adaptive/Max)",
+      "source_raw_configuration": {
+        "source_brand": "Claude",
+        "source_variant_and_reasoning": "Fable 5.2 (Adaptive/Max)",
+        "reasoning": "Adaptive/Max"
+      },
+      "protocol": {
+        "harness": "Surge AI publisher evaluation; implementation not disclosed in score panel",
+        "split": "DAYJOB: Tax native leaderboard panel",
+        "tool_access": "Publisher evaluation settings; undisclosed in score panel",
+        "budget": "Adaptive/Max"
+      }
+    },
+    {
+      "model": {
+        "id": "round8-almanac-bee36f2a9ba9fdc1",
+        "name": "Gemini 4 Neon",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "value": 12.8,
+      "source_id": "surge-native",
+      "evaluation_date": null,
+      "source_model_name": "Gemini 4 Neon (High reasoning)",
+      "source_raw_configuration": {
+        "source_brand": "Gemini",
+        "source_variant_and_reasoning": "4 Neon (High reasoning)",
+        "reasoning": "High reasoning"
+      },
+      "protocol": {
+        "harness": "Surge AI publisher evaluation; implementation not disclosed in score panel",
+        "split": "DAYJOB: Tax native leaderboard panel",
+        "tool_access": "Publisher evaluation settings; undisclosed in score panel",
+        "budget": "High reasoning"
+      }
+    },
+    {
+      "model": {
+        "id": "round8-almanac-f23fa1bcd09ed473",
+        "name": "Claude Sonnet 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "max"
+      },
+      "value": 10.8,
+      "source_id": "surge-native",
+      "evaluation_date": null,
+      "source_model_name": "Claude Sonnet 5.5 (Adaptive/Max)",
+      "source_raw_configuration": {
+        "source_brand": "Claude",
+        "source_variant_and_reasoning": "Sonnet 5.5 (Adaptive/Max)",
+        "reasoning": "Adaptive/Max"
+      },
+      "protocol": {
+        "harness": "Surge AI publisher evaluation; implementation not disclosed in score panel",
+        "split": "DAYJOB: Tax native leaderboard panel",
+        "tool_access": "Publisher evaluation settings; undisclosed in score panel",
+        "budget": "Adaptive/Max"
+      }
+    },
+    {
+      "model": {
+        "id": "round8-almanac-7a939f8ab646b5bb",
+        "name": "Claude Opus 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "max"
+      },
+      "value": 9.2,
+      "source_id": "surge-native",
+      "evaluation_date": null,
+      "source_model_name": "Claude Opus 5.5 (Adaptive/Max)",
+      "source_raw_configuration": {
+        "source_brand": "Claude",
+        "source_variant_and_reasoning": "Opus 5.5 (Adaptive/Max)",
+        "reasoning": "Adaptive/Max"
+      },
+      "protocol": {
+        "harness": "Surge AI publisher evaluation; implementation not disclosed in score panel",
+        "split": "DAYJOB: Tax native leaderboard panel",
+        "tool_access": "Publisher evaluation settings; undisclosed in score panel",
+        "budget": "Adaptive/Max"
+      }
+    },
+    {
+      "model": {
+        "id": "round8-almanac-b105cb58a041bc40",
+        "name": "GPT-6.2 Astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "value": 9.2,
+      "source_id": "surge-native",
+      "evaluation_date": null,
+      "source_model_name": "GPT 6.2 Astra (Max reasoning)",
+      "source_raw_configuration": {
+        "source_brand": "GPT",
+        "source_variant_and_reasoning": "6.2 Astra (Max reasoning)",
+        "reasoning": "Max reasoning"
+      },
+      "protocol": {
+        "harness": "Surge AI publisher evaluation; implementation not disclosed in score panel",
+        "split": "DAYJOB: Tax native leaderboard panel",
+        "tool_access": "Publisher evaluation settings; undisclosed in score panel",
+        "budget": "Max reasoning"
+      }
+    },
+    {
+      "model": {
+        "id": "round8-almanac-43f941b8a9b77c83",
+        "name": "Qwen4 Max",
+        "provider": "Alibaba",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 8.8,
+      "source_id": "surge-native",
+      "evaluation_date": null,
+      "source_model_name": "Qwen 4 Max (xHigh reasoning)",
+      "source_raw_configuration": {
+        "source_brand": "Qwen",
+        "source_variant_and_reasoning": "4 Max (xHigh reasoning)",
+        "reasoning": "xHigh reasoning"
+      },
+      "protocol": {
+        "harness": "Surge AI publisher evaluation; implementation not disclosed in score panel",
+        "split": "DAYJOB: Tax native leaderboard panel",
+        "tool_access": "Publisher evaluation settings; undisclosed in score panel",
+        "budget": "xHigh reasoning"
+      }
+    },
+    {
+      "model": {
+        "id": "round8-almanac-d1c2a60307a3545b",
+        "name": "Grok 4.7",
+        "provider": "xAI",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 5.0,
+      "source_id": "surge-native",
+      "evaluation_date": null,
+      "source_model_name": "Grok 4.7 (xHigh reasoning)",
+      "source_raw_configuration": {
+        "source_brand": "Grok",
+        "source_variant_and_reasoning": "4.7 (xHigh reasoning)",
+        "reasoning": "xHigh reasoning"
+      },
+      "protocol": {
+        "harness": "Surge AI publisher evaluation; implementation not disclosed in score panel",
+        "split": "DAYJOB: Tax native leaderboard panel",
+        "tool_access": "Publisher evaluation settings; undisclosed in score panel",
+        "budget": "xHigh reasoning"
+      }
+    },
+    {
+      "model": {
+        "id": "round8-almanac-e6f80beec5fcae6a",
+        "name": "Gemini 4 Carbon",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "value": 4.8,
+      "source_id": "surge-native",
+      "evaluation_date": null,
+      "source_model_name": "Gemini 4 Carbon (High reasoning)",
+      "source_raw_configuration": {
+        "source_brand": "Gemini",
+        "source_variant_and_reasoning": "4 Carbon (High reasoning)",
+        "reasoning": "High reasoning"
+      },
+      "protocol": {
+        "harness": "Surge AI publisher evaluation; implementation not disclosed in score panel",
+        "split": "DAYJOB: Tax native leaderboard panel",
+        "tool_access": "Publisher evaluation settings; undisclosed in score panel",
+        "budget": "High reasoning"
+      }
+    },
+    {
+      "model": {
+        "id": "round8-almanac-c4df8983bf911057",
+        "name": "GPT-6.2 Sol",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "value": 4.8,
+      "source_id": "surge-native",
+      "evaluation_date": null,
+      "source_model_name": "GPT 6.2 Sol (Max reasoning)",
+      "source_raw_configuration": {
+        "source_brand": "GPT",
+        "source_variant_and_reasoning": "6.2 Sol (Max reasoning)",
+        "reasoning": "Max reasoning"
+      },
+      "protocol": {
+        "harness": "Surge AI publisher evaluation; implementation not disclosed in score panel",
+        "split": "DAYJOB: Tax native leaderboard panel",
+        "tool_access": "Publisher evaluation settings; undisclosed in score panel",
+        "budget": "Max reasoning"
+      }
+    },
+    {
+      "model": {
+        "id": "round8-almanac-af31f8b060a4721b",
+        "name": "Gemini 4 Hydrogen",
+        "provider": "Google",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 3.6,
+      "source_id": "surge-native",
+      "evaluation_date": null,
+      "source_model_name": "Gemini 4 Hydrogen (xHigh reasoning)",
+      "source_raw_configuration": {
+        "source_brand": "Gemini",
+        "source_variant_and_reasoning": "4 Hydrogen (xHigh reasoning)",
+        "reasoning": "xHigh reasoning"
+      },
+      "protocol": {
+        "harness": "Surge AI publisher evaluation; implementation not disclosed in score panel",
+        "split": "DAYJOB: Tax native leaderboard panel",
+        "tool_access": "Publisher evaluation settings; undisclosed in score panel",
+        "budget": "xHigh reasoning"
+      }
+    },
+    {
+      "model": {
+        "id": "round8-almanac-2a456e420c6b6491",
+        "name": "Gemini 4 Argon",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "value": 3.2,
+      "source_id": "surge-native",
+      "evaluation_date": null,
+      "source_model_name": "Gemini 4 Argon (High reasoning)",
+      "source_raw_configuration": {
+        "source_brand": "Gemini",
+        "source_variant_and_reasoning": "4 Argon (High reasoning)",
+        "reasoning": "High reasoning"
+      },
+      "protocol": {
+        "harness": "Surge AI publisher evaluation; implementation not disclosed in score panel",
+        "split": "DAYJOB: Tax native leaderboard panel",
+        "tool_access": "Publisher evaluation settings; undisclosed in score panel",
+        "budget": "High reasoning"
+      }
+    },
+    {
+      "model": {
+        "id": "round8-almanac-865b84ce5a46af40",
+        "name": "DeepSeek V4.1 Flash 1214",
+        "provider": "DeepSeek",
+        "reasoning_effort": "max"
+      },
+      "value": 2.7,
+      "source_id": "surge-native",
+      "evaluation_date": null,
+      "source_model_name": "DeepSeek V4.1 Flash 1214 (Max reasoning)",
+      "source_raw_configuration": {
+        "source_brand": "DeepSeek",
+        "source_variant_and_reasoning": "V4.1 Flash 1214 (Max reasoning)",
+        "reasoning": "Max reasoning"
+      },
+      "protocol": {
+        "harness": "Surge AI publisher evaluation; implementation not disclosed in score panel",
+        "split": "DAYJOB: Tax native leaderboard panel",
+        "tool_access": "Publisher evaluation settings; undisclosed in score panel",
+        "budget": "Max reasoning"
+      }
+    },
+    {
+      "model": {
+        "id": "round8-almanac-fc6e1f6f495c659c",
+        "name": "Kimi K3.1 Pro",
+        "provider": "Kimi",
+        "reasoning_effort": "max"
+      },
+      "value": 1.6,
+      "source_id": "surge-native",
+      "evaluation_date": null,
+      "source_model_name": "Kimi K3.1 Pro (Max reasoning)",
+      "source_raw_configuration": {
+        "source_brand": "Kimi",
+        "source_variant_and_reasoning": "K3.1 Pro (Max reasoning)",
+        "reasoning": "Max reasoning"
+      },
+      "protocol": {
+        "harness": "Surge AI publisher evaluation; implementation not disclosed in score panel",
+        "split": "DAYJOB: Tax native leaderboard panel",
+        "tool_access": "Publisher evaluation settings; undisclosed in score panel",
+        "budget": "Max reasoning"
+      }
+    },
+    {
+      "model": {
+        "id": "round8-almanac-fd9c26579dab87b7",
+        "name": "Tencent Hy4",
+        "provider": "Tencent",
+        "reasoning_effort": "high"
+      },
+      "value": 1.6,
+      "source_id": "surge-native",
+      "evaluation_date": null,
+      "source_model_name": "Hy Hy4 (High reasoning)",
+      "source_raw_configuration": {
+        "source_brand": "Hy",
+        "source_variant_and_reasoning": "Hy4 (High reasoning)",
+        "reasoning": "High reasoning"
+      },
+      "protocol": {
+        "harness": "Surge AI publisher evaluation; implementation not disclosed in score panel",
+        "split": "DAYJOB: Tax native leaderboard panel",
+        "tool_access": "Publisher evaluation settings; undisclosed in score panel",
+        "budget": "High reasoning"
+      }
+    },
+    {
+      "model": {
+        "id": "round8-almanac-1f4e80421a7acf1d",
+        "name": "Gemini 3.8 Flash",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "value": 0.8,
+      "source_id": "surge-native",
+      "evaluation_date": null,
+      "source_model_name": "Gemini 3.8 Flash (High reasoning)",
+      "source_raw_configuration": {
+        "source_brand": "Gemini",
+        "source_variant_and_reasoning": "3.8 Flash (High reasoning)",
+        "reasoning": "High reasoning"
+      },
+      "protocol": {
+        "harness": "Surge AI publisher evaluation; implementation not disclosed in score panel",
+        "split": "DAYJOB: Tax native leaderboard panel",
+        "tool_access": "Publisher evaluation settings; undisclosed in score panel",
+        "budget": "High reasoning"
+      }
+    },
+    {
+      "model": {
+        "id": "round8-almanac-67260be413aa42e4",
+        "name": "Inkling 2 Small",
+        "provider": "Thinking Machines",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 0.7,
+      "source_id": "surge-native",
+      "evaluation_date": null,
+      "source_model_name": "Inkling 2 Small (xHigh reasoning)",
+      "source_raw_configuration": {
+        "source_brand": "Inkling",
+        "source_variant_and_reasoning": "2 Small (xHigh reasoning)",
+        "reasoning": "xHigh reasoning"
+      },
+      "protocol": {
+        "harness": "Surge AI publisher evaluation; implementation not disclosed in score panel",
+        "split": "DAYJOB: Tax native leaderboard panel",
+        "tool_access": "Publisher evaluation settings; undisclosed in score panel",
+        "budget": "xHigh reasoning"
+      }
+    },
+    {
+      "model": {
+        "id": "round8-almanac-a545c2ee9f676da1",
+        "name": "Mistral Large 4",
+        "provider": "Mistral",
+        "reasoning_effort": "high"
+      },
+      "value": 0.0,
+      "source_id": "surge-native",
+      "evaluation_date": null,
+      "source_model_name": "Mistral Large 4 (High reasoning)",
+      "source_raw_configuration": {
+        "source_brand": "Mistral",
+        "source_variant_and_reasoning": "Large 4 (High reasoning)",
+        "reasoning": "High reasoning"
+      },
+      "protocol": {
+        "harness": "Surge AI publisher evaluation; implementation not disclosed in score panel",
+        "split": "DAYJOB: Tax native leaderboard panel",
+        "tool_access": "Publisher evaluation settings; undisclosed in score panel",
+        "budget": "High reasoning"
+      }
+    },
+    {
+      "model": {
+        "id": "round8-almanac-0fd973ee7b7ca490",
+        "name": "GLM-5.4",
+        "provider": "Z.ai",
+        "reasoning_effort": "max"
+      },
+      "value": 0.0,
+      "source_id": "surge-native",
+      "evaluation_date": null,
+      "source_model_name": "GLM 5.4 (Max reasoning)",
+      "source_raw_configuration": {
+        "source_brand": "GLM",
+        "source_variant_and_reasoning": "5.4 (Max reasoning)",
+        "reasoning": "Max reasoning"
+      },
+      "protocol": {
+        "harness": "Surge AI publisher evaluation; implementation not disclosed in score panel",
+        "split": "DAYJOB: Tax native leaderboard panel",
+        "tool_access": "Publisher evaluation settings; undisclosed in score panel",
+        "budget": "Max reasoning"
+      }
+    }
+  ]
+}

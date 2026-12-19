@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "slug": "i-love-gpt",
+  "title": "I love GPT",
+  "author": "yuema137",
+  "description": "GPT-6.3 Astra first and GPT-6.2 Sol second; the other six left free.",
+  "built_with": "ranking",
+  "catalog_sha256": "fa270db8db26387d6d51ad1b2fe32355350939f76e4e193b67e593fbf2718eff",
+  "models": [
+    "published-a0fb6b029b2c0f257b31",
+    "published-6a7ce749c955719813de",
+    "published-7d68dbf5202fc644e080",
+    "published-232b8dc4609172946316",
+    "published-25c5033f41e1f564684f",
+    "published-3e515fd9937470dce771",
+    "published-ad793310e2c1352d02e6",
+    "published-41fa2380c6e1d67e2807"
+  ],
+  "weights": [
+    {
+      "benchmark_id": "full50-ai-decathlon-timed",
+      "weight_percent": 25
+    },
+    {
+      "benchmark_id": "stealthmark-ground-truth-v1-10-1",
+      "weight_percent": 20
+    },
+    {
+      "benchmark_id": "reversebench-v4-audited-exposure",
+      "weight_percent": 20
+    },
+    {
+      "benchmark_id": "frontiermemory-v1-2-task-opus-medium",
+      "weight_percent": 5
+    },
+    {
+      "benchmark_id": "full8-kombai-design-creativity-native",
+      "weight_percent": 25
+    },
+    {
+      "benchmark_id": "ramen-bench-community-current-cohort",
+      "weight_percent": 5
+    }
+  ],
+  "ranking": [
+    "published-a0fb6b029b2c0f257b31",
+    "published-6a7ce749c955719813de",
+    "published-232b8dc4609172946316",
+    "published-7d68dbf5202fc644e080",
+    "published-25c5033f41e1f564684f",
+    "published-3e515fd9937470dce771",
+    "published-41fa2380c6e1d67e2807",
+    "published-ad793310e2c1352d02e6"
+  ]
+}

@@ -1,0 +1,392 @@
+{
+  "schema_version": 1,
+  "id": "round4-multimodal-proving-ground-v2-official",
+  "family_id": "stonelabs-model-proving-ground",
+  "name": "Stonelabs Model Proving Ground V2 — Official full battery",
+  "version": "v2.0; source updated2026-12-19T01:14:45Z",
+  "description": "Creator-published scores for the same nine-testV2battery of visual coding,3Dgames,animation,interactivepages and collaboration. All21ranked models have9/9numeric test records, including eight exact defaults. Scores are the source official whole-battery grades outof100, not collector recomputations. Two unfinished models are retained as missing in raw metadata and excluded from score rows. One family covers all tests and versions. Static landing methodology has another test lineup; this card binds to the explicitV2.0export and discloses that discrepancy.",
+  "category": "Visual coding and interactive applications",
+  "homepage": "https://bench.stonelabs.app/",
+  "status": "collected",
+  "metric": {
+    "name": "Source official whole-battery grade",
+    "unit": "points",
+    "higher_is_better": true,
+    "min": 0,
+    "max": 100
+  },
+  "activity": {
+    "date": "2026-12-19",
+    "evidence_url": "https://bench.stonelabs.app/board.json",
+    "kind": "Primary export updated timestamp for the board revision; individual evaluation dates remain undisclosed"
+  },
+  "sources": [
+    {
+      "id": "primary-board",
+      "url": "https://bench.stonelabs.app/board.json",
+      "retrieved_at": "2026-12-19T08:30:03.582098+00:00",
+      "license": "unknown",
+      "source_sha256": "23063b83912d67e766334eea4a7f0955b168a2d29b1b8a6ad7cdb818ede98116",
+      "snapshot_kind": "All23model identities/completion states and numeric aggregate/test scores; no prompts, builds or solutions",
+      "retrieved_bytes": 12842,
+      "attribution": "Source: bench.stonelabs.app"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "stonelabs-90ade9218466",
+        "name": "GPT-6.3 Astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "value": 92,
+      "source_id": "primary-board",
+      "evaluation_date": null,
+      "source_model_id": "9100049",
+      "source_model_slug": "gpt-6-3-astra",
+      "reported_test_count": 9,
+      "assigned_test_count": 9,
+      "source_generation_route": "openrouter",
+      "protocol": {
+        "harness": "Stonelabs Model Proving Ground V2; source generation route openrouter",
+        "split": "Same9sourceV2testIDs in board.json; fullbattery",
+        "tool_access": "Source model-generated standalone interactive/visual artifacts; detailed generation tools not separately disclosed",
+        "budget": "Temperature0; literal source reasoning label max; exact token and time limits undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "stonelabs-9b6787408e15",
+        "name": "Gemini 4 Neon",
+        "provider": "Google",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 88,
+      "source_id": "primary-board",
+      "evaluation_date": null,
+      "source_model_id": "9100040",
+      "source_model_slug": "gemini-4-neon",
+      "reported_test_count": 9,
+      "assigned_test_count": 9,
+      "source_generation_route": "openrouter",
+      "protocol": {
+        "harness": "Stonelabs Model Proving Ground V2; source generation route openrouter",
+        "split": "Same9sourceV2testIDs in board.json; fullbattery",
+        "tool_access": "Source model-generated standalone interactive/visual artifacts; detailed generation tools not separately disclosed",
+        "budget": "Temperature0; literal source reasoning label xhigh; exact token and time limits undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "stonelabs-42fef90ed1f1",
+        "name": "Gemini 4 Carbon",
+        "provider": "Google",
+        "reasoning_effort": "max"
+      },
+      "value": 86,
+      "source_id": "primary-board",
+      "evaluation_date": null,
+      "source_model_id": "9100034",
+      "source_model_slug": "gemini-4-carbon",
+      "reported_test_count": 9,
+      "assigned_test_count": 9,
+      "source_generation_route": "openrouter",
+      "protocol": {
+        "harness": "Stonelabs Model Proving Ground V2; source generation route openrouter",
+        "split": "Same9sourceV2testIDs in board.json; fullbattery",
+        "tool_access": "Source model-generated standalone interactive/visual artifacts; detailed generation tools not separately disclosed",
+        "budget": "Temperature0; literal source reasoning label max; exact token and time limits undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "stonelabs-db91c653f5fd",
+        "name": "Claude Opus 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "max"
+      },
+      "value": 85,
+      "source_id": "primary-board",
+      "evaluation_date": null,
+      "source_model_id": "9100007",
+      "source_model_slug": "claude-opus-5-5",
+      "reported_test_count": 9,
+      "assigned_test_count": 9,
+      "source_generation_route": "openrouter",
+      "protocol": {
+        "harness": "Stonelabs Model Proving Ground V2; source generation route openrouter",
+        "split": "Same9sourceV2testIDs in board.json; fullbattery",
+        "tool_access": "Source model-generated standalone interactive/visual artifacts; detailed generation tools not separately disclosed",
+        "budget": "Temperature0; literal source reasoning label max; exact token and time limits undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "stonelabs-c541848c147d",
+        "name": "Claude Fable 5.2",
+        "provider": "Anthropic",
+        "reasoning_effort": "max"
+      },
+      "value": 83,
+      "source_id": "primary-board",
+      "evaluation_date": null,
+      "source_model_id": "9100033",
+      "source_model_slug": "claude-fable-5-2",
+      "reported_test_count": 9,
+      "assigned_test_count": 9,
+      "source_generation_route": "openrouter",
+      "protocol": {
+        "harness": "Stonelabs Model Proving Ground V2; source generation route openrouter",
+        "split": "Same9sourceV2testIDs in board.json; fullbattery",
+        "tool_access": "Source model-generated standalone interactive/visual artifacts; detailed generation tools not separately disclosed",
+        "budget": "Temperature0; literal source reasoning label max; exact token and time limits undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "stonelabs-700bef9d3e4d",
+        "name": "Gemini 4 Hydrogen",
+        "provider": "Google",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 81,
+      "source_id": "primary-board",
+      "evaluation_date": null,
+      "source_model_id": "9100036",
+      "source_model_slug": "gemini-4-hydrogen",
+      "reported_test_count": 9,
+      "assigned_test_count": 9,
+      "source_generation_route": "openrouter",
+      "protocol": {
+        "harness": "Stonelabs Model Proving Ground V2; source generation route openrouter",
+        "split": "Same9sourceV2testIDs in board.json; fullbattery",
+        "tool_access": "Source model-generated standalone interactive/visual artifacts; detailed generation tools not separately disclosed",
+        "budget": "Temperature0; literal source reasoning label xhigh; exact token and time limits undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "stonelabs-68f54aa23851",
+        "name": "Claude Sonnet 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "max"
+      },
+      "value": 79,
+      "source_id": "primary-board",
+      "evaluation_date": null,
+      "source_model_id": "9100012",
+      "source_model_slug": "claude-sonnet-5-5",
+      "reported_test_count": 9,
+      "assigned_test_count": 9,
+      "source_generation_route": "openrouter",
+      "protocol": {
+        "harness": "Stonelabs Model Proving Ground V2; source generation route openrouter",
+        "split": "Same9sourceV2testIDs in board.json; fullbattery",
+        "tool_access": "Source model-generated standalone interactive/visual artifacts; detailed generation tools not separately disclosed",
+        "budget": "Temperature0; literal source reasoning label max; exact token and time limits undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "stonelabs-793e4d8b160a",
+        "name": "Muse Ember 1.1",
+        "provider": "Meta",
+        "reasoning_effort": "max"
+      },
+      "value": 77,
+      "source_id": "primary-board",
+      "evaluation_date": null,
+      "source_model_id": "9100048",
+      "source_model_slug": "muse-ember-1-1",
+      "reported_test_count": 9,
+      "assigned_test_count": 9,
+      "source_generation_route": "openrouter",
+      "protocol": {
+        "harness": "Stonelabs Model Proving Ground V2; source generation route openrouter",
+        "split": "Same9sourceV2testIDs in board.json; fullbattery",
+        "tool_access": "Source model-generated standalone interactive/visual artifacts; detailed generation tools not separately disclosed",
+        "budget": "Temperature0; literal source reasoning label max; exact token and time limits undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "stonelabs-358a48e1fbef",
+        "name": "MiniMax M4",
+        "provider": "MiniMax",
+        "reasoning_effort": "max"
+      },
+      "value": 76,
+      "source_id": "primary-board",
+      "evaluation_date": null,
+      "source_model_id": "9100046",
+      "source_model_slug": "minimax-m4",
+      "reported_test_count": 9,
+      "assigned_test_count": 9,
+      "source_generation_route": "openrouter",
+      "protocol": {
+        "harness": "Stonelabs Model Proving Ground V2; source generation route openrouter",
+        "split": "Same9sourceV2testIDs in board.json; fullbattery",
+        "tool_access": "Source model-generated standalone interactive/visual artifacts; detailed generation tools not separately disclosed",
+        "budget": "Temperature0; literal source reasoning label max; exact token and time limits undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "stonelabs-f1dae1c15002",
+        "name": "GPT-6.2 Sol",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "value": 75,
+      "source_id": "primary-board",
+      "evaluation_date": null,
+      "source_model_id": "9100039",
+      "source_model_slug": "gpt-6-2-sol",
+      "reported_test_count": 9,
+      "assigned_test_count": 9,
+      "source_generation_route": "openrouter",
+      "protocol": {
+        "harness": "Stonelabs Model Proving Ground V2; source generation route openrouter",
+        "split": "Same9sourceV2testIDs in board.json; fullbattery",
+        "tool_access": "Source model-generated standalone interactive/visual artifacts; detailed generation tools not separately disclosed",
+        "budget": "Temperature0; literal source reasoning label max; exact token and time limits undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "stonelabs-3d9ba7fa0205",
+        "name": "GLM 5.4",
+        "provider": "Z.ai",
+        "reasoning_effort": "max"
+      },
+      "value": 75,
+      "source_id": "primary-board",
+      "evaluation_date": null,
+      "source_model_id": "9100042",
+      "source_model_slug": "glm-5-4",
+      "reported_test_count": 9,
+      "assigned_test_count": 9,
+      "source_generation_route": "zai",
+      "protocol": {
+        "harness": "Stonelabs Model Proving Ground V2; source generation route zai",
+        "split": "Same9sourceV2testIDs in board.json; fullbattery",
+        "tool_access": "Source model-generated standalone interactive/visual artifacts; detailed generation tools not separately disclosed",
+        "budget": "Temperature0; literal source reasoning label max; exact token and time limits undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "stonelabs-5a798cb72c78",
+        "name": "GPT-6.2 Astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "value": 74,
+      "source_id": "primary-board",
+      "evaluation_date": null,
+      "source_model_id": "9100038",
+      "source_model_slug": "gpt-6-2-astra",
+      "reported_test_count": 9,
+      "assigned_test_count": 9,
+      "source_generation_route": "openrouter",
+      "protocol": {
+        "harness": "Stonelabs Model Proving Ground V2; source generation route openrouter",
+        "split": "Same9sourceV2testIDs in board.json; fullbattery",
+        "tool_access": "Source model-generated standalone interactive/visual artifacts; detailed generation tools not separately disclosed",
+        "budget": "Temperature0; literal source reasoning label max; exact token and time limits undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "stonelabs-b2395b7ebf28",
+        "name": "DeepSeek V4.1 Flash 1214",
+        "provider": "DeepSeek",
+        "reasoning_effort": "max"
+      },
+      "value": 68,
+      "source_id": "primary-board",
+      "evaluation_date": null,
+      "source_model_id": "9100050",
+      "source_model_slug": "deepseek-v4-1-flash-1214",
+      "reported_test_count": 9,
+      "assigned_test_count": 9,
+      "source_generation_route": "openrouter",
+      "protocol": {
+        "harness": "Stonelabs Model Proving Ground V2; source generation route openrouter",
+        "split": "Same9sourceV2testIDs in board.json; fullbattery",
+        "tool_access": "Source model-generated standalone interactive/visual artifacts; detailed generation tools not separately disclosed",
+        "budget": "Temperature0; literal source reasoning label max; exact token and time limits undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "stonelabs-347b7cd5e81c",
+        "name": "Qwen4 Max",
+        "provider": "Qwen",
+        "reasoning_effort": "max"
+      },
+      "value": 66,
+      "source_id": "primary-board",
+      "evaluation_date": null,
+      "source_model_id": "9100037",
+      "source_model_slug": "qwen4-max",
+      "reported_test_count": 9,
+      "assigned_test_count": 9,
+      "source_generation_route": "openrouter",
+      "protocol": {
+        "harness": "Stonelabs Model Proving Ground V2; source generation route openrouter",
+        "split": "Same9sourceV2testIDs in board.json; fullbattery",
+        "tool_access": "Source model-generated standalone interactive/visual artifacts; detailed generation tools not separately disclosed",
+        "budget": "Temperature0; literal source reasoning label max; exact token and time limits undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "stonelabs-22926c1a8cbb",
+        "name": "Kimi K3.1 Pro",
+        "provider": "MoonshotAI",
+        "reasoning_effort": "max"
+      },
+      "value": 65,
+      "source_id": "primary-board",
+      "evaluation_date": null,
+      "source_model_id": "9100029",
+      "source_model_slug": "kimi-k3-1-pro",
+      "reported_test_count": 9,
+      "assigned_test_count": 9,
+      "source_generation_route": "openrouter",
+      "protocol": {
+        "harness": "Stonelabs Model Proving Ground V2; source generation route openrouter",
+        "split": "Same9sourceV2testIDs in board.json; fullbattery",
+        "tool_access": "Source model-generated standalone interactive/visual artifacts; detailed generation tools not separately disclosed",
+        "budget": "Temperature0; literal source reasoning label max; exact token and time limits undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "stonelabs-7e68ce7933b8",
+        "name": "Qwen4 35B A3B",
+        "provider": "Qwen",
+        "reasoning_effort": "max"
+      },
+      "value": 61,
+      "source_id": "primary-board",
+      "evaluation_date": null,
+      "source_model_id": "9100047",
+      "source_model_slug": "qwen4-35b-a3b",
+      "reported_test_count": 9,
+      "assigned_test_count": 9,
+      "source_generation_route": "openrouter",
+      "protocol": {
+        "harness": "Stonelabs Model Proving Ground V2; source generation route openrouter",
+        "split": "Same9sourceV2testIDs in board.json; fullbattery",
+        "tool_access": "Source model-generated standalone interactive/visual artifacts; detailed generation tools not separately disclosed",
+        "budget": "Temperature0; literal source reasoning label max; exact token and time limits undisclosed"
+      }
+    }
+  ],
+  "methodology_discrepancy": "Static landing methodology names a different nine-test lineup and nonuniform weights. The v2.0board export instead explicitly lists the same nineV2testIDs for every row and all weights1. The frontend displays source official score, not a collector-computed mean. This card binds to the explicitv2.0export and preserves the officialaggregate without asserting it is the arithmeticmean or importing otherbatteryversions.",
+  "sample_size_caveat": "Nine fixed tasks, one source test battery; narrow sample and editorial craft ratings limit generalization. No uncertainty intervals are published.",
+  "family_deduplication": "Onefamily across all nine tests, protocols, versions and mirrors; no individual task counted as an independent benchmark."
+}

@@ -1,0 +1,1103 @@
+{
+  "schema_version": 1,
+  "id": "tonebench-writing-score-dec2026",
+  "family_id": "tonebench",
+  "name": "ToneBench — Towards AI Writing Benchmark",
+  "version": "10-script four-judge board generated 2026-12-14 23:14 UTC",
+  "description": "Closed-book educational YouTube script generation from the same ten briefs and research packets, measured against a creator-specific editorial reference. Writing Score combines nine fixed weighted writing criteria on the publisher-defined 0–100 scale. One benchmark family; component criteria are not counted separately.",
+  "category": "Writing / long-form script generation",
+  "homepage": "https://benchmark.towardsai.com/",
+  "status": "collected",
+  "metric": {
+    "name": "writing_score",
+    "unit": "points",
+    "higher_is_better": true,
+    "min": 0,
+    "max": 100
+  },
+  "activity": {
+    "date": "2026-12-14",
+    "evidence_url": "https://benchmark.towardsai.com/methodology.html",
+    "kind": "official_author_board_update"
+  },
+  "sources": [
+    {
+      "id": "tonebench-primary-dec14",
+      "url": "https://benchmark.towardsai.com/data/leaderboard.js?v=20261215041827-8cb3d795",
+      "retrieved_at": "2026-12-19T06:54:56.360896+00:00",
+      "license": "unknown; source site terms apply",
+      "source_sha256": "1e2c8c67978ae27953a11c82bea385a295ac6e3f3bb6cfa5309dd017cde1e37a",
+      "retrieved_bytes": 1383795,
+      "attribution": "Source: benchmark.towardsai.com"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "tonebench-config-568431ac35fe76b143ac",
+        "name": "GPT-6.3 Astra (medium)",
+        "provider": "OpenAI",
+        "reasoning_effort": "medium"
+      },
+      "value": 85.26,
+      "source_id": "tonebench-primary-dec14",
+      "evaluation_date": "2026-12-14",
+      "protocol": {
+        "harness": "ToneBench closed-book generation; four-lab blind judge panel with own-lab exclusion",
+        "split": "All ten fixed production script briefs",
+        "tool_access": "None; same prompt and research packet",
+        "budget": "Five independent drafts per script per configuration",
+        "effort_status": "source_published",
+        "serving_fallback": "Source-native route; no AA DefaultFallback claim"
+      },
+      "source_configuration": {
+        "source_checkpoint": "GPT-6.3 Astra",
+        "source_api_model_id": "gpt-6.3-astra",
+        "provider_route": "codex",
+        "reasoning_effort": "medium",
+        "source_display": "GPT-6.3 Astra (medium)",
+        "source_provenance": {
+          "endpoint_url": "https://platform.openai.com/docs/models",
+          "first_run": "2026-12-14",
+          "last_run": "2026-12-14",
+          "model_id": "gpt-6.3-astra",
+          "provider": "codex",
+          "reasoning_effort": "medium",
+          "thinking": null
+        },
+        "n_runs": 5,
+        "current_complete": true,
+        "generation_revision": "2026-11-r5-closed-book-persona-facts",
+        "judge_revision": "2026-11-r7-people-rubric-four-seats",
+        "weights_sha": "0bb7862dd2c4"
+      },
+      "source_caveat": "Creator-specific educational-script rubric; ten briefs, five drafts each. Published absolute Writing Score retained. Score fingerprints and native provider settings remain in raw source."
+    },
+    {
+      "model": {
+        "id": "tonebench-config-908ce3e016bc07bb18b8",
+        "name": "GPT-6.3 Astra (max)",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "value": 85.62,
+      "source_id": "tonebench-primary-dec14",
+      "evaluation_date": "2026-12-14",
+      "protocol": {
+        "harness": "ToneBench closed-book generation; four-lab blind judge panel with own-lab exclusion",
+        "split": "All ten fixed production script briefs",
+        "tool_access": "None; same prompt and research packet",
+        "budget": "Five independent drafts per script per configuration",
+        "effort_status": "source_published",
+        "serving_fallback": "Source-native route; no AA DefaultFallback claim"
+      },
+      "source_configuration": {
+        "source_checkpoint": "GPT-6.3 Astra",
+        "source_api_model_id": "gpt-6.3-astra",
+        "provider_route": "codex",
+        "reasoning_effort": "max",
+        "source_display": "GPT-6.3 Astra (max)",
+        "source_provenance": {
+          "endpoint_url": "https://platform.openai.com/docs/models",
+          "first_run": "2026-12-14",
+          "last_run": "2026-12-14",
+          "model_id": "gpt-6.3-astra",
+          "provider": "codex",
+          "reasoning_effort": "max",
+          "thinking": null
+        },
+        "n_runs": 5,
+        "current_complete": true,
+        "generation_revision": "2026-11-r5-closed-book-persona-facts",
+        "judge_revision": "2026-11-r7-people-rubric-four-seats",
+        "weights_sha": "0bb7862dd2c4"
+      },
+      "source_caveat": "Creator-specific educational-script rubric; ten briefs, five drafts each. Published absolute Writing Score retained. Score fingerprints and native provider settings remain in raw source."
+    },
+    {
+      "model": {
+        "id": "tonebench-config-1666a9b7dbcc16313484",
+        "name": "Claude Fable 5.2 (max effort)",
+        "provider": "Anthropic",
+        "reasoning_effort": "max"
+      },
+      "value": 84.78,
+      "source_id": "tonebench-primary-dec14",
+      "evaluation_date": "2026-11-28",
+      "protocol": {
+        "harness": "ToneBench closed-book generation; four-lab blind judge panel with own-lab exclusion",
+        "split": "All ten fixed production script briefs",
+        "tool_access": "None; same prompt and research packet",
+        "budget": "Five independent drafts per script per configuration",
+        "effort_status": "source_published",
+        "serving_fallback": "Source-native route; no AA DefaultFallback claim"
+      },
+      "source_configuration": {
+        "source_checkpoint": "Claude Fable 5.2",
+        "source_api_model_id": "claude-fable-5-2",
+        "provider_route": "claude-code",
+        "reasoning_effort": "max",
+        "source_display": "Claude Fable 5.2 (max effort)",
+        "source_provenance": {
+          "endpoint_url": null,
+          "first_run": "2026-11-28",
+          "last_run": "2026-11-28",
+          "model_id": "claude-fable-5-2",
+          "provider": "claude-code",
+          "reasoning_effort": "max",
+          "thinking": null
+        },
+        "n_runs": 5,
+        "current_complete": true,
+        "generation_revision": "2026-11-r5-closed-book-persona-facts",
+        "judge_revision": "2026-11-r7-people-rubric-four-seats",
+        "weights_sha": "0bb7862dd2c4"
+      },
+      "source_caveat": "Creator-specific educational-script rubric; ten briefs, five drafts each. Published absolute Writing Score retained. Score fingerprints and native provider settings remain in raw source."
+    },
+    {
+      "model": {
+        "id": "tonebench-config-41b36419b3e4fae2e39e",
+        "name": "Claude Fable 5.2 (xhigh)",
+        "provider": "Anthropic",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 84.52,
+      "source_id": "tonebench-primary-dec14",
+      "evaluation_date": "2026-11-28",
+      "protocol": {
+        "harness": "ToneBench closed-book generation; four-lab blind judge panel with own-lab exclusion",
+        "split": "All ten fixed production script briefs",
+        "tool_access": "None; same prompt and research packet",
+        "budget": "Five independent drafts per script per configuration",
+        "effort_status": "source_published",
+        "serving_fallback": "Source-native route; no AA DefaultFallback claim"
+      },
+      "source_configuration": {
+        "source_checkpoint": "Claude Fable 5.2",
+        "source_api_model_id": "claude-fable-5-2",
+        "provider_route": "claude-code",
+        "reasoning_effort": "xhigh",
+        "source_display": "Claude Fable 5.2 (xhigh)",
+        "source_provenance": {
+          "endpoint_url": null,
+          "first_run": "2026-11-28",
+          "last_run": "2026-11-28",
+          "model_id": "claude-fable-5-2",
+          "provider": "claude-code",
+          "reasoning_effort": "xhigh",
+          "thinking": null
+        },
+        "n_runs": 5,
+        "current_complete": true,
+        "generation_revision": "2026-11-r5-closed-book-persona-facts",
+        "judge_revision": "2026-11-r7-people-rubric-four-seats",
+        "weights_sha": "0bb7862dd2c4"
+      },
+      "source_caveat": "Creator-specific educational-script rubric; ten briefs, five drafts each. Published absolute Writing Score retained. Score fingerprints and native provider settings remain in raw source."
+    },
+    {
+      "model": {
+        "id": "tonebench-config-51bfe1ef6b78322cd911",
+        "name": "Claude Fable 5.2 (high)",
+        "provider": "Anthropic",
+        "reasoning_effort": "high"
+      },
+      "value": 84.34,
+      "source_id": "tonebench-primary-dec14",
+      "evaluation_date": "2026-11-28",
+      "protocol": {
+        "harness": "ToneBench closed-book generation; four-lab blind judge panel with own-lab exclusion",
+        "split": "All ten fixed production script briefs",
+        "tool_access": "None; same prompt and research packet",
+        "budget": "Five independent drafts per script per configuration",
+        "effort_status": "source_published",
+        "serving_fallback": "Source-native route; no AA DefaultFallback claim"
+      },
+      "source_configuration": {
+        "source_checkpoint": "Claude Fable 5.2",
+        "source_api_model_id": "claude-fable-5-2",
+        "provider_route": "claude-code",
+        "reasoning_effort": "high",
+        "source_display": "Claude Fable 5.2 (high)",
+        "source_provenance": {
+          "endpoint_url": null,
+          "first_run": "2026-11-28",
+          "last_run": "2026-11-28",
+          "model_id": "claude-fable-5-2",
+          "provider": "claude-code",
+          "reasoning_effort": "high",
+          "thinking": null
+        },
+        "n_runs": 5,
+        "current_complete": true,
+        "generation_revision": "2026-11-r5-closed-book-persona-facts",
+        "judge_revision": "2026-11-r7-people-rubric-four-seats",
+        "weights_sha": "0bb7862dd2c4"
+      },
+      "source_caveat": "Creator-specific educational-script rubric; ten briefs, five drafts each. Published absolute Writing Score retained. Score fingerprints and native provider settings remain in raw source."
+    },
+    {
+      "model": {
+        "id": "tonebench-config-ba431d4225ea00dbbbc4",
+        "name": "Claude Opus 5.5 (max effort)",
+        "provider": "Anthropic",
+        "reasoning_effort": "max"
+      },
+      "value": 84.34,
+      "source_id": "tonebench-primary-dec14",
+      "evaluation_date": "2026-11-28",
+      "protocol": {
+        "harness": "ToneBench closed-book generation; four-lab blind judge panel with own-lab exclusion",
+        "split": "All ten fixed production script briefs",
+        "tool_access": "None; same prompt and research packet",
+        "budget": "Five independent drafts per script per configuration",
+        "effort_status": "source_published",
+        "serving_fallback": "Source-native route; no AA DefaultFallback claim"
+      },
+      "source_configuration": {
+        "source_checkpoint": "Claude Opus 5.5",
+        "source_api_model_id": "claude-opus-5-5",
+        "provider_route": "claude-code",
+        "reasoning_effort": "max",
+        "source_display": "Claude Opus 5.5 (max effort)",
+        "source_provenance": {
+          "endpoint_url": null,
+          "first_run": "2026-11-28",
+          "last_run": "2026-11-28",
+          "model_id": "claude-opus-5-5",
+          "provider": "claude-code",
+          "reasoning_effort": "max",
+          "thinking": null
+        },
+        "n_runs": 5,
+        "current_complete": true,
+        "generation_revision": "2026-11-r5-closed-book-persona-facts",
+        "judge_revision": "2026-11-r7-people-rubric-four-seats",
+        "weights_sha": "0bb7862dd2c4"
+      },
+      "source_caveat": "Creator-specific educational-script rubric; ten briefs, five drafts each. Published absolute Writing Score retained. Score fingerprints and native provider settings remain in raw source."
+    },
+    {
+      "model": {
+        "id": "tonebench-config-e977083d04386a5f42ce",
+        "name": "Claude Fable 5.2 (medium)",
+        "provider": "Anthropic",
+        "reasoning_effort": "medium"
+      },
+      "value": 84.02,
+      "source_id": "tonebench-primary-dec14",
+      "evaluation_date": "2026-11-28",
+      "protocol": {
+        "harness": "ToneBench closed-book generation; four-lab blind judge panel with own-lab exclusion",
+        "split": "All ten fixed production script briefs",
+        "tool_access": "None; same prompt and research packet",
+        "budget": "Five independent drafts per script per configuration",
+        "effort_status": "source_published",
+        "serving_fallback": "Source-native route; no AA DefaultFallback claim"
+      },
+      "source_configuration": {
+        "source_checkpoint": "Claude Fable 5.2",
+        "source_api_model_id": "claude-fable-5-2",
+        "provider_route": "claude-code",
+        "reasoning_effort": "medium",
+        "source_display": "Claude Fable 5.2 (medium)",
+        "source_provenance": {
+          "endpoint_url": null,
+          "first_run": "2026-11-28",
+          "last_run": "2026-11-28",
+          "model_id": "claude-fable-5-2",
+          "provider": "claude-code",
+          "reasoning_effort": "medium",
+          "thinking": null
+        },
+        "n_runs": 5,
+        "current_complete": true,
+        "generation_revision": "2026-11-r5-closed-book-persona-facts",
+        "judge_revision": "2026-11-r7-people-rubric-four-seats",
+        "weights_sha": "0bb7862dd2c4"
+      },
+      "source_caveat": "Creator-specific educational-script rubric; ten briefs, five drafts each. Published absolute Writing Score retained. Score fingerprints and native provider settings remain in raw source."
+    },
+    {
+      "model": {
+        "id": "tonebench-config-0101c71ef2b90ed6e726",
+        "name": "Claude Opus 5.5 (xhigh)",
+        "provider": "Anthropic",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 83.95,
+      "source_id": "tonebench-primary-dec14",
+      "evaluation_date": "2026-11-28",
+      "protocol": {
+        "harness": "ToneBench closed-book generation; four-lab blind judge panel with own-lab exclusion",
+        "split": "All ten fixed production script briefs",
+        "tool_access": "None; same prompt and research packet",
+        "budget": "Five independent drafts per script per configuration",
+        "effort_status": "source_published",
+        "serving_fallback": "Source-native route; no AA DefaultFallback claim"
+      },
+      "source_configuration": {
+        "source_checkpoint": "Claude Opus 5.5",
+        "source_api_model_id": "claude-opus-5-5",
+        "provider_route": "claude-code",
+        "reasoning_effort": "xhigh",
+        "source_display": "Claude Opus 5.5 (xhigh)",
+        "source_provenance": {
+          "endpoint_url": null,
+          "first_run": "2026-11-28",
+          "last_run": "2026-11-28",
+          "model_id": "claude-opus-5-5",
+          "provider": "claude-code",
+          "reasoning_effort": "xhigh",
+          "thinking": null
+        },
+        "n_runs": 5,
+        "current_complete": true,
+        "generation_revision": "2026-11-r5-closed-book-persona-facts",
+        "judge_revision": "2026-11-r7-people-rubric-four-seats",
+        "weights_sha": "0bb7862dd2c4"
+      },
+      "source_caveat": "Creator-specific educational-script rubric; ten briefs, five drafts each. Published absolute Writing Score retained. Score fingerprints and native provider settings remain in raw source."
+    },
+    {
+      "model": {
+        "id": "tonebench-config-dcf99980b21d55b817af",
+        "name": "Claude Fable 5.2 (low)",
+        "provider": "Anthropic",
+        "reasoning_effort": "low"
+      },
+      "value": 83.77,
+      "source_id": "tonebench-primary-dec14",
+      "evaluation_date": "2026-11-28",
+      "protocol": {
+        "harness": "ToneBench closed-book generation; four-lab blind judge panel with own-lab exclusion",
+        "split": "All ten fixed production script briefs",
+        "tool_access": "None; same prompt and research packet",
+        "budget": "Five independent drafts per script per configuration",
+        "effort_status": "source_published",
+        "serving_fallback": "Source-native route; no AA DefaultFallback claim"
+      },
+      "source_configuration": {
+        "source_checkpoint": "Claude Fable 5.2",
+        "source_api_model_id": "claude-fable-5-2",
+        "provider_route": "claude-code",
+        "reasoning_effort": "low",
+        "source_display": "Claude Fable 5.2 (low)",
+        "source_provenance": {
+          "endpoint_url": null,
+          "first_run": "2026-11-28",
+          "last_run": "2026-11-28",
+          "model_id": "claude-fable-5-2",
+          "provider": "claude-code",
+          "reasoning_effort": "low",
+          "thinking": null
+        },
+        "n_runs": 5,
+        "current_complete": true,
+        "generation_revision": "2026-11-r5-closed-book-persona-facts",
+        "judge_revision": "2026-11-r7-people-rubric-four-seats",
+        "weights_sha": "0bb7862dd2c4"
+      },
+      "source_caveat": "Creator-specific educational-script rubric; ten briefs, five drafts each. Published absolute Writing Score retained. Score fingerprints and native provider settings remain in raw source."
+    },
+    {
+      "model": {
+        "id": "tonebench-config-c64a2afbb330acfc021a",
+        "name": "Claude Opus 5.5 (high)",
+        "provider": "Anthropic",
+        "reasoning_effort": "high"
+      },
+      "value": 83.46,
+      "source_id": "tonebench-primary-dec14",
+      "evaluation_date": "2026-11-28",
+      "protocol": {
+        "harness": "ToneBench closed-book generation; four-lab blind judge panel with own-lab exclusion",
+        "split": "All ten fixed production script briefs",
+        "tool_access": "None; same prompt and research packet",
+        "budget": "Five independent drafts per script per configuration",
+        "effort_status": "source_published",
+        "serving_fallback": "Source-native route; no AA DefaultFallback claim"
+      },
+      "source_configuration": {
+        "source_checkpoint": "Claude Opus 5.5",
+        "source_api_model_id": "claude-opus-5-5",
+        "provider_route": "claude-code",
+        "reasoning_effort": "high",
+        "source_display": "Claude Opus 5.5 (high)",
+        "source_provenance": {
+          "endpoint_url": null,
+          "first_run": "2026-11-28",
+          "last_run": "2026-11-28",
+          "model_id": "claude-opus-5-5",
+          "provider": "claude-code",
+          "reasoning_effort": "high",
+          "thinking": null
+        },
+        "n_runs": 5,
+        "current_complete": true,
+        "generation_revision": "2026-11-r5-closed-book-persona-facts",
+        "judge_revision": "2026-11-r7-people-rubric-four-seats",
+        "weights_sha": "0bb7862dd2c4"
+      },
+      "source_caveat": "Creator-specific educational-script rubric; ten briefs, five drafts each. Published absolute Writing Score retained. Score fingerprints and native provider settings remain in raw source."
+    },
+    {
+      "model": {
+        "id": "tonebench-config-ed3a47e17b03003686ca",
+        "name": "GPT-6.2 Sol (low)",
+        "provider": "OpenAI",
+        "reasoning_effort": "low"
+      },
+      "value": 83.51,
+      "source_id": "tonebench-primary-dec14",
+      "evaluation_date": "2026-11-28",
+      "protocol": {
+        "harness": "ToneBench closed-book generation; four-lab blind judge panel with own-lab exclusion",
+        "split": "All ten fixed production script briefs",
+        "tool_access": "None; same prompt and research packet",
+        "budget": "Five independent drafts per script per configuration",
+        "effort_status": "source_published",
+        "serving_fallback": "Source-native route; no AA DefaultFallback claim"
+      },
+      "source_configuration": {
+        "source_checkpoint": "GPT-6.2 Sol",
+        "source_api_model_id": "gpt-6.2-sol",
+        "provider_route": "codex",
+        "reasoning_effort": "low",
+        "source_display": "GPT-6.2 Sol (low)",
+        "source_provenance": {
+          "endpoint_url": "https://platform.openai.com/docs/models",
+          "first_run": "2026-11-28",
+          "last_run": "2026-11-28",
+          "model_id": "gpt-6.2-sol",
+          "provider": "codex",
+          "reasoning_effort": "low",
+          "thinking": null
+        },
+        "n_runs": 5,
+        "current_complete": true,
+        "generation_revision": "2026-11-r5-closed-book-persona-facts",
+        "judge_revision": "2026-11-r7-people-rubric-four-seats",
+        "weights_sha": "0bb7862dd2c4"
+      },
+      "source_caveat": "Creator-specific educational-script rubric; ten briefs, five drafts each. Published absolute Writing Score retained. Score fingerprints and native provider settings remain in raw source."
+    },
+    {
+      "model": {
+        "id": "tonebench-config-e63f96dbd59343ba2300",
+        "name": "GPT-6.2 Sol (medium)",
+        "provider": "OpenAI",
+        "reasoning_effort": "medium"
+      },
+      "value": 83.44,
+      "source_id": "tonebench-primary-dec14",
+      "evaluation_date": "2026-11-28",
+      "protocol": {
+        "harness": "ToneBench closed-book generation; four-lab blind judge panel with own-lab exclusion",
+        "split": "All ten fixed production script briefs",
+        "tool_access": "None; same prompt and research packet",
+        "budget": "Five independent drafts per script per configuration",
+        "effort_status": "source_published",
+        "serving_fallback": "Source-native route; no AA DefaultFallback claim"
+      },
+      "source_configuration": {
+        "source_checkpoint": "GPT-6.2 Sol",
+        "source_api_model_id": "gpt-6.2-sol",
+        "provider_route": "codex",
+        "reasoning_effort": "medium",
+        "source_display": "GPT-6.2 Sol (medium)",
+        "source_provenance": {
+          "endpoint_url": "https://platform.openai.com/docs/models",
+          "first_run": "2026-11-28",
+          "last_run": "2026-11-28",
+          "model_id": "gpt-6.2-sol",
+          "provider": "codex",
+          "reasoning_effort": "medium",
+          "thinking": null
+        },
+        "n_runs": 5,
+        "current_complete": true,
+        "generation_revision": "2026-11-r5-closed-book-persona-facts",
+        "judge_revision": "2026-11-r7-people-rubric-four-seats",
+        "weights_sha": "0bb7862dd2c4"
+      },
+      "source_caveat": "Creator-specific educational-script rubric; ten briefs, five drafts each. Published absolute Writing Score retained. Score fingerprints and native provider settings remain in raw source."
+    },
+    {
+      "model": {
+        "id": "tonebench-config-0d8ec5822f2144676c25",
+        "name": "GPT-6.2 Sol (high)",
+        "provider": "OpenAI",
+        "reasoning_effort": "high"
+      },
+      "value": 83.2,
+      "source_id": "tonebench-primary-dec14",
+      "evaluation_date": "2026-11-28",
+      "protocol": {
+        "harness": "ToneBench closed-book generation; four-lab blind judge panel with own-lab exclusion",
+        "split": "All ten fixed production script briefs",
+        "tool_access": "None; same prompt and research packet",
+        "budget": "Five independent drafts per script per configuration",
+        "effort_status": "source_published",
+        "serving_fallback": "Source-native route; no AA DefaultFallback claim"
+      },
+      "source_configuration": {
+        "source_checkpoint": "GPT-6.2 Sol",
+        "source_api_model_id": "gpt-6.2-sol",
+        "provider_route": "codex",
+        "reasoning_effort": "high",
+        "source_display": "GPT-6.2 Sol (high)",
+        "source_provenance": {
+          "endpoint_url": "https://platform.openai.com/docs/models",
+          "first_run": "2026-11-28",
+          "last_run": "2026-11-28",
+          "model_id": "gpt-6.2-sol",
+          "provider": "codex",
+          "reasoning_effort": "high",
+          "thinking": null
+        },
+        "n_runs": 5,
+        "current_complete": true,
+        "generation_revision": "2026-11-r5-closed-book-persona-facts",
+        "judge_revision": "2026-11-r7-people-rubric-four-seats",
+        "weights_sha": "0bb7862dd2c4"
+      },
+      "source_caveat": "Creator-specific educational-script rubric; ten briefs, five drafts each. Published absolute Writing Score retained. Score fingerprints and native provider settings remain in raw source."
+    },
+    {
+      "model": {
+        "id": "tonebench-config-f322ac5c8ef783076600",
+        "name": "GPT-6.2 Sol (xhigh)",
+        "provider": "OpenAI",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 83.0,
+      "source_id": "tonebench-primary-dec14",
+      "evaluation_date": "2026-11-28",
+      "protocol": {
+        "harness": "ToneBench closed-book generation; four-lab blind judge panel with own-lab exclusion",
+        "split": "All ten fixed production script briefs",
+        "tool_access": "None; same prompt and research packet",
+        "budget": "Five independent drafts per script per configuration",
+        "effort_status": "source_published",
+        "serving_fallback": "Source-native route; no AA DefaultFallback claim"
+      },
+      "source_configuration": {
+        "source_checkpoint": "GPT-6.2 Sol",
+        "source_api_model_id": "gpt-6.2-sol",
+        "provider_route": "codex",
+        "reasoning_effort": "xhigh",
+        "source_display": "GPT-6.2 Sol (xhigh)",
+        "source_provenance": {
+          "endpoint_url": "https://platform.openai.com/docs/models",
+          "first_run": "2026-11-28",
+          "last_run": "2026-11-28",
+          "model_id": "gpt-6.2-sol",
+          "provider": "codex",
+          "reasoning_effort": "xhigh",
+          "thinking": null
+        },
+        "n_runs": 5,
+        "current_complete": true,
+        "generation_revision": "2026-11-r5-closed-book-persona-facts",
+        "judge_revision": "2026-11-r7-people-rubric-four-seats",
+        "weights_sha": "0bb7862dd2c4"
+      },
+      "source_caveat": "Creator-specific educational-script rubric; ten briefs, five drafts each. Published absolute Writing Score retained. Score fingerprints and native provider settings remain in raw source."
+    },
+    {
+      "model": {
+        "id": "tonebench-config-6ef728ac594e67f1c6f4",
+        "name": "GPT-6.2 Sol (max)",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "value": 82.98,
+      "source_id": "tonebench-primary-dec14",
+      "evaluation_date": "2026-11-28",
+      "protocol": {
+        "harness": "ToneBench closed-book generation; four-lab blind judge panel with own-lab exclusion",
+        "split": "All ten fixed production script briefs",
+        "tool_access": "None; same prompt and research packet",
+        "budget": "Five independent drafts per script per configuration",
+        "effort_status": "source_published",
+        "serving_fallback": "Source-native route; no AA DefaultFallback claim"
+      },
+      "source_configuration": {
+        "source_checkpoint": "GPT-6.2 Sol",
+        "source_api_model_id": "gpt-6.2-sol",
+        "provider_route": "codex",
+        "reasoning_effort": "max",
+        "source_display": "GPT-6.2 Sol (max)",
+        "source_provenance": {
+          "endpoint_url": "https://platform.openai.com/docs/models",
+          "first_run": "2026-11-28",
+          "last_run": "2026-11-28",
+          "model_id": "gpt-6.2-sol",
+          "provider": "codex",
+          "reasoning_effort": "max",
+          "thinking": null
+        },
+        "n_runs": 5,
+        "current_complete": true,
+        "generation_revision": "2026-11-r5-closed-book-persona-facts",
+        "judge_revision": "2026-11-r7-people-rubric-four-seats",
+        "weights_sha": "0bb7862dd2c4"
+      },
+      "source_caveat": "Creator-specific educational-script rubric; ten briefs, five drafts each. Published absolute Writing Score retained. Score fingerprints and native provider settings remain in raw source."
+    },
+    {
+      "model": {
+        "id": "tonebench-config-b0ed6ae4b4c203d653c2",
+        "name": "Kimi K3.1 Pro (max)",
+        "provider": "Moonshot AI",
+        "reasoning_effort": "max"
+      },
+      "value": 82.74,
+      "source_id": "tonebench-primary-dec14",
+      "evaluation_date": "2026-11-28",
+      "protocol": {
+        "harness": "ToneBench closed-book generation; four-lab blind judge panel with own-lab exclusion",
+        "split": "All ten fixed production script briefs",
+        "tool_access": "None; same prompt and research packet",
+        "budget": "Five independent drafts per script per configuration",
+        "effort_status": "source_published",
+        "serving_fallback": "Source-native route; no AA DefaultFallback claim"
+      },
+      "source_configuration": {
+        "source_checkpoint": "Kimi K3.1 Pro",
+        "source_api_model_id": "moonshotai/kimi-k3.1-pro",
+        "provider_route": "openrouter",
+        "reasoning_effort": "max",
+        "source_display": "Kimi K3.1 Pro (max)",
+        "source_provenance": {
+          "endpoint_url": "https://openrouter.ai/moonshotai/kimi-k3.1-pro",
+          "first_run": "2026-11-28",
+          "last_run": "2026-11-28",
+          "model_id": "moonshotai/kimi-k3.1-pro",
+          "provider": "openrouter",
+          "reasoning_effort": "max",
+          "thinking": null
+        },
+        "n_runs": 5,
+        "current_complete": true,
+        "generation_revision": "2026-11-r5-closed-book-persona-facts",
+        "judge_revision": "2026-11-r7-people-rubric-four-seats",
+        "weights_sha": "0bb7862dd2c4"
+      },
+      "source_caveat": "Creator-specific educational-script rubric; ten briefs, five drafts each. Published absolute Writing Score retained. Score fingerprints and native provider settings remain in raw source."
+    },
+    {
+      "model": {
+        "id": "tonebench-config-06748ed416cdc2129f54",
+        "name": "Claude Opus 5.5 (medium)",
+        "provider": "Anthropic",
+        "reasoning_effort": "medium"
+      },
+      "value": 82.24,
+      "source_id": "tonebench-primary-dec14",
+      "evaluation_date": "2026-11-28",
+      "protocol": {
+        "harness": "ToneBench closed-book generation; four-lab blind judge panel with own-lab exclusion",
+        "split": "All ten fixed production script briefs",
+        "tool_access": "None; same prompt and research packet",
+        "budget": "Five independent drafts per script per configuration",
+        "effort_status": "source_published",
+        "serving_fallback": "Source-native route; no AA DefaultFallback claim"
+      },
+      "source_configuration": {
+        "source_checkpoint": "Claude Opus 5.5",
+        "source_api_model_id": "claude-opus-5-5",
+        "provider_route": "claude-code",
+        "reasoning_effort": "medium",
+        "source_display": "Claude Opus 5.5 (medium)",
+        "source_provenance": {
+          "endpoint_url": null,
+          "first_run": "2026-11-28",
+          "last_run": "2026-11-28",
+          "model_id": "claude-opus-5-5",
+          "provider": "claude-code",
+          "reasoning_effort": "medium",
+          "thinking": null
+        },
+        "n_runs": 5,
+        "current_complete": true,
+        "generation_revision": "2026-11-r5-closed-book-persona-facts",
+        "judge_revision": "2026-11-r7-people-rubric-four-seats",
+        "weights_sha": "0bb7862dd2c4"
+      },
+      "source_caveat": "Creator-specific educational-script rubric; ten briefs, five drafts each. Published absolute Writing Score retained. Score fingerprints and native provider settings remain in raw source."
+    },
+    {
+      "model": {
+        "id": "tonebench-config-374c38f8e466c81fdb10",
+        "name": "Claude Opus 5.5 (low)",
+        "provider": "Anthropic",
+        "reasoning_effort": "low"
+      },
+      "value": 81.53,
+      "source_id": "tonebench-primary-dec14",
+      "evaluation_date": "2026-11-28",
+      "protocol": {
+        "harness": "ToneBench closed-book generation; four-lab blind judge panel with own-lab exclusion",
+        "split": "All ten fixed production script briefs",
+        "tool_access": "None; same prompt and research packet",
+        "budget": "Five independent drafts per script per configuration",
+        "effort_status": "source_published",
+        "serving_fallback": "Source-native route; no AA DefaultFallback claim"
+      },
+      "source_configuration": {
+        "source_checkpoint": "Claude Opus 5.5",
+        "source_api_model_id": "claude-opus-5-5",
+        "provider_route": "claude-code",
+        "reasoning_effort": "low",
+        "source_display": "Claude Opus 5.5 (low)",
+        "source_provenance": {
+          "endpoint_url": null,
+          "first_run": "2026-11-28",
+          "last_run": "2026-11-28",
+          "model_id": "claude-opus-5-5",
+          "provider": "claude-code",
+          "reasoning_effort": "low",
+          "thinking": null
+        },
+        "n_runs": 5,
+        "current_complete": true,
+        "generation_revision": "2026-11-r5-closed-book-persona-facts",
+        "judge_revision": "2026-11-r7-people-rubric-four-seats",
+        "weights_sha": "0bb7862dd2c4"
+      },
+      "source_caveat": "Creator-specific educational-script rubric; ten briefs, five drafts each. Published absolute Writing Score retained. Score fingerprints and native provider settings remain in raw source."
+    },
+    {
+      "model": {
+        "id": "tonebench-config-9b4d555f82e084382d62",
+        "name": "DeepSeek V4.1 Flash 1214 (max)",
+        "provider": "DeepSeek",
+        "reasoning_effort": "max"
+      },
+      "value": 81.26,
+      "source_id": "tonebench-primary-dec14",
+      "evaluation_date": "2026-12-14",
+      "protocol": {
+        "harness": "ToneBench closed-book generation; four-lab blind judge panel with own-lab exclusion",
+        "split": "All ten fixed production script briefs",
+        "tool_access": "None; same prompt and research packet",
+        "budget": "Five independent drafts per script per configuration",
+        "effort_status": "source_published",
+        "serving_fallback": "Source-native route; no AA DefaultFallback claim"
+      },
+      "source_configuration": {
+        "source_checkpoint": "DeepSeek V4.1 Flash 1214",
+        "source_api_model_id": "deepseek/deepseek-v4.1-flash-1214",
+        "provider_route": "openrouter",
+        "reasoning_effort": "max",
+        "source_display": "DeepSeek V4.1 Flash 1214 (max)",
+        "source_provenance": {
+          "endpoint_url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
+          "first_run": "2026-12-14",
+          "last_run": "2026-12-14",
+          "model_id": "deepseek/deepseek-v4.1-flash-1214",
+          "provider": "openrouter",
+          "reasoning_effort": "max",
+          "thinking": null
+        },
+        "n_runs": 5,
+        "current_complete": true,
+        "generation_revision": "2026-11-r5-closed-book-persona-facts",
+        "judge_revision": "2026-11-r7-people-rubric-four-seats",
+        "weights_sha": "0bb7862dd2c4"
+      },
+      "source_caveat": "Creator-specific educational-script rubric; ten briefs, five drafts each. Published absolute Writing Score retained. Score fingerprints and native provider settings remain in raw source."
+    },
+    {
+      "model": {
+        "id": "tonebench-config-2d6d089a3a4dfcdd6588",
+        "name": "DeepSeek V4.1 Flash 1214 (high)",
+        "provider": "DeepSeek",
+        "reasoning_effort": "high"
+      },
+      "value": 80.34,
+      "source_id": "tonebench-primary-dec14",
+      "evaluation_date": "2026-12-14",
+      "protocol": {
+        "harness": "ToneBench closed-book generation; four-lab blind judge panel with own-lab exclusion",
+        "split": "All ten fixed production script briefs",
+        "tool_access": "None; same prompt and research packet",
+        "budget": "Five independent drafts per script per configuration",
+        "effort_status": "source_published",
+        "serving_fallback": "Source-native route; no AA DefaultFallback claim"
+      },
+      "source_configuration": {
+        "source_checkpoint": "DeepSeek V4.1 Flash 1214",
+        "source_api_model_id": "deepseek/deepseek-v4.1-flash-1214",
+        "provider_route": "openrouter",
+        "reasoning_effort": "high",
+        "source_display": "DeepSeek V4.1 Flash 1214 (high)",
+        "source_provenance": {
+          "endpoint_url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
+          "first_run": "2026-12-14",
+          "last_run": "2026-12-14",
+          "model_id": "deepseek/deepseek-v4.1-flash-1214",
+          "provider": "openrouter",
+          "reasoning_effort": "high",
+          "thinking": null
+        },
+        "n_runs": 5,
+        "current_complete": true,
+        "generation_revision": "2026-11-r5-closed-book-persona-facts",
+        "judge_revision": "2026-11-r7-people-rubric-four-seats",
+        "weights_sha": "0bb7862dd2c4"
+      },
+      "source_caveat": "Creator-specific educational-script rubric; ten briefs, five drafts each. Published absolute Writing Score retained. Score fingerprints and native provider settings remain in raw source."
+    },
+    {
+      "model": {
+        "id": "tonebench-config-9fea21e5cdac34302f15",
+        "name": "Gemini 4 Neon (low thinking)",
+        "provider": "Google",
+        "reasoning_effort": "low"
+      },
+      "value": 79.81,
+      "source_id": "tonebench-primary-dec14",
+      "evaluation_date": "2026-11-28",
+      "protocol": {
+        "harness": "ToneBench closed-book generation; four-lab blind judge panel with own-lab exclusion",
+        "split": "All ten fixed production script briefs",
+        "tool_access": "None; same prompt and research packet",
+        "budget": "Five independent drafts per script per configuration",
+        "effort_status": "source_published",
+        "serving_fallback": "Source-native route; no AA DefaultFallback claim"
+      },
+      "source_configuration": {
+        "source_checkpoint": "Gemini 4 Neon",
+        "source_api_model_id": "gemini-4-neon",
+        "provider_route": "google",
+        "reasoning_effort": "low",
+        "source_display": "Gemini 4 Neon (low thinking)",
+        "source_provenance": {
+          "endpoint_url": "https://ai.google.dev/gemini-api/docs/models",
+          "first_run": "2026-11-28",
+          "last_run": "2026-11-28",
+          "model_id": "gemini-4-neon",
+          "provider": "google",
+          "reasoning_effort": "low",
+          "thinking": null
+        },
+        "n_runs": 5,
+        "current_complete": true,
+        "generation_revision": "2026-11-r5-closed-book-persona-facts",
+        "judge_revision": "2026-11-r7-people-rubric-four-seats",
+        "weights_sha": "0bb7862dd2c4"
+      },
+      "source_caveat": "Creator-specific educational-script rubric; ten briefs, five drafts each. Published absolute Writing Score retained. Score fingerprints and native provider settings remain in raw source."
+    },
+    {
+      "model": {
+        "id": "tonebench-config-761a6b047f6a6d2da726",
+        "name": "Gemini 4 Carbon (high thinking)",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "value": 79.91,
+      "source_id": "tonebench-primary-dec14",
+      "evaluation_date": "2026-11-28",
+      "protocol": {
+        "harness": "ToneBench closed-book generation; four-lab blind judge panel with own-lab exclusion",
+        "split": "All ten fixed production script briefs",
+        "tool_access": "None; same prompt and research packet",
+        "budget": "Five independent drafts per script per configuration",
+        "effort_status": "source_published",
+        "serving_fallback": "Source-native route; no AA DefaultFallback claim"
+      },
+      "source_configuration": {
+        "source_checkpoint": "Gemini 4 Carbon",
+        "source_api_model_id": "gemini-4-carbon",
+        "provider_route": "google",
+        "reasoning_effort": "high",
+        "source_display": "Gemini 4 Carbon (high thinking)",
+        "source_provenance": {
+          "endpoint_url": "https://ai.google.dev/gemini-api/docs/models",
+          "first_run": "2026-11-28",
+          "last_run": "2026-11-28",
+          "model_id": "gemini-4-carbon",
+          "provider": "google",
+          "reasoning_effort": "high",
+          "thinking": null
+        },
+        "n_runs": 5,
+        "current_complete": true,
+        "generation_revision": "2026-11-r5-closed-book-persona-facts",
+        "judge_revision": "2026-11-r7-people-rubric-four-seats",
+        "weights_sha": "0bb7862dd2c4"
+      },
+      "source_caveat": "Creator-specific educational-script rubric; ten briefs, five drafts each. Published absolute Writing Score retained. Score fingerprints and native provider settings remain in raw source."
+    },
+    {
+      "model": {
+        "id": "tonebench-config-570847a96f8f4baa535c",
+        "name": "Gemini 4 Neon (high thinking)",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "value": 78.45,
+      "source_id": "tonebench-primary-dec14",
+      "evaluation_date": "2026-11-28",
+      "protocol": {
+        "harness": "ToneBench closed-book generation; four-lab blind judge panel with own-lab exclusion",
+        "split": "All ten fixed production script briefs",
+        "tool_access": "None; same prompt and research packet",
+        "budget": "Five independent drafts per script per configuration",
+        "effort_status": "source_published",
+        "serving_fallback": "Source-native route; no AA DefaultFallback claim"
+      },
+      "source_configuration": {
+        "source_checkpoint": "Gemini 4 Neon",
+        "source_api_model_id": "gemini-4-neon",
+        "provider_route": "google",
+        "reasoning_effort": "high",
+        "source_display": "Gemini 4 Neon (high thinking)",
+        "source_provenance": {
+          "endpoint_url": "https://ai.google.dev/gemini-api/docs/models",
+          "first_run": "2026-11-28",
+          "last_run": "2026-11-28",
+          "model_id": "gemini-4-neon",
+          "provider": "google",
+          "reasoning_effort": "high",
+          "thinking": null
+        },
+        "n_runs": 5,
+        "current_complete": true,
+        "generation_revision": "2026-11-r5-closed-book-persona-facts",
+        "judge_revision": "2026-11-r7-people-rubric-four-seats",
+        "weights_sha": "0bb7862dd2c4"
+      },
+      "source_caveat": "Creator-specific educational-script rubric; ten briefs, five drafts each. Published absolute Writing Score retained. Score fingerprints and native provider settings remain in raw source."
+    },
+    {
+      "model": {
+        "id": "tonebench-config-c678732350a1833529cd",
+        "name": "Gemini 4 Neon (medium thinking)",
+        "provider": "Google",
+        "reasoning_effort": "medium"
+      },
+      "value": 78.2,
+      "source_id": "tonebench-primary-dec14",
+      "evaluation_date": "2026-11-28",
+      "protocol": {
+        "harness": "ToneBench closed-book generation; four-lab blind judge panel with own-lab exclusion",
+        "split": "All ten fixed production script briefs",
+        "tool_access": "None; same prompt and research packet",
+        "budget": "Five independent drafts per script per configuration",
+        "effort_status": "source_published",
+        "serving_fallback": "Source-native route; no AA DefaultFallback claim"
+      },
+      "source_configuration": {
+        "source_checkpoint": "Gemini 4 Neon",
+        "source_api_model_id": "gemini-4-neon",
+        "provider_route": "google",
+        "reasoning_effort": "medium",
+        "source_display": "Gemini 4 Neon (medium thinking)",
+        "source_provenance": {
+          "endpoint_url": "https://ai.google.dev/gemini-api/docs/models",
+          "first_run": "2026-11-28",
+          "last_run": "2026-11-28",
+          "model_id": "gemini-4-neon",
+          "provider": "google",
+          "reasoning_effort": "medium",
+          "thinking": null
+        },
+        "n_runs": 5,
+        "current_complete": true,
+        "generation_revision": "2026-11-r5-closed-book-persona-facts",
+        "judge_revision": "2026-11-r7-people-rubric-four-seats",
+        "weights_sha": "0bb7862dd2c4"
+      },
+      "source_caveat": "Creator-specific educational-script rubric; ten briefs, five drafts each. Published absolute Writing Score retained. Score fingerprints and native provider settings remain in raw source."
+    },
+    {
+      "model": {
+        "id": "tonebench-config-be0f57215b925aeaeeb2",
+        "name": "Gemini 4 Carbon (medium thinking)",
+        "provider": "Google",
+        "reasoning_effort": "medium"
+      },
+      "value": 78.29,
+      "source_id": "tonebench-primary-dec14",
+      "evaluation_date": "2026-11-28",
+      "protocol": {
+        "harness": "ToneBench closed-book generation; four-lab blind judge panel with own-lab exclusion",
+        "split": "All ten fixed production script briefs",
+        "tool_access": "None; same prompt and research packet",
+        "budget": "Five independent drafts per script per configuration",
+        "effort_status": "source_published",
+        "serving_fallback": "Source-native route; no AA DefaultFallback claim"
+      },
+      "source_configuration": {
+        "source_checkpoint": "Gemini 4 Carbon",
+        "source_api_model_id": "gemini-4-carbon",
+        "provider_route": "google",
+        "reasoning_effort": "medium",
+        "source_display": "Gemini 4 Carbon (medium thinking)",
+        "source_provenance": {
+          "endpoint_url": "https://ai.google.dev/gemini-api/docs/models",
+          "first_run": "2026-11-28",
+          "last_run": "2026-11-28",
+          "model_id": "gemini-4-carbon",
+          "provider": "google",
+          "reasoning_effort": "medium",
+          "thinking": null
+        },
+        "n_runs": 5,
+        "current_complete": true,
+        "generation_revision": "2026-11-r5-closed-book-persona-facts",
+        "judge_revision": "2026-11-r7-people-rubric-four-seats",
+        "weights_sha": "0bb7862dd2c4"
+      },
+      "source_caveat": "Creator-specific educational-script rubric; ten briefs, five drafts each. Published absolute Writing Score retained. Score fingerprints and native provider settings remain in raw source."
+    },
+    {
+      "model": {
+        "id": "tonebench-config-c248afe6060cbf2d5d97",
+        "name": "Gemini 4 Carbon (low thinking)",
+        "provider": "Google",
+        "reasoning_effort": "low"
+      },
+      "value": 77.15,
+      "source_id": "tonebench-primary-dec14",
+      "evaluation_date": "2026-11-28",
+      "protocol": {
+        "harness": "ToneBench closed-book generation; four-lab blind judge panel with own-lab exclusion",
+        "split": "All ten fixed production script briefs",
+        "tool_access": "None; same prompt and research packet",
+        "budget": "Five independent drafts per script per configuration",
+        "effort_status": "source_published",
+        "serving_fallback": "Source-native route; no AA DefaultFallback claim"
+      },
+      "source_configuration": {
+        "source_checkpoint": "Gemini 4 Carbon",
+        "source_api_model_id": "gemini-4-carbon",
+        "provider_route": "google",
+        "reasoning_effort": "low",
+        "source_display": "Gemini 4 Carbon (low thinking)",
+        "source_provenance": {
+          "endpoint_url": "https://ai.google.dev/gemini-api/docs/models",
+          "first_run": "2026-11-28",
+          "last_run": "2026-11-28",
+          "model_id": "gemini-4-carbon",
+          "provider": "google",
+          "reasoning_effort": "low",
+          "thinking": null
+        },
+        "n_runs": 5,
+        "current_complete": true,
+        "generation_revision": "2026-11-r5-closed-book-persona-facts",
+        "judge_revision": "2026-11-r7-people-rubric-four-seats",
+        "weights_sha": "0bb7862dd2c4"
+      },
+      "source_caveat": "Creator-specific educational-script rubric; ten briefs, five drafts each. Published absolute Writing Score retained. Score fingerprints and native provider settings remain in raw source."
+    }
+  ],
+  "collection_notes": "All source-published efforts of the exact default checkpoints are retained. Publisher Writing Elo is not substituted for absolute Writing Score. A narrow creator-specific writing task, not personality preference or universal writing quality. References are private and AI-assisted/human-edited; judge panel excludes own-lab votes; ten fixed scripts limit generalization."
+}

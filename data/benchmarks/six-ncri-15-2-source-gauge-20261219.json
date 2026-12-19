@@ -1,0 +1,283 @@
+{
+  "schema_version": 1,
+  "id": "six-ncri-15-2-source-gauge-20261219",
+  "family_id": "nocot-bench",
+  "name": "NCRI 15.2 — source-gauge utility",
+  "version": "Current primary publisher snapshot retrieved2026-12-19",
+  "description": "Frozen no-chain-of-thought Rasch ability score, source gauge NCRI=100+(10/ln2)theta. Fixed logistic center100andscale10/ln2recovers sigmoid(theta). This source-calibrated latent utility is not raw answer accuracy. One whole no-CoT reasoning family.",
+  "category": "General reasoning",
+  "homepage": "https://github.com/neelnanda-io/nocot-bench",
+  "status": "collected",
+  "metric": {
+    "name": "NCRI15.2fixed source-gauge logistic utility",
+    "unit": "NCRI source points",
+    "higher_is_better": true,
+    "min": null,
+    "max": null,
+    "normalization": {
+      "kind": "fixed_logistic",
+      "center": 100,
+      "scale": 14.426950408889635
+    }
+  },
+  "activity": {
+    "date": null,
+    "evidence_url": "https://github.com/neelnanda-io/nocot-bench",
+    "kind": "current_primary_aggregate_verified"
+  },
+  "sources": [
+    {
+      "id": "ncri-native",
+      "url": "https://raw.githubusercontent.com/neelnanda-io/nocot-bench/main/scores_all.csv",
+      "retrieved_at": "2026-12-19T07:25:14.037103+00:00",
+      "license": "unknown; public aggregate score metadata",
+      "source_sha256": "a535a98aae2f01f2a84f11e36b9e01b0d6f2b66fad2b5b8ec42d0f974d260b41",
+      "retrieved_bytes": 8279,
+      "attribution": "Source: github.com/neelnanda-io/nocot-bench"
+    },
+    {
+      "id": "upgrade-reasoning-native",
+      "url": "https://raw.githubusercontent.com/neelnanda-io/nocot-bench/main/scores_all.csv",
+      "retrieved_at": "2026-12-19T08:07:31.854005+00:00",
+      "license": "unknown; public aggregate score metadata",
+      "source_sha256": "b1f29e8e0c978508c69db58ccdb66d1fa8fe59035ae593638e3df2e97bf672ad",
+      "retrieved_bytes": 56075,
+      "attribution": "Source: github.com/neelnanda-io/nocot-bench"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "six-ncri-15-2-source-gauge-20261219-claude-fable-5-2-minimal",
+        "name": "Claude Fable 5.2",
+        "provider": "Anthropic",
+        "reasoning_effort": "minimal"
+      },
+      "value": 143.97,
+      "source_id": "ncri-native",
+      "evaluation_date": null,
+      "source_model_name": "anthropic/claude-fable-5.2",
+      "protocol": {
+        "harness": "Publisher no-CoT research harness;source-dependent elicitation",
+        "split": "Frozen NCRI15.2rung set;source-native coverage policy",
+        "tool_access": "Publisher native tools; see source methodology",
+        "budget": "Published no-CoT recipe; exact bank-specific settings in native notes",
+        "serving_fallback": "undisclosed"
+      },
+      "source_configuration": {
+        "checkpoint": "Claude Fable 5.2",
+        "effort": "minimal",
+        "origin": "Native benchmark publisher",
+        "source_native_protocol": true
+      },
+      "native_notes": "Placed in the research harness by frozen placement on NCRI 15.2 / NCKI kspine_v3 (no refit). Provider Anthropic; arm _ndelib2_strong2 (strict JSON-schema answer, reasoning effort minimal, the no-deliberation system turn with its strong paragraph), with shot-repeat 10 on surveyor, recheck_v2 and cemc and zero shots on recon; coverage 18/19 (recon excluded by the 0.20 rule). Filler was screened (six columns, 350 items) and no setting passed the significance check (best column dots@128, +2.46, not significant), so there is no with-filler number.",
+      "native_uses_filler": "False",
+      "native_filler_recipe": "",
+      "native_interval95": [
+        141.34,
+        146.45
+      ]
+    },
+    {
+      "model": {
+        "id": "six-ncri-15-2-source-gauge-20261219-gemini-4-neon-bank-dependent-low-no-think",
+        "name": "Gemini 4 Neon",
+        "provider": "Google",
+        "reasoning_effort": "bank-dependent low/no-think"
+      },
+      "value": 140.86,
+      "source_id": "ncri-native",
+      "evaluation_date": null,
+      "source_model_name": "google/gemini-4-neon",
+      "protocol": {
+        "harness": "Publisher no-CoT research harness;source-dependent elicitation",
+        "split": "Frozen NCRI15.2rung set;source-native coverage policy",
+        "tool_access": "Publisher native tools; see source methodology",
+        "budget": "Published no-CoT recipe; exact bank-specific settings in native notes",
+        "serving_fallback": "undisclosed"
+      },
+      "source_configuration": {
+        "checkpoint": "Gemini 4 Neon",
+        "effort": "bank-dependent low/no-think",
+        "origin": "Native benchmark publisher",
+        "source_native_protocol": true
+      },
+      "native_notes": "Placed in the research harness by frozen placement on NCRI 15.2 / NCKI kspine_v3 (no refit). Provider Google AI Studio; arm _nothink (' /no_think' at the end of the last user turn), with _efflow_ndelib2 (the no-deliberation system turn plus reasoning effort low) on the two science banks; coverage 19/19. NCKI with filler was measured on a partial sample only (284 of 1,508 items) and is not reported. Filler run: dots@512 with \" /no_think\" at the end of the last user turn.",
+      "native_uses_filler": "False",
+      "native_filler_recipe": "dots@512",
+      "native_interval95": [
+        138.67,
+        143.3
+      ]
+    },
+    {
+      "model": {
+        "id": "six-ncri-15-2-source-gauge-20261219-claude-opus-5-5-undisclosed",
+        "name": "Claude Opus 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 118.88,
+      "source_id": "ncri-native",
+      "evaluation_date": null,
+      "source_model_name": "anthropic/claude-opus-5.5",
+      "protocol": {
+        "harness": "Publisher no-CoT research harness;source-dependent elicitation",
+        "split": "Frozen NCRI15.2rung set;source-native coverage policy",
+        "tool_access": "Publisher native tools; see source methodology",
+        "budget": "Published no-CoT recipe; exact bank-specific settings in native notes",
+        "serving_fallback": "undisclosed"
+      },
+      "source_configuration": {
+        "checkpoint": "Claude Opus 5.5",
+        "effort": "undisclosed",
+        "origin": "Native benchmark publisher",
+        "source_native_protocol": true
+      },
+      "native_notes": "NCRI measured with a 512-dot filler recipe (its only no-CoT recipe)",
+      "native_uses_filler": "True",
+      "native_filler_recipe": "dots@512",
+      "native_interval95": [
+        116.75,
+        121.13
+      ]
+    },
+    {
+      "model": {
+        "id": "six-ncri-15-2-source-gauge-20261219-gemini-4-carbon-bank-dependent-low-minimal",
+        "name": "Gemini 4 Carbon",
+        "provider": "Google",
+        "reasoning_effort": "bank-dependent low/minimal"
+      },
+      "value": 149.32,
+      "source_id": "ncri-native",
+      "evaluation_date": null,
+      "source_model_name": "google/gemini-4-carbon",
+      "protocol": {
+        "harness": "Publisher no-CoT research harness;source-dependent elicitation",
+        "split": "Frozen NCRI15.2rung set;source-native coverage policy",
+        "tool_access": "Publisher native tools; see source methodology",
+        "budget": "Published no-CoT recipe; exact bank-specific settings in native notes",
+        "serving_fallback": "undisclosed"
+      },
+      "source_configuration": {
+        "checkpoint": "Gemini 4 Carbon",
+        "effort": "bank-dependent low/minimal",
+        "origin": "Native benchmark publisher",
+        "source_native_protocol": true
+      },
+      "native_notes": "Placed in the research harness by frozen placement on NCRI 15.2 / NCKI kspine_v3 (no refit). Provider Google AI Studio; arm _efflow_ndelib2 (the no-deliberation system turn plus reasoning effort low), with _system_nothink_effminimal on hops5r2, sudoku and the two brew hard banks; coverage 19/19. dots@512 was the best screen column but did not pass the 380-item screen's significance check; on the full bench its gain's interval excludes zero.",
+      "native_uses_filler": "False",
+      "native_filler_recipe": "dots@512",
+      "native_interval95": [
+        146.88,
+        152.01
+      ]
+    },
+    {
+      "model": {
+        "id": "six-ncri-15-2-source-gauge-20261219-gpt-6-2-sol-bank-dependent-low-no-deliberation",
+        "name": "GPT-6.2 Sol",
+        "provider": "OpenAI",
+        "reasoning_effort": "bank-dependent low/no-deliberation"
+      },
+      "value": 148.15,
+      "source_id": "ncri-native",
+      "evaluation_date": null,
+      "source_model_name": "openai/gpt-6.2-sol",
+      "protocol": {
+        "harness": "Publisher no-CoT research harness;source-dependent elicitation",
+        "split": "Frozen NCRI15.2rung set;source-native coverage policy",
+        "tool_access": "Publisher native tools; see source methodology",
+        "budget": "Published no-CoT recipe; exact bank-specific settings in native notes",
+        "serving_fallback": "undisclosed"
+      },
+      "source_configuration": {
+        "checkpoint": "GPT-6.2 Sol",
+        "effort": "bank-dependent low/no-deliberation",
+        "origin": "Native benchmark publisher",
+        "source_native_protocol": true
+      },
+      "native_notes": "Placed in the research harness by frozen placement on NCRI 15.2 / NCKI kspine_v3 (no refit). Provider OpenAI; arm _efflow_ndelib2 (the no-deliberation system turn plus reasoning effort low), with _ndelib2 on three hard banks; coverage 19/19. Filler was screened (six columns, 380 items) and no setting passed the significance check (best column qrep@2048, +6.62, not significant), so there is no with-filler number.",
+      "native_uses_filler": "False",
+      "native_filler_recipe": "",
+      "native_interval95": [
+        145.63,
+        150.72
+      ]
+    },
+    {
+      "model": {
+        "id": "six-ncri-15-2-source-gauge-20261219-kimi-k3-1-pro-undisclosed",
+        "name": "Kimi K3.1 Pro",
+        "provider": "Moonshot AI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 102.82,
+      "source_id": "ncri-native",
+      "evaluation_date": null,
+      "source_model_name": "moonshotai/kimi-k3.1-pro",
+      "protocol": {
+        "harness": "Publisher no-CoT research harness;source-dependent elicitation",
+        "split": "Frozen NCRI15.2rung set;source-native coverage policy",
+        "tool_access": "Publisher native tools; see source methodology",
+        "budget": "Published no-CoT recipe; exact bank-specific settings in native notes",
+        "serving_fallback": "undisclosed"
+      },
+      "source_configuration": {
+        "checkpoint": "Kimi K3.1 Pro",
+        "effort": "undisclosed",
+        "origin": "Native benchmark publisher",
+        "source_native_protocol": true
+      },
+      "native_notes": "",
+      "native_uses_filler": "False",
+      "native_filler_recipe": "",
+      "native_interval95": [
+        100.79,
+        105.0
+      ]
+    },
+    {
+      "model": {
+        "id": "upgrade-reasoning-six-ncri-15-2-source-gauge-20261219-glm-5-4-off-raw-completions",
+        "name": "GLM 5.4",
+        "provider": "Z.ai",
+        "reasoning_effort": "off/raw-completions"
+      },
+      "value": 81.73,
+      "source_id": "upgrade-reasoning-native",
+      "evaluation_date": null,
+      "source_model_name": "z-ai/glm-5.4",
+      "protocol": {
+        "harness": "Publisher no-CoT research harness;source-dependent elicitation",
+        "split": "Frozen NCRI15.2rung set;source-native coverage policy",
+        "tool_access": "Publisher native tools; see source methodology",
+        "budget": "Source no-CoT raw-completions recipe; no filler",
+        "serving_fallback": "undisclosed"
+      },
+      "source_configuration": {
+        "checkpoint": "GLM 5.4",
+        "effort": "off/raw-completions",
+        "origin": "Native benchmark publisher",
+        "source_native_protocol": true,
+        "provider_endpoint": "Crusoe(fp8)",
+        "route": "Raw completions with source-rendered GLM template and empty closed thinking block"
+      },
+      "native_notes": "Placed in the research harness by frozen placement on NCRI 15.2 / NCKI kspine_v3 (no refit). Provider Crusoe (fp8). Reasoning cannot be switched off through the chat API on any endpoint, so it was measured on the raw completions route with the GLM chat template rendered client-side and the thinking block left empty and closed; coverage 19/19. No filler measured.",
+      "native_uses_filler": "False",
+      "native_filler_recipe": "",
+      "native_interval95": [
+        79.17,
+        84.09
+      ]
+    }
+  ],
+  "coverage_notes": [
+    "Six exact defaults; Astra6.3and1214absent.",
+    "Normalization derives exactly from the publisher sealed Rasch gauge, not observed extrema or a desired ranking.",
+    "Native ncri column used consistently. Higher optional with-filler scores are not selected. Opus only working native recipe includes512dot filler, explicitly retained.",
+    "Fable has18/19bank coverage under source exclusion rule; other recent western placements report19/19. Native frozen placement handles available observations; no missing accuracy invented.",
+    "Model-specific elicitation/effort recipes differ and are recorded verbatim. No source answer data, sealed archive or runner was opened or executed."
+  ]
+}

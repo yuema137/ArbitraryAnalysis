@@ -1,0 +1,227 @@
+{
+  "schema_version": 1,
+  "id": "handbook-md-native-full-pass-20261219",
+  "family_id": "handbook-md",
+  "name": "HANDBOOK.md — native full pass",
+  "version": "publisher leaderboard v1.1",
+  "description": "Publisher leaderboard v1.1 percentage for long-context standing-policy adherence in enterprise environments. The publisher reports changed rubrics and judging protocol with recalculated scores; domain scores and cross-page footer tables remain within the same family.",
+  "category": "Instruction following",
+  "homepage": "https://surgehq.ai/benchmarks/handbook",
+  "status": "collected",
+  "metric": {
+    "name": "strict full-task pass rate",
+    "unit": "percent",
+    "higher_is_better": true,
+    "min": 0,
+    "max": 100
+  },
+  "activity": {
+    "date": null,
+    "evidence_url": "https://surgehq.ai/benchmarks/handbook",
+    "kind": "current_primary_benchmark_specific_table_verified"
+  },
+  "sources": [
+    {
+      "id": "handbook-md-native-board",
+      "url": "https://surgehq.ai/benchmarks/handbook",
+      "retrieved_at": "2026-12-19T07:03:55.857659+00:00",
+      "license": "Apache-2.0 repository code; aggregate score reuse terms unspecified",
+      "source_sha256": "1f42c20b519a4921014fb69209140439176208486c4e1e9239e70cdd536177fd",
+      "retrieved_bytes": 6815,
+      "attribution": "surgehq.ai (Apache-2.0 repository code)"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "handbook-md-native-full-pass-20261219-handbook-md-claude-fable-5-2-adaptive-max",
+        "name": "Claude Fable 5.2",
+        "provider": "Anthropic",
+        "reasoning_effort": "adaptive/max"
+      },
+      "value": 52.3,
+      "source_id": "handbook-md-native-board",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "undisclosed for publisher leaderboard v1.1",
+        "split": "Publisher leaderboard v1.1; task count and exact task-set correspondence to earlier releases undisclosed",
+        "tool_access": "Internal tools and external MCP servers in enterprise RL environments, as described on the current benchmark page",
+        "budget": "Trial count and runtime cap undisclosed for publisher leaderboard v1.1",
+        "serving_fallback": "undisclosed"
+      },
+      "source_configuration": {
+        "checkpoint": "Claude Fable 5.2",
+        "source_display_name": "Claude Fable 5.2 (Adaptive/Max)",
+        "effort": "adaptive/max",
+        "origin": "Native benchmark publisher",
+        "source_native_protocol": true
+      },
+      "source_model_name": "Claude Fable 5.2 (Adaptive/Max)"
+    },
+    {
+      "model": {
+        "id": "handbook-md-native-full-pass-20261219-handbook-md-gpt-6-3-astra-max",
+        "name": "GPT-6.3 Astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "value": 49.0,
+      "source_id": "handbook-md-native-board",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "undisclosed for publisher leaderboard v1.1",
+        "split": "Publisher leaderboard v1.1; task count and exact task-set correspondence to earlier releases undisclosed",
+        "tool_access": "Internal tools and external MCP servers in enterprise RL environments, as described on the current benchmark page",
+        "budget": "Trial count and runtime cap undisclosed for publisher leaderboard v1.1",
+        "serving_fallback": "undisclosed"
+      },
+      "source_configuration": {
+        "checkpoint": "GPT-6.3 Astra",
+        "source_display_name": "GPT 6.3 Astra (Max reasoning)",
+        "effort": "max",
+        "origin": "Native benchmark publisher",
+        "source_native_protocol": true
+      },
+      "source_model_name": "GPT 6.3 Astra (Max reasoning)"
+    },
+    {
+      "model": {
+        "id": "handbook-md-native-full-pass-20261219-handbook-md-gemini-4-neon-high",
+        "name": "Gemini 4 Neon",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "value": 52.3,
+      "source_id": "handbook-md-native-board",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "undisclosed for publisher leaderboard v1.1",
+        "split": "Publisher leaderboard v1.1; task count and exact task-set correspondence to earlier releases undisclosed",
+        "tool_access": "Internal tools and external MCP servers in enterprise RL environments, as described on the current benchmark page",
+        "budget": "Trial count and runtime cap undisclosed for publisher leaderboard v1.1",
+        "serving_fallback": "undisclosed"
+      },
+      "source_configuration": {
+        "checkpoint": "Gemini 4 Neon",
+        "source_display_name": "Gemini 4 Neon (High reasoning)",
+        "effort": "high",
+        "origin": "Native benchmark publisher",
+        "source_native_protocol": true
+      },
+      "source_model_name": "Gemini 4 Neon (High reasoning)"
+    },
+    {
+      "model": {
+        "id": "handbook-md-native-full-pass-20261219-handbook-md-claude-opus-5-5-adaptive-max",
+        "name": "Claude Opus 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "adaptive/max"
+      },
+      "value": 52.3,
+      "source_id": "handbook-md-native-board",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "undisclosed for publisher leaderboard v1.1",
+        "split": "Publisher leaderboard v1.1; task count and exact task-set correspondence to earlier releases undisclosed",
+        "tool_access": "Internal tools and external MCP servers in enterprise RL environments, as described on the current benchmark page",
+        "budget": "Trial count and runtime cap undisclosed for publisher leaderboard v1.1",
+        "serving_fallback": "undisclosed"
+      },
+      "source_configuration": {
+        "checkpoint": "Claude Opus 5.5",
+        "source_display_name": "Claude Opus 5.5 (Adaptive/Max)",
+        "effort": "adaptive/max",
+        "origin": "Native benchmark publisher",
+        "source_native_protocol": true
+      },
+      "source_model_name": "Claude Opus 5.5 (Adaptive/Max)"
+    },
+    {
+      "model": {
+        "id": "handbook-md-native-full-pass-20261219-handbook-md-gemini-4-carbon-high",
+        "name": "Gemini 4 Carbon",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "value": 49.8,
+      "source_id": "handbook-md-native-board",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "undisclosed for publisher leaderboard v1.1",
+        "split": "Publisher leaderboard v1.1; task count and exact task-set correspondence to earlier releases undisclosed",
+        "tool_access": "Internal tools and external MCP servers in enterprise RL environments, as described on the current benchmark page",
+        "budget": "Trial count and runtime cap undisclosed for publisher leaderboard v1.1",
+        "serving_fallback": "undisclosed"
+      },
+      "source_configuration": {
+        "checkpoint": "Gemini 4 Carbon",
+        "source_display_name": "Gemini 4 Carbon (High reasoning)",
+        "effort": "high",
+        "origin": "Native benchmark publisher",
+        "source_native_protocol": true
+      },
+      "source_model_name": "Gemini 4 Carbon (High reasoning)"
+    },
+    {
+      "model": {
+        "id": "handbook-md-native-full-pass-20261219-handbook-md-gpt-6-2-sol-max",
+        "name": "GPT-6.2 Sol",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "value": 34.5,
+      "source_id": "handbook-md-native-board",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "undisclosed for publisher leaderboard v1.1",
+        "split": "Publisher leaderboard v1.1; task count and exact task-set correspondence to earlier releases undisclosed",
+        "tool_access": "Internal tools and external MCP servers in enterprise RL environments, as described on the current benchmark page",
+        "budget": "Trial count and runtime cap undisclosed for publisher leaderboard v1.1",
+        "serving_fallback": "undisclosed"
+      },
+      "source_configuration": {
+        "checkpoint": "GPT-6.2 Sol",
+        "source_display_name": "GPT 6.2 Sol (Max reasoning)",
+        "effort": "max",
+        "origin": "Native benchmark publisher",
+        "source_native_protocol": true
+      },
+      "source_model_name": "GPT 6.2 Sol (Max reasoning)"
+    },
+    {
+      "model": {
+        "id": "handbook-md-native-full-pass-20261219-handbook-md-deepseek-v4-1-flash-1214-max",
+        "name": "DeepSeek V4.1 Flash 1214",
+        "provider": "DeepSeek",
+        "reasoning_effort": "max"
+      },
+      "value": 27.2,
+      "source_id": "handbook-md-native-board",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "undisclosed for publisher leaderboard v1.1",
+        "split": "Publisher leaderboard v1.1; task count and exact task-set correspondence to earlier releases undisclosed",
+        "tool_access": "Internal tools and external MCP servers in enterprise RL environments, as described on the current benchmark page",
+        "budget": "Trial count and runtime cap undisclosed for publisher leaderboard v1.1",
+        "serving_fallback": "undisclosed"
+      },
+      "source_configuration": {
+        "checkpoint": "DeepSeek V4.1 Flash 1214",
+        "source_display_name": "DeepSeek V4.1 Flash 1214 (Max reasoning)",
+        "effort": "max",
+        "origin": "Native benchmark publisher",
+        "source_native_protocol": true
+      },
+      "source_model_name": "DeepSeek V4.1 Flash 1214 (Max reasoning)"
+    }
+  ],
+  "coverage_notes": [
+    "Seven exact default checkpoints. The main leaderboard has older Kimi K3, not Kimi K3.1 Pro.",
+    "Other benchmarks embedded below the main board contain Kimi K3.1 Pro. Those footer observations are excluded from this benchmark.",
+    "Actual provider reasoning settings are retained, including adaptive/max. No uniform effort is inferred.",
+    "The page-specific v1.1 badge and changelog state that rubrics and judging protocol were cleaned up and scores recalculated. This card describes publisher leaderboard v1.1.",
+    "The retained README describes earlier harness and trial settings without a v1.1 linkage. Its OpenHands harness and four-runs-per-task instructions do not establish those settings for v1.1. The earlier 65-task denominator and ten-company assertions are not carried forward.",
+    "Current v1.1 task count, trial count, runtime limit and harness implementation remain undisclosed. No fixed complete denominator or new inference date is inferred from recalculation.",
+    "No Kimi K3.1 Pro score from an early v1 model-card table is joined into publisher leaderboard v1.1."
+  ]
+}

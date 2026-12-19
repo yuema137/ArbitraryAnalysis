@@ -1,0 +1,31 @@
+# Give every merged index a GitHub Discussion ("aa-index:<slug> · <title>") in the giscus
+# category from web/site-config.json. 👍 reactions on it are the index's likes.
+name: Index discussions
+
+on:
+  push:
+    branches: [main]
+    paths: ["indices/**"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  discussions: write
+
+concurrency:
+  group: index-discussions
+  cancel-in-progress: false
+
+jobs:
+  discussions:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Create missing discussions
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node scripts/index_discussions.cjs

@@ -1,0 +1,303 @@
+{
+  "schema_version": 1,
+  "id": "full100-legalreasonbench-native-current",
+  "family_id": "legalreasonbench",
+  "name": "LegalReasonBench — Native mean score",
+  "version": "Current native author scoreboard updated 2026-12-18",
+  "description": "Long-horizon legal matters with weighted criterion rewards, penalties and per-assignment reward clamped to [0,1]. Matter rewards weight assignments by available positive points; the leaderboard averages matters over three runs. This current native table includes exact Astra6.3, absent from the older Fireworks import. No missing value is copied across sources. Source displayed precision retained; native row efforts are undisclosed. Same benchmark family as alternate source table.",
+  "category": "Legal",
+  "homepage": "https://www.micro1.ai/benchmarks/legal-reason-bench",
+  "status": "collected",
+  "metric": {
+    "name": "Mean criterion reward",
+    "unit": "percent",
+    "higher_is_better": true,
+    "min": 0,
+    "max": 100
+  },
+  "activity": {
+    "date": "2026-12-18",
+    "evidence_url": "https://www.micro1.ai/benchmarks/legal-reason-bench",
+    "kind": "explicit_native_scoreboard_update"
+  },
+  "sources": [
+    {
+      "id": "publisher-native",
+      "url": "https://www.micro1.ai/benchmarks/legal-reason-bench",
+      "retrieved_at": "2026-12-19T07:05:30.524739+00:00",
+      "license": "unknown",
+      "source_sha256": "a8a35265e7ff8c151aa1de81acb1b986ec1f0c241957e0d9b8f4e27f830ceae9",
+      "extraction": "Aggregate mean-score rows only; original full HTML SHA256 retained in snapshot",
+      "retrieved_bytes": 2826,
+      "attribution": "Source: micro1.ai"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "full100-micro1-27bbda4092401e5f",
+        "name": "Gemini 4 Neon",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 51.7,
+      "source_id": "publisher-native",
+      "evaluation_date": null,
+      "source_model_name": "Gemini 4 Neon",
+      "source_tooltip_id": "lrb-lb-mean-tip-0",
+      "protocol": {
+        "harness": "micro1 source benchmark sandbox and expert-criterion evaluator",
+        "split": "LegalReasonBench current native mean scoreboard; mean over tasks/matters, three runs",
+        "tool_access": "Source-published persistent sandbox and benchmark tools; no local evaluation executed",
+        "budget": "Source row does not disclose reasoning effort; retained as undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "full100-micro1-38457ddc5b83a735",
+        "name": "Gemini 4 Carbon",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 51.2,
+      "source_id": "publisher-native",
+      "evaluation_date": null,
+      "source_model_name": "Gemini 4 Carbon",
+      "source_tooltip_id": "lrb-lb-mean-tip-1",
+      "protocol": {
+        "harness": "micro1 source benchmark sandbox and expert-criterion evaluator",
+        "split": "LegalReasonBench current native mean scoreboard; mean over tasks/matters, three runs",
+        "tool_access": "Source-published persistent sandbox and benchmark tools; no local evaluation executed",
+        "budget": "Source row does not disclose reasoning effort; retained as undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "full100-micro1-d9cac0ce27db9726",
+        "name": "Gemini 4 Argon*",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 50.8,
+      "source_id": "publisher-native",
+      "evaluation_date": null,
+      "source_model_name": "Gemini 4 Argon*",
+      "source_tooltip_id": "lrb-lb-mean-tip-2",
+      "protocol": {
+        "harness": "micro1 source benchmark sandbox and expert-criterion evaluator",
+        "split": "LegalReasonBench current native mean scoreboard; mean over tasks/matters, three runs",
+        "tool_access": "Source-published persistent sandbox and benchmark tools; no local evaluation executed",
+        "budget": "Source row does not disclose reasoning effort; retained as undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "full100-micro1-d020d17952142611",
+        "name": "Claude Fable 5.2",
+        "provider": "Anthropic",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 49.8,
+      "source_id": "publisher-native",
+      "evaluation_date": null,
+      "source_model_name": "Claude Fable 5.2",
+      "source_tooltip_id": "lrb-lb-mean-tip-4",
+      "protocol": {
+        "harness": "micro1 source benchmark sandbox and expert-criterion evaluator",
+        "split": "LegalReasonBench current native mean scoreboard; mean over tasks/matters, three runs",
+        "tool_access": "Source-published persistent sandbox and benchmark tools; no local evaluation executed",
+        "budget": "Source row does not disclose reasoning effort; retained as undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "full100-micro1-c1d4bd29181d3149",
+        "name": "Claude Opus 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 46.5,
+      "source_id": "publisher-native",
+      "evaluation_date": null,
+      "source_model_name": "Claude Opus 5.5",
+      "source_tooltip_id": "lrb-lb-mean-tip-6",
+      "protocol": {
+        "harness": "micro1 source benchmark sandbox and expert-criterion evaluator",
+        "split": "LegalReasonBench current native mean scoreboard; mean over tasks/matters, three runs",
+        "tool_access": "Source-published persistent sandbox and benchmark tools; no local evaluation executed",
+        "budget": "Source row does not disclose reasoning effort; retained as undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "full100-micro1-5ed7bb0e35ebfa1d",
+        "name": "Claude Sonnet 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 45.7,
+      "source_id": "publisher-native",
+      "evaluation_date": null,
+      "source_model_name": "Claude Sonnet 5.5",
+      "source_tooltip_id": "lrb-lb-mean-tip-7",
+      "protocol": {
+        "harness": "micro1 source benchmark sandbox and expert-criterion evaluator",
+        "split": "LegalReasonBench current native mean scoreboard; mean over tasks/matters, three runs",
+        "tool_access": "Source-published persistent sandbox and benchmark tools; no local evaluation executed",
+        "budget": "Source row does not disclose reasoning effort; retained as undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "full100-micro1-26cec273fc686a3b",
+        "name": "Gemini 4 Hydrogen",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 43.9,
+      "source_id": "publisher-native",
+      "evaluation_date": null,
+      "source_model_name": "Gemini 4 Hydrogen",
+      "source_tooltip_id": "lrb-lb-mean-tip-8",
+      "protocol": {
+        "harness": "micro1 source benchmark sandbox and expert-criterion evaluator",
+        "split": "LegalReasonBench current native mean scoreboard; mean over tasks/matters, three runs",
+        "tool_access": "Source-published persistent sandbox and benchmark tools; no local evaluation executed",
+        "budget": "Source row does not disclose reasoning effort; retained as undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "full100-micro1-319853c671360bee",
+        "name": "GPT-6.3 Astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 42.9,
+      "source_id": "publisher-native",
+      "evaluation_date": null,
+      "source_model_name": "GPT-6.3 Astra",
+      "source_tooltip_id": "lrb-lb-mean-tip-9",
+      "protocol": {
+        "harness": "micro1 source benchmark sandbox and expert-criterion evaluator",
+        "split": "LegalReasonBench current native mean scoreboard; mean over tasks/matters, three runs",
+        "tool_access": "Source-published persistent sandbox and benchmark tools; no local evaluation executed",
+        "budget": "Source row does not disclose reasoning effort; retained as undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "full100-micro1-3309cd83fa60c65d",
+        "name": "GPT-6.2 Astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 41.5,
+      "source_id": "publisher-native",
+      "evaluation_date": null,
+      "source_model_name": "GPT-6.2 Astra",
+      "source_tooltip_id": "lrb-lb-mean-tip-10",
+      "protocol": {
+        "harness": "micro1 source benchmark sandbox and expert-criterion evaluator",
+        "split": "LegalReasonBench current native mean scoreboard; mean over tasks/matters, three runs",
+        "tool_access": "Source-published persistent sandbox and benchmark tools; no local evaluation executed",
+        "budget": "Source row does not disclose reasoning effort; retained as undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "full100-micro1-1389e65ceb820eca",
+        "name": "Grok 4.7",
+        "provider": "xAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 40.4,
+      "source_id": "publisher-native",
+      "evaluation_date": null,
+      "source_model_name": "Grok 4.7",
+      "source_tooltip_id": "lrb-lb-mean-tip-12",
+      "protocol": {
+        "harness": "micro1 source benchmark sandbox and expert-criterion evaluator",
+        "split": "LegalReasonBench current native mean scoreboard; mean over tasks/matters, three runs",
+        "tool_access": "Source-published persistent sandbox and benchmark tools; no local evaluation executed",
+        "budget": "Source row does not disclose reasoning effort; retained as undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "full100-micro1-6f20f64f24d2585e",
+        "name": "Gemini 3.8 Flash",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 39.6,
+      "source_id": "publisher-native",
+      "evaluation_date": null,
+      "source_model_name": "Gemini 3.8 Flash",
+      "source_tooltip_id": "lrb-lb-mean-tip-13",
+      "protocol": {
+        "harness": "micro1 source benchmark sandbox and expert-criterion evaluator",
+        "split": "LegalReasonBench current native mean scoreboard; mean over tasks/matters, three runs",
+        "tool_access": "Source-published persistent sandbox and benchmark tools; no local evaluation executed",
+        "budget": "Source row does not disclose reasoning effort; retained as undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "full100-micro1-808296f5c8f0ba9a",
+        "name": "GPT-6.2 Sol",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 36.8,
+      "source_id": "publisher-native",
+      "evaluation_date": null,
+      "source_model_name": "GPT-6.2 Sol",
+      "source_tooltip_id": "lrb-lb-mean-tip-15",
+      "protocol": {
+        "harness": "micro1 source benchmark sandbox and expert-criterion evaluator",
+        "split": "LegalReasonBench current native mean scoreboard; mean over tasks/matters, three runs",
+        "tool_access": "Source-published persistent sandbox and benchmark tools; no local evaluation executed",
+        "budget": "Source row does not disclose reasoning effort; retained as undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "full100-micro1-da7e1cec36d6d8fd",
+        "name": "Kimi K3.1 Pro",
+        "provider": "Moonshot AI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 36.4,
+      "source_id": "publisher-native",
+      "evaluation_date": null,
+      "source_model_name": "Kimi K3.1 Pro",
+      "source_tooltip_id": "lrb-lb-mean-tip-16",
+      "protocol": {
+        "harness": "micro1 source benchmark sandbox and expert-criterion evaluator",
+        "split": "LegalReasonBench current native mean scoreboard; mean over tasks/matters, three runs",
+        "tool_access": "Source-published persistent sandbox and benchmark tools; no local evaluation executed",
+        "budget": "Source row does not disclose reasoning effort; retained as undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "full100-micro1-2973c20e75e8c5b0",
+        "name": "GPT-6.1 Terra",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 32.4,
+      "source_id": "publisher-native",
+      "evaluation_date": null,
+      "source_model_name": "GPT-6.1 Terra",
+      "source_tooltip_id": "lrb-lb-mean-tip-17",
+      "protocol": {
+        "harness": "micro1 source benchmark sandbox and expert-criterion evaluator",
+        "split": "LegalReasonBench current native mean scoreboard; mean over tasks/matters, three runs",
+        "tool_access": "Source-published persistent sandbox and benchmark tools; no local evaluation executed",
+        "budget": "Source row does not disclose reasoning effort; retained as undisclosed"
+      }
+    }
+  ]
+}

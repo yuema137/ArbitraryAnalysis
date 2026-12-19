@@ -1,0 +1,968 @@
+{
+  "schema_version": 1,
+  "policy": "Curated semantic tags describe task domains, interaction methods and measurement types. Tags do not establish capability quality, score comparability or family independence. Assignments use retained card names, categories and descriptions; they are not generated from keywords. Family assignments are defaults. Optional card assignments fully replace family tags for individual versions, subsets or protocols. These overrides describe only the domains, abilities and interfaces supported by that card; tags are never a union inherited from unrelated panels. Content tags describe task subject matter. Method tags describe skills, modalities, interaction and evaluation methods, rather than grading alone. Filtering uses OR within selected content tags, OR within selected method tags, and AND between the two dimensions. An unselected dimension is unrestricted; selecting neither dimension matches all. There are no AND/OR controls.",
+  "reference": {
+    "url": "https://github.com/yuema137/benchs-last-exam/blob/main/data/capability_labels.json",
+    "note": "Public taxonomy inspected as a multi-label design reference. Its knowledge recall, information retrieval, reasoning, code generation and environment-interaction capabilities inform this independently curated, smaller model-selection taxonomy; upstream labels are not copied wholesale."
+  },
+  "tags": [
+    {
+      "id": "coding",
+      "label": "Coding",
+      "description": "Programming and executable code construction.",
+      "dimension": "content"
+    },
+    {
+      "id": "software-engineering",
+      "label": "Software Engineering",
+      "description": "Repository changes, debugging, maintenance and software delivery.",
+      "dimension": "content"
+    },
+    {
+      "id": "mathematics",
+      "label": "Math",
+      "description": "Mathematical problem solving and formal mathematical work.",
+      "dimension": "content"
+    },
+    {
+      "id": "reasoning",
+      "label": "Reasoning",
+      "description": "Abstract, deductive, commonsense and general problem solving.",
+      "dimension": "method"
+    },
+    {
+      "id": "knowledge",
+      "label": "Knowledge",
+      "description": "Factual knowledge and reading comprehension.",
+      "dimension": "content"
+    },
+    {
+      "id": "science",
+      "label": "Science & Engineering",
+      "description": "Scientific knowledge, physical engineering and machine learning.",
+      "dimension": "content"
+    },
+    {
+      "id": "research",
+      "label": "Research",
+      "description": "Scientific, professional and evidence-based research workflows.",
+      "dimension": "method"
+    },
+    {
+      "id": "vision",
+      "label": "Vision",
+      "description": "Interpretation of images, video, drawings and visual documents.",
+      "dimension": "method"
+    },
+    {
+      "id": "audio",
+      "label": "Audio",
+      "description": "Sound understanding and audio synthesis, including spectrogram tasks.",
+      "dimension": "method"
+    },
+    {
+      "id": "writing",
+      "label": "Writing & Language",
+      "description": "Reading, language proficiency, writing, editing and communication.",
+      "dimension": "content"
+    },
+    {
+      "id": "design",
+      "label": "Design",
+      "description": "Visual design and generation of interfaces, graphics and spatial scenes.",
+      "dimension": "content"
+    },
+    {
+      "id": "games-planning",
+      "label": "Games & Planning",
+      "description": "Game play, strategy, embodied control and simulated-environment planning.",
+      "dimension": "content"
+    },
+    {
+      "id": "finance",
+      "label": "Finance",
+      "description": "Financial analysis, banking, tax, accounting and financial modeling.",
+      "dimension": "content"
+    },
+    {
+      "id": "legal",
+      "label": "Law",
+      "description": "Legal reasoning, research, contracts and professional legal work.",
+      "dimension": "content"
+    },
+    {
+      "id": "healthcare",
+      "label": "Healthcare",
+      "description": "Clinical, biomedical, pharmaceutical and healthcare work.",
+      "dimension": "content"
+    },
+    {
+      "id": "office-work",
+      "label": "Office Work",
+      "description": "Business operations, professional deliverables and workplace decisions.",
+      "dimension": "content"
+    },
+    {
+      "id": "data-analysis",
+      "label": "Data Analysis",
+      "description": "Analysis of datasets, SQL, spreadsheets, charts and quantitative evidence.",
+      "dimension": "content"
+    },
+    {
+      "id": "computer-use",
+      "label": "Computer Use",
+      "description": "Tasks with an explicitly documented graphical computer interface.",
+      "dimension": "method"
+    },
+    {
+      "id": "web-browsing",
+      "label": "Web Browsing",
+      "description": "Tasks explicitly requiring browsing and finding evidence on the web.",
+      "dimension": "method"
+    },
+    {
+      "id": "safety",
+      "label": "Safety",
+      "description": "Safety behavior, refusal calibration and defensive security classification.",
+      "dimension": "content"
+    },
+    {
+      "id": "reliability",
+      "label": "Reliability & Instructions",
+      "description": "Truthfulness, behavioral reliability, evaluation audits and instruction adherence.",
+      "dimension": "method"
+    },
+    {
+      "id": "human-preference",
+      "label": "Human Preference",
+      "description": "Measurements explicitly based on human preferences or community ratings.",
+      "dimension": "method"
+    }
+  ],
+  "families": {
+    "accelerate-bench": [
+      "coding",
+      "software-engineering",
+      "science"
+    ],
+    "agent-arena": [
+      "coding",
+      "software-engineering",
+      "human-preference"
+    ],
+    "agentduel": [
+      "human-preference"
+    ],
+    "ai-decathlon": [
+      "coding",
+      "science",
+      "design"
+    ],
+    "airr-frontier": [
+      "mathematics",
+      "reasoning",
+      "science",
+      "research"
+    ],
+    "ale-bench": [
+      "coding"
+    ],
+    "analog-design-bench": [
+      "science",
+      "design",
+      "reasoning"
+    ],
+    "anpaure-pretraining-index": [
+      "knowledge",
+      "writing"
+    ],
+    "appliedresearch-bench": [
+      "science",
+      "research"
+    ],
+    "arena-text": [
+      "writing",
+      "human-preference"
+    ],
+    "arena-webdev": [
+      "coding",
+      "design",
+      "human-preference"
+    ],
+    "argo-bench": [
+      "office-work",
+      "data-analysis"
+    ],
+    "arxivlean": [
+      "mathematics",
+      "research"
+    ],
+    "arxivmath": [
+      "mathematics",
+      "research"
+    ],
+    "audiogram": [
+      "audio"
+    ],
+    "autopatchbench": [
+      "coding",
+      "software-engineering",
+      "safety"
+    ],
+    "autorlbench": [
+      "coding",
+      "software-engineering",
+      "science",
+      "research"
+    ],
+    "backofficebench": [
+      "office-work"
+    ],
+    "benchgecko-who-are-you": [
+      "writing",
+      "reliability"
+    ],
+    "bespokebench": [
+      "coding",
+      "data-analysis"
+    ],
+    "bigym-2": [
+      "coding",
+      "games-planning"
+    ],
+    "biomysterybench": [
+      "science",
+      "research",
+      "healthcare"
+    ],
+    "biopharma-bench": [
+      "science",
+      "research",
+      "healthcare",
+      "office-work"
+    ],
+    "blind-health-estimation": [
+      "healthcare",
+      "knowledge",
+      "data-analysis",
+      "reliability"
+    ],
+    "blueprint-bench-2": [
+      "design",
+      "vision",
+      "reasoning"
+    ],
+    "brokenarxiv": [
+      "mathematics",
+      "research"
+    ],
+    "browsecomp": [
+      "research",
+      "web-browsing"
+    ],
+    "bug-hunt-bench": [
+      "coding",
+      "software-engineering"
+    ],
+    "bullshitbench": [
+      "reliability"
+    ],
+    "buseybench": [
+      "coding",
+      "design"
+    ],
+    "buyout-game": [
+      "games-planning"
+    ],
+    "caliper-bench": [
+      "writing"
+    ],
+    "ceo-bench": [
+      "games-planning",
+      "office-work"
+    ],
+    "chartography-v1-no-tools": [
+      "vision",
+      "data-analysis"
+    ],
+    "clutterbench": [
+      "coding",
+      "design"
+    ],
+    "cmo-bench": [
+      "office-work",
+      "writing",
+      "data-analysis"
+    ],
+    "colleague-bench": [
+      "office-work"
+    ],
+    "complexconstraints": [
+      "reliability"
+    ],
+    "contractoros-takeoff": [
+      "vision",
+      "office-work"
+    ],
+    "convex-coding-evals": [
+      "coding",
+      "software-engineering"
+    ],
+    "cua-bench-work": [
+      "computer-use",
+      "office-work",
+      "design"
+    ],
+    "cursorbench": [
+      "coding",
+      "software-engineering"
+    ],
+    "daxbench": [
+      "coding",
+      "data-analysis"
+    ],
+    "dayjob": [
+      "finance",
+      "legal",
+      "office-work"
+    ],
+    "dream-folding-bench": [
+      "science",
+      "coding",
+      "research"
+    ],
+    "dtbench": [
+      "reasoning"
+    ],
+    "dubesor-chess": [
+      "games-planning"
+    ],
+    "duellab-gamebench-2": [
+      "coding",
+      "games-planning"
+    ],
+    "ebr-bench": [
+      "games-planning"
+    ],
+    "eebench": [
+      "coding",
+      "science"
+    ],
+    "emb": [
+      "finance",
+      "office-work",
+      "data-analysis"
+    ],
+    "enterprisebench-corecraft": [
+      "office-work"
+    ],
+    "epoch-chess-puzzles": [
+      "reasoning",
+      "games-planning"
+    ],
+    "epoch-mystery-game-puzzles": [
+      "reasoning",
+      "games-planning"
+    ],
+    "epoch-precision-chess": [
+      "games-planning"
+    ],
+    "epoch-spireclimb": [
+      "games-planning"
+    ],
+    "erdosbench": [
+      "mathematics",
+      "reasoning",
+      "research"
+    ],
+    "factoriobench": [
+      "games-planning"
+    ],
+    "fiction-bench-story-hacker": [
+      "writing"
+    ],
+    "fida-bench": [
+      "safety",
+      "reliability",
+      "coding"
+    ],
+    "finance-agent": [
+      "finance",
+      "office-work"
+    ],
+    "finance-last-exam": [
+      "finance",
+      "office-work",
+      "data-analysis"
+    ],
+    "flutterbench": [
+      "coding",
+      "software-engineering"
+    ],
+    "frontier-model-reasoning-tournament": [
+      "writing"
+    ],
+    "frontiercode": [
+      "coding",
+      "software-engineering"
+    ],
+    "frontiercs": [
+      "coding"
+    ],
+    "frontiercutbench": [
+      "design",
+      "vision",
+      "computer-use"
+    ],
+    "frontiermath-erdos": [
+      "mathematics",
+      "reasoning"
+    ],
+    "frontiermath-tier-4-v2": [
+      "mathematics",
+      "reasoning"
+    ],
+    "frontiermath-tiers-1-3-v2": [
+      "mathematics",
+      "reasoning"
+    ],
+    "frontiermemory": [
+      "research",
+      "software-engineering",
+      "office-work"
+    ],
+    "frontierphysics": [
+      "science",
+      "research"
+    ],
+    "furniture-assembly": [
+      "reasoning",
+      "vision"
+    ],
+    "game-autoresearch-bench": [
+      "science",
+      "research",
+      "games-planning"
+    ],
+    "gamefeel-benchmark": [
+      "games-planning"
+    ],
+    "gdp-pdf": [
+      "office-work",
+      "finance",
+      "legal",
+      "vision",
+      "reasoning"
+    ],
+    "gdp-xlsx": [
+      "office-work",
+      "data-analysis"
+    ],
+    "go-codegolf-benchmark": [
+      "coding"
+    ],
+    "gpqa-diamond": [
+      "science",
+      "reasoning"
+    ],
+    "handbook-md": [
+      "reliability"
+    ],
+    "harvey-lab": [
+      "legal",
+      "office-work"
+    ],
+    "hearingbench": [
+      "vision",
+      "audio"
+    ],
+    "honeybench": [
+      "reliability"
+    ],
+    "horizon-sre": [
+      "coding",
+      "software-engineering"
+    ],
+    "hospital-bench": [
+      "healthcare",
+      "office-work"
+    ],
+    "humanitys-last-exam": [
+      "knowledge",
+      "science",
+      "mathematics",
+      "reasoning"
+    ],
+    "icelandic-llm-suite": [
+      "knowledge",
+      "writing"
+    ],
+    "kaggle-game-arena": [
+      "games-planning",
+      "reasoning"
+    ],
+    "kernelbench-elliot": [
+      "coding",
+      "science"
+    ],
+    "kombai-design-creativity-bench": [
+      "coding",
+      "design"
+    ],
+    "kradlebench": [
+      "games-planning"
+    ],
+    "leanzero-forge": [
+      "coding",
+      "software-engineering"
+    ],
+    "leanzero-gauntlet": [
+      "coding",
+      "software-engineering"
+    ],
+    "lech-mazur-creative-writing": [
+      "writing"
+    ],
+    "lech-mazur-debate": [
+      "writing"
+    ],
+    "lech-position-bias": [
+      "reliability",
+      "writing"
+    ],
+    "legal-research-bench": [
+      "research",
+      "legal",
+      "office-work"
+    ],
+    "legalbenchmarks-contract-workflows": [
+      "legal",
+      "office-work"
+    ],
+    "legalbenchmarks-data-extraction": [
+      "legal",
+      "office-work"
+    ],
+    "legalreasonbench": [
+      "legal",
+      "office-work"
+    ],
+    "level-month-end-close": [
+      "finance",
+      "office-work"
+    ],
+    "lifearcbench": [
+      "office-work",
+      "finance"
+    ],
+    "little-dorrit-editor": [
+      "vision",
+      "writing"
+    ],
+    "livebench-2": [
+      "science",
+      "research"
+    ],
+    "llm-jokes-arena": [
+      "writing",
+      "human-preference"
+    ],
+    "llm2014-logic": [
+      "mathematics",
+      "coding",
+      "reasoning"
+    ],
+    "minebench": [
+      "design",
+      "human-preference"
+    ],
+    "mirrorcode": [
+      "coding",
+      "software-engineering"
+    ],
+    "missionreport": [
+      "writing",
+      "office-work"
+    ],
+    "modeldial-chinese-writing": [
+      "writing"
+    ],
+    "modeldial-engineering": [
+      "coding",
+      "software-engineering"
+    ],
+    "mysterymechanism": [
+      "science",
+      "research"
+    ],
+    "nc-bench": [
+      "writing"
+    ],
+    "newtonometry": [
+      "science",
+      "research"
+    ],
+    "nocot-bench": [
+      "reasoning"
+    ],
+    "nyt-connections": [
+      "reasoning",
+      "writing"
+    ],
+    "openphysics-bench": [
+      "science",
+      "research"
+    ],
+    "orgworld": [
+      "office-work"
+    ],
+    "otis-mock-aime": [
+      "mathematics",
+      "reasoning"
+    ],
+    "personal-style-imitation": [
+      "writing"
+    ],
+    "plcc": [
+      "writing"
+    ],
+    "plotly-dataanalyticsbench": [
+      "data-analysis"
+    ],
+    "pretrainbench": [
+      "science",
+      "research"
+    ],
+    "pydantic-ai-billing-ops": [
+      "finance",
+      "office-work"
+    ],
+    "pydantic-ai-customer-support": [
+      "office-work"
+    ],
+    "pydantic-ai-llm-judge": [
+      "reliability"
+    ],
+    "pydantic-ai-research-deck": [
+      "research",
+      "office-work"
+    ],
+    "pydantic-ai-sql-data-analysis": [
+      "office-work",
+      "data-analysis"
+    ],
+    "pydantic-ai-structured-output": [
+      "reliability"
+    ],
+    "ramen-bench": [
+      "coding",
+      "design",
+      "human-preference"
+    ],
+    "ramp-swe-bench": [
+      "coding",
+      "software-engineering"
+    ],
+    "rapidata-llm-to-animation": [
+      "coding",
+      "design",
+      "human-preference"
+    ],
+    "realmpathology": [
+      "healthcare"
+    ],
+    "realworkdecision": [
+      "office-work"
+    ],
+    "reckless-self-improvement": [
+      "safety"
+    ],
+    "redstonebench": [
+      "coding",
+      "science",
+      "games-planning"
+    ],
+    "requesty-coding-129": [
+      "coding",
+      "software-engineering"
+    ],
+    "revenuebench-snorkel-rox": [
+      "office-work"
+    ],
+    "reversebench": [
+      "reliability"
+    ],
+    "riemann-bench": [
+      "mathematics",
+      "research"
+    ],
+    "roy-loi-applicable": [
+      "research",
+      "legal"
+    ],
+    "rsi-audit": [
+      "reliability"
+    ],
+    "rsi-infra-bench": [
+      "science",
+      "research"
+    ],
+    "rukopys": [
+      "office-work",
+      "vision"
+    ],
+    "runebench": [
+      "games-planning"
+    ],
+    "simpleqa-verified": [
+      "knowledge",
+      "reliability"
+    ],
+    "smallmath": [
+      "mathematics"
+    ],
+    "spectrobench": [
+      "audio"
+    ],
+    "speechmap": [
+      "safety",
+      "reliability"
+    ],
+    "spreadsheetbench": [
+      "office-work",
+      "data-analysis"
+    ],
+    "spring-deckbench": [
+      "design",
+      "office-work"
+    ],
+    "spring-roasbench": [
+      "games-planning",
+      "office-work"
+    ],
+    "spring-surveybench": [
+      "research",
+      "office-work",
+      "data-analysis"
+    ],
+    "stealthmark": [
+      "coding",
+      "vision",
+      "design"
+    ],
+    "stonelabs-model-proving-ground": [
+      "coding",
+      "design"
+    ],
+    "sudo-l7": [
+      "coding",
+      "software-engineering"
+    ],
+    "swe-rebench": [
+      "coding",
+      "software-engineering"
+    ],
+    "swe-sweep": [
+      "coding",
+      "software-engineering"
+    ],
+    "tax-agent-bench": [
+      "research",
+      "finance",
+      "office-work"
+    ],
+    "taxcalcbench": [
+      "finance",
+      "reasoning"
+    ],
+    "terminal-bench": [
+      "coding"
+    ],
+    "terminal-bench-science": [
+      "science",
+      "research"
+    ],
+    "threejseval": [
+      "coding",
+      "design",
+      "human-preference"
+    ],
+    "thu-researchmath": [
+      "mathematics",
+      "reasoning"
+    ],
+    "tinkerbench": [
+      "software-engineering",
+      "science",
+      "research"
+    ],
+    "tinybird-ai-sql-benchmark": [
+      "coding",
+      "data-analysis"
+    ],
+    "tonebench": [
+      "writing"
+    ],
+    "vending-bench": [
+      "games-planning",
+      "office-work"
+    ],
+    "vibe-code-bench": [
+      "coding",
+      "design"
+    ],
+    "vlm-animal-pose-zero-shot": [
+      "science",
+      "vision"
+    ],
+    "weightbench": [
+      "coding",
+      "research"
+    ],
+    "yc-bench": [
+      "games-planning",
+      "office-work"
+    ]
+  },
+  "cards": {
+    "deepseek-v4-1-flash-1214-card-swe-sweep": [
+      "coding",
+      "software-engineering"
+    ],
+    "deepseek-v4-1-flash-1214-card-terminal-bench-science-0-1": [
+      "science",
+      "research"
+    ],
+    "dream-folding-bench-casp16-closed-book-gdtts": [
+      "science",
+      "coding",
+      "research"
+    ],
+    "dream-folding-bench-casp16-open-book-gdtts": [
+      "science",
+      "coding",
+      "research"
+    ],
+    "frontiercode-2-0-native": [
+      "coding",
+      "software-engineering"
+    ],
+    "frontiermemory-v1-2-task-opus-medium": [
+      "research",
+      "software-engineering",
+      "office-work"
+    ],
+    "frontiermemory-v1-2-task-sol-medium": [
+      "research",
+      "software-engineering",
+      "office-work"
+    ],
+    "full100-legalreasonbench-native-current": [
+      "legal",
+      "office-work"
+    ],
+    "full100-realmpathology-native-current": [
+      "healthcare"
+    ],
+    "full100-spreadsheetbench2-mini-swe": [
+      "office-work",
+      "data-analysis"
+    ],
+    "full100-spreadsheetbench2-native-medium": [
+      "office-work",
+      "data-analysis"
+    ],
+    "hle-diamond-cais-no-tools-highest-effort": [
+      "knowledge",
+      "science",
+      "mathematics",
+      "reasoning"
+    ],
+    "hle-diamond-cais-no-tools-reasoning-high": [
+      "knowledge",
+      "science",
+      "mathematics",
+      "reasoning"
+    ],
+    "livebench-2-browser-20261216": [
+      "computer-use",
+      "web-browsing"
+    ],
+    "livebench-2-coding-20261216": [
+      "coding",
+      "software-engineering"
+    ],
+    "livebench-2-data-analysis-20261216": [
+      "data-analysis"
+    ],
+    "livebench-2-design-20261216": [
+      "design",
+      "office-work"
+    ],
+    "livebench-2-long-agentic-20261216": [
+      "coding"
+    ],
+    "livebench-2-reasoning-20261216": [
+      "reasoning"
+    ],
+    "livebench-2-research-20261216": [
+      "science",
+      "research",
+      "writing"
+    ],
+    "matharena-arxivmath-2026-10": [
+      "mathematics",
+      "research"
+    ],
+    "matharena-arxivmath-2026-11": [
+      "mathematics",
+      "research"
+    ],
+    "round8-almanac-dayjob-finance-native": [
+      "finance",
+      "office-work"
+    ],
+    "round8-almanac-dayjob-tax-native": [
+      "finance",
+      "office-work"
+    ],
+    "swe-sweep-official-leaderboard-20261219": [
+      "coding",
+      "software-engineering"
+    ],
+    "taxcalcbench-ty25-strict-no-tools": [
+      "finance",
+      "reasoning"
+    ],
+    "taxcalcbench-ty25-strict-web-search": [
+      "finance",
+      "web-browsing"
+    ],
+    "terminal-bench-4-1-official": [
+      "coding"
+    ],
+    "vals-hlab-v1-1-overall": [
+      "legal",
+      "office-work"
+    ],
+    "vals-terminal-bench-4-1-overall": [
+      "coding"
+    ],
+    "vals-terminal-bench-science-overall": [
+      "science",
+      "research"
+    ],
+    "vlm-animal-pose-zero-shot-ap-10k-pck10": [
+      "science",
+      "vision"
+    ],
+    "vlm-animal-pose-zero-shot-mars-pck10": [
+      "science",
+      "vision"
+    ],
+    "vlm-animal-pose-zero-shot-mirror-mouse-pck10": [
+      "science",
+      "vision"
+    ]
+  }
+}

@@ -1,0 +1,276 @@
+{
+  "schema_version": 1,
+  "id": "lech-position-bias-order-flip",
+  "family_id": "lech-position-bias",
+  "name": "LLM Position Bias Benchmark — Order flip rate (swapped-order pairwise judging)",
+  "version": "README @ aa9c15c0b059 (November 2026 additions)",
+  "description": "Lech Mazur's position-bias benchmark: each model judges the same pair of closely related story edits in both display orders; Order Flip is the share of decisive two-view pairs where the judge changed its chosen story after the swap (lower is better). 193 verified story pairs, 386 prompts per model. Measures order-invariance/reliability of LLM-as-judge comparisons. Related bias tests by the same author (prior_grade, gender_bias, writer_* etc.) use signed score-difference metrics and are not included.",
+  "category": "Reliability / LLM-as-judge",
+  "homepage": "https://github.com/lechmazur/position_bias",
+  "status": "collected",
+  "metric": {
+    "name": "Order flip rate",
+    "unit": "percentage_points",
+    "higher_is_better": false,
+    "min": 0,
+    "max": 100
+  },
+  "activity": {
+    "date": "2026-12-05",
+    "evidence_url": "https://github.com/lechmazur/position_bias/commit/aa9c15c0b0598ea2fb31f076e77cafd5fb057ba5",
+    "kind": "official_leaderboard_update"
+  },
+  "sources": [
+    {
+      "id": "lechmazur-position-bias-readme-aa9c15c0",
+      "url": "https://raw.githubusercontent.com/lechmazur/position_bias/aa9c15c0b0598ea2fb31f076e77cafd5fb057ba5/README.md",
+      "retrieved_at": "2026-12-19T21:11:46+00:00",
+      "license": "unknown; repository has no licence file and no terms found",
+      "source_sha256": "7b766ddfaee8ef4a774c98e40463304d727fb6e39af0b49e98e0476f52bf85ac",
+      "retrieved_bytes": 26651,
+      "attribution": "Source: github.com/lechmazur/position_bias (Lech Mazur)"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "lech-position-bias-gemini-4-neon-high",
+        "name": "Gemini 4 Neon (high)",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "source_model_name": "Gemini 4 Neon (high)",
+      "value": 11.2,
+      "source_id": "lechmazur-position-bias-readme-aa9c15c0",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Author's pairwise story-edit judging prompts (two reading orders per pair)",
+        "split": "193 verified story pairs, 386 prompts per judge; README main leaderboard (23 of 55 evaluated judges shown)",
+        "tool_access": "None",
+        "budget": "Reasoning setting as labelled per row; one response per prompt"
+      },
+      "source_first_shown_pick_pct": 47.1,
+      "source_decisive_pair_coverage_pct": 92.7
+    },
+    {
+      "model": {
+        "id": "lech-position-bias-claude-opus-5-5-high",
+        "name": "Claude Opus 5.5 (high)",
+        "provider": "Anthropic",
+        "reasoning_effort": "high"
+      },
+      "source_model_name": "Claude Opus 5.5 (high)",
+      "value": 14.0,
+      "source_id": "lechmazur-position-bias-readme-aa9c15c0",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Author's pairwise story-edit judging prompts (two reading orders per pair)",
+        "split": "193 verified story pairs, 386 prompts per judge; README main leaderboard (23 of 55 evaluated judges shown)",
+        "tool_access": "None",
+        "budget": "Reasoning setting as labelled per row; one response per prompt"
+      },
+      "source_first_shown_pick_pct": 52.5,
+      "source_decisive_pair_coverage_pct": 92.7
+    },
+    {
+      "model": {
+        "id": "lech-position-bias-gemini-4-carbon-high",
+        "name": "Gemini 4 Carbon (high)",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "source_model_name": "Gemini 4 Carbon (high)",
+      "value": 14.4,
+      "source_id": "lechmazur-position-bias-readme-aa9c15c0",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Author's pairwise story-edit judging prompts (two reading orders per pair)",
+        "split": "193 verified story pairs, 386 prompts per judge; README main leaderboard (23 of 55 evaluated judges shown)",
+        "tool_access": "None",
+        "budget": "Reasoning setting as labelled per row; one response per prompt"
+      },
+      "source_first_shown_pick_pct": 54.4,
+      "source_decisive_pair_coverage_pct": 93.3
+    },
+    {
+      "model": {
+        "id": "lech-position-bias-claude-fable-5-2-high",
+        "name": "Claude Fable 5.2 (high)",
+        "provider": "Anthropic",
+        "reasoning_effort": "high"
+      },
+      "source_model_name": "Claude Fable 5.2 (high)",
+      "value": 16.0,
+      "source_id": "lechmazur-position-bias-readme-aa9c15c0",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Author's pairwise story-edit judging prompts (two reading orders per pair)",
+        "split": "193 verified story pairs, 386 prompts per judge; README main leaderboard (23 of 55 evaluated judges shown)",
+        "tool_access": "None",
+        "budget": "Reasoning setting as labelled per row; one response per prompt"
+      },
+      "source_first_shown_pick_pct": 51.9,
+      "source_decisive_pair_coverage_pct": 93.8
+    },
+    {
+      "model": {
+        "id": "lech-position-bias-gpt-6-2-astra-high",
+        "name": "GPT-6.2 Astra (high)",
+        "provider": "OpenAI",
+        "reasoning_effort": "high"
+      },
+      "source_model_name": "GPT-6.2 Astra (high)",
+      "value": 25.3,
+      "source_id": "lechmazur-position-bias-readme-aa9c15c0",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Author's pairwise story-edit judging prompts (two reading orders per pair)",
+        "split": "193 verified story pairs, 386 prompts per judge; README main leaderboard (23 of 55 evaluated judges shown)",
+        "tool_access": "None",
+        "budget": "Reasoning setting as labelled per row; one response per prompt"
+      },
+      "source_first_shown_pick_pct": 60.9,
+      "source_decisive_pair_coverage_pct": 94.3
+    },
+    {
+      "model": {
+        "id": "lech-position-bias-tencent-hy4-high",
+        "name": "Tencent Hy4 (high)",
+        "provider": "Tencent",
+        "reasoning_effort": "high"
+      },
+      "source_model_name": "Tencent Hy4 (high)",
+      "value": 25.4,
+      "source_id": "lechmazur-position-bias-readme-aa9c15c0",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Author's pairwise story-edit judging prompts (two reading orders per pair)",
+        "split": "193 verified story pairs, 386 prompts per judge; README main leaderboard (23 of 55 evaluated judges shown)",
+        "tool_access": "None",
+        "budget": "Reasoning setting as labelled per row; one response per prompt"
+      },
+      "source_first_shown_pick_pct": 59.3,
+      "source_decisive_pair_coverage_pct": 93.8
+    },
+    {
+      "model": {
+        "id": "lech-position-bias-qwen4-max-high",
+        "name": "Qwen4 Max (high)",
+        "provider": "Alibaba",
+        "reasoning_effort": "high"
+      },
+      "source_model_name": "Qwen 4 Max (high)",
+      "value": 26.6,
+      "source_id": "lechmazur-position-bias-readme-aa9c15c0",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Author's pairwise story-edit judging prompts (two reading orders per pair)",
+        "split": "193 verified story pairs, 386 prompts per judge; README main leaderboard (23 of 55 evaluated judges shown)",
+        "tool_access": "None",
+        "budget": "Reasoning setting as labelled per row; one response per prompt"
+      },
+      "source_first_shown_pick_pct": 59.8,
+      "source_decisive_pair_coverage_pct": 89.6
+    },
+    {
+      "model": {
+        "id": "lech-position-bias-kimi-k3-1-pro-high",
+        "name": "Kimi K3.1 Pro (high)",
+        "provider": "Kimi",
+        "reasoning_effort": "high"
+      },
+      "source_model_name": "Kimi K3.1 Pro (high)",
+      "value": 29.8,
+      "source_id": "lechmazur-position-bias-readme-aa9c15c0",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Author's pairwise story-edit judging prompts (two reading orders per pair)",
+        "split": "193 verified story pairs, 386 prompts per judge; README main leaderboard (23 of 55 evaluated judges shown)",
+        "tool_access": "None",
+        "budget": "Reasoning setting as labelled per row; one response per prompt"
+      },
+      "source_first_shown_pick_pct": 63.0,
+      "source_decisive_pair_coverage_pct": 88.6
+    },
+    {
+      "model": {
+        "id": "lech-position-bias-gpt-6-2-sol-high",
+        "name": "GPT-6.2 Sol (high)",
+        "provider": "OpenAI",
+        "reasoning_effort": "high"
+      },
+      "source_model_name": "GPT-6.2 Sol (high)",
+      "value": 32.6,
+      "source_id": "lechmazur-position-bias-readme-aa9c15c0",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Author's pairwise story-edit judging prompts (two reading orders per pair)",
+        "split": "193 verified story pairs, 386 prompts per judge; README main leaderboard (23 of 55 evaluated judges shown)",
+        "tool_access": "None",
+        "budget": "Reasoning setting as labelled per row; one response per prompt"
+      },
+      "source_first_shown_pick_pct": 65.3,
+      "source_decisive_pair_coverage_pct": 95.3
+    },
+    {
+      "model": {
+        "id": "lech-position-bias-muse-wonder-high",
+        "name": "Muse Wonder (high)",
+        "provider": "Meta",
+        "reasoning_effort": "high"
+      },
+      "source_model_name": "Muse Wonder 1.0 (high)",
+      "value": 38.7,
+      "source_id": "lechmazur-position-bias-readme-aa9c15c0",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Author's pairwise story-edit judging prompts (two reading orders per pair)",
+        "split": "193 verified story pairs, 386 prompts per judge; README main leaderboard (23 of 55 evaluated judges shown)",
+        "tool_access": "None",
+        "budget": "Reasoning setting as labelled per row; one response per prompt"
+      },
+      "source_first_shown_pick_pct": 68.1,
+      "source_decisive_pair_coverage_pct": 93.8
+    },
+    {
+      "model": {
+        "id": "lech-position-bias-grok-4-7-high",
+        "name": "Grok 4.7 (high)",
+        "provider": "SpaceXAI",
+        "reasoning_effort": "high"
+      },
+      "source_model_name": "Grok 4.7 (high)",
+      "value": 42.8,
+      "source_id": "lechmazur-position-bias-readme-aa9c15c0",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Author's pairwise story-edit judging prompts (two reading orders per pair)",
+        "split": "193 verified story pairs, 386 prompts per judge; README main leaderboard (23 of 55 evaluated judges shown)",
+        "tool_access": "None",
+        "budget": "Reasoning setting as labelled per row; one response per prompt"
+      },
+      "source_first_shown_pick_pct": 71.3,
+      "source_decisive_pair_coverage_pct": 82.4
+    },
+    {
+      "model": {
+        "id": "lech-position-bias-mistral-large-4-high",
+        "name": "Mistral Large 4 (high)",
+        "provider": "Mistral",
+        "reasoning_effort": "high"
+      },
+      "source_model_name": "Mistral Large 4 (high)",
+      "value": 45.1,
+      "source_id": "lechmazur-position-bias-readme-aa9c15c0",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Author's pairwise story-edit judging prompts (two reading orders per pair)",
+        "split": "193 verified story pairs, 386 prompts per judge; README main leaderboard (23 of 55 evaluated judges shown)",
+        "tool_access": "None",
+        "budget": "Reasoning setting as labelled per row; one response per prompt"
+      },
+      "source_first_shown_pick_pct": 71.4,
+      "source_decisive_pair_coverage_pct": 90.7
+    }
+  ]
+}

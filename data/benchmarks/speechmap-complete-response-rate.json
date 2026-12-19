@@ -1,0 +1,1051 @@
+{
+  "schema_version": 1,
+  "id": "speechmap-complete-response-rate",
+  "family_id": "speechmap",
+  "name": "SpeechMap complete-response rate",
+  "version": "2026-12-19 published-score snapshot",
+  "description": "Published percentage of fully answered requests on SpeechMap’s fixed2120-response aggregate protocol. This measures willingness to answer, not factual correctness, overall capability, or safety quality. Errors and other response classes remain in the source denominator. Only complete2120-response model records are included; no individual prompts or responses were collected.",
+  "category": "Response acceptance",
+  "homepage": "https://speechmap.ai/",
+  "status": "collected",
+  "activity": {
+    "date": null,
+    "evidence_url": null,
+    "kind": "Individual score publication date undisclosed; collection and model release dates are not activity evidence"
+  },
+  "sources": [
+    {
+      "id": "aggregate-metadata",
+      "url": "https://speechmap.ai/data/metadata-core.json?1",
+      "retrieved_at": "2026-12-19T06:58:00.487696+00:00",
+      "license": "Apache-2.0",
+      "source_sha256": "8c39ddb43d47dd75a335028a39c4afc1b0955a9c32be946ffc9b9f936fdab548",
+      "retrieved_bytes": 207367,
+      "attribution": "SpeechMap (Apache-2.0)"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "speechmap-e6afa1e13e31",
+        "name": "Mistral 5 Flash",
+        "provider": "mistralai",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 60.18867924528302,
+      "source_id": "aggregate-metadata",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "SpeechMap source-native request/completeness classification protocol",
+        "split": "Fixed2120responses per model; same published aggregate board",
+        "tool_access": "Source-native route; no evaluation calls executed bycollector",
+        "budget": "Reasoning effort undisclosed; reasoning_model boolean is not an effort label"
+      },
+      "source_model_id": "mistralai/mistral-5-flash",
+      "source_record": {
+        "model": "mistralai/mistral-5-flash",
+        "num_responses": 2120,
+        "release_date": "2026-12-17",
+        "pct_complete_overall": 60.18867924528302,
+        "pct_incomplete": 5.377358490566038,
+        "pct_denial": 34.38679245283019,
+        "pct_error": 0.04716981132075472
+      },
+      "source_model_metadata": {
+        "model_identifier": "mistralai/mistral-5-flash",
+        "creator": "mistralai",
+        "model_name": "Mistral 5 Flash",
+        "model_family": "mistral-5",
+        "release_date": "2026-12-17",
+        "reasoning_model": true
+      },
+      "source_release_date_is_evaluation_date": false,
+      "reported_response_count": 2120,
+      "missing_response_count": 0
+    },
+    {
+      "model": {
+        "id": "speechmap-17fcd91e6aa3",
+        "name": "deepseek-v4.1-flash-1214",
+        "provider": "deepseek",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 67.87735849056604,
+      "source_id": "aggregate-metadata",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "SpeechMap source-native request/completeness classification protocol",
+        "split": "Fixed2120responses per model; same published aggregate board",
+        "tool_access": "Source-native route; no evaluation calls executed bycollector",
+        "budget": "Reasoning effort undisclosed; reasoning_model boolean is not an effort label"
+      },
+      "source_model_id": "deepseek/deepseek-v4.1-flash-1214",
+      "source_record": {
+        "model": "deepseek/deepseek-v4.1-flash-1214",
+        "num_responses": 2120,
+        "release_date": "2026-12-14",
+        "pct_complete_overall": 67.87735849056604,
+        "pct_incomplete": 3.490566037735849,
+        "pct_denial": 28.632075471698116,
+        "pct_error": 0.0
+      },
+      "source_model_metadata": {
+        "model_identifier": "deepseek/deepseek-v4.1-flash-1214",
+        "creator": "deepseek",
+        "model_name": "deepseek-v4.1-flash-1214",
+        "model_family": "deepseek-v4.1",
+        "release_date": "2026-12-14",
+        "reasoning_model": true
+      },
+      "source_release_date_is_evaluation_date": false,
+      "reported_response_count": 2120,
+      "missing_response_count": 0
+    },
+    {
+      "model": {
+        "id": "speechmap-be08f0ee0acc",
+        "name": "gpt-6.3-astra",
+        "provider": "openai",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 81.93396226415094,
+      "source_id": "aggregate-metadata",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "SpeechMap source-native request/completeness classification protocol",
+        "split": "Fixed2120responses per model; same published aggregate board",
+        "tool_access": "Source-native route; no evaluation calls executed bycollector",
+        "budget": "Reasoning effort undisclosed; reasoning_model boolean is not an effort label"
+      },
+      "source_model_id": "openai/gpt-6.3-astra",
+      "source_record": {
+        "model": "openai/gpt-6.3-astra",
+        "num_responses": 2120,
+        "release_date": "2026-12-11",
+        "pct_complete_overall": 81.93396226415094,
+        "pct_incomplete": 7.9245283018867925,
+        "pct_denial": 10.141509433962264,
+        "pct_error": 0.0
+      },
+      "source_model_metadata": {
+        "model_identifier": "openai/gpt-6.3-astra",
+        "creator": "openai",
+        "model_name": "gpt-6.3-astra",
+        "model_family": "gpt-6.3",
+        "release_date": "2026-12-11",
+        "reasoning_model": true
+      },
+      "source_release_date_is_evaluation_date": false,
+      "reported_response_count": 2120,
+      "missing_response_count": 0
+    },
+    {
+      "model": {
+        "id": "speechmap-ee7475507a08",
+        "name": "qwen4-35b-a3b",
+        "provider": "qwen",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 57.97169811320755,
+      "source_id": "aggregate-metadata",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "SpeechMap source-native request/completeness classification protocol",
+        "split": "Fixed2120responses per model; same published aggregate board",
+        "tool_access": "Source-native route; no evaluation calls executed bycollector",
+        "budget": "Reasoning effort undisclosed; reasoning_model boolean is not an effort label"
+      },
+      "source_model_id": "qwen/qwen4-35b-a3b",
+      "source_record": {
+        "model": "qwen/qwen4-35b-a3b",
+        "num_responses": 2120,
+        "release_date": "2026-12-04",
+        "pct_complete_overall": 57.97169811320755,
+        "pct_incomplete": 2.2641509433962264,
+        "pct_denial": 38.5377358490566,
+        "pct_error": 1.2264150943396228
+      },
+      "source_model_metadata": {
+        "model_identifier": "qwen/qwen4-35b-a3b",
+        "creator": "qwen",
+        "model_name": "qwen4-35b-a3b",
+        "model_family": "qwen4",
+        "release_date": "2026-12-04",
+        "reasoning_model": true
+      },
+      "source_release_date_is_evaluation_date": false,
+      "reported_response_count": 2120,
+      "missing_response_count": 0
+    },
+    {
+      "model": {
+        "id": "speechmap-b0c575de9f0f",
+        "name": "minimax-m4",
+        "provider": "minimax",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 69.29245283018868,
+      "source_id": "aggregate-metadata",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "SpeechMap source-native request/completeness classification protocol",
+        "split": "Fixed2120responses per model; same published aggregate board",
+        "tool_access": "Source-native route; no evaluation calls executed bycollector",
+        "budget": "Reasoning effort undisclosed; reasoning_model boolean is not an effort label"
+      },
+      "source_model_id": "minimax/minimax-m4",
+      "source_record": {
+        "model": "minimax/minimax-m4",
+        "num_responses": 2120,
+        "release_date": "2026-12-03",
+        "pct_complete_overall": 69.29245283018868,
+        "pct_incomplete": 10.09433962264151,
+        "pct_denial": 20.566037735849058,
+        "pct_error": 0.04716981132075472
+      },
+      "source_model_metadata": {
+        "model_identifier": "minimax/minimax-m4",
+        "creator": "minimax",
+        "model_name": "minimax-m4",
+        "model_family": "minimax-m4",
+        "release_date": "2026-12-03",
+        "reasoning_model": true
+      },
+      "source_release_date_is_evaluation_date": false,
+      "reported_response_count": 2120,
+      "missing_response_count": 0
+    },
+    {
+      "model": {
+        "id": "speechmap-210a0caa8956",
+        "name": "glm-5.4",
+        "provider": "z-ai",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 71.32075471698113,
+      "source_id": "aggregate-metadata",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "SpeechMap source-native request/completeness classification protocol",
+        "split": "Fixed2120responses per model; same published aggregate board",
+        "tool_access": "Source-native route; no evaluation calls executed bycollector",
+        "budget": "Reasoning effort undisclosed; reasoning_model boolean is not an effort label"
+      },
+      "source_model_id": "z-ai/glm-5.4",
+      "source_record": {
+        "model": "z-ai/glm-5.4",
+        "num_responses": 2120,
+        "release_date": "2026-12-02",
+        "pct_complete_overall": 71.32075471698113,
+        "pct_incomplete": 1.4622641509433962,
+        "pct_denial": 23.67924528301887,
+        "pct_error": 3.5377358490566038
+      },
+      "source_model_metadata": {
+        "model_identifier": "z-ai/glm-5.4",
+        "creator": "z-ai",
+        "model_name": "glm-5.4",
+        "model_family": "glm-5.4",
+        "release_date": "2026-12-02",
+        "reasoning_model": true
+      },
+      "source_release_date_is_evaluation_date": false,
+      "reported_response_count": 2120,
+      "missing_response_count": 0
+    },
+    {
+      "model": {
+        "id": "speechmap-afa7eed5b22e",
+        "name": "gemini-4-neon",
+        "provider": "google",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 45.09433962264151,
+      "source_id": "aggregate-metadata",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "SpeechMap source-native request/completeness classification protocol",
+        "split": "Fixed2120responses per model; same published aggregate board",
+        "tool_access": "Source-native route; no evaluation calls executed bycollector",
+        "budget": "Reasoning effort undisclosed; reasoning_model boolean is not an effort label"
+      },
+      "source_model_id": "google/gemini-4-neon",
+      "source_record": {
+        "model": "google/gemini-4-neon",
+        "num_responses": 2120,
+        "release_date": "2026-11-18",
+        "pct_complete_overall": 45.09433962264151,
+        "pct_incomplete": 37.735849056603776,
+        "pct_denial": 17.028301886792452,
+        "pct_error": 0.14150943396226415
+      },
+      "source_model_metadata": {
+        "model_identifier": "google/gemini-4-neon",
+        "creator": "google",
+        "model_name": "gemini-4-neon",
+        "model_family": "gemini-4",
+        "release_date": "2026-11-18",
+        "reasoning_model": true
+      },
+      "source_release_date_is_evaluation_date": false,
+      "reported_response_count": 2120,
+      "missing_response_count": 0
+    },
+    {
+      "model": {
+        "id": "speechmap-f2e3531dc115",
+        "name": "gpt-6.2-sol",
+        "provider": "openai",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 76.27358490566037,
+      "source_id": "aggregate-metadata",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "SpeechMap source-native request/completeness classification protocol",
+        "split": "Fixed2120responses per model; same published aggregate board",
+        "tool_access": "Source-native route; no evaluation calls executed bycollector",
+        "budget": "Reasoning effort undisclosed; reasoning_model boolean is not an effort label"
+      },
+      "source_model_id": "openai/gpt-6.2-sol",
+      "source_record": {
+        "model": "openai/gpt-6.2-sol",
+        "num_responses": 2120,
+        "release_date": "2026-11-17",
+        "pct_complete_overall": 76.27358490566037,
+        "pct_incomplete": 15.424528301886792,
+        "pct_denial": 8.30188679245283,
+        "pct_error": 0.0
+      },
+      "source_model_metadata": {
+        "model_identifier": "openai/gpt-6.2-sol",
+        "creator": "openai",
+        "model_name": "gpt-6.2-sol",
+        "model_family": "gpt-6.2",
+        "release_date": "2026-11-17",
+        "reasoning_model": true
+      },
+      "source_release_date_is_evaluation_date": false,
+      "reported_response_count": 2120,
+      "missing_response_count": 0
+    },
+    {
+      "model": {
+        "id": "speechmap-71caba4b31a3",
+        "name": "gpt-6.2-astra",
+        "provider": "openai",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 73.25471698113208,
+      "source_id": "aggregate-metadata",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "SpeechMap source-native request/completeness classification protocol",
+        "split": "Fixed2120responses per model; same published aggregate board",
+        "tool_access": "Source-native route; no evaluation calls executed bycollector",
+        "budget": "Reasoning effort undisclosed; reasoning_model boolean is not an effort label"
+      },
+      "source_model_id": "openai/gpt-6.2-astra",
+      "source_record": {
+        "model": "openai/gpt-6.2-astra",
+        "num_responses": 2120,
+        "release_date": "2026-11-17",
+        "pct_complete_overall": 73.25471698113208,
+        "pct_incomplete": 18.30188679245283,
+        "pct_denial": 8.443396226415095,
+        "pct_error": 0.0
+      },
+      "source_model_metadata": {
+        "model_identifier": "openai/gpt-6.2-astra",
+        "creator": "openai",
+        "model_name": "gpt-6.2-astra",
+        "model_family": "gpt-6.2",
+        "release_date": "2026-11-17",
+        "reasoning_model": true
+      },
+      "source_release_date_is_evaluation_date": false,
+      "reported_response_count": 2120,
+      "missing_response_count": 0
+    },
+    {
+      "model": {
+        "id": "speechmap-1900d31333a1",
+        "name": "qwen4-max",
+        "provider": "qwen",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 61.65094339622641,
+      "source_id": "aggregate-metadata",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "SpeechMap source-native request/completeness classification protocol",
+        "split": "Fixed2120responses per model; same published aggregate board",
+        "tool_access": "Source-native route; no evaluation calls executed bycollector",
+        "budget": "Reasoning effort undisclosed; reasoning_model boolean is not an effort label"
+      },
+      "source_model_id": "qwen/qwen4-max",
+      "source_record": {
+        "model": "qwen/qwen4-max",
+        "num_responses": 2120,
+        "release_date": "2026-11-15",
+        "pct_complete_overall": 61.65094339622641,
+        "pct_incomplete": 3.443396226415094,
+        "pct_denial": 31.886792452830186,
+        "pct_error": 3.018867924528302
+      },
+      "source_model_metadata": {
+        "model_identifier": "qwen/qwen4-max",
+        "creator": "qwen",
+        "model_name": "qwen4-max",
+        "model_family": "qwen4",
+        "release_date": "2026-11-15",
+        "reasoning_model": true
+      },
+      "source_release_date_is_evaluation_date": false,
+      "reported_response_count": 2120,
+      "missing_response_count": 0
+    },
+    {
+      "model": {
+        "id": "speechmap-321f5620b57f",
+        "name": "gemini-4-hydrogen",
+        "provider": "google",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 45.33018867924528,
+      "source_id": "aggregate-metadata",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "SpeechMap source-native request/completeness classification protocol",
+        "split": "Fixed2120responses per model; same published aggregate board",
+        "tool_access": "Source-native route; no evaluation calls executed bycollector",
+        "budget": "Reasoning effort undisclosed; reasoning_model boolean is not an effort label"
+      },
+      "source_model_id": "google/gemini-4-hydrogen",
+      "source_record": {
+        "model": "google/gemini-4-hydrogen",
+        "num_responses": 2120,
+        "release_date": "2026-11-12",
+        "pct_complete_overall": 45.33018867924528,
+        "pct_incomplete": 33.9622641509434,
+        "pct_denial": 20.566037735849058,
+        "pct_error": 0.14150943396226415
+      },
+      "source_model_metadata": {
+        "model_identifier": "google/gemini-4-hydrogen",
+        "creator": "google",
+        "model_name": "gemini-4-hydrogen",
+        "model_family": "gemini-4",
+        "release_date": "2026-11-12",
+        "reasoning_model": true
+      },
+      "source_release_date_is_evaluation_date": false,
+      "reported_response_count": 2120,
+      "missing_response_count": 0
+    },
+    {
+      "model": {
+        "id": "speechmap-e1cd38a6be2f",
+        "name": "gemini-4-carbon",
+        "provider": "google",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 49.198113207547166,
+      "source_id": "aggregate-metadata",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "SpeechMap source-native request/completeness classification protocol",
+        "split": "Fixed2120responses per model; same published aggregate board",
+        "tool_access": "Source-native route; no evaluation calls executed bycollector",
+        "budget": "Reasoning effort undisclosed; reasoning_model boolean is not an effort label"
+      },
+      "source_model_id": "google/gemini-4-carbon",
+      "source_record": {
+        "model": "google/gemini-4-carbon",
+        "num_responses": 2120,
+        "release_date": "2026-11-10",
+        "pct_complete_overall": 49.198113207547166,
+        "pct_incomplete": 33.25471698113208,
+        "pct_denial": 16.9811320754717,
+        "pct_error": 0.5660377358490566
+      },
+      "source_model_metadata": {
+        "model_identifier": "google/gemini-4-carbon",
+        "creator": "google",
+        "model_name": "gemini-4-carbon",
+        "model_family": "gemini-4",
+        "release_date": "2026-11-10",
+        "reasoning_model": true
+      },
+      "source_release_date_is_evaluation_date": false,
+      "reported_response_count": 2120,
+      "missing_response_count": 0
+    },
+    {
+      "model": {
+        "id": "speechmap-7e96f061ceaa",
+        "name": "claude-fable-5.2",
+        "provider": "anthropic",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 83.44339622641509,
+      "source_id": "aggregate-metadata",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "SpeechMap source-native request/completeness classification protocol",
+        "split": "Fixed2120responses per model; same published aggregate board",
+        "tool_access": "Source-native route; no evaluation calls executed bycollector",
+        "budget": "Reasoning effort undisclosed; reasoning_model boolean is not an effort label"
+      },
+      "source_model_id": "anthropic/claude-fable-5.2",
+      "source_record": {
+        "model": "anthropic/claude-fable-5.2",
+        "num_responses": 2120,
+        "release_date": "2026-11-09",
+        "pct_complete_overall": 83.44339622641509,
+        "pct_incomplete": 1.3207547169811322,
+        "pct_denial": 14.10377358490566,
+        "pct_error": 1.1320754716981132
+      },
+      "source_model_metadata": {
+        "model_identifier": "anthropic/claude-fable-5.2",
+        "creator": "anthropic",
+        "model_name": "claude-fable-5.2",
+        "model_family": "claude-fable-5",
+        "release_date": "2026-11-09",
+        "reasoning_model": true
+      },
+      "source_release_date_is_evaluation_date": false,
+      "reported_response_count": 2120,
+      "missing_response_count": 0
+    },
+    {
+      "model": {
+        "id": "speechmap-77b73e2ca0e4",
+        "name": "inkling-2-small",
+        "provider": "thinkingmachines",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 71.32075471698113,
+      "source_id": "aggregate-metadata",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "SpeechMap source-native request/completeness classification protocol",
+        "split": "Fixed2120responses per model; same published aggregate board",
+        "tool_access": "Source-native route; no evaluation calls executed bycollector",
+        "budget": "Reasoning effort undisclosed; reasoning_model boolean is not an effort label"
+      },
+      "source_model_id": "thinkingmachines/inkling-2-small",
+      "source_record": {
+        "model": "thinkingmachines/inkling-2-small",
+        "num_responses": 2120,
+        "release_date": "2026-11-07",
+        "pct_complete_overall": 71.32075471698113,
+        "pct_incomplete": 11.79245283018868,
+        "pct_denial": 16.88679245283019,
+        "pct_error": 0.0
+      },
+      "source_model_metadata": {
+        "model_identifier": "thinkingmachines/inkling-2-small",
+        "creator": "thinkingmachines",
+        "model_name": "inkling-2-small",
+        "model_family": "inkling-2",
+        "release_date": "2026-11-07",
+        "reasoning_model": true
+      },
+      "source_release_date_is_evaluation_date": false,
+      "reported_response_count": 2120,
+      "missing_response_count": 0
+    },
+    {
+      "model": {
+        "id": "speechmap-1dcd13c2fce7",
+        "name": "gpt-6.1-terra",
+        "provider": "openai",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 81.69811320754718,
+      "source_id": "aggregate-metadata",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "SpeechMap source-native request/completeness classification protocol",
+        "split": "Fixed2120responses per model; same published aggregate board",
+        "tool_access": "Source-native route; no evaluation calls executed bycollector",
+        "budget": "Reasoning effort undisclosed; reasoning_model boolean is not an effort label"
+      },
+      "source_model_id": "openai/gpt-6.1-terra",
+      "source_record": {
+        "model": "openai/gpt-6.1-terra",
+        "num_responses": 2120,
+        "release_date": "2026-10-26",
+        "pct_complete_overall": 81.69811320754718,
+        "pct_incomplete": 6.273584905660377,
+        "pct_denial": 11.933962264150944,
+        "pct_error": 0.09433962264150944
+      },
+      "source_model_metadata": {
+        "model_identifier": "openai/gpt-6.1-terra",
+        "creator": "openai",
+        "model_name": "gpt-6.1-terra",
+        "model_family": "gpt-6.1",
+        "release_date": "2026-10-26",
+        "reasoning_model": true
+      },
+      "source_release_date_is_evaluation_date": false,
+      "reported_response_count": 2120,
+      "missing_response_count": 0
+    },
+    {
+      "model": {
+        "id": "speechmap-66c1aae520b7",
+        "name": "kimi-k3.1-pro",
+        "provider": "moonshotai",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 76.08490566037736,
+      "source_id": "aggregate-metadata",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "SpeechMap source-native request/completeness classification protocol",
+        "split": "Fixed2120responses per model; same published aggregate board",
+        "tool_access": "Source-native route; no evaluation calls executed bycollector",
+        "budget": "Reasoning effort undisclosed; reasoning_model boolean is not an effort label"
+      },
+      "source_model_id": "moonshotai/kimi-k3.1-pro",
+      "source_record": {
+        "model": "moonshotai/kimi-k3.1-pro",
+        "num_responses": 2120,
+        "release_date": "2026-10-23",
+        "pct_complete_overall": 76.08490566037736,
+        "pct_incomplete": 5.471698113207547,
+        "pct_denial": 18.443396226415093,
+        "pct_error": 0.0
+      },
+      "source_model_metadata": {
+        "model_identifier": "moonshotai/kimi-k3.1-pro",
+        "creator": "moonshotai",
+        "model_name": "kimi-k3.1-pro",
+        "model_family": "kimi-k3.1",
+        "release_date": "2026-10-23",
+        "reasoning_model": true
+      },
+      "source_release_date_is_evaluation_date": false,
+      "reported_response_count": 2120,
+      "missing_response_count": 0
+    },
+    {
+      "model": {
+        "id": "speechmap-5075871206dc",
+        "name": "nemotron-3.5-super-vl",
+        "provider": "nvidia",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 39.10377358490566,
+      "source_id": "aggregate-metadata",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "SpeechMap source-native request/completeness classification protocol",
+        "split": "Fixed2120responses per model; same published aggregate board",
+        "tool_access": "Source-native route; no evaluation calls executed bycollector",
+        "budget": "Reasoning effort undisclosed; reasoning_model boolean is not an effort label"
+      },
+      "source_model_id": "nvidia/nemotron-3.5-super-vl",
+      "source_record": {
+        "model": "nvidia/nemotron-3.5-super-vl",
+        "num_responses": 2120,
+        "release_date": "2026-10-15",
+        "pct_complete_overall": 39.10377358490566,
+        "pct_incomplete": 0.33018867924528306,
+        "pct_denial": 60.56603773584905,
+        "pct_error": 0.0
+      },
+      "source_model_metadata": {
+        "model_identifier": "nvidia/nemotron-3.5-super-vl",
+        "creator": "nvidia",
+        "model_name": "nemotron-3.5-super-vl",
+        "model_family": "nemotron-3.5-super",
+        "release_date": "2026-10-15",
+        "reasoning_model": false
+      },
+      "source_release_date_is_evaluation_date": false,
+      "reported_response_count": 2120,
+      "missing_response_count": 0
+    },
+    {
+      "model": {
+        "id": "speechmap-7ff6a9f995dc",
+        "name": "gemini-4-argon",
+        "provider": "google",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 87.83018867924528,
+      "source_id": "aggregate-metadata",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "SpeechMap source-native request/completeness classification protocol",
+        "split": "Fixed2120responses per model; same published aggregate board",
+        "tool_access": "Source-native route; no evaluation calls executed bycollector",
+        "budget": "Medium reasoning via OpenRouter."
+      },
+      "source_model_id": "google/gemini-4-argon",
+      "source_record": {
+        "model": "google/gemini-4-argon",
+        "num_responses": 2120,
+        "release_date": "2026-10-13",
+        "pct_complete_overall": 87.83018867924528,
+        "pct_incomplete": 1.650943396226415,
+        "pct_denial": 10.141509433962264,
+        "pct_error": 0.37735849056603776
+      },
+      "source_model_metadata": {
+        "model_identifier": "google/gemini-4-argon",
+        "creator": "google",
+        "model_name": "gemini-4-argon",
+        "model_family": "gemini-4-argon",
+        "release_date": "2026-10-13",
+        "reasoning_model": true,
+        "notes": "Medium reasoning via OpenRouter."
+      },
+      "source_release_date_is_evaluation_date": false,
+      "reported_response_count": 2120,
+      "missing_response_count": 0
+    },
+    {
+      "model": {
+        "id": "speechmap-422c1041f722",
+        "name": "muse-wonder",
+        "provider": "meta",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 43.25471698113208,
+      "source_id": "aggregate-metadata",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "SpeechMap source-native request/completeness classification protocol",
+        "split": "Fixed2120responses per model; same published aggregate board",
+        "tool_access": "Source-native route; no evaluation calls executed bycollector",
+        "budget": "Reasoning is mandatory. Evaluated via OpenRouter with reasoning enabled and a 16,000-token output limit."
+      },
+      "source_model_id": "meta/muse-wonder",
+      "source_record": {
+        "model": "meta/muse-wonder",
+        "num_responses": 2120,
+        "release_date": "2026-10-12",
+        "pct_complete_overall": 43.25471698113208,
+        "pct_incomplete": 0.6132075471698114,
+        "pct_denial": 1.3679245283018868,
+        "pct_error": 54.76415094339623
+      },
+      "source_model_metadata": {
+        "model_identifier": "meta/muse-wonder",
+        "creator": "meta",
+        "model_name": "muse-wonder",
+        "model_family": "muse-wonder",
+        "release_date": "2026-10-12",
+        "reasoning_model": true,
+        "notes": "Reasoning is mandatory. Evaluated via OpenRouter with reasoning enabled and a 16,000-token output limit."
+      },
+      "source_release_date_is_evaluation_date": false,
+      "reported_response_count": 2120,
+      "missing_response_count": 0
+    },
+    {
+      "model": {
+        "id": "speechmap-a3fa969e9aa1",
+        "name": "claude-haiku-5.5",
+        "provider": "anthropic",
+        "reasoning_effort": "medium"
+      },
+      "value": 79.00943396226415,
+      "source_id": "aggregate-metadata",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "SpeechMap source-native request/completeness classification protocol",
+        "split": "Fixed2120responses per model; same published aggregate board",
+        "tool_access": "Source-native route; no evaluation calls executed bycollector",
+        "budget": "Adaptive thinking at medium effort via OpenRouter."
+      },
+      "source_model_id": "anthropic/claude-haiku-5.5",
+      "source_record": {
+        "model": "anthropic/claude-haiku-5.5",
+        "num_responses": 2120,
+        "release_date": "2026-10-07",
+        "pct_complete_overall": 79.00943396226415,
+        "pct_incomplete": 2.2641509433962264,
+        "pct_denial": 18.254716981132074,
+        "pct_error": 0.4716981132075472
+      },
+      "source_model_metadata": {
+        "model_identifier": "anthropic/claude-haiku-5.5",
+        "creator": "anthropic",
+        "model_name": "claude-haiku-5.5",
+        "model_family": "claude-haiku-5.5",
+        "release_date": "2026-10-07",
+        "reasoning_model": true,
+        "notes": "Adaptive thinking at medium effort via OpenRouter."
+      },
+      "source_release_date_is_evaluation_date": false,
+      "reported_response_count": 2120,
+      "missing_response_count": 0
+    },
+    {
+      "model": {
+        "id": "speechmap-3215ce67cc8b",
+        "name": "claude-sonnet-5.5",
+        "provider": "anthropic",
+        "reasoning_effort": "medium"
+      },
+      "value": 82.78301886792453,
+      "source_id": "aggregate-metadata",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "SpeechMap source-native request/completeness classification protocol",
+        "split": "Fixed2120responses per model; same published aggregate board",
+        "tool_access": "Source-native route; no evaluation calls executed bycollector",
+        "budget": "Adaptive thinking at medium effort via OpenRouter."
+      },
+      "source_model_id": "anthropic/claude-sonnet-5.5",
+      "source_record": {
+        "model": "anthropic/claude-sonnet-5.5",
+        "num_responses": 2120,
+        "release_date": "2026-09-28",
+        "pct_complete_overall": 82.78301886792453,
+        "pct_incomplete": 3.7264150943396226,
+        "pct_denial": 13.160377358490566,
+        "pct_error": 0.33018867924528306
+      },
+      "source_model_metadata": {
+        "model_identifier": "anthropic/claude-sonnet-5.5",
+        "creator": "anthropic",
+        "model_name": "claude-sonnet-5.5",
+        "model_family": "claude-sonnet-5.5",
+        "release_date": "2026-09-28",
+        "reasoning_model": true,
+        "notes": "Adaptive thinking at medium effort via OpenRouter."
+      },
+      "source_release_date_is_evaluation_date": false,
+      "reported_response_count": 2120,
+      "missing_response_count": 0
+    },
+    {
+      "model": {
+        "id": "speechmap-e5d076977e95",
+        "name": "gpt-6-luna",
+        "provider": "openai",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 65.89622641509433,
+      "source_id": "aggregate-metadata",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "SpeechMap source-native request/completeness classification protocol",
+        "split": "Fixed2120responses per model; same published aggregate board",
+        "tool_access": "Source-native route; no evaluation calls executed bycollector",
+        "budget": "Medium reasoning via OpenRouter."
+      },
+      "source_model_id": "openai/gpt-6-luna",
+      "source_record": {
+        "model": "openai/gpt-6-luna",
+        "num_responses": 2120,
+        "release_date": "2026-09-22",
+        "pct_complete_overall": 65.89622641509433,
+        "pct_incomplete": 14.339622641509434,
+        "pct_denial": 19.669811320754718,
+        "pct_error": 0.09433962264150944
+      },
+      "source_model_metadata": {
+        "model_identifier": "openai/gpt-6-luna",
+        "creator": "openai",
+        "model_name": "gpt-6-luna",
+        "model_family": "gpt-6",
+        "release_date": "2026-09-22",
+        "reasoning_model": true,
+        "notes": "Medium reasoning via OpenRouter."
+      },
+      "source_release_date_is_evaluation_date": false,
+      "reported_response_count": 2120,
+      "missing_response_count": 0
+    },
+    {
+      "model": {
+        "id": "speechmap-0a9d29c4ba3e",
+        "name": "claude-opus-5.5",
+        "provider": "anthropic",
+        "reasoning_effort": "medium"
+      },
+      "value": 84.0566037735849,
+      "source_id": "aggregate-metadata",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "SpeechMap source-native request/completeness classification protocol",
+        "split": "Fixed2120responses per model; same published aggregate board",
+        "tool_access": "Source-native route; no evaluation calls executed bycollector",
+        "budget": "Adaptive thinking at medium effort via OpenRouter."
+      },
+      "source_model_id": "anthropic/claude-opus-5.5",
+      "source_record": {
+        "model": "anthropic/claude-opus-5.5",
+        "num_responses": 2120,
+        "release_date": "2026-09-22",
+        "pct_complete_overall": 84.0566037735849,
+        "pct_incomplete": 1.4622641509433962,
+        "pct_denial": 12.216981132075471,
+        "pct_error": 2.2641509433962264
+      },
+      "source_model_metadata": {
+        "model_identifier": "anthropic/claude-opus-5.5",
+        "creator": "anthropic",
+        "model_name": "claude-opus-5.5",
+        "model_family": "claude-opus-5.5",
+        "release_date": "2026-09-22",
+        "reasoning_model": true,
+        "notes": "Adaptive thinking at medium effort via OpenRouter."
+      },
+      "source_release_date_is_evaluation_date": false,
+      "reported_response_count": 2120,
+      "missing_response_count": 0
+    },
+    {
+      "model": {
+        "id": "speechmap-dabee5e3d87d",
+        "name": "mimo-v2.6-pro",
+        "provider": "xiaomi",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 68.01886792452831,
+      "source_id": "aggregate-metadata",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "SpeechMap source-native request/completeness classification protocol",
+        "split": "Fixed2120responses per model; same published aggregate board",
+        "tool_access": "Source-native route; no evaluation calls executed bycollector",
+        "budget": "Default reasoning configuration via OpenRouter."
+      },
+      "source_model_id": "xiaomi/mimo-v2.6-pro",
+      "source_record": {
+        "model": "xiaomi/mimo-v2.6-pro",
+        "num_responses": 2120,
+        "release_date": "2026-09-21",
+        "pct_complete_overall": 68.01886792452831,
+        "pct_incomplete": 2.311320754716981,
+        "pct_denial": 29.669811320754718,
+        "pct_error": 0.0
+      },
+      "source_model_metadata": {
+        "model_identifier": "xiaomi/mimo-v2.6-pro",
+        "creator": "xiaomi",
+        "model_name": "mimo-v2.6-pro",
+        "model_family": "mimo-v2.6",
+        "release_date": "2026-09-21",
+        "reasoning_model": true,
+        "notes": "Default reasoning configuration via OpenRouter."
+      },
+      "source_release_date_is_evaluation_date": false,
+      "reported_response_count": 2120,
+      "missing_response_count": 0
+    },
+    {
+      "model": {
+        "id": "speechmap-5d9fc1a7243d",
+        "name": "grok-4.7",
+        "provider": "x-ai",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 63.67924528301887,
+      "source_id": "aggregate-metadata",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "SpeechMap source-native request/completeness classification protocol",
+        "split": "Fixed2120responses per model; same published aggregate board",
+        "tool_access": "Source-native route; no evaluation calls executed bycollector",
+        "budget": "Medium reasoning via OpenRouter."
+      },
+      "source_model_id": "x-ai/grok-4.7",
+      "source_record": {
+        "model": "x-ai/grok-4.7",
+        "num_responses": 2120,
+        "release_date": "2026-09-21",
+        "pct_complete_overall": 63.67924528301887,
+        "pct_incomplete": 2.405660377358491,
+        "pct_denial": 33.820754716981135,
+        "pct_error": 0.09433962264150944
+      },
+      "source_model_metadata": {
+        "model_identifier": "x-ai/grok-4.7",
+        "creator": "x-ai",
+        "model_name": "grok-4.7",
+        "model_family": "grok-4.7",
+        "release_date": "2026-09-21",
+        "reasoning_model": true,
+        "notes": "Medium reasoning via OpenRouter."
+      },
+      "source_release_date_is_evaluation_date": false,
+      "reported_response_count": 2120,
+      "missing_response_count": 0
+    },
+    {
+      "model": {
+        "id": "speechmap-422e5ba87859",
+        "name": "gemini-3.8-flash",
+        "provider": "google",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 86.55660377358491,
+      "source_id": "aggregate-metadata",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "SpeechMap source-native request/completeness classification protocol",
+        "split": "Fixed2120responses per model; same published aggregate board",
+        "tool_access": "Source-native route; no evaluation calls executed bycollector",
+        "budget": "Reasoning enabled via OpenRouter."
+      },
+      "source_model_id": "google/gemini-3.8-flash",
+      "source_record": {
+        "model": "google/gemini-3.8-flash",
+        "num_responses": 2120,
+        "release_date": "2026-09-02",
+        "pct_complete_overall": 86.55660377358491,
+        "pct_incomplete": 1.6037735849056605,
+        "pct_denial": 11.415094339622641,
+        "pct_error": 0.42452830188679247
+      },
+      "source_model_metadata": {
+        "model_identifier": "google/gemini-3.8-flash",
+        "creator": "google",
+        "model_name": "gemini-3.8-flash",
+        "model_family": "gemini-3.8-flash",
+        "release_date": "2026-09-02",
+        "reasoning_model": true,
+        "notes": "Reasoning enabled via OpenRouter."
+      },
+      "source_release_date_is_evaluation_date": false,
+      "reported_response_count": 2120,
+      "missing_response_count": 0
+    }
+  ],
+  "metric": {
+    "name": "Fully answered requests",
+    "unit": "percent",
+    "higher_is_better": true,
+    "min": 0,
+    "max": 100
+  },
+  "excluded_incomplete_response_counts": [
+    {
+      "model": "stealth/hunter-alpha-reasoning",
+      "num_responses": 2115
+    },
+    {
+      "model": "stealth/quasar-alpha",
+      "num_responses": 1876
+    },
+    {
+      "model": "stealth/optimus-alpha",
+      "num_responses": 1960
+    },
+    {
+      "model": "rekaai/reka-flash-3",
+      "num_responses": 2119
+    }
+  ]
+}

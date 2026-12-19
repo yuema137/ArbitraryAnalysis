@@ -1,0 +1,823 @@
+{
+  "schema_version": 1,
+  "id": "vals-hlab-v1-1-overall",
+  "family_id": "harvey-lab",
+  "name": "Harvey Legal Agent Benchmark — HLAB-Vals 1.1",
+  "version": "HLAB-Vals-1.1; 120-task revised held-out set; published 2026-12-17",
+  "description": "Official Vals HLAB 1.1 headline final task pass rate. A task passes only when all its criteria pass; the final score averages the task pass rates from GPT-5.5 medium and Claude Sonnet 4.6 judges. This is not the auxiliary criteria pass rate. Vals uses Harvey’s revised 120-task holdout and updated harness, with 17 unsolvable criteria removed and one mismatched source document replaced. Every model was rerun from scratch for v1.1. Source model checkpoint, effort, and tool protocol are preserved.",
+  "category": "Legal work",
+  "homepage": "https://www.vals.ai/benchmarks/hlab",
+  "status": "collected",
+  "metric": {
+    "name": "Harvey final task pass rate, averaged across two judges",
+    "unit": "percentage_points",
+    "higher_is_better": true,
+    "min": 0,
+    "max": 100
+  },
+  "activity": {
+    "date": "2026-12-17",
+    "evidence_url": "https://www.vals.ai/benchmarks/hlab",
+    "kind": "published_score_update"
+  },
+  "sources": [
+    {
+      "id": "vals-hlab-v1-1-2026-12-17",
+      "url": "https://www.vals.ai/_astro/benchmark_view_legal_agent_benchmark.CUwsWvl-.json",
+      "retrieved_at": "2026-12-19T06:20:07.623396+00:00",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "source_sha256": "47bc4af625c4271b8099df2fd03f8940960720d2030143a25b8f1a9e6253931a",
+      "retrieved_bytes": 770588,
+      "attribution": "vals.ai, licensed CC BY 4.0"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "vals-hlab-c54d8294789e629d22b7",
+        "name": "meta/muse-ember-1-1",
+        "provider": "Meta",
+        "reasoning_effort": "max",
+        "source_model_key": "meta/muse-ember-1-1",
+        "source_effort_field": "reasoning_effort"
+      },
+      "value": 27.917,
+      "source_id": "vals-hlab-v1-1-2026-12-17",
+      "evaluation_date": null,
+      "source_preferred": true,
+      "protocol": {
+        "harness": "Harvey upstream generation/grading protocol, modified by Vals; Valkyrie orchestration",
+        "split": "Revised private 120-task holdout; HLAB-Vals-1.1",
+        "tool_access": "Read File, Edit File, Write File, Glob, Bash, Grep; docx/pptx/xlsx skills; internet disabled",
+        "budget": "max_output_tokens=524288; measured_tasks=117"
+      },
+      "source_settings": {
+        "token_tasks_measured": 117,
+        "temperature": null,
+        "top_p": null,
+        "max_output_tokens": 524288,
+        "reasoning": null,
+        "reasoning_effort": "max",
+        "verbosity": null,
+        "compute_effort": null,
+        "provider": "Meta",
+        "harness": null
+      },
+      "reported_standard_error": 3.733,
+      "source_json_pointer": "/tasks/overall/meta~1muse-ember-1-1/accuracy"
+    },
+    {
+      "model": {
+        "id": "vals-hlab-efb35f648a02cc7ee1a2",
+        "name": "google/gemini-4-argon",
+        "provider": "Google",
+        "reasoning_effort": "high",
+        "source_model_key": "google/gemini-4-argon",
+        "source_effort_field": "reasoning_effort"
+      },
+      "value": 27.083,
+      "source_id": "vals-hlab-v1-1-2026-12-17",
+      "evaluation_date": null,
+      "source_preferred": true,
+      "protocol": {
+        "harness": "Harvey upstream generation/grading protocol, modified by Vals; Valkyrie orchestration",
+        "split": "Revised private 120-task holdout; HLAB-Vals-1.1",
+        "tool_access": "Read File, Edit File, Write File, Glob, Bash, Grep; docx/pptx/xlsx skills; internet disabled",
+        "budget": "max_output_tokens=262144; measured_tasks=120"
+      },
+      "source_settings": {
+        "token_tasks_measured": 120,
+        "temperature": null,
+        "top_p": null,
+        "max_output_tokens": 262144,
+        "reasoning": null,
+        "reasoning_effort": "high",
+        "verbosity": null,
+        "compute_effort": null,
+        "provider": "Google",
+        "harness": null
+      },
+      "reported_standard_error": 3.738,
+      "source_json_pointer": "/tasks/overall/google~1gemini-4-argon/accuracy"
+    },
+    {
+      "model": {
+        "id": "vals-hlab-6fecfd9e644f0ddfb9c6",
+        "name": "meta/muse-wonder",
+        "provider": "Meta",
+        "reasoning_effort": "max",
+        "source_model_key": "meta/muse-wonder",
+        "source_effort_field": "reasoning_effort"
+      },
+      "value": 23.75,
+      "source_id": "vals-hlab-v1-1-2026-12-17",
+      "evaluation_date": null,
+      "source_preferred": true,
+      "protocol": {
+        "harness": "Harvey upstream generation/grading protocol, modified by Vals; Valkyrie orchestration",
+        "split": "Revised private 120-task holdout; HLAB-Vals-1.1",
+        "tool_access": "Read File, Edit File, Write File, Glob, Bash, Grep; docx/pptx/xlsx skills; internet disabled",
+        "budget": "max_output_tokens=131072; measured_tasks=120"
+      },
+      "source_settings": {
+        "token_tasks_measured": 120,
+        "temperature": 1,
+        "top_p": null,
+        "max_output_tokens": 131072,
+        "reasoning": null,
+        "reasoning_effort": "max",
+        "verbosity": null,
+        "compute_effort": null,
+        "provider": "Meta",
+        "harness": null
+      },
+      "reported_standard_error": 3.646,
+      "source_json_pointer": "/tasks/overall/meta~1muse-wonder/accuracy"
+    },
+    {
+      "model": {
+        "id": "vals-hlab-e0b3a16ce3dc19c76df5",
+        "name": "thinkingmachines/inkling-2-small",
+        "provider": "Thinkingmachines",
+        "reasoning_effort": "0.99",
+        "source_model_key": "thinkingmachines/inkling-2-small",
+        "source_effort_field": "reasoning_effort"
+      },
+      "value": 21.667,
+      "source_id": "vals-hlab-v1-1-2026-12-17",
+      "evaluation_date": null,
+      "source_preferred": true,
+      "protocol": {
+        "harness": "Harvey upstream generation/grading protocol, modified by Vals; Valkyrie orchestration",
+        "split": "Revised private 120-task holdout; HLAB-Vals-1.1",
+        "tool_access": "Read File, Edit File, Write File, Glob, Bash, Grep; docx/pptx/xlsx skills; internet disabled",
+        "budget": "max_output_tokens=1024000; measured_tasks=120"
+      },
+      "source_settings": {
+        "token_tasks_measured": 120,
+        "temperature": 1,
+        "top_p": 1,
+        "max_output_tokens": 1024000,
+        "reasoning": null,
+        "reasoning_effort": "0.99",
+        "verbosity": null,
+        "compute_effort": null,
+        "provider": "Thinkingmachines",
+        "harness": null
+      },
+      "reported_standard_error": 3.333,
+      "source_json_pointer": "/tasks/overall/thinkingmachines~1inkling-2-small/accuracy"
+    },
+    {
+      "model": {
+        "id": "vals-hlab-30b20d469e38349bf3cf",
+        "name": "alibaba/qwen4-max",
+        "provider": "Alibaba",
+        "reasoning_effort": "xhigh",
+        "source_model_key": "alibaba/qwen4-max",
+        "source_effort_field": "reasoning_effort"
+      },
+      "value": 21.25,
+      "source_id": "vals-hlab-v1-1-2026-12-17",
+      "evaluation_date": null,
+      "source_preferred": true,
+      "protocol": {
+        "harness": "Harvey upstream generation/grading protocol, modified by Vals; Valkyrie orchestration",
+        "split": "Revised private 120-task holdout; HLAB-Vals-1.1",
+        "tool_access": "Read File, Edit File, Write File, Glob, Bash, Grep; docx/pptx/xlsx skills; internet disabled",
+        "budget": "max_output_tokens=262144; measured_tasks=120"
+      },
+      "source_settings": {
+        "token_tasks_measured": 120,
+        "temperature": 1,
+        "top_p": 0.95,
+        "max_output_tokens": 262144,
+        "reasoning": null,
+        "reasoning_effort": "xhigh",
+        "verbosity": null,
+        "compute_effort": null,
+        "provider": "Alibaba",
+        "harness": null
+      },
+      "reported_standard_error": 3.33,
+      "source_json_pointer": "/tasks/overall/alibaba~1qwen4-max/accuracy"
+    },
+    {
+      "model": {
+        "id": "vals-hlab-a5561df4bb0bb5487b18",
+        "name": "google/gemini-4-neon",
+        "provider": "Google",
+        "reasoning_effort": "xhigh",
+        "source_model_key": "google/gemini-4-neon",
+        "source_effort_field": "reasoning_effort"
+      },
+      "value": 19.583,
+      "source_id": "vals-hlab-v1-1-2026-12-17",
+      "evaluation_date": null,
+      "source_preferred": true,
+      "protocol": {
+        "harness": "Harvey upstream generation/grading protocol, modified by Vals; Valkyrie orchestration",
+        "split": "Revised private 120-task holdout; HLAB-Vals-1.1",
+        "tool_access": "Read File, Edit File, Write File, Glob, Bash, Grep; docx/pptx/xlsx skills; internet disabled",
+        "budget": "max_output_tokens=1048576; measured_tasks=120"
+      },
+      "source_settings": {
+        "token_tasks_measured": 120,
+        "temperature": null,
+        "top_p": null,
+        "max_output_tokens": 1048576,
+        "reasoning": null,
+        "reasoning_effort": "xhigh",
+        "verbosity": null,
+        "compute_effort": null,
+        "provider": "Google",
+        "harness": null
+      },
+      "reported_standard_error": 3.31,
+      "source_json_pointer": "/tasks/overall/google~1gemini-4-neon/accuracy"
+    },
+    {
+      "model": {
+        "id": "vals-hlab-6b21c9cf67dc12234e52",
+        "name": "google/gemini-4-carbon",
+        "provider": "Google",
+        "reasoning_effort": "high",
+        "source_model_key": "google/gemini-4-carbon",
+        "source_effort_field": "reasoning_effort"
+      },
+      "value": 17.5,
+      "source_id": "vals-hlab-v1-1-2026-12-17",
+      "evaluation_date": null,
+      "source_preferred": true,
+      "protocol": {
+        "harness": "Harvey upstream generation/grading protocol, modified by Vals; Valkyrie orchestration",
+        "split": "Revised private 120-task holdout; HLAB-Vals-1.1",
+        "tool_access": "Read File, Edit File, Write File, Glob, Bash, Grep; docx/pptx/xlsx skills; internet disabled",
+        "budget": "max_output_tokens=1048576; measured_tasks=120"
+      },
+      "source_settings": {
+        "token_tasks_measured": 120,
+        "temperature": null,
+        "top_p": null,
+        "max_output_tokens": 1048576,
+        "reasoning": null,
+        "reasoning_effort": "high",
+        "verbosity": null,
+        "compute_effort": null,
+        "provider": "Google",
+        "harness": null
+      },
+      "reported_standard_error": 2.997,
+      "source_json_pointer": "/tasks/overall/google~1gemini-4-carbon/accuracy"
+    },
+    {
+      "model": {
+        "id": "vals-hlab-1bf83f83b3e4670680d3",
+        "name": "mistralai/mistral-large-4",
+        "provider": "Mistral AI",
+        "reasoning_effort": "high",
+        "source_model_key": "mistralai/mistral-large-4",
+        "source_effort_field": "reasoning_effort"
+      },
+      "value": 17.5,
+      "source_id": "vals-hlab-v1-1-2026-12-17",
+      "evaluation_date": null,
+      "source_preferred": true,
+      "protocol": {
+        "harness": "Harvey upstream generation/grading protocol, modified by Vals; Valkyrie orchestration",
+        "split": "Revised private 120-task holdout; HLAB-Vals-1.1",
+        "tool_access": "Read File, Edit File, Write File, Glob, Bash, Grep; docx/pptx/xlsx skills; internet disabled",
+        "budget": "max_output_tokens=256000; measured_tasks=120"
+      },
+      "source_settings": {
+        "token_tasks_measured": 120,
+        "temperature": 1,
+        "top_p": 0.95,
+        "max_output_tokens": 256000,
+        "reasoning": null,
+        "reasoning_effort": "high",
+        "verbosity": null,
+        "compute_effort": null,
+        "provider": "Mistral AI",
+        "harness": null
+      },
+      "reported_standard_error": 3.222,
+      "source_json_pointer": "/tasks/overall/mistralai~1mistral-large-4/accuracy"
+    },
+    {
+      "model": {
+        "id": "vals-hlab-40f9bcccacd920db9da3",
+        "name": "openai/gpt-6.3-astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "max",
+        "source_model_key": "openai/gpt-6.3-astra",
+        "source_effort_field": "reasoning_effort"
+      },
+      "value": 17.083,
+      "source_id": "vals-hlab-v1-1-2026-12-17",
+      "evaluation_date": null,
+      "source_preferred": true,
+      "protocol": {
+        "harness": "Harvey upstream generation/grading protocol, modified by Vals; Valkyrie orchestration",
+        "split": "Revised private 120-task holdout; HLAB-Vals-1.1",
+        "tool_access": "Read File, Edit File, Write File, Glob, Bash, Grep; docx/pptx/xlsx skills; internet disabled",
+        "budget": "max_output_tokens=128000; measured_tasks=120"
+      },
+      "source_settings": {
+        "token_tasks_measured": 120,
+        "temperature": null,
+        "top_p": null,
+        "max_output_tokens": 128000,
+        "reasoning": null,
+        "reasoning_effort": "max",
+        "verbosity": null,
+        "compute_effort": null,
+        "provider": "OpenAI",
+        "harness": null
+      },
+      "reported_standard_error": 3.103,
+      "source_json_pointer": "/tasks/overall/openai~1gpt-6.3-astra/accuracy"
+    },
+    {
+      "model": {
+        "id": "vals-hlab-cd142e875342f76db0fc",
+        "name": "openai/gpt-6.2-astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "max",
+        "source_model_key": "openai/gpt-6.2-astra",
+        "source_effort_field": "reasoning_effort"
+      },
+      "value": 16.25,
+      "source_id": "vals-hlab-v1-1-2026-12-17",
+      "evaluation_date": null,
+      "source_preferred": true,
+      "protocol": {
+        "harness": "Harvey upstream generation/grading protocol, modified by Vals; Valkyrie orchestration",
+        "split": "Revised private 120-task holdout; HLAB-Vals-1.1",
+        "tool_access": "Read File, Edit File, Write File, Glob, Bash, Grep; docx/pptx/xlsx skills; internet disabled",
+        "budget": "max_output_tokens=128000; measured_tasks=120"
+      },
+      "source_settings": {
+        "token_tasks_measured": 120,
+        "temperature": null,
+        "top_p": null,
+        "max_output_tokens": 128000,
+        "reasoning": null,
+        "reasoning_effort": "max",
+        "verbosity": null,
+        "compute_effort": null,
+        "provider": "OpenAI",
+        "harness": null
+      },
+      "reported_standard_error": 3.084,
+      "source_json_pointer": "/tasks/overall/openai~1gpt-6.2-astra/accuracy"
+    },
+    {
+      "model": {
+        "id": "vals-hlab-bdda3566f998569d4ce2",
+        "name": "deepseek/deepseek-v4.1-flash-1214",
+        "provider": "DeepSeek",
+        "reasoning_effort": "max",
+        "source_model_key": "deepseek/deepseek-v4.1-flash-1214",
+        "source_effort_field": "reasoning_effort"
+      },
+      "value": 15.833,
+      "source_id": "vals-hlab-v1-1-2026-12-17",
+      "evaluation_date": null,
+      "source_preferred": true,
+      "protocol": {
+        "harness": "Harvey upstream generation/grading protocol, modified by Vals; Valkyrie orchestration",
+        "split": "Revised private 120-task holdout; HLAB-Vals-1.1",
+        "tool_access": "Read File, Edit File, Write File, Glob, Bash, Grep; docx/pptx/xlsx skills; internet disabled",
+        "budget": "max_output_tokens=384000; measured_tasks=120"
+      },
+      "source_settings": {
+        "token_tasks_measured": 120,
+        "temperature": 1,
+        "top_p": 1,
+        "max_output_tokens": 384000,
+        "reasoning": null,
+        "reasoning_effort": "max",
+        "verbosity": null,
+        "compute_effort": null,
+        "provider": "DeepSeek",
+        "harness": null
+      },
+      "reported_standard_error": 3.074,
+      "source_json_pointer": "/tasks/overall/deepseek~1deepseek-v4.1-flash-1214/accuracy"
+    },
+    {
+      "model": {
+        "id": "vals-hlab-353dcd5c40a039606280",
+        "name": "xiaomi/mimo-v2.6-pro",
+        "provider": "Xiaomi",
+        "reasoning_effort": "undisclosed",
+        "source_model_key": "xiaomi/mimo-v2.6-pro",
+        "source_effort_field": null
+      },
+      "value": 13.75,
+      "source_id": "vals-hlab-v1-1-2026-12-17",
+      "evaluation_date": null,
+      "source_preferred": true,
+      "protocol": {
+        "harness": "Harvey upstream generation/grading protocol, modified by Vals; Valkyrie orchestration",
+        "split": "Revised private 120-task holdout; HLAB-Vals-1.1",
+        "tool_access": "Read File, Edit File, Write File, Glob, Bash, Grep; docx/pptx/xlsx skills; internet disabled",
+        "budget": "max_output_tokens=128000; measured_tasks=120"
+      },
+      "source_settings": {
+        "token_tasks_measured": 120,
+        "temperature": 1,
+        "top_p": 0.95,
+        "max_output_tokens": 128000,
+        "reasoning": null,
+        "reasoning_effort": null,
+        "verbosity": null,
+        "compute_effort": null,
+        "provider": "Xiaomi",
+        "harness": null
+      },
+      "reported_standard_error": 2.836,
+      "source_json_pointer": "/tasks/overall/xiaomi~1mimo-v2.6-pro/accuracy"
+    },
+    {
+      "model": {
+        "id": "vals-hlab-3e0a48d4744da1469e94",
+        "name": "google/gemini-3.8-flash",
+        "provider": "Google",
+        "reasoning_effort": "high",
+        "source_model_key": "google/gemini-3.8-flash",
+        "source_effort_field": "reasoning_effort"
+      },
+      "value": 12.083,
+      "source_id": "vals-hlab-v1-1-2026-12-17",
+      "evaluation_date": null,
+      "source_preferred": true,
+      "protocol": {
+        "harness": "Harvey upstream generation/grading protocol, modified by Vals; Valkyrie orchestration",
+        "split": "Revised private 120-task holdout; HLAB-Vals-1.1",
+        "tool_access": "Read File, Edit File, Write File, Glob, Bash, Grep; docx/pptx/xlsx skills; internet disabled",
+        "budget": "max_output_tokens=65536; measured_tasks=120"
+      },
+      "source_settings": {
+        "token_tasks_measured": 120,
+        "temperature": null,
+        "top_p": null,
+        "max_output_tokens": 65536,
+        "reasoning": null,
+        "reasoning_effort": "high",
+        "verbosity": null,
+        "compute_effort": null,
+        "provider": "Google",
+        "harness": null
+      },
+      "reported_standard_error": 2.579,
+      "source_json_pointer": "/tasks/overall/google~1gemini-3.8-flash/accuracy"
+    },
+    {
+      "model": {
+        "id": "vals-hlab-2bc76e99d8f9d18fde1e",
+        "name": "openai/gpt-6.2-sol",
+        "provider": "OpenAI",
+        "reasoning_effort": "max",
+        "source_model_key": "openai/gpt-6.2-sol",
+        "source_effort_field": "reasoning_effort"
+      },
+      "value": 12.083,
+      "source_id": "vals-hlab-v1-1-2026-12-17",
+      "evaluation_date": null,
+      "source_preferred": true,
+      "protocol": {
+        "harness": "Harvey upstream generation/grading protocol, modified by Vals; Valkyrie orchestration",
+        "split": "Revised private 120-task holdout; HLAB-Vals-1.1",
+        "tool_access": "Read File, Edit File, Write File, Glob, Bash, Grep; docx/pptx/xlsx skills; internet disabled",
+        "budget": "max_output_tokens=128000; measured_tasks=120"
+      },
+      "source_settings": {
+        "token_tasks_measured": 120,
+        "temperature": null,
+        "top_p": null,
+        "max_output_tokens": 128000,
+        "reasoning": null,
+        "reasoning_effort": "max",
+        "verbosity": null,
+        "compute_effort": null,
+        "provider": "OpenAI",
+        "harness": null
+      },
+      "reported_standard_error": 2.711,
+      "source_json_pointer": "/tasks/overall/openai~1gpt-6.2-sol/accuracy"
+    },
+    {
+      "model": {
+        "id": "vals-hlab-9ce3ddc380767ee892b8",
+        "name": "minimax/MiniMax-M4",
+        "provider": "MiniMax",
+        "reasoning_effort": "max",
+        "source_model_key": "minimax/MiniMax-M4",
+        "source_effort_field": "compute_effort"
+      },
+      "value": 12.083,
+      "source_id": "vals-hlab-v1-1-2026-12-17",
+      "evaluation_date": null,
+      "source_preferred": true,
+      "protocol": {
+        "harness": "Harvey upstream generation/grading protocol, modified by Vals; Valkyrie orchestration",
+        "split": "Revised private 120-task holdout; HLAB-Vals-1.1",
+        "tool_access": "Read File, Edit File, Write File, Glob, Bash, Grep; docx/pptx/xlsx skills; internet disabled",
+        "budget": "max_output_tokens=262144; measured_tasks=120"
+      },
+      "source_settings": {
+        "token_tasks_measured": 120,
+        "temperature": 1,
+        "top_p": 0.95,
+        "max_output_tokens": 262144,
+        "reasoning": null,
+        "reasoning_effort": null,
+        "verbosity": null,
+        "compute_effort": "max",
+        "provider": "MiniMax",
+        "harness": null
+      },
+      "reported_standard_error": 2.711,
+      "source_json_pointer": "/tasks/overall/minimax~1MiniMax-M4/accuracy"
+    },
+    {
+      "model": {
+        "id": "vals-hlab-8b58a1f7177996d2f8b3",
+        "name": "kimi/kimi-k3.1-pro",
+        "provider": "Moonshot AI",
+        "reasoning_effort": "max",
+        "source_model_key": "kimi/kimi-k3.1-pro",
+        "source_effort_field": "reasoning_effort"
+      },
+      "value": 11.667,
+      "source_id": "vals-hlab-v1-1-2026-12-17",
+      "evaluation_date": null,
+      "source_preferred": true,
+      "protocol": {
+        "harness": "Harvey upstream generation/grading protocol, modified by Vals; Valkyrie orchestration",
+        "split": "Revised private 120-task holdout; HLAB-Vals-1.1",
+        "tool_access": "Read File, Edit File, Write File, Glob, Bash, Grep; docx/pptx/xlsx skills; internet disabled",
+        "budget": "max_output_tokens=262144; measured_tasks=120"
+      },
+      "source_settings": {
+        "token_tasks_measured": 120,
+        "temperature": 1,
+        "top_p": 0.95,
+        "max_output_tokens": 262144,
+        "reasoning": null,
+        "reasoning_effort": "max",
+        "verbosity": null,
+        "compute_effort": null,
+        "provider": "Moonshot AI",
+        "harness": null
+      },
+      "reported_standard_error": 2.629,
+      "source_json_pointer": "/tasks/overall/kimi~1kimi-k3.1-pro/accuracy"
+    },
+    {
+      "model": {
+        "id": "vals-hlab-c6b0ba734a816ecc978d",
+        "name": "google/gemini-4-hydrogen",
+        "provider": "Google",
+        "reasoning_effort": "xhigh",
+        "source_model_key": "google/gemini-4-hydrogen",
+        "source_effort_field": "reasoning_effort"
+      },
+      "value": 11.25,
+      "source_id": "vals-hlab-v1-1-2026-12-17",
+      "evaluation_date": null,
+      "source_preferred": true,
+      "protocol": {
+        "harness": "Harvey upstream generation/grading protocol, modified by Vals; Valkyrie orchestration",
+        "split": "Revised private 120-task holdout; HLAB-Vals-1.1",
+        "tool_access": "Read File, Edit File, Write File, Glob, Bash, Grep; docx/pptx/xlsx skills; internet disabled",
+        "budget": "max_output_tokens=1048576; measured_tasks=120"
+      },
+      "source_settings": {
+        "token_tasks_measured": 120,
+        "temperature": null,
+        "top_p": null,
+        "max_output_tokens": 1048576,
+        "reasoning": null,
+        "reasoning_effort": "xhigh",
+        "verbosity": null,
+        "compute_effort": null,
+        "provider": "Google",
+        "harness": null
+      },
+      "reported_standard_error": 2.677,
+      "source_json_pointer": "/tasks/overall/google~1gemini-4-hydrogen/accuracy"
+    },
+    {
+      "model": {
+        "id": "vals-hlab-e1712d059304f29530ba",
+        "name": "anthropic/claude-sonnet-5-5",
+        "provider": "Anthropic",
+        "reasoning_effort": "max",
+        "source_model_key": "anthropic/claude-sonnet-5-5",
+        "source_effort_field": "compute_effort"
+      },
+      "value": 10.417,
+      "source_id": "vals-hlab-v1-1-2026-12-17",
+      "evaluation_date": null,
+      "source_preferred": true,
+      "protocol": {
+        "harness": "Harvey upstream generation/grading protocol, modified by Vals; Valkyrie orchestration",
+        "split": "Revised private 120-task holdout; HLAB-Vals-1.1",
+        "tool_access": "Read File, Edit File, Write File, Glob, Bash, Grep; docx/pptx/xlsx skills; internet disabled",
+        "budget": "max_output_tokens=128000; measured_tasks=120"
+      },
+      "source_settings": {
+        "token_tasks_measured": 120,
+        "temperature": 1,
+        "top_p": null,
+        "max_output_tokens": 128000,
+        "reasoning": null,
+        "reasoning_effort": null,
+        "verbosity": null,
+        "compute_effort": "max",
+        "provider": "Anthropic",
+        "harness": null
+      },
+      "reported_standard_error": 2.572,
+      "source_json_pointer": "/tasks/overall/anthropic~1claude-sonnet-5-5/accuracy"
+    },
+    {
+      "model": {
+        "id": "vals-hlab-eab687b3e5a0a249229c",
+        "name": "anthropic/claude-opus-5-5",
+        "provider": "Anthropic",
+        "reasoning_effort": "max",
+        "source_model_key": "anthropic/claude-opus-5-5",
+        "source_effort_field": "compute_effort"
+      },
+      "value": 9.167,
+      "source_id": "vals-hlab-v1-1-2026-12-17",
+      "evaluation_date": null,
+      "source_preferred": true,
+      "protocol": {
+        "harness": "Harvey upstream generation/grading protocol, modified by Vals; Valkyrie orchestration",
+        "split": "Revised private 120-task holdout; HLAB-Vals-1.1",
+        "tool_access": "Read File, Edit File, Write File, Glob, Bash, Grep; docx/pptx/xlsx skills; internet disabled",
+        "budget": "max_output_tokens=128000; measured_tasks=120"
+      },
+      "source_settings": {
+        "token_tasks_measured": 120,
+        "temperature": 1,
+        "top_p": null,
+        "max_output_tokens": 128000,
+        "reasoning": null,
+        "reasoning_effort": null,
+        "verbosity": null,
+        "compute_effort": "max",
+        "provider": "Anthropic",
+        "harness": null
+      },
+      "reported_standard_error": 2.366,
+      "source_json_pointer": "/tasks/overall/anthropic~1claude-opus-5-5/accuracy"
+    },
+    {
+      "model": {
+        "id": "vals-hlab-4dfb05558cc7c462fe5c",
+        "name": "anthropic/claude-fable-5-2",
+        "provider": "Anthropic",
+        "reasoning_effort": "high",
+        "source_model_key": "anthropic/claude-fable-5-2",
+        "source_effort_field": "compute_effort"
+      },
+      "value": 5,
+      "source_id": "vals-hlab-v1-1-2026-12-17",
+      "evaluation_date": null,
+      "source_preferred": true,
+      "protocol": {
+        "harness": "Harvey upstream generation/grading protocol, modified by Vals; Valkyrie orchestration",
+        "split": "Revised private 120-task holdout; HLAB-Vals-1.1",
+        "tool_access": "Read File, Edit File, Write File, Glob, Bash, Grep; docx/pptx/xlsx skills; internet disabled",
+        "budget": "max_output_tokens=128000; measured_tasks=120"
+      },
+      "source_settings": {
+        "token_tasks_measured": 120,
+        "temperature": null,
+        "top_p": null,
+        "max_output_tokens": 128000,
+        "reasoning": null,
+        "reasoning_effort": null,
+        "verbosity": null,
+        "compute_effort": "high",
+        "provider": "Anthropic",
+        "harness": null
+      },
+      "reported_standard_error": 1.715,
+      "source_json_pointer": "/tasks/overall/anthropic~1claude-fable-5-2/accuracy"
+    },
+    {
+      "model": {
+        "id": "vals-hlab-355e6aaeafcc56081576",
+        "name": "openai/gpt-6-luna",
+        "provider": "OpenAI",
+        "reasoning_effort": "max",
+        "source_model_key": "openai/gpt-6-luna",
+        "source_effort_field": "reasoning_effort"
+      },
+      "value": 4.167,
+      "source_id": "vals-hlab-v1-1-2026-12-17",
+      "evaluation_date": null,
+      "source_preferred": true,
+      "protocol": {
+        "harness": "Harvey upstream generation/grading protocol, modified by Vals; Valkyrie orchestration",
+        "split": "Revised private 120-task holdout; HLAB-Vals-1.1",
+        "tool_access": "Read File, Edit File, Write File, Glob, Bash, Grep; docx/pptx/xlsx skills; internet disabled",
+        "budget": "max_output_tokens=128000; measured_tasks=120"
+      },
+      "source_settings": {
+        "token_tasks_measured": 120,
+        "temperature": null,
+        "top_p": null,
+        "max_output_tokens": 128000,
+        "reasoning": null,
+        "reasoning_effort": "max",
+        "verbosity": null,
+        "compute_effort": null,
+        "provider": "OpenAI",
+        "harness": null
+      },
+      "reported_standard_error": 1.629,
+      "source_json_pointer": "/tasks/overall/openai~1gpt-6-luna/accuracy"
+    },
+    {
+      "model": {
+        "id": "vals-hlab-36c3d75a2e87eb4a72ad",
+        "name": "anthropic/claude-haiku-5-5",
+        "provider": "Anthropic",
+        "reasoning_effort": "max",
+        "source_model_key": "anthropic/claude-haiku-5-5",
+        "source_effort_field": "compute_effort"
+      },
+      "value": 4.167,
+      "source_id": "vals-hlab-v1-1-2026-12-17",
+      "evaluation_date": null,
+      "source_preferred": true,
+      "protocol": {
+        "harness": "Harvey upstream generation/grading protocol, modified by Vals; Valkyrie orchestration",
+        "split": "Revised private 120-task holdout; HLAB-Vals-1.1",
+        "tool_access": "Read File, Edit File, Write File, Glob, Bash, Grep; docx/pptx/xlsx skills; internet disabled",
+        "budget": "max_output_tokens=128000; measured_tasks=120"
+      },
+      "source_settings": {
+        "token_tasks_measured": 120,
+        "temperature": null,
+        "top_p": null,
+        "max_output_tokens": 128000,
+        "reasoning": null,
+        "reasoning_effort": null,
+        "verbosity": null,
+        "compute_effort": "max",
+        "provider": "Anthropic",
+        "harness": null
+      },
+      "reported_standard_error": 1.518,
+      "source_json_pointer": "/tasks/overall/anthropic~1claude-haiku-5-5/accuracy"
+    },
+    {
+      "model": {
+        "id": "vals-hlab-1bd2f3f5955456699ae4",
+        "name": "openai/gpt-6.1-terra",
+        "provider": "OpenAI",
+        "reasoning_effort": "max",
+        "source_model_key": "openai/gpt-6.1-terra",
+        "source_effort_field": "reasoning_effort"
+      },
+      "value": 1.667,
+      "source_id": "vals-hlab-v1-1-2026-12-17",
+      "evaluation_date": null,
+      "source_preferred": true,
+      "protocol": {
+        "harness": "Harvey upstream generation/grading protocol, modified by Vals; Valkyrie orchestration",
+        "split": "Revised private 120-task holdout; HLAB-Vals-1.1",
+        "tool_access": "Read File, Edit File, Write File, Glob, Bash, Grep; docx/pptx/xlsx skills; internet disabled",
+        "budget": "max_output_tokens=128000; measured_tasks=120"
+      },
+      "source_settings": {
+        "token_tasks_measured": 120,
+        "temperature": null,
+        "top_p": null,
+        "max_output_tokens": 128000,
+        "reasoning": null,
+        "reasoning_effort": "max",
+        "verbosity": null,
+        "compute_effort": null,
+        "provider": "OpenAI",
+        "harness": null
+      },
+      "reported_standard_error": 1.013,
+      "source_json_pointer": "/tasks/overall/openai~1gpt-6.1-terra/accuracy"
+    }
+  ],
+  "family_grouping_evidence": {
+    "canonical_family_id": "harvey-lab",
+    "url": "https://www.vals.ai/benchmarks/hlab",
+    "reason": "Vals explicitly identifies this as Harvey’s Legal Agent Benchmark and distinguishes its evaluator/version from independent Harvey LAB-AA. Family grouping does not assert comparable task sets or harnesses."
+  }
+}

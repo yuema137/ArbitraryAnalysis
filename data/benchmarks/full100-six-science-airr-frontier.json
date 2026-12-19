@@ -1,0 +1,214 @@
+{
+  "schema_version": 1,
+  "id": "full100-six-science-airr-frontier",
+  "family_id": "airr-frontier",
+  "name": "AIRR Frontier Benchmark",
+  "version": "v2.3 /200sealed tasks",
+  "description": "Author-published deterministic scientific evaluation covering formal proofs, scientific audits and exact certificates. Import only the full200-task current cycle and its total pass percentage as one independent family. Earlier84/170-task rotations, historical1.0 ratings, and partial Kimi/DeepSeek runs are excluded. The author current-cycle JSON leaves reasoning effort undisclosed.",
+  "category": "Mathematics / science",
+  "homepage": "https://airr.science/registry/frontier-benchmark-v2.json",
+  "status": "collected",
+  "metric": {
+    "name": "complete-cycle task pass rate",
+    "unit": "percentage_points",
+    "higher_is_better": true,
+    "min": 0,
+    "max": 100
+  },
+  "metric_scope": "whole-benchmark",
+  "activity": {
+    "date": "2026-12-18",
+    "evidence_url": "https://airr.science/registry/frontier-benchmark-v2.json",
+    "kind": "published_score_update"
+  },
+  "sources": [
+    {
+      "id": "airr-frontier-primary",
+      "url": "https://airr.science/registry/frontier-benchmark-v2.json",
+      "retrieved_at": "2026-12-19T07:23:58.046970+00:00",
+      "license": "CC BY 4.0",
+      "source_sha256": "47d031348718645897072e08817a32d55f8e458b50e172bb101664ebe2bd2b62",
+      "retrieved_bytes": 3985,
+      "attribution": "AIRR.SCIENCE, CC BY 4.0"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "full100-airr-frontier-fable-undisclosed",
+        "name": "Claude Fable 5.2",
+        "provider": "Anthropic",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 75.5,
+      "source_id": "airr-frontier-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "AIRR native direct-model deterministic evaluation",
+        "split": "v2.3frontier200;200sealed tasks; full current cycle",
+        "tool_access": "Zero tools; uniform prompt; deterministic scientific graders",
+        "budget": "Single pass; token budget undisclosed in current-cycle metadata"
+      },
+      "source_settings": {
+        "source_model_id": "fable-5.2",
+        "passed": 151,
+        "total": 200,
+        "wilson_95_ci_pct": [
+          69.1,
+          80.9
+        ],
+        "reasoning_effort": "undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "full100-airr-frontier-astra-undisclosed",
+        "name": "GPT-6.3 Astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 73.5,
+      "source_id": "airr-frontier-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "AIRR native direct-model deterministic evaluation",
+        "split": "v2.3frontier200;200sealed tasks; full current cycle",
+        "tool_access": "Zero tools; uniform prompt; deterministic scientific graders",
+        "budget": "Single pass; token budget undisclosed in current-cycle metadata"
+      },
+      "source_settings": {
+        "source_model_id": "gpt-6.3-astra",
+        "passed": 147,
+        "total": 200,
+        "wilson_95_ci_pct": [
+          67.0,
+          79.1
+        ],
+        "reasoning_effort": "undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "full100-airr-frontier-sol-undisclosed",
+        "name": "GPT-6.2 Sol",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 62.0,
+      "source_id": "airr-frontier-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "AIRR native direct-model deterministic evaluation",
+        "split": "v2.3frontier200;200sealed tasks; full current cycle",
+        "tool_access": "Zero tools; uniform prompt; deterministic scientific graders",
+        "budget": "Single pass; token budget undisclosed in current-cycle metadata"
+      },
+      "source_settings": {
+        "source_model_id": "gpt-6.2-sol",
+        "passed": 124,
+        "total": 200,
+        "wilson_95_ci_pct": [
+          55.1,
+          68.4
+        ],
+        "reasoning_effort": "undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "full100-airr-frontier-opus-undisclosed",
+        "name": "Claude Opus 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 61.0,
+      "source_id": "airr-frontier-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "AIRR native direct-model deterministic evaluation",
+        "split": "v2.3frontier200;200sealed tasks; full current cycle",
+        "tool_access": "Zero tools; uniform prompt; deterministic scientific graders",
+        "budget": "Single pass; token budget undisclosed in current-cycle metadata"
+      },
+      "source_settings": {
+        "source_model_id": "opus-5.5",
+        "passed": 122,
+        "total": 200,
+        "wilson_95_ci_pct": [
+          54.1,
+          67.5
+        ],
+        "reasoning_effort": "undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "full100-airr-frontier-carbon-undisclosed",
+        "name": "Gemini 4 Carbon",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 40.0,
+      "source_id": "airr-frontier-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "AIRR native direct-model deterministic evaluation",
+        "split": "v2.3frontier200;200sealed tasks; full current cycle",
+        "tool_access": "Zero tools; uniform prompt; deterministic scientific graders",
+        "budget": "Single pass; token budget undisclosed in current-cycle metadata"
+      },
+      "source_settings": {
+        "source_model_id": "gemini-4-carbon",
+        "passed": 80,
+        "total": 200,
+        "wilson_95_ci_pct": [
+          33.5,
+          46.9
+        ],
+        "reasoning_effort": "undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "full100-airr-frontier-neon-undisclosed",
+        "name": "Gemini 4 Neon",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 20.5,
+      "source_id": "airr-frontier-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "AIRR native direct-model deterministic evaluation",
+        "split": "v2.3frontier200;200sealed tasks; full current cycle",
+        "tool_access": "Zero tools; uniform prompt; deterministic scientific graders",
+        "budget": "Single pass; token budget undisclosed in current-cycle metadata"
+      },
+      "source_settings": {
+        "source_model_id": "gemini-4-neon",
+        "passed": 41,
+        "total": 200,
+        "wilson_95_ci_pct": [
+          15.5,
+          26.6
+        ],
+        "reasoning_effort": "undisclosed"
+      }
+    }
+  ],
+  "collection_notes": {
+    "selected_checkpoint_coverage": 6,
+    "full8": false,
+    "missing_selected_checkpoints": [
+      "Kimi K3.1 Pro",
+      "DeepSeek V4.1 Flash1214"
+    ],
+    "no_imputation": true,
+    "family_policy": "One independent family; alternate months, task groups, metrics, budgets and source copies do not count as additional families.",
+    "settings_policy": "Exact current foundation checkpoint required; actual source effort/harness preserved, including undisclosed values. No default max or AA fallback inference.",
+    "details": [
+      "Primary source is AIRR own current registryJSON. Author-linked mirror JSON remainedv2.2 in cached web extraction; current registryv2.3 is used instead.",
+      "No theorem texts, grader code, tasks or model outputs collected; aggregate metadata only."
+    ]
+  }
+}

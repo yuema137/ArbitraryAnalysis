@@ -1,0 +1,219 @@
+{
+  "schema_version": 1,
+  "id": "level-multi-erp-month-end-close-105",
+  "family_id": "level-month-end-close",
+  "name": "Level Multi-ERP Month-End Close",
+  "version": "105 sealed holdout closes / public results updated 2026-12-16",
+  "description": "End-to-end all-or-nothing pass rate on 105 unseen anonymized SMB month-end closes, using deterministic arithmetic, account-classification and evidence checks. Fifteen raw third-party models are compared. This is distinct from DualEntry's 101 synthetic accounting task suite. Only the eight default models' published figures are cited here, with credit; see the source for the full leaderboard.",
+  "category": "Finance / accounting",
+  "homepage": "https://levelcfo.com/benchmarks/agentic-accounting/",
+  "status": "collected",
+  "metric": {
+    "name": "full_close_pass_rate",
+    "unit": "percent",
+    "higher_is_better": true,
+    "min": 0,
+    "max": 100
+  },
+  "activity": {
+    "date": "2026-12-16",
+    "evidence_url": "https://levelcfo.com/benchmarks/agentic-accounting/",
+    "kind": "dated_scoreboard_update"
+  },
+  "sources": [
+    {
+      "id": "level-current-close-table",
+      "url": "https://levelcfo.com/benchmarks/agentic-accounting/",
+      "retrieved_at": "2026-12-19T06:54:46.349777+00:00",
+      "license": "Quoted figures only. Terms restrict copying or republishing substantial portions; only a few figures are cited.",
+      "source_sha256": "c9371d642068fde1529098bb2731e85001e90c8dfebcf7850f396a0e47f2c8f1",
+      "retrieved_bytes": 29616,
+      "attribution": "Source: levelcfo.com"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "level-multi-erp-month-end-close-105-claude-fable-5-2-undisclosed",
+        "name": "Claude Fable 5.2",
+        "provider": "Anthropic",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 42.9,
+      "source_id": "level-current-close-table",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Level deterministic 3-Gate Economic Grader; authoritative evidence, trial-balance and paired-abstention checks",
+        "split": "105 unseen sealed month-end closes; 15 models and 1575 total evaluations",
+        "tool_access": "Source accounting tools and records; no fresh evaluation by this project",
+        "budget": "One recorded model evaluation per close; effort and token limits undisclosed"
+      },
+      "lineage": {
+        "source_model_name": "Claude Fable 5.2",
+        "passed": 45,
+        "total": 105
+      }
+    },
+    {
+      "model": {
+        "id": "level-multi-erp-month-end-close-105-gpt-6-3-astra-undisclosed",
+        "name": "GPT-6.3 Astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 41.9,
+      "source_id": "level-current-close-table",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Level deterministic 3-Gate Economic Grader; authoritative evidence, trial-balance and paired-abstention checks",
+        "split": "105 unseen sealed month-end closes; 15 models and 1575 total evaluations",
+        "tool_access": "Source accounting tools and records; no fresh evaluation by this project",
+        "budget": "One recorded model evaluation per close; effort and token limits undisclosed"
+      },
+      "lineage": {
+        "source_model_name": "GPT-6.3 Astra",
+        "passed": 44,
+        "total": 105
+      }
+    },
+    {
+      "model": {
+        "id": "level-multi-erp-month-end-close-105-gemini-4-neon-undisclosed",
+        "name": "Gemini 4 Neon",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 39.0,
+      "source_id": "level-current-close-table",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Level deterministic 3-Gate Economic Grader; authoritative evidence, trial-balance and paired-abstention checks",
+        "split": "105 unseen sealed month-end closes; 15 models and 1575 total evaluations",
+        "tool_access": "Source accounting tools and records; no fresh evaluation by this project",
+        "budget": "One recorded model evaluation per close; effort and token limits undisclosed"
+      },
+      "lineage": {
+        "source_model_name": "Gemini 4 Neon",
+        "passed": 41,
+        "total": 105
+      }
+    },
+    {
+      "model": {
+        "id": "level-multi-erp-month-end-close-105-gemini-4-carbon-undisclosed",
+        "name": "Gemini 4 Carbon",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 38.1,
+      "source_id": "level-current-close-table",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Level deterministic 3-Gate Economic Grader; authoritative evidence, trial-balance and paired-abstention checks",
+        "split": "105 unseen sealed month-end closes; 15 models and 1575 total evaluations",
+        "tool_access": "Source accounting tools and records; no fresh evaluation by this project",
+        "budget": "One recorded model evaluation per close; effort and token limits undisclosed"
+      },
+      "lineage": {
+        "source_model_name": "Gemini 4 Carbon",
+        "passed": 40,
+        "total": 105
+      }
+    },
+    {
+      "model": {
+        "id": "level-multi-erp-month-end-close-105-claude-opus-5-5-undisclosed",
+        "name": "Claude Opus 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 36.2,
+      "source_id": "level-current-close-table",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Level deterministic 3-Gate Economic Grader; authoritative evidence, trial-balance and paired-abstention checks",
+        "split": "105 unseen sealed month-end closes; 15 models and 1575 total evaluations",
+        "tool_access": "Source accounting tools and records; no fresh evaluation by this project",
+        "budget": "One recorded model evaluation per close; effort and token limits undisclosed"
+      },
+      "lineage": {
+        "source_model_name": "Claude Opus 5.5",
+        "passed": 38,
+        "total": 105
+      }
+    },
+    {
+      "model": {
+        "id": "level-multi-erp-month-end-close-105-gpt-6-2-sol-undisclosed",
+        "name": "GPT-6.2 Sol",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 36.2,
+      "source_id": "level-current-close-table",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Level deterministic 3-Gate Economic Grader; authoritative evidence, trial-balance and paired-abstention checks",
+        "split": "105 unseen sealed month-end closes; 15 models and 1575 total evaluations",
+        "tool_access": "Source accounting tools and records; no fresh evaluation by this project",
+        "budget": "One recorded model evaluation per close; effort and token limits undisclosed"
+      },
+      "lineage": {
+        "source_model_name": "GPT-6.2 Sol",
+        "passed": 38,
+        "total": 105
+      }
+    },
+    {
+      "model": {
+        "id": "level-multi-erp-month-end-close-105-kimi-k3-1-pro-undisclosed",
+        "name": "Kimi K3.1 Pro",
+        "provider": "Moonshot AI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 35.2,
+      "source_id": "level-current-close-table",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Level deterministic 3-Gate Economic Grader; authoritative evidence, trial-balance and paired-abstention checks",
+        "split": "105 unseen sealed month-end closes; 15 models and 1575 total evaluations",
+        "tool_access": "Source accounting tools and records; no fresh evaluation by this project",
+        "budget": "One recorded model evaluation per close; effort and token limits undisclosed"
+      },
+      "lineage": {
+        "source_model_name": "Kimi K3.1 Pro",
+        "passed": 37,
+        "total": 105
+      }
+    },
+    {
+      "model": {
+        "id": "level-multi-erp-month-end-close-105-deepseek-v4-1-flash-1214-undisclosed",
+        "name": "DeepSeek V4.1 Flash 1214",
+        "provider": "DeepSeek",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 31.4,
+      "source_id": "level-current-close-table",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Level deterministic 3-Gate Economic Grader; authoritative evidence, trial-balance and paired-abstention checks",
+        "split": "105 unseen sealed month-end closes; 15 models and 1575 total evaluations",
+        "tool_access": "Source accounting tools and records; no fresh evaluation by this project",
+        "budget": "One recorded model evaluation per close; effort and token limits undisclosed"
+      },
+      "lineage": {
+        "source_model_name": "DeepSeek V4.1 Flash 1214",
+        "passed": 33,
+        "total": 105
+      }
+    }
+  ],
+  "collection_notes": [
+    "Source-published percentages retained at one decimal; numerator and 105 denominator retained separately.",
+    "All 15 raw-model result rows retained; excluded provider-schema runtime failure is not assigned a zero score.",
+    "DeepSeek 1214, 1017 and undated releases remain separate.",
+    "Dataset examples, private books and model evaluations were not accessed or run.",
+    "Source non-commercial terms are explicit; commercial redistribution requires the owner's written license."
+  ]
+}

@@ -1,0 +1,191 @@
+{
+  "schema_version": 1,
+  "id": "revenuebench-native-all-pass-v1",
+  "family_id": "revenuebench-snorkel-rox",
+  "name": "RevenueBench — all-pass rate",
+  "version": "Current author leaderboard snapshot 2026-12-19",
+  "description": "Revenue work across account executive, SDR, sales manager and RevOps roles. Imports the publisher Version 1 all-pass leaderboard across all 36 tasks, not task subscores or neighboring benchmark promotions.",
+  "category": "Professional work",
+  "homepage": "https://revenueagentbench.com/",
+  "status": "collected",
+  "metric": {
+    "name": "all-pass rate",
+    "unit": "percent",
+    "higher_is_better": true,
+    "min": 0,
+    "max": 100
+  },
+  "activity": {
+    "date": "2026-12-03",
+    "evidence_url": "https://revenueagentbench.com/",
+    "kind": "current_primary_benchmark_specific_table_verified"
+  },
+  "sources": [
+    {
+      "id": "revenuebench-native-all-pass-v1-primary",
+      "url": "https://revenueagentbench.com/",
+      "retrieved_at": "2026-12-19T07:26:09.795394+00:00",
+      "license": "unknown; public aggregate leaderboard, score reuse terms unspecified",
+      "source_sha256": "9379016db0d50ae91f3cd8b866f475e1b316c214fbb8320db26ffcd8b2f9822a",
+      "retrieved_bytes": 4560,
+      "attribution": "Source: revenueagentbench.com"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "revenuebench-native-all-pass-v1-claude-opus-5-5-max",
+        "name": "Claude Opus 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "max"
+      },
+      "value": 29.7,
+      "source_id": "revenuebench-native-all-pass-v1-primary",
+      "evaluation_date": "2026-12-03",
+      "protocol": {
+        "harness": "Snorkel AI / Rox RevenueBench publisher harness with identical tools for all models",
+        "split": "Version 1, 36 tasks; three runs per task (108 nominal runs per model)",
+        "budget": "Common publisher harness and tools; reasoning effort is taken from each actual model row",
+        "source_native_protocol": true
+      },
+      "source_configuration": {
+        "checkpoint": "Claude Opus 5.5",
+        "source_display_name": "Opus 5.5",
+        "effort": "max",
+        "origin": "Native benchmark publisher",
+        "source_native_protocol": true
+      },
+      "source_model_name": "Opus 5.5"
+    },
+    {
+      "model": {
+        "id": "revenuebench-native-all-pass-v1-claude-fable-5-2-max",
+        "name": "Claude Fable 5.2",
+        "provider": "Anthropic",
+        "reasoning_effort": "max"
+      },
+      "value": 25.0,
+      "source_id": "revenuebench-native-all-pass-v1-primary",
+      "evaluation_date": "2026-12-03",
+      "protocol": {
+        "harness": "Snorkel AI / Rox RevenueBench publisher harness with identical tools for all models",
+        "split": "Version 1, 36 tasks; three runs per task (108 nominal runs per model)",
+        "budget": "Common publisher harness and tools; reasoning effort is taken from each actual model row",
+        "source_native_protocol": true
+      },
+      "source_configuration": {
+        "checkpoint": "Claude Fable 5.2",
+        "source_display_name": "Fable 5.2",
+        "effort": "max",
+        "origin": "Native benchmark publisher",
+        "source_native_protocol": true
+      },
+      "source_model_name": "Fable 5.2"
+    },
+    {
+      "model": {
+        "id": "revenuebench-native-all-pass-v1-gemini-4-neon-xhigh",
+        "name": "Gemini 4 Neon",
+        "provider": "Google",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 21.3,
+      "source_id": "revenuebench-native-all-pass-v1-primary",
+      "evaluation_date": "2026-12-03",
+      "protocol": {
+        "harness": "Snorkel AI / Rox RevenueBench publisher harness with identical tools for all models",
+        "split": "Version 1, 36 tasks; three runs per task (108 nominal runs per model)",
+        "budget": "Common publisher harness and tools; reasoning effort is taken from each actual model row",
+        "source_native_protocol": true
+      },
+      "source_configuration": {
+        "checkpoint": "Gemini 4 Neon",
+        "source_display_name": "Gemini 4 Neon",
+        "effort": "xhigh",
+        "origin": "Native benchmark publisher",
+        "source_native_protocol": true
+      },
+      "source_model_name": "Gemini 4 Neon"
+    },
+    {
+      "model": {
+        "id": "revenuebench-native-all-pass-v1-gpt-6-2-sol-max",
+        "name": "GPT-6.2 Sol",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "value": 17.6,
+      "source_id": "revenuebench-native-all-pass-v1-primary",
+      "evaluation_date": "2026-12-03",
+      "protocol": {
+        "harness": "Snorkel AI / Rox RevenueBench publisher harness with identical tools for all models",
+        "split": "Version 1, 36 tasks; three runs per task (108 nominal runs per model)",
+        "budget": "Common publisher harness and tools; reasoning effort is taken from each actual model row",
+        "source_native_protocol": true
+      },
+      "source_configuration": {
+        "checkpoint": "GPT-6.2 Sol",
+        "source_display_name": "GPT-6.2 Sol",
+        "effort": "max",
+        "origin": "Native benchmark publisher",
+        "source_native_protocol": true
+      },
+      "source_model_name": "GPT-6.2 Sol"
+    },
+    {
+      "model": {
+        "id": "revenuebench-native-all-pass-v1-kimi-k3-1-pro-max",
+        "name": "Kimi K3.1 Pro",
+        "provider": "Kimi",
+        "reasoning_effort": "max"
+      },
+      "value": 12.1,
+      "source_id": "revenuebench-native-all-pass-v1-primary",
+      "evaluation_date": "2026-12-03",
+      "protocol": {
+        "harness": "Snorkel AI / Rox RevenueBench publisher harness with identical tools for all models",
+        "split": "Version 1, 36 tasks; three runs per task (108 nominal runs per model)",
+        "budget": "Common publisher harness and tools; reasoning effort is taken from each actual model row",
+        "source_native_protocol": true
+      },
+      "source_configuration": {
+        "checkpoint": "Kimi K3.1 Pro",
+        "source_display_name": "Kimi K3.1 Pro",
+        "effort": "max",
+        "origin": "Native benchmark publisher",
+        "source_native_protocol": true
+      },
+      "source_model_name": "Kimi K3.1 Pro"
+    },
+    {
+      "model": {
+        "id": "revenuebench-native-all-pass-v1-gemini-4-carbon-high",
+        "name": "Gemini 4 Carbon",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "value": 9.6,
+      "source_id": "revenuebench-native-all-pass-v1-primary",
+      "evaluation_date": "2026-12-03",
+      "protocol": {
+        "harness": "Snorkel AI / Rox RevenueBench publisher harness with identical tools for all models",
+        "split": "Version 1, 36 tasks; three runs per task (108 nominal runs per model)",
+        "budget": "Common publisher harness and tools; reasoning effort is taken from each actual model row",
+        "source_native_protocol": true
+      },
+      "source_configuration": {
+        "checkpoint": "Gemini 4 Carbon",
+        "source_display_name": "Gemini 4 Carbon",
+        "effort": "high",
+        "origin": "Native benchmark publisher",
+        "source_native_protocol": true
+      },
+      "source_model_name": "Gemini 4 Carbon"
+    }
+  ],
+  "collection_notes": {
+    "coverage_policy": "At least six exact current default releases; older checkpoints remain excluded.",
+    "source_native_protocol": true,
+    "family_policy": "One independent benchmark family; metrics, subtasks, settings and sources do not create extra families."
+  }
+}

@@ -1,0 +1,608 @@
+{
+  "schema_version": 1,
+  "id": "flutterbench-baseline-avg-result-score-20261219",
+  "family_id": "flutterbench",
+  "name": "FlutterBench — average result score",
+  "version": "Baseline results, Flutter 3.50.0-0.1.pre / Dart 3.14.0-315.1.beta; retrieved 2026-12-19",
+  "description": "FlutterBench (Flutter team) evaluates coding agents on Flutter/Dart app development tasks. Value: Avg Result Score = mean per-task Result Score, where Result Score = Outcome (65%) + Quality (35%), averaged over K=5 trials; 95% CI retained. Pass@5 and Pass^5 are retained per observation as reported fields (the page sorts by Pass@K). Each row is a specific agent CLI version + model + effort.",
+  "category": "Coding and software engineering",
+  "homepage": "https://flutter.dev/flutterbench",
+  "status": "collected",
+  "metric": {
+    "name": "Avg Result Score (Outcome 65% + Quality 35%)",
+    "unit": "percentage_points",
+    "higher_is_better": true,
+    "min": 0,
+    "max": 100
+  },
+  "activity": {
+    "date": null,
+    "evidence_url": null,
+    "kind": "unknown"
+  },
+  "sources": [
+    {
+      "id": "flutterbench-page",
+      "url": "https://flutter.dev/flutterbench",
+      "retrieved_at": "2026-12-19T21:04:06Z",
+      "license": "CC BY 4.0 (flutter.dev footer: 'Except as otherwise noted, this site is licensed under a Creative Commons Attribution 4.0 International License'; site terms https://flutter.dev/tos)",
+      "source_sha256": "fa3690a65c5ee369d61af3f57db7a0bc1de1412912cc237dd9c2b8f6271dde87",
+      "retrieved_bytes": 459950,
+      "attribution": "Source: FlutterBench, flutter.dev/flutterbench (Google / Flutter team, CC BY 4.0)"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "flutterbench-gpt-6-2-astra-high",
+        "name": "GPT-6.2 Astra (high)",
+        "provider": "OpenAI",
+        "reasoning_effort": "high"
+      },
+      "source_model_name": "codex 0.163.0 GPT-6.2 Astra high",
+      "value": 94.4,
+      "source_id": "flutterbench-page",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "codex 0.163.0",
+        "split": "FlutterBench baseline task set (Flutter 3.50.0-0.1.pre, Dart 3.14.0-315.1.beta)",
+        "tool_access": "Vendor coding-agent CLI with repository and shell access",
+        "budget": "Effort high; K=5 independent trials per task"
+      },
+      "reported_pass_at_5_pct": 64.3,
+      "reported_pass_hat_5_pct": 42.9,
+      "uncertainty": {
+        "ci95_half_width": 0.5,
+        "unit": "percentage_points"
+      },
+      "reported_avg_total_tokens": "43,256,982",
+      "reported_avg_total_cost_usd": "$40.90"
+    },
+    {
+      "model": {
+        "id": "flutterbench-claude-fable-5-2-high",
+        "name": "Claude Fable 5.2 (high)",
+        "provider": "Anthropic",
+        "reasoning_effort": "high"
+      },
+      "source_model_name": "claude-code 2.1.306 Claude Fable 5.2 high",
+      "value": 95.1,
+      "source_id": "flutterbench-page",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "claude-code 2.1.306",
+        "split": "FlutterBench baseline task set (Flutter 3.50.0-0.1.pre, Dart 3.14.0-315.1.beta)",
+        "tool_access": "Vendor coding-agent CLI with repository and shell access",
+        "budget": "Effort high; K=5 independent trials per task"
+      },
+      "reported_pass_at_5_pct": 64.3,
+      "reported_pass_hat_5_pct": 35.7,
+      "uncertainty": {
+        "ci95_half_width": 1.2,
+        "unit": "percentage_points"
+      },
+      "reported_avg_total_tokens": "98,700,511",
+      "reported_avg_total_cost_usd": "$122.77"
+    },
+    {
+      "model": {
+        "id": "flutterbench-gpt-6-2-astra-max",
+        "name": "GPT-6.2 Astra (max)",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "codex 0.163.0 GPT-6.2 Astra max",
+      "value": 94.8,
+      "source_id": "flutterbench-page",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "codex 0.163.0",
+        "split": "FlutterBench baseline task set (Flutter 3.50.0-0.1.pre, Dart 3.14.0-315.1.beta)",
+        "tool_access": "Vendor coding-agent CLI with repository and shell access",
+        "budget": "Effort max; K=5 independent trials per task"
+      },
+      "reported_pass_at_5_pct": 57.1,
+      "reported_pass_hat_5_pct": 42.9,
+      "uncertainty": {
+        "ci95_half_width": 0.9,
+        "unit": "percentage_points"
+      },
+      "reported_avg_total_tokens": "66,566,940",
+      "reported_avg_total_cost_usd": "$69.46"
+    },
+    {
+      "model": {
+        "id": "gpt-6-1-terra",
+        "name": "GPT-6.1 Terra (max)",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "codex 0.165.0 GPT-6.1 Terra max",
+      "value": 94.0,
+      "source_id": "flutterbench-page",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "codex 0.165.0",
+        "split": "FlutterBench baseline task set (Flutter 3.50.0-0.1.pre, Dart 3.14.0-315.1.beta)",
+        "tool_access": "Vendor coding-agent CLI with repository and shell access",
+        "budget": "Effort max; K=5 independent trials per task"
+      },
+      "reported_pass_at_5_pct": 57.1,
+      "reported_pass_hat_5_pct": 35.7,
+      "uncertainty": {
+        "ci95_half_width": 0.8,
+        "unit": "percentage_points"
+      },
+      "reported_avg_total_tokens": "250,964,201",
+      "reported_avg_total_cost_usd": "$21.89"
+    },
+    {
+      "model": {
+        "id": "claude-fable-5-2",
+        "name": "Claude Fable 5.2 (max)",
+        "provider": "Anthropic",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "claude-code 2.1.322 Claude Fable 5.2 max",
+      "value": 92.7,
+      "source_id": "flutterbench-page",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "claude-code 2.1.322",
+        "split": "FlutterBench baseline task set (Flutter 3.50.0-0.1.pre, Dart 3.14.0-315.1.beta)",
+        "tool_access": "Vendor coding-agent CLI with repository and shell access",
+        "budget": "Effort max; K=5 independent trials per task"
+      },
+      "reported_pass_at_5_pct": 57.1,
+      "reported_pass_hat_5_pct": 21.4,
+      "uncertainty": {
+        "ci95_half_width": 1.6,
+        "unit": "percentage_points"
+      },
+      "reported_avg_total_tokens": "747,240,450",
+      "reported_avg_total_cost_usd": "$476.62"
+    },
+    {
+      "model": {
+        "id": "flutterbench-claude-opus-5-5-medium",
+        "name": "Claude Opus 5.5 (medium)",
+        "provider": "Anthropic",
+        "reasoning_effort": "medium"
+      },
+      "source_model_name": "claude-code 2.1.306 Claude Opus 5.5 medium",
+      "value": 93.1,
+      "source_id": "flutterbench-page",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "claude-code 2.1.306",
+        "split": "FlutterBench baseline task set (Flutter 3.50.0-0.1.pre, Dart 3.14.0-315.1.beta)",
+        "tool_access": "Vendor coding-agent CLI with repository and shell access",
+        "budget": "Effort medium; K=5 independent trials per task"
+      },
+      "reported_pass_at_5_pct": 57.1,
+      "reported_pass_hat_5_pct": 21.4,
+      "uncertainty": {
+        "ci95_half_width": 1.6,
+        "unit": "percentage_points"
+      },
+      "reported_avg_total_tokens": "66,600,124",
+      "reported_avg_total_cost_usd": "$33.13"
+    },
+    {
+      "model": {
+        "id": "claude-opus-5-5",
+        "name": "Claude Opus 5.5 (max)",
+        "provider": "Anthropic",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "claude-code 2.1.306 Claude Opus 5.5 max",
+      "value": 94.1,
+      "source_id": "flutterbench-page",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "claude-code 2.1.306",
+        "split": "FlutterBench baseline task set (Flutter 3.50.0-0.1.pre, Dart 3.14.0-315.1.beta)",
+        "tool_access": "Vendor coding-agent CLI with repository and shell access",
+        "budget": "Effort max; K=5 independent trials per task"
+      },
+      "reported_pass_at_5_pct": 50.0,
+      "reported_pass_hat_5_pct": 42.9,
+      "uncertainty": {
+        "ci95_half_width": 1.6,
+        "unit": "percentage_points"
+      },
+      "reported_avg_total_tokens": "465,423,707",
+      "reported_avg_total_cost_usd": "$204.91"
+    },
+    {
+      "model": {
+        "id": "flutterbench-gemini-4-neon-high",
+        "name": "Gemini 4 Neon (high)",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "source_model_name": "antigravity-cli 1.5.17 Gemini 4 Neon high",
+      "value": 88.4,
+      "source_id": "flutterbench-page",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "antigravity-cli 1.5.17",
+        "split": "FlutterBench baseline task set (Flutter 3.50.0-0.1.pre, Dart 3.14.0-315.1.beta)",
+        "tool_access": "Vendor coding-agent CLI with repository and shell access",
+        "budget": "Effort high; K=5 independent trials per task"
+      },
+      "reported_pass_at_5_pct": 50.0,
+      "reported_pass_hat_5_pct": 42.9,
+      "uncertainty": {
+        "ci95_half_width": 4.9,
+        "unit": "percentage_points"
+      },
+      "reported_avg_total_tokens": "50,954,827",
+      "reported_avg_total_cost_usd": "$29.03"
+    },
+    {
+      "model": {
+        "id": "flutterbench-gpt-6-2-sol-high",
+        "name": "GPT-6.2 Sol (high)",
+        "provider": "OpenAI",
+        "reasoning_effort": "high"
+      },
+      "source_model_name": "codex 0.163.0 GPT-6.2 Sol high",
+      "value": 92.0,
+      "source_id": "flutterbench-page",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "codex 0.163.0",
+        "split": "FlutterBench baseline task set (Flutter 3.50.0-0.1.pre, Dart 3.14.0-315.1.beta)",
+        "tool_access": "Vendor coding-agent CLI with repository and shell access",
+        "budget": "Effort high; K=5 independent trials per task"
+      },
+      "reported_pass_at_5_pct": 50.0,
+      "reported_pass_hat_5_pct": 42.9,
+      "uncertainty": {
+        "ci95_half_width": 1.3,
+        "unit": "percentage_points"
+      },
+      "reported_avg_total_tokens": "44,201,349",
+      "reported_avg_total_cost_usd": "$10.80"
+    },
+    {
+      "model": {
+        "id": "gemini-4-neon",
+        "name": "Gemini 4 Neon (xhigh)",
+        "provider": "Google",
+        "reasoning_effort": "xhigh"
+      },
+      "source_model_name": "antigravity-cli 1.5.17 Gemini 4 Neon xhigh",
+      "value": 92.7,
+      "source_id": "flutterbench-page",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "antigravity-cli 1.5.17",
+        "split": "FlutterBench baseline task set (Flutter 3.50.0-0.1.pre, Dart 3.14.0-315.1.beta)",
+        "tool_access": "Vendor coding-agent CLI with repository and shell access",
+        "budget": "Effort xhigh; K=5 independent trials per task"
+      },
+      "reported_pass_at_5_pct": 50.0,
+      "reported_pass_hat_5_pct": 35.7,
+      "uncertainty": {
+        "ci95_half_width": 0.9,
+        "unit": "percentage_points"
+      },
+      "reported_avg_total_tokens": "92,682,205",
+      "reported_avg_total_cost_usd": "$45.23"
+    },
+    {
+      "model": {
+        "id": "gpt-6-2-sol",
+        "name": "GPT-6.2 Sol (max)",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "codex 0.163.0 GPT-6.2 Sol max",
+      "value": 92.9,
+      "source_id": "flutterbench-page",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "codex 0.163.0",
+        "split": "FlutterBench baseline task set (Flutter 3.50.0-0.1.pre, Dart 3.14.0-315.1.beta)",
+        "tool_access": "Vendor coding-agent CLI with repository and shell access",
+        "budget": "Effort max; K=5 independent trials per task"
+      },
+      "reported_pass_at_5_pct": 50.0,
+      "reported_pass_hat_5_pct": 35.7,
+      "uncertainty": {
+        "ci95_half_width": 1.3,
+        "unit": "percentage_points"
+      },
+      "reported_avg_total_tokens": "66,253,501",
+      "reported_avg_total_cost_usd": "$16.96"
+    },
+    {
+      "model": {
+        "id": "gemini-4-hydrogen",
+        "name": "Gemini 4 Hydrogen (xhigh)",
+        "provider": "Google",
+        "reasoning_effort": "xhigh"
+      },
+      "source_model_name": "antigravity-cli 1.5.10 Gemini 4 Hydrogen xhigh",
+      "value": 91.0,
+      "source_id": "flutterbench-page",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "antigravity-cli 1.5.10",
+        "split": "FlutterBench baseline task set (Flutter 3.50.0-0.1.pre, Dart 3.14.0-315.1.beta)",
+        "tool_access": "Vendor coding-agent CLI with repository and shell access",
+        "budget": "Effort xhigh; K=5 independent trials per task"
+      },
+      "reported_pass_at_5_pct": 50.0,
+      "reported_pass_hat_5_pct": 28.6,
+      "uncertainty": {
+        "ci95_half_width": 1.4,
+        "unit": "percentage_points"
+      },
+      "reported_avg_total_tokens": "248,457,690",
+      "reported_avg_total_cost_usd": "$47.93"
+    },
+    {
+      "model": {
+        "id": "claude-sonnet-5-5",
+        "name": "Claude Sonnet 5.5 (max)",
+        "provider": "Anthropic",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "claude-code 2.1.306 Claude Sonnet 5.5 max",
+      "value": 92.6,
+      "source_id": "flutterbench-page",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "claude-code 2.1.306",
+        "split": "FlutterBench baseline task set (Flutter 3.50.0-0.1.pre, Dart 3.14.0-315.1.beta)",
+        "tool_access": "Vendor coding-agent CLI with repository and shell access",
+        "budget": "Effort max; K=5 independent trials per task"
+      },
+      "reported_pass_at_5_pct": 50.0,
+      "reported_pass_hat_5_pct": 21.4,
+      "uncertainty": {
+        "ci95_half_width": 1.8,
+        "unit": "percentage_points"
+      },
+      "reported_avg_total_tokens": "684,017,773",
+      "reported_avg_total_cost_usd": "$140.30"
+    },
+    {
+      "model": {
+        "id": "flutterbench-claude-sonnet-5-5-high",
+        "name": "Claude Sonnet 5.5 (high)",
+        "provider": "Anthropic",
+        "reasoning_effort": "high"
+      },
+      "source_model_name": "claude-code 2.1.306 Claude Sonnet 5.5 high",
+      "value": 89.5,
+      "source_id": "flutterbench-page",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "claude-code 2.1.306",
+        "split": "FlutterBench baseline task set (Flutter 3.50.0-0.1.pre, Dart 3.14.0-315.1.beta)",
+        "tool_access": "Vendor coding-agent CLI with repository and shell access",
+        "budget": "Effort high; K=5 independent trials per task"
+      },
+      "reported_pass_at_5_pct": 50.0,
+      "reported_pass_hat_5_pct": 21.4,
+      "uncertainty": {
+        "ci95_half_width": 2.1,
+        "unit": "percentage_points"
+      },
+      "reported_avg_total_tokens": "51,252,563",
+      "reported_avg_total_cost_usd": "$14.46"
+    },
+    {
+      "model": {
+        "id": "flutterbench-gemini-4-hydrogen-high",
+        "name": "Gemini 4 Hydrogen (high)",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "source_model_name": "antigravity-cli 1.5.10 Gemini 4 Hydrogen high",
+      "value": 88.1,
+      "source_id": "flutterbench-page",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "antigravity-cli 1.5.10",
+        "split": "FlutterBench baseline task set (Flutter 3.50.0-0.1.pre, Dart 3.14.0-315.1.beta)",
+        "tool_access": "Vendor coding-agent CLI with repository and shell access",
+        "budget": "Effort high; K=5 independent trials per task"
+      },
+      "reported_pass_at_5_pct": 42.9,
+      "reported_pass_hat_5_pct": 28.6,
+      "uncertainty": {
+        "ci95_half_width": 5.0,
+        "unit": "percentage_points"
+      },
+      "reported_avg_total_tokens": "132,936,193",
+      "reported_avg_total_cost_usd": "$23.61"
+    },
+    {
+      "model": {
+        "id": "gemini-4-carbon",
+        "name": "Gemini 4 Carbon (high)",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "source_model_name": "antigravity-cli 1.5.17 Gemini 4 Carbon high",
+      "value": 90.0,
+      "source_id": "flutterbench-page",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "antigravity-cli 1.5.17",
+        "split": "FlutterBench baseline task set (Flutter 3.50.0-0.1.pre, Dart 3.14.0-315.1.beta)",
+        "tool_access": "Vendor coding-agent CLI with repository and shell access",
+        "budget": "Effort high; K=5 independent trials per task"
+      },
+      "reported_pass_at_5_pct": 42.9,
+      "reported_pass_hat_5_pct": 21.4,
+      "uncertainty": {
+        "ci95_half_width": 4.0,
+        "unit": "percentage_points"
+      },
+      "reported_avg_total_tokens": "80,494,335",
+      "reported_avg_total_cost_usd": "$53.37"
+    },
+    {
+      "model": {
+        "id": "flutterbench-gemini-4-carbon-medium",
+        "name": "Gemini 4 Carbon (medium)",
+        "provider": "Google",
+        "reasoning_effort": "medium"
+      },
+      "source_model_name": "antigravity-cli 1.4.4 Gemini 4 Carbon medium",
+      "value": 89.6,
+      "source_id": "flutterbench-page",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "antigravity-cli 1.4.4",
+        "split": "FlutterBench baseline task set (Flutter 3.50.0-0.1.pre, Dart 3.14.0-315.1.beta)",
+        "tool_access": "Vendor coding-agent CLI with repository and shell access",
+        "budget": "Effort medium; K=5 independent trials per task"
+      },
+      "reported_pass_at_5_pct": 42.9,
+      "reported_pass_hat_5_pct": 21.4,
+      "uncertainty": {
+        "ci95_half_width": 4.0,
+        "unit": "percentage_points"
+      },
+      "reported_avg_total_tokens": "133,443,248",
+      "reported_avg_total_cost_usd": "$62.63"
+    },
+    {
+      "model": {
+        "id": "flutterbench-gemini-4-argon-high",
+        "name": "Gemini 4 Argon (high)",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "source_model_name": "antigravity-cli 1.5.3 Gemini 4 Argon high",
+      "value": 84.5,
+      "source_id": "flutterbench-page",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "antigravity-cli 1.5.3",
+        "split": "FlutterBench baseline task set (Flutter 3.50.0-0.1.pre, Dart 3.14.0-315.1.beta)",
+        "tool_access": "Vendor coding-agent CLI with repository and shell access",
+        "budget": "Effort high; K=5 independent trials per task"
+      },
+      "reported_pass_at_5_pct": 35.7,
+      "reported_pass_hat_5_pct": 14.3,
+      "uncertainty": {
+        "ci95_half_width": 5.0,
+        "unit": "percentage_points"
+      },
+      "reported_avg_total_tokens": "99,518,555",
+      "reported_avg_total_cost_usd": "$58.91"
+    },
+    {
+      "model": {
+        "id": "gpt-6-luna",
+        "name": "GPT-6 Luna (max)",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "codex 0.163.0 GPT-6 Luna max",
+      "value": 77.0,
+      "source_id": "flutterbench-page",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "codex 0.163.0",
+        "split": "FlutterBench baseline task set (Flutter 3.50.0-0.1.pre, Dart 3.14.0-315.1.beta)",
+        "tool_access": "Vendor coding-agent CLI with repository and shell access",
+        "budget": "Effort max; K=5 independent trials per task"
+      },
+      "reported_pass_at_5_pct": 35.7,
+      "reported_pass_hat_5_pct": 0.0,
+      "uncertainty": {
+        "ci95_half_width": 4.6,
+        "unit": "percentage_points"
+      },
+      "reported_avg_total_tokens": "57,669,189",
+      "reported_avg_total_cost_usd": "$1.14"
+    },
+    {
+      "model": {
+        "id": "flutterbench-gemini-4-argon-medium",
+        "name": "Gemini 4 Argon (medium)",
+        "provider": "Google",
+        "reasoning_effort": "medium"
+      },
+      "source_model_name": "antigravity-cli 1.5.3 Gemini 4 Argon medium",
+      "value": 83.8,
+      "source_id": "flutterbench-page",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "antigravity-cli 1.5.3",
+        "split": "FlutterBench baseline task set (Flutter 3.50.0-0.1.pre, Dart 3.14.0-315.1.beta)",
+        "tool_access": "Vendor coding-agent CLI with repository and shell access",
+        "budget": "Effort medium; K=5 independent trials per task"
+      },
+      "reported_pass_at_5_pct": 28.6,
+      "reported_pass_hat_5_pct": 7.1,
+      "uncertainty": {
+        "ci95_half_width": 5.5,
+        "unit": "percentage_points"
+      },
+      "reported_avg_total_tokens": "80,837,829",
+      "reported_avg_total_cost_usd": "$46.42"
+    },
+    {
+      "model": {
+        "id": "flutterbench-claude-haiku-5-5-medium",
+        "name": "Claude Haiku 5.5 (medium)",
+        "provider": "Anthropic",
+        "reasoning_effort": "medium"
+      },
+      "source_model_name": "claude-code 2.1.306 Claude Haiku 5.5 medium",
+      "value": 87.0,
+      "source_id": "flutterbench-page",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "claude-code 2.1.306",
+        "split": "FlutterBench baseline task set (Flutter 3.50.0-0.1.pre, Dart 3.14.0-315.1.beta)",
+        "tool_access": "Vendor coding-agent CLI with repository and shell access",
+        "budget": "Effort medium; K=5 independent trials per task"
+      },
+      "reported_pass_at_5_pct": 28.6,
+      "reported_pass_hat_5_pct": 7.1,
+      "uncertainty": {
+        "ci95_half_width": 2.0,
+        "unit": "percentage_points"
+      },
+      "reported_avg_total_tokens": "113,614,252",
+      "reported_avg_total_cost_usd": "$7.31"
+    },
+    {
+      "model": {
+        "id": "flutterbench-gpt-6-luna-medium",
+        "name": "GPT-6 Luna (medium)",
+        "provider": "OpenAI",
+        "reasoning_effort": "medium"
+      },
+      "source_model_name": "codex 0.163.0 GPT-6 Luna medium",
+      "value": 76.7,
+      "source_id": "flutterbench-page",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "codex 0.163.0",
+        "split": "FlutterBench baseline task set (Flutter 3.50.0-0.1.pre, Dart 3.14.0-315.1.beta)",
+        "tool_access": "Vendor coding-agent CLI with repository and shell access",
+        "budget": "Effort medium; K=5 independent trials per task"
+      },
+      "reported_pass_at_5_pct": 21.4,
+      "reported_pass_hat_5_pct": 0.0,
+      "uncertainty": {
+        "ci95_half_width": 3.7,
+        "unit": "percentage_points"
+      },
+      "reported_avg_total_tokens": "22,906,826",
+      "reported_avg_total_cost_usd": "$0.45"
+    }
+  ]
+}

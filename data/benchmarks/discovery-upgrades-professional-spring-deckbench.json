@@ -1,0 +1,592 @@
+{
+  "schema_version": 1,
+  "id": "discovery-upgrades-professional-spring-deckbench",
+  "family_id": "spring-deckbench",
+  "name": "Spring Prompt DeckBench",
+  "version": "2026-12-18-ef886a590ae0",
+  "description": "Six original tasks turn a finished analysis into a slide deck faithful to supplied evidence, caveats and recommendations. Code checks and majority judgments from GPT-6.1 Sol, Claude Opus 5.5 and Gemini 3.1 Pro support the author deck rating. All rows use the same six-task set. This card retains the publisher primary rating, with a fixed logistic normalization declared independently of observed values. Source provider defaults remain undisclosed reasoning levels.",
+  "category": "Professional / marketing and business research",
+  "homepage": "https://springprompt.com/benchmarks/deckbench",
+  "status": "collected",
+  "metric": {
+    "name": "Pairwise slide-deck rating",
+    "unit": "rating",
+    "higher_is_better": true,
+    "min": null,
+    "max": null,
+    "normalization": {
+      "kind": "fixed_logistic",
+      "center": 1000,
+      "scale": 400
+    }
+  },
+  "activity": {
+    "date": "2026-12-18",
+    "evidence_url": "https://springprompt.com/data/releases/2026-12-18-ef886a590ae0/deckbench/results.json",
+    "kind": "Publisher versioned results release"
+  },
+  "sources": [
+    {
+      "id": "publisher",
+      "url": "https://springprompt.com/data/releases/2026-12-18-ef886a590ae0/deckbench/results.json",
+      "retrieved_at": "2026-12-19T08:13:23.939454+00:00",
+      "license": "CC BY 4.0",
+      "source_sha256": "b89cbb9457a5bafefe058c3abbdc555aa832399f11d445d18c62be3da3826db8",
+      "extraction": "Publisher original task-set aggregate metric; complete retained configurations, original dates and provider defaults.",
+      "retrieved_bytes": 30860,
+      "attribution": "Spring Prompt (springprompt.com), CC BY 4.0 — https://springprompt.com/data"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "upgrade-pro-04bddd222e7455ef28",
+        "name": "Qwen4-Max",
+        "provider": "Alibaba",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 1555.0,
+      "source_id": "publisher",
+      "evaluation_date": "2026-11-16",
+      "source_model_name": "Qwen4-Max",
+      "source_model_id": "alibaba-qwen4-max",
+      "source_configuration": "Qwen4-Max",
+      "source_reasoning_effort": "provider default",
+      "source_confidence_interval": {
+        "low": 1471.8,
+        "high": 1696.5
+      },
+      "protocol": {
+        "harness": "Spring Prompt analysis-to-slide-deck production protocol",
+        "split": "Same 6 authored tasks; one attempt per task",
+        "budget": "Source reasoning_effort=provider default; source transport=OpenRouter",
+        "tool_access": "Publisher fixed task instructions, supplied files and evaluator rules; judge=GPT-6.1 Sol, Claude Opus 5.5 and Gemini 3.1 Pro, by majority"
+      }
+    },
+    {
+      "model": {
+        "id": "upgrade-pro-33a04457c4563d45f8",
+        "name": "Claude Fable 5.2",
+        "provider": "Anthropic",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 1396.5,
+      "source_id": "publisher",
+      "evaluation_date": "2026-11-10",
+      "source_model_name": "Claude Fable 5.2",
+      "source_model_id": "anthropic-claude-fable-5-2",
+      "source_configuration": "Claude Fable 5.2",
+      "source_reasoning_effort": "provider default",
+      "source_confidence_interval": {
+        "low": 1308.3,
+        "high": 1506.5
+      },
+      "protocol": {
+        "harness": "Spring Prompt analysis-to-slide-deck production protocol",
+        "split": "Same 6 authored tasks; one attempt per task",
+        "budget": "Source reasoning_effort=provider default; source transport=OpenRouter",
+        "tool_access": "Publisher fixed task instructions, supplied files and evaluator rules; judge=GPT-6.1 Sol, Claude Opus 5.5 and Gemini 3.1 Pro, by majority"
+      }
+    },
+    {
+      "model": {
+        "id": "upgrade-pro-38d3538f9d7ab23a40",
+        "name": "GPT-6.2 Sol",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 1362.6,
+      "source_id": "publisher",
+      "evaluation_date": "2026-11-17",
+      "source_model_name": "GPT-6.2 Sol",
+      "source_model_id": "openai-gpt-6-2-sol",
+      "source_configuration": "GPT-6.2 Sol",
+      "source_reasoning_effort": "provider default",
+      "source_confidence_interval": {
+        "low": 1271.9,
+        "high": 1490.0
+      },
+      "protocol": {
+        "harness": "Spring Prompt analysis-to-slide-deck production protocol",
+        "split": "Same 6 authored tasks; one attempt per task",
+        "budget": "Source reasoning_effort=provider default; source transport=OpenRouter",
+        "tool_access": "Publisher fixed task instructions, supplied files and evaluator rules; judge=GPT-6.1 Sol, Claude Opus 5.5 and Gemini 3.1 Pro, by majority"
+      }
+    },
+    {
+      "model": {
+        "id": "upgrade-pro-3b25cdf09d074312b0",
+        "name": "Claude Sonnet 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 1311.1,
+      "source_id": "publisher",
+      "evaluation_date": "2026-10-06",
+      "source_model_name": "Claude Sonnet 5.5",
+      "source_model_id": "anthropic-claude-sonnet-5-5",
+      "source_configuration": "Claude Sonnet 5.5",
+      "source_reasoning_effort": "provider default",
+      "source_confidence_interval": {
+        "low": 1227.7,
+        "high": 1430.9
+      },
+      "protocol": {
+        "harness": "Spring Prompt analysis-to-slide-deck production protocol",
+        "split": "Same 6 authored tasks; one attempt per task",
+        "budget": "Source reasoning_effort=provider default; source transport=OpenRouter",
+        "tool_access": "Publisher fixed task instructions, supplied files and evaluator rules; judge=GPT-6.1 Sol, Claude Opus 5.5 and Gemini 3.1 Pro, by majority"
+      }
+    },
+    {
+      "model": {
+        "id": "upgrade-pro-8e1075f117952cc89d",
+        "name": "Claude Opus 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 1310.4,
+      "source_id": "publisher",
+      "evaluation_date": "2026-10-06",
+      "source_model_name": "Claude Opus 5.5",
+      "source_model_id": "anthropic-claude-opus-5-5",
+      "source_configuration": "Claude Opus 5.5",
+      "source_reasoning_effort": "provider default",
+      "source_confidence_interval": {
+        "low": 1232.3,
+        "high": 1393.5
+      },
+      "protocol": {
+        "harness": "Spring Prompt analysis-to-slide-deck production protocol",
+        "split": "Same 6 authored tasks; one attempt per task",
+        "budget": "Source reasoning_effort=provider default; source transport=OpenRouter",
+        "tool_access": "Publisher fixed task instructions, supplied files and evaluator rules; judge=GPT-6.1 Sol, Claude Opus 5.5 and Gemini 3.1 Pro, by majority"
+      }
+    },
+    {
+      "model": {
+        "id": "upgrade-pro-c13d86d2b0cb82efad",
+        "name": "GPT-6.1 Terra",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 1268.8,
+      "source_id": "publisher",
+      "evaluation_date": "2026-10-27",
+      "source_model_name": "GPT-6.1 Terra",
+      "source_model_id": "openai-gpt-6-1-terra",
+      "source_configuration": "GPT-6.1 Terra",
+      "source_reasoning_effort": "provider default",
+      "source_confidence_interval": {
+        "low": 1191.4,
+        "high": 1357.1
+      },
+      "protocol": {
+        "harness": "Spring Prompt analysis-to-slide-deck production protocol",
+        "split": "Same 6 authored tasks; one attempt per task",
+        "budget": "Source reasoning_effort=provider default; source transport=OpenRouter",
+        "tool_access": "Publisher fixed task instructions, supplied files and evaluator rules; judge=GPT-6.1 Sol, Claude Opus 5.5 and Gemini 3.1 Pro, by majority"
+      }
+    },
+    {
+      "model": {
+        "id": "upgrade-pro-3b4068debf2fe5b231",
+        "name": "GPT-6 Luna",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 1252.7,
+      "source_id": "publisher",
+      "evaluation_date": "2026-10-06",
+      "source_model_name": "GPT-6 Luna",
+      "source_model_id": "openai-gpt-6-luna",
+      "source_configuration": "GPT-6 Luna",
+      "source_reasoning_effort": "provider default",
+      "source_confidence_interval": {
+        "low": 1194.7,
+        "high": 1334.2
+      },
+      "protocol": {
+        "harness": "Spring Prompt analysis-to-slide-deck production protocol",
+        "split": "Same 6 authored tasks; one attempt per task",
+        "budget": "Source reasoning_effort=provider default; source transport=OpenRouter",
+        "tool_access": "Publisher fixed task instructions, supplied files and evaluator rules; judge=GPT-6.1 Sol, Claude Opus 5.5 and Gemini 3.1 Pro, by majority"
+      }
+    },
+    {
+      "model": {
+        "id": "upgrade-pro-a2099a0d647142f21c",
+        "name": "Kimi K3.1 Pro",
+        "provider": "Moonshot AI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 1233.1,
+      "source_id": "publisher",
+      "evaluation_date": "2026-10-27",
+      "source_model_name": "Kimi K3.1 Pro",
+      "source_model_id": "moonshotai-kimi-k3-1-pro",
+      "source_configuration": "Kimi K3.1 Pro",
+      "source_reasoning_effort": "provider default",
+      "source_confidence_interval": {
+        "low": 1126.7,
+        "high": 1339.7
+      },
+      "protocol": {
+        "harness": "Spring Prompt analysis-to-slide-deck production protocol",
+        "split": "Same 6 authored tasks; one attempt per task",
+        "budget": "Source reasoning_effort=provider default; source transport=OpenRouter",
+        "tool_access": "Publisher fixed task instructions, supplied files and evaluator rules; judge=GPT-6.1 Sol, Claude Opus 5.5 and Gemini 3.1 Pro, by majority"
+      }
+    },
+    {
+      "model": {
+        "id": "upgrade-pro-9cff434df61ce7f996",
+        "name": "Mistral 5 Flash",
+        "provider": "Mistral AI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 1231.6,
+      "source_id": "publisher",
+      "evaluation_date": "2026-12-18",
+      "source_model_name": "Mistral 5 Flash",
+      "source_model_id": "mistral-mistral-5-flash",
+      "source_configuration": "Mistral 5 Flash",
+      "source_reasoning_effort": "provider default",
+      "source_confidence_interval": {
+        "low": 1126.6,
+        "high": 1366.2
+      },
+      "protocol": {
+        "harness": "Spring Prompt analysis-to-slide-deck production protocol",
+        "split": "Same 6 authored tasks; one attempt per task",
+        "budget": "Source reasoning_effort=provider default; source transport=OpenRouter",
+        "tool_access": "Publisher fixed task instructions, supplied files and evaluator rules; judge=GPT-6.1 Sol, Claude Opus 5.5 and Gemini 3.1 Pro, by majority"
+      }
+    },
+    {
+      "model": {
+        "id": "upgrade-pro-588f13239e85b276a3",
+        "name": "Grok 4.7",
+        "provider": "xAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 1231.2,
+      "source_id": "publisher",
+      "evaluation_date": "2026-10-06",
+      "source_model_name": "Grok 4.7",
+      "source_model_id": "xai-grok-4-7",
+      "source_configuration": "Grok 4.7",
+      "source_reasoning_effort": "provider default",
+      "source_confidence_interval": {
+        "low": 1175.0,
+        "high": 1311.0
+      },
+      "protocol": {
+        "harness": "Spring Prompt analysis-to-slide-deck production protocol",
+        "split": "Same 6 authored tasks; one attempt per task",
+        "budget": "Source reasoning_effort=provider default; source transport=OpenRouter",
+        "tool_access": "Publisher fixed task instructions, supplied files and evaluator rules; judge=GPT-6.1 Sol, Claude Opus 5.5 and Gemini 3.1 Pro, by majority"
+      }
+    },
+    {
+      "model": {
+        "id": "upgrade-pro-f2882e21d40bc52dcc",
+        "name": "Muse Wonder",
+        "provider": "Meta",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 1190.1,
+      "source_id": "publisher",
+      "evaluation_date": "2026-10-12",
+      "source_model_name": "Muse Wonder",
+      "source_model_id": "meta-muse-wonder",
+      "source_configuration": "Muse Wonder",
+      "source_reasoning_effort": "provider default",
+      "source_confidence_interval": {
+        "low": 1139.5,
+        "high": 1244.6
+      },
+      "protocol": {
+        "harness": "Spring Prompt analysis-to-slide-deck production protocol",
+        "split": "Same 6 authored tasks; one attempt per task",
+        "budget": "Source reasoning_effort=provider default; source transport=OpenRouter",
+        "tool_access": "Publisher fixed task instructions, supplied files and evaluator rules; judge=GPT-6.1 Sol, Claude Opus 5.5 and Gemini 3.1 Pro, by majority"
+      }
+    },
+    {
+      "model": {
+        "id": "upgrade-pro-9dc238955b9f2b6143",
+        "name": "GPT-6.2 Astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 1184.8,
+      "source_id": "publisher",
+      "evaluation_date": "2026-11-18",
+      "source_model_name": "GPT-6.2 Astra",
+      "source_model_id": "openai-gpt-6-2-astra",
+      "source_configuration": "GPT-6.2 Astra",
+      "source_reasoning_effort": "provider default",
+      "source_confidence_interval": {
+        "low": 1096.5,
+        "high": 1289.2
+      },
+      "protocol": {
+        "harness": "Spring Prompt analysis-to-slide-deck production protocol",
+        "split": "Same 6 authored tasks; one attempt per task",
+        "budget": "Source reasoning_effort=provider default; source transport=OpenRouter",
+        "tool_access": "Publisher fixed task instructions, supplied files and evaluator rules; judge=GPT-6.1 Sol, Claude Opus 5.5 and Gemini 3.1 Pro, by majority"
+      }
+    },
+    {
+      "model": {
+        "id": "upgrade-pro-07ffe87953b52bea45",
+        "name": "Claude Haiku 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 1109.3,
+      "source_id": "publisher",
+      "evaluation_date": "2026-10-08",
+      "source_model_name": "Claude Haiku 5.5",
+      "source_model_id": "anthropic-claude-haiku-5-5",
+      "source_configuration": "Claude Haiku 5.5",
+      "source_reasoning_effort": "provider default",
+      "source_confidence_interval": {
+        "low": 1053.6,
+        "high": 1173.6
+      },
+      "protocol": {
+        "harness": "Spring Prompt analysis-to-slide-deck production protocol",
+        "split": "Same 6 authored tasks; one attempt per task",
+        "budget": "Source reasoning_effort=provider default; source transport=OpenRouter",
+        "tool_access": "Publisher fixed task instructions, supplied files and evaluator rules; judge=GPT-6.1 Sol, Claude Opus 5.5 and Gemini 3.1 Pro, by majority"
+      }
+    },
+    {
+      "model": {
+        "id": "upgrade-pro-c93e049d809fd2b145",
+        "name": "Qwen4-35B-A3B",
+        "provider": "Alibaba",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 1099.5,
+      "source_id": "publisher",
+      "evaluation_date": "2026-12-04",
+      "source_model_name": "Qwen4-35B-A3B",
+      "source_model_id": "alibaba-qwen4-35b-a3b",
+      "source_configuration": "Qwen4-35B-A3B",
+      "source_reasoning_effort": "provider default",
+      "source_confidence_interval": {
+        "low": 1031.7,
+        "high": 1173.0
+      },
+      "protocol": {
+        "harness": "Spring Prompt analysis-to-slide-deck production protocol",
+        "split": "Same 6 authored tasks; one attempt per task",
+        "budget": "Source reasoning_effort=provider default; source transport=OpenRouter",
+        "tool_access": "Publisher fixed task instructions, supplied files and evaluator rules; judge=GPT-6.1 Sol, Claude Opus 5.5 and Gemini 3.1 Pro, by majority"
+      }
+    },
+    {
+      "model": {
+        "id": "upgrade-pro-0b73ca20707f45f41a",
+        "name": "Gemini 4 Hydrogen",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 1076.3,
+      "source_id": "publisher",
+      "evaluation_date": "2026-11-12",
+      "source_model_name": "Gemini 4 Hydrogen",
+      "source_model_id": "google-gemini-4-hydrogen",
+      "source_configuration": "Gemini 4 Hydrogen",
+      "source_reasoning_effort": "provider default",
+      "source_confidence_interval": {
+        "low": 991.2,
+        "high": 1149.1
+      },
+      "protocol": {
+        "harness": "Spring Prompt analysis-to-slide-deck production protocol",
+        "split": "Same 6 authored tasks; one attempt per task",
+        "budget": "Source reasoning_effort=provider default; source transport=OpenRouter",
+        "tool_access": "Publisher fixed task instructions, supplied files and evaluator rules; judge=GPT-6.1 Sol, Claude Opus 5.5 and Gemini 3.1 Pro, by majority"
+      }
+    },
+    {
+      "model": {
+        "id": "upgrade-pro-304119577e90a2991f",
+        "name": "GLM 5.4",
+        "provider": "Z.ai",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 1050.6,
+      "source_id": "publisher",
+      "evaluation_date": "2026-12-02",
+      "source_model_name": "GLM-5.4",
+      "source_model_id": "zai-glm-5-4",
+      "source_configuration": "GLM-5.4",
+      "source_reasoning_effort": "provider default",
+      "source_confidence_interval": {
+        "low": 936.0,
+        "high": 1143.9
+      },
+      "protocol": {
+        "harness": "Spring Prompt analysis-to-slide-deck production protocol",
+        "split": "Same 6 authored tasks; one attempt per task",
+        "budget": "Source reasoning_effort=provider default; source transport=OpenRouter",
+        "tool_access": "Publisher fixed task instructions, supplied files and evaluator rules; judge=GPT-6.1 Sol, Claude Opus 5.5 and Gemini 3.1 Pro, by majority"
+      }
+    },
+    {
+      "model": {
+        "id": "upgrade-pro-c16abf29a4f5f6a3bc",
+        "name": "Gemini 4 Neon",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 1023.8,
+      "source_id": "publisher",
+      "evaluation_date": "2026-11-19",
+      "source_model_name": "Gemini 4 Neon",
+      "source_model_id": "google-gemini-4-neon",
+      "source_configuration": "Gemini 4 Neon",
+      "source_reasoning_effort": "provider default",
+      "source_confidence_interval": {
+        "low": 922.3,
+        "high": 1111.2
+      },
+      "protocol": {
+        "harness": "Spring Prompt analysis-to-slide-deck production protocol",
+        "split": "Same 6 authored tasks; one attempt per task",
+        "budget": "Source reasoning_effort=provider default; source transport=OpenRouter",
+        "tool_access": "Publisher fixed task instructions, supplied files and evaluator rules; judge=GPT-6.1 Sol, Claude Opus 5.5 and Gemini 3.1 Pro, by majority"
+      }
+    },
+    {
+      "model": {
+        "id": "upgrade-pro-d182ed7b0851a93671",
+        "name": "Gemini 4 Carbon",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 983.7,
+      "source_id": "publisher",
+      "evaluation_date": "2026-11-10",
+      "source_model_name": "Gemini 4 Carbon",
+      "source_model_id": "google-gemini-4-carbon",
+      "source_configuration": "Gemini 4 Carbon",
+      "source_reasoning_effort": "provider default",
+      "source_confidence_interval": {
+        "low": 831.6,
+        "high": 1113.3
+      },
+      "protocol": {
+        "harness": "Spring Prompt analysis-to-slide-deck production protocol",
+        "split": "Same 6 authored tasks; one attempt per task",
+        "budget": "Source reasoning_effort=provider default; source transport=OpenRouter",
+        "tool_access": "Publisher fixed task instructions, supplied files and evaluator rules; judge=GPT-6.1 Sol, Claude Opus 5.5 and Gemini 3.1 Pro, by majority"
+      }
+    },
+    {
+      "model": {
+        "id": "upgrade-pro-e76bd100ab002ce74b",
+        "name": "Gemini 4 Argon",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 952.3,
+      "source_id": "publisher",
+      "evaluation_date": "2026-10-13",
+      "source_model_name": "Gemini 4 Argon",
+      "source_model_id": "google-gemini-4-argon",
+      "source_configuration": "Gemini 4 Argon",
+      "source_reasoning_effort": "provider default",
+      "source_confidence_interval": {
+        "low": 884.7,
+        "high": 1020.2
+      },
+      "protocol": {
+        "harness": "Spring Prompt analysis-to-slide-deck production protocol",
+        "split": "Same 6 authored tasks; one attempt per task",
+        "budget": "Source reasoning_effort=provider default; source transport=OpenRouter",
+        "tool_access": "Publisher fixed task instructions, supplied files and evaluator rules; judge=GPT-6.1 Sol, Claude Opus 5.5 and Gemini 3.1 Pro, by majority"
+      }
+    },
+    {
+      "model": {
+        "id": "upgrade-pro-0cc8624b20c41f4bd9",
+        "name": "Gemini 3.8 Flash",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 772.8,
+      "source_id": "publisher",
+      "evaluation_date": "2026-10-06",
+      "source_model_name": "Gemini 3.8 Flash",
+      "source_model_id": "google-gemini-3-8-flash",
+      "source_configuration": "Gemini 3.8 Flash",
+      "source_reasoning_effort": "provider default",
+      "source_confidence_interval": {
+        "low": 709.2,
+        "high": 827.1
+      },
+      "protocol": {
+        "harness": "Spring Prompt analysis-to-slide-deck production protocol",
+        "split": "Same 6 authored tasks; one attempt per task",
+        "budget": "Source reasoning_effort=provider default; source transport=OpenRouter",
+        "tool_access": "Publisher fixed task instructions, supplied files and evaluator rules; judge=GPT-6.1 Sol, Claude Opus 5.5 and Gemini 3.1 Pro, by majority"
+      }
+    },
+    {
+      "model": {
+        "id": "upgrade-pro-b849d31611e42fd47c",
+        "name": "Mistral Large 4",
+        "provider": "Mistral AI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 590.5,
+      "source_id": "publisher",
+      "evaluation_date": "2026-10-06",
+      "source_model_name": "Mistral Large 4",
+      "source_model_id": "mistral-mistral-large-4-0",
+      "source_configuration": "Mistral Large 4",
+      "source_reasoning_effort": "provider default",
+      "source_confidence_interval": {
+        "low": 474.0,
+        "high": 689.0
+      },
+      "protocol": {
+        "harness": "Spring Prompt analysis-to-slide-deck production protocol",
+        "split": "Same 6 authored tasks; one attempt per task",
+        "budget": "Source reasoning_effort=provider default; source transport=OpenRouter",
+        "tool_access": "Publisher fixed task instructions, supplied files and evaluator rules; judge=GPT-6.1 Sol, Claude Opus 5.5 and Gemini 3.1 Pro, by majority"
+      }
+    },
+    {
+      "model": {
+        "id": "upgrade-pro-6a38abc05f3d03fb79",
+        "name": "MiniMax M4",
+        "provider": "MiniMax",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 422.1,
+      "source_id": "publisher",
+      "evaluation_date": "2026-12-05",
+      "source_model_name": "MiniMax M4",
+      "source_model_id": "minimax-minimax-m4",
+      "source_configuration": "MiniMax M4",
+      "source_reasoning_effort": "provider default",
+      "source_confidence_interval": {
+        "low": 56.2,
+        "high": 580.1
+      },
+      "protocol": {
+        "harness": "Spring Prompt analysis-to-slide-deck production protocol",
+        "split": "Same 6 authored tasks; one attempt per task",
+        "budget": "Source reasoning_effort=provider default; source transport=OpenRouter",
+        "tool_access": "Publisher fixed task instructions, supplied files and evaluator rules; judge=GPT-6.1 Sol, Claude Opus 5.5 and Gemini 3.1 Pro, by majority"
+      }
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+# Turn a "Publish an index" issue into a pull request that adds indices/<slug>.json.
+#
+# Pull requests opened with GITHUB_TOKEN do not trigger other workflows (GitHub prevents
+# recursive runs), so CI would not run on the PR this job opens. Validation therefore runs
+# here, before anything is pushed: scripts/index_from_issue.cjs validates the file in
+# isolation and the full repository check (validate_indices.cjs --strict) runs again below.
+# The issue body is untrusted. It is only passed through files and environment variables,
+# never interpolated into shell commands.
+name: Index from issue
+
+on:
+  issues:
+    types: [opened, edited]
+
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write
+
+concurrency:
+  group: index-from-issue-${{ github.event.issue.number }}
+  cancel-in-progress: true
+
+jobs:
+  submit:
+    if: github.event.issue.state == 'open' && contains(github.event.issue.labels.*.name, 'index-submission')
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Build the catalog
+        run: python3 scripts/benchmark_cards.py > /dev/null
+
+      - name: Prepare and validate the index
+        id: prepare
+        env:
+          ISSUE_BODY: ${{ github.event.issue.body }}
+          ISSUE_AUTHOR: ${{ github.event.issue.user.login }}
+        run: |
+          printf '%s' "$ISSUE_BODY" > "$RUNNER_TEMP/issue-body.md"
+          node scripts/index_from_issue.cjs --body-file "$RUNNER_TEMP/issue-body.md" --author "$ISSUE_AUTHOR" \
+            --result "$RUNNER_TEMP/result.json" --pending-remote origin
+          node -e '
+            const r = require(process.argv[1]);
+            const out = [`ok=${r.ok}`, `slug=${r.ok ? r.slug : ""}`];
+            require("node:fs").appendFileSync(process.env.GITHUB_OUTPUT, out.join("\n") + "\n");
+          ' "$RUNNER_TEMP/result.json"
+
+      - name: Run the repository validator
+        if: steps.prepare.outputs.ok == 'true'
+        env:
+          SLUG: ${{ steps.prepare.outputs.slug }}
+        run: node scripts/validate_indices.cjs --strict "$SLUG"
+
+      - name: Push the submission branch
+        if: steps.prepare.outputs.ok == 'true'
+        env:
+          SLUG: ${{ steps.prepare.outputs.slug }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+          ISSUE_AUTHOR: ${{ github.event.issue.user.login }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch -C "index/$SLUG"
+          git add "indices/$SLUG.json"
+          git diff --cached --quiet || git commit -m "Add index $SLUG" -m "Submitted in issue #$ISSUE_NUMBER by $ISSUE_AUTHOR."
+          git push --force origin "index/$SLUG"
+
+      - name: Open or refresh the pull request and report on the issue
+        if: always() && steps.prepare.outcome != 'skipped'
+        uses: actions/github-script@v7
+        env:
+          RESULT_FILE: ${{ runner.temp }}/result.json
+          JOB_STATUS: ${{ job.status }}
+          SITE_URL_FALLBACK: https://yuema137.github.io/arbitraryanalysis/
+        with:
+          script: |
+            const fs = require('node:fs');
+            const marker = '<!-- aa-index-bot -->';
+            const issue = context.payload.issue;
+            const {owner, repo} = context.repo;
+            let result = null;
+            try { result = JSON.parse(fs.readFileSync(process.env.RESULT_FILE, 'utf8')); } catch (_) {}
+            let siteUrl = process.env.SITE_URL_FALLBACK;
+            try { siteUrl = JSON.parse(fs.readFileSync('web/site-config.json', 'utf8')).site_url || siteUrl; } catch (_) {}
+            const failed = process.env.JOB_STATUS !== 'success';
+            let body;
+            if (result && result.ok && !failed) {
+              const head = `index/${result.slug}`;
+              const prBody = [
+                `Adds the index **${result.title}** (\`indices/${result.slug}.json\`) by @${issue.user.login}.`,
+                '', `Closes #${issue.number}.`, '',
+                'Validated by the index-from-issue workflow: structure, full coverage, and exact recomputation of the submitted ranking from the current catalog.',
+                'This PR was opened with GITHUB_TOKEN, so other CI workflows do not run on it automatically.',
+              ].join('\n');
+              const open = await github.rest.pulls.list({owner, repo, state: 'open', head: `${owner}:${head}`});
+              let pr = open.data[0];
+              if (!pr) {
+                pr = (await github.rest.pulls.create({owner, repo, head, base: context.payload.repository.default_branch,
+                  title: `Add index: ${result.title}`, body: prBody})).data;
+              } else {
+                await github.rest.pulls.update({owner, repo, pull_number: pr.number, title: `Add index: ${result.title}`, body: prBody});
+              }
+              const top = (result.live_ranking || []).slice(0, 3).map(row => `${row.rank}. ${row.name} (${row.score.toFixed(2)})`).join('\n');
+              body = [marker, `Thanks @${issue.user.login}! Your index passed validation. Pull request: #${pr.number}`, '',
+                ...(result.notes || []).map(note => `- ${note}`), '',
+                'Recomputed top 3:', '```', top, '```', '',
+                `After merge it appears at ${siteUrl}community/#index=${result.slug}`].join('\n');
+            } else {
+              const errors = result && result.errors && result.errors.length ? result.errors : ['The submission could not be processed. A maintainer will take a look at the workflow log.'];
+              body = [marker, `Thanks @${issue.user.login}. This index could not be published yet:`, '',
+                ...errors.map(error => `- ${error}`), '',
+                'Edit this issue to retry (rebuilding the JSON with **Publish index** on the site is the easiest fix).'].join('\n');
+            }
+            const comments = await github.paginate(github.rest.issues.listComments, {owner, repo, issue_number: issue.number, per_page: 100});
+            const previous = comments.find(comment => comment.user.type === 'Bot' && comment.body.includes(marker));
+            if (previous) await github.rest.issues.updateComment({owner, repo, comment_id: previous.id, body});
+            else await github.rest.issues.createComment({owner, repo, issue_number: issue.number, body});

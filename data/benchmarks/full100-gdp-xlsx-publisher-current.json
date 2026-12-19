@@ -1,0 +1,178 @@
+{
+  "schema_version": 1,
+  "id": "full100-gdp-xlsx-publisher-current",
+  "family_id": "gdp-xlsx",
+  "name": "GDP.xlsx — Professional spreadsheet reasoning",
+  "version": "70-task current publisher CMS snapshot 2026-12-19",
+  "description": "Professional spreadsheet reasoning over70tasks, distinct authored task set from GDP.pdf. Raw leaderboard percentages and source operating-point settings retained. Exact DeepSeek1214 is absent; old1017 rows are not substituted. Source harness grades binary criteria, averages criterion reward within a trial and then task scores; error trials are excluded by publisher and tasks without successful trials remain missing. This project only collects published aggregate scores.",
+  "category": "Professional / spreadsheets",
+  "homepage": "https://surgehq.ai/benchmarks/gdp-xlsx",
+  "status": "collected",
+  "metric": {
+    "name": "Mean task rubric reward",
+    "unit": "percent",
+    "higher_is_better": true,
+    "min": 0,
+    "max": 100
+  },
+  "activity": {
+    "date": null,
+    "evidence_url": "https://surgehq.ai/benchmarks/gdp-xlsx",
+    "kind": "Current source leaderboard; no dated latest score update verified"
+  },
+  "sources": [
+    {
+      "id": "publisher-cms",
+      "url": "https://surgehq.ai/benchmarks",
+      "retrieved_at": "2026-12-19T07:03:43.430047+00:00",
+      "license": "unknown",
+      "source_sha256": "3cc458b8b90d3902a25afd44319a966947ef97468a9b03158dda3e475d0458cc",
+      "extraction": "Published aggregate CMS blocks; full upstream HTML hash retained in snapshot",
+      "retrieved_bytes": 9188,
+      "attribution": "Source: surgehq.ai"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "full100-gdpxlsx-c9a5c7b53d2ecea3",
+        "name": "Gemini 4 Neon",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "value": 50.9,
+      "source_id": "publisher-cms",
+      "evaluation_date": null,
+      "source_model_name": "Gemini 4 Neon (High)",
+      "source_point_id": "a4b78993-b083-4b3e-99f4-1b8c0f313523",
+      "protocol": {
+        "harness": "Surge AI GDP.xlsx Harbor / OpenHands SDK agent",
+        "split": "Full70professional spreadsheet tasks; task-specific binary rubric criteria; mean task rewards",
+        "tool_access": "Publisher-provided spreadsheet analysis tools; final answer graded, file artifacts not credited",
+        "budget": "4 Neon (High reasoning); source harness documentation recommends five attempts per task; measured exact run budget not re-inferred"
+      }
+    },
+    {
+      "model": {
+        "id": "full100-gdpxlsx-6dbb416e693c83ff",
+        "name": "Gemini 4 Carbon",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "value": 48.1,
+      "source_id": "publisher-cms",
+      "evaluation_date": null,
+      "source_model_name": "Gemini 4 Carbon (High)",
+      "source_point_id": "08e7649e-83b2-4d10-9df9-5f0c28139007",
+      "protocol": {
+        "harness": "Surge AI GDP.xlsx Harbor / OpenHands SDK agent",
+        "split": "Full70professional spreadsheet tasks; task-specific binary rubric criteria; mean task rewards",
+        "tool_access": "Publisher-provided spreadsheet analysis tools; final answer graded, file artifacts not credited",
+        "budget": "4 Carbon (High reasoning); source harness documentation recommends five attempts per task; measured exact run budget not re-inferred"
+      }
+    },
+    {
+      "model": {
+        "id": "full100-gdpxlsx-9d241dc161437508",
+        "name": "Claude Fable 5.2",
+        "provider": "Anthropic",
+        "reasoning_effort": "max"
+      },
+      "value": 37.2,
+      "source_id": "publisher-cms",
+      "evaluation_date": null,
+      "source_model_name": "Claude Fable 5.2 (Adaptive/Max)",
+      "source_point_id": "f1b4dc43-8833-4b02-a255-64af2d416a42",
+      "protocol": {
+        "harness": "Surge AI GDP.xlsx Harbor / OpenHands SDK agent",
+        "split": "Full70professional spreadsheet tasks; task-specific binary rubric criteria; mean task rewards",
+        "tool_access": "Publisher-provided spreadsheet analysis tools; final answer graded, file artifacts not credited",
+        "budget": "Fable 5.2 (Adaptive/Max); source harness documentation recommends five attempts per task; measured exact run budget not re-inferred"
+      }
+    },
+    {
+      "model": {
+        "id": "full100-gdpxlsx-0dd173324dc5ce56",
+        "name": "GPT-6.3 Astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "value": 34.1,
+      "source_id": "publisher-cms",
+      "evaluation_date": null,
+      "source_model_name": "GPT 6.3 Astra (Max)",
+      "source_point_id": "9d67c276-dfa9-44fc-b882-e89a740523c5",
+      "protocol": {
+        "harness": "Surge AI GDP.xlsx Harbor / OpenHands SDK agent",
+        "split": "Full70professional spreadsheet tasks; task-specific binary rubric criteria; mean task rewards",
+        "tool_access": "Publisher-provided spreadsheet analysis tools; final answer graded, file artifacts not credited",
+        "budget": "6.3 Astra (Max reasoning); source harness documentation recommends five attempts per task; measured exact run budget not re-inferred"
+      }
+    },
+    {
+      "model": {
+        "id": "full100-gdpxlsx-698333163504bec7",
+        "name": "GPT-6.2 Sol",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "value": 32.7,
+      "source_id": "publisher-cms",
+      "evaluation_date": null,
+      "source_model_name": "GPT 6.2 Sol (Max)",
+      "source_point_id": "ae803309-e545-443a-94b1-0b9e5594a12c",
+      "protocol": {
+        "harness": "Surge AI GDP.xlsx Harbor / OpenHands SDK agent",
+        "split": "Full70professional spreadsheet tasks; task-specific binary rubric criteria; mean task rewards",
+        "tool_access": "Publisher-provided spreadsheet analysis tools; final answer graded, file artifacts not credited",
+        "budget": "6.2 Sol (Max reasoning); source harness documentation recommends five attempts per task; measured exact run budget not re-inferred"
+      }
+    },
+    {
+      "model": {
+        "id": "full100-gdpxlsx-edc1cf97a037359c",
+        "name": "Claude Opus 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "max"
+      },
+      "value": 29.8,
+      "source_id": "publisher-cms",
+      "evaluation_date": null,
+      "source_model_name": "Claude Opus 5.5 (Adaptive/Max)",
+      "source_point_id": "f6ac0e88-3b86-4686-bc94-180b522259a7",
+      "protocol": {
+        "harness": "Surge AI GDP.xlsx Harbor / OpenHands SDK agent",
+        "split": "Full70professional spreadsheet tasks; task-specific binary rubric criteria; mean task rewards",
+        "tool_access": "Publisher-provided spreadsheet analysis tools; final answer graded, file artifacts not credited",
+        "budget": "Opus 5.5 (Adaptive/Max); source harness documentation recommends five attempts per task; measured exact run budget not re-inferred"
+      }
+    },
+    {
+      "model": {
+        "id": "full100-gdpxlsx-aaf9b89ea97d2414",
+        "name": "Kimi K3.1 Pro",
+        "provider": "Moonshot AI",
+        "reasoning_effort": "max"
+      },
+      "value": 24.6,
+      "source_id": "publisher-cms",
+      "evaluation_date": null,
+      "source_model_name": "Kimi K3.1 Pro (Max)",
+      "source_point_id": "fbe6ac82-1d7c-4b5f-b9b5-bca2786fd548",
+      "protocol": {
+        "harness": "Surge AI GDP.xlsx Harbor / OpenHands SDK agent",
+        "split": "Full70professional spreadsheet tasks; task-specific binary rubric criteria; mean task rewards",
+        "tool_access": "Publisher-provided spreadsheet analysis tools; final answer graded, file artifacts not credited",
+        "budget": "K3.1 Pro (Max reasoning); source harness documentation recommends five attempts per task; measured exact run budget not re-inferred"
+      }
+    }
+  ],
+  "methodology_urls": [
+    "https://github.com/surge-ai/gdp-xlsx",
+    "https://huggingface.co/datasets/surgeai/GDP.xlsx"
+  ],
+  "collection_notes": [
+    "Tuesday Work Index is a composite of component benchmarks and is not a new benchmark feature.",
+    "Antidote current primary CMS contains no exact default-eight releases and is excluded."
+  ]
+}

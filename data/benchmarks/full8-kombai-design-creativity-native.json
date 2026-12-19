@@ -1,0 +1,836 @@
+{
+  "schema_version": 1,
+  "id": "full8-kombai-design-creativity-native",
+  "family_id": "kombai-design-creativity-bench",
+  "name": "Kombai Design Creativity Bench — Creativity Score",
+  "version": "Published leaderboard snapshot 2026-12-19",
+  "description": "One authored 160-brief benchmark for originality, creative range and appropriateness of generated UI. The retained official leaderboard contains all eight exact default releases. Its native Creativity Score is the overall T-score defined in the linked paper, with center 50 and 10 points per standard deviation of the original frozen fifteen-model panel. The fixed logistic AA utility uses that center and one published standard deviation as its scale. Raw scores, including negative scores, remain unchanged; the utility is not probability and no finite raw hard bounds are asserted. The public twenty-prompt subset is not mixed into this table.",
+  "category": "Design creativity",
+  "homepage": "https://kombai.com/benchmark/",
+  "status": "collected",
+  "metric": {
+    "name": "Published Creativity Score",
+    "unit": "published T-score points",
+    "higher_is_better": true,
+    "min": null,
+    "max": null,
+    "normalization": {
+      "kind": "fixed_logistic",
+      "center": 50,
+      "scale": 10
+    }
+  },
+  "activity": {
+    "date": null,
+    "evidence_url": "https://kombai.com/benchmark/",
+    "kind": "Explicit dated author release or scoreboard update"
+  },
+  "sources": [
+    {
+      "id": "primary",
+      "url": "https://kombai.com/benchmark/",
+      "retrieved_at": "2026-12-19T07:37:04.800206+00:00",
+      "license": "Reproduction allowed with attribution and a link (benchmark FAQ)",
+      "source_sha256": "a58942c2bca15458673eaa55bce415d97310d4cc6429a4226e629e3eca1a4d10",
+      "retrieved_bytes": 222643,
+      "attribution": "Kombai's Design Creativity Bench, https://kombai.com/benchmark/"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "full8-pref-dadaab759605daca",
+        "name": "GPT-6.3 Astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 70.4,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Kombai Design Creativity Bench native160-brief UI generation and appropriateness/diversity evaluation",
+        "split": "80 open-ended UI tasks across two product domains each; live official full leaderboard, not20-prompt public subset",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Primary methodology: highest available reasoning configuration where exposed. Exact effort retained only where the official model-config table supplies it; otherwise undisclosed."
+      },
+      "source_model_id": "GPT-6.3 Astra",
+      "source_record": {
+        "visible_leaderboard_row": [
+          "GPT-6.3 Astra",
+          "70.4",
+          "0.675",
+          "0.585",
+          "98.4%",
+          "$1.850",
+          "18.3"
+        ],
+        "published_columns": [
+          "Model",
+          "Creativity Score",
+          "Originality",
+          "Creative Range",
+          "Appropriateness",
+          "Median Cost ($)",
+          "Median Time (min)"
+        ],
+        "configuration_document": null,
+        "human_reference": [
+          "Human reference",
+          "92.3",
+          "0.764",
+          "0.902",
+          "98.0%",
+          "—",
+          "—"
+        ]
+      }
+    },
+    {
+      "model": {
+        "id": "full8-pref-f0170296e3ca5773",
+        "name": "GPT-6.2 Sol",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 70.0,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Kombai Design Creativity Bench native160-brief UI generation and appropriateness/diversity evaluation",
+        "split": "80 open-ended UI tasks across two product domains each; live official full leaderboard, not20-prompt public subset",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Primary methodology: highest available reasoning configuration where exposed. Exact effort retained only where the official model-config table supplies it; otherwise undisclosed."
+      },
+      "source_model_id": "GPT-6.2 Sol",
+      "source_record": {
+        "visible_leaderboard_row": [
+          "GPT-6.2 Sol",
+          "70.0",
+          "0.667",
+          "0.513",
+          "99.0%",
+          "$0.390",
+          "7.4"
+        ],
+        "published_columns": [
+          "Model",
+          "Creativity Score",
+          "Originality",
+          "Creative Range",
+          "Appropriateness",
+          "Median Cost ($)",
+          "Median Time (min)"
+        ],
+        "configuration_document": null,
+        "human_reference": [
+          "Human reference",
+          "92.3",
+          "0.764",
+          "0.902",
+          "98.0%",
+          "—",
+          "—"
+        ]
+      }
+    },
+    {
+      "model": {
+        "id": "full8-pref-e8b87e106626b931",
+        "name": "Grok 4.7",
+        "provider": "xAI",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 62.2,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Kombai Design Creativity Bench native160-brief UI generation and appropriateness/diversity evaluation",
+        "split": "80 open-ended UI tasks across two product domains each; live official full leaderboard, not20-prompt public subset",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Primary methodology: highest available reasoning configuration where exposed. Exact effort retained only where the official model-config table supplies it; otherwise undisclosed."
+      },
+      "source_model_id": "Grok 4.7",
+      "source_record": {
+        "visible_leaderboard_row": [
+          "Grok 4.7",
+          "62.2",
+          "0.643",
+          "0.603",
+          "97.8%",
+          "$0.593",
+          "18.8"
+        ],
+        "published_columns": [
+          "Model",
+          "Creativity Score",
+          "Originality",
+          "Creative Range",
+          "Appropriateness",
+          "Median Cost ($)",
+          "Median Time (min)"
+        ],
+        "configuration_document": {
+          "model": "grok_4_7_xhigh",
+          "label": "Grok 4.7",
+          "lab": "xAI",
+          "effort": "xhigh"
+        },
+        "human_reference": [
+          "Human reference",
+          "92.3",
+          "0.764",
+          "0.902",
+          "98.0%",
+          "—",
+          "—"
+        ]
+      }
+    },
+    {
+      "model": {
+        "id": "full8-pref-e1f10814f569f736",
+        "name": "GPT-6.1 Terra",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 62.0,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Kombai Design Creativity Bench native160-brief UI generation and appropriateness/diversity evaluation",
+        "split": "80 open-ended UI tasks across two product domains each; live official full leaderboard, not20-prompt public subset",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Primary methodology: highest available reasoning configuration where exposed. Exact effort retained only where the official model-config table supplies it; otherwise undisclosed."
+      },
+      "source_model_id": "GPT-6.1 Terra",
+      "source_record": {
+        "visible_leaderboard_row": [
+          "GPT-6.1 Terra",
+          "62.0",
+          "0.644",
+          "0.469",
+          "98.3%",
+          "$0.102",
+          "3.8"
+        ],
+        "published_columns": [
+          "Model",
+          "Creativity Score",
+          "Originality",
+          "Creative Range",
+          "Appropriateness",
+          "Median Cost ($)",
+          "Median Time (min)"
+        ],
+        "configuration_document": null,
+        "human_reference": [
+          "Human reference",
+          "92.3",
+          "0.764",
+          "0.902",
+          "98.0%",
+          "—",
+          "—"
+        ]
+      }
+    },
+    {
+      "model": {
+        "id": "full8-pref-c5937d03e3705c38",
+        "name": "MiniMax M4",
+        "provider": "MiniMax",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 56.8,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Kombai Design Creativity Bench native160-brief UI generation and appropriateness/diversity evaluation",
+        "split": "80 open-ended UI tasks across two product domains each; live official full leaderboard, not20-prompt public subset",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Primary methodology: highest available reasoning configuration where exposed. Exact effort retained only where the official model-config table supplies it; otherwise undisclosed."
+      },
+      "source_model_id": "MiniMax M4",
+      "source_record": {
+        "visible_leaderboard_row": [
+          "MiniMax M4",
+          "56.8",
+          "0.592",
+          "0.622",
+          "98.7%",
+          "$0.277",
+          "14.8"
+        ],
+        "published_columns": [
+          "Model",
+          "Creativity Score",
+          "Originality",
+          "Creative Range",
+          "Appropriateness",
+          "Median Cost ($)",
+          "Median Time (min)"
+        ],
+        "configuration_document": null,
+        "human_reference": [
+          "Human reference",
+          "92.3",
+          "0.764",
+          "0.902",
+          "98.0%",
+          "—",
+          "—"
+        ]
+      }
+    },
+    {
+      "model": {
+        "id": "full8-pref-34214cbfbfa2e4a5",
+        "name": "Gemini 4 Carbon",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 51.9,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Kombai Design Creativity Bench native160-brief UI generation and appropriateness/diversity evaluation",
+        "split": "80 open-ended UI tasks across two product domains each; live official full leaderboard, not20-prompt public subset",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Primary methodology: highest available reasoning configuration where exposed. Exact effort retained only where the official model-config table supplies it; otherwise undisclosed."
+      },
+      "source_model_id": "Gemini 4 Carbon",
+      "source_record": {
+        "visible_leaderboard_row": [
+          "Gemini 4 Carbon",
+          "51.9",
+          "0.566",
+          "0.564",
+          "99.0%",
+          "$0.510",
+          "7.9"
+        ],
+        "published_columns": [
+          "Model",
+          "Creativity Score",
+          "Originality",
+          "Creative Range",
+          "Appropriateness",
+          "Median Cost ($)",
+          "Median Time (min)"
+        ],
+        "configuration_document": null,
+        "human_reference": [
+          "Human reference",
+          "92.3",
+          "0.764",
+          "0.902",
+          "98.0%",
+          "—",
+          "—"
+        ]
+      }
+    },
+    {
+      "model": {
+        "id": "full8-pref-bae95e46ec67319b",
+        "name": "Muse Ember 1.1",
+        "provider": "Meta",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 51.9,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Kombai Design Creativity Bench native160-brief UI generation and appropriateness/diversity evaluation",
+        "split": "80 open-ended UI tasks across two product domains each; live official full leaderboard, not20-prompt public subset",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Primary methodology: highest available reasoning configuration where exposed. Exact effort retained only where the official model-config table supplies it; otherwise undisclosed."
+      },
+      "source_model_id": "Muse Ember 1.1",
+      "source_record": {
+        "visible_leaderboard_row": [
+          "Muse Ember 1.1",
+          "51.9",
+          "0.568",
+          "0.571",
+          "98.9%",
+          "$0.014",
+          "1.6"
+        ],
+        "published_columns": [
+          "Model",
+          "Creativity Score",
+          "Originality",
+          "Creative Range",
+          "Appropriateness",
+          "Median Cost ($)",
+          "Median Time (min)"
+        ],
+        "configuration_document": null,
+        "human_reference": [
+          "Human reference",
+          "92.3",
+          "0.764",
+          "0.902",
+          "98.0%",
+          "—",
+          "—"
+        ]
+      }
+    },
+    {
+      "model": {
+        "id": "full8-pref-f41fa1cf72c30e4c",
+        "name": "Qwen4-35B-A3B",
+        "provider": "Alibaba",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 51.9,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Kombai Design Creativity Bench native160-brief UI generation and appropriateness/diversity evaluation",
+        "split": "80 open-ended UI tasks across two product domains each; live official full leaderboard, not20-prompt public subset",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Primary methodology: highest available reasoning configuration where exposed. Exact effort retained only where the official model-config table supplies it; otherwise undisclosed."
+      },
+      "source_model_id": "Qwen4-35B-A3B",
+      "source_record": {
+        "visible_leaderboard_row": [
+          "Qwen4-35B-A3B",
+          "51.9",
+          "0.612",
+          "0.619",
+          "96.6%",
+          "$0.016",
+          "2.7"
+        ],
+        "published_columns": [
+          "Model",
+          "Creativity Score",
+          "Originality",
+          "Creative Range",
+          "Appropriateness",
+          "Median Cost ($)",
+          "Median Time (min)"
+        ],
+        "configuration_document": null,
+        "human_reference": [
+          "Human reference",
+          "92.3",
+          "0.764",
+          "0.902",
+          "98.0%",
+          "—",
+          "—"
+        ]
+      }
+    },
+    {
+      "model": {
+        "id": "full8-pref-58ffd68b6746c8f8",
+        "name": "Gemini 4 Neon",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 51.5,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Kombai Design Creativity Bench native160-brief UI generation and appropriateness/diversity evaluation",
+        "split": "80 open-ended UI tasks across two product domains each; live official full leaderboard, not20-prompt public subset",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Primary methodology: highest available reasoning configuration where exposed. Exact effort retained only where the official model-config table supplies it; otherwise undisclosed."
+      },
+      "source_model_id": "Gemini 4 Neon",
+      "source_record": {
+        "visible_leaderboard_row": [
+          "Gemini 4 Neon",
+          "51.5",
+          "0.552",
+          "0.553",
+          "99.6%",
+          "$0.860",
+          "7.0"
+        ],
+        "published_columns": [
+          "Model",
+          "Creativity Score",
+          "Originality",
+          "Creative Range",
+          "Appropriateness",
+          "Median Cost ($)",
+          "Median Time (min)"
+        ],
+        "configuration_document": null,
+        "human_reference": [
+          "Human reference",
+          "92.3",
+          "0.764",
+          "0.902",
+          "98.0%",
+          "—",
+          "—"
+        ]
+      }
+    },
+    {
+      "model": {
+        "id": "full8-pref-8fe0fda0504585b4",
+        "name": "Claude Opus 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 51.0,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Kombai Design Creativity Bench native160-brief UI generation and appropriateness/diversity evaluation",
+        "split": "80 open-ended UI tasks across two product domains each; live official full leaderboard, not20-prompt public subset",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Primary methodology: highest available reasoning configuration where exposed. Exact effort retained only where the official model-config table supplies it; otherwise undisclosed."
+      },
+      "source_model_id": "Claude Opus 5.5",
+      "source_record": {
+        "visible_leaderboard_row": [
+          "Claude Opus 5.5",
+          "51.0",
+          "0.557",
+          "0.574",
+          "99.2%",
+          "$1.557",
+          "13.1"
+        ],
+        "published_columns": [
+          "Model",
+          "Creativity Score",
+          "Originality",
+          "Creative Range",
+          "Appropriateness",
+          "Median Cost ($)",
+          "Median Time (min)"
+        ],
+        "configuration_document": {
+          "model": "opus_5_5_xhigh",
+          "label": "Claude Opus 5.5",
+          "lab": "Anthropic",
+          "effort": "xhigh"
+        },
+        "human_reference": [
+          "Human reference",
+          "92.3",
+          "0.764",
+          "0.902",
+          "98.0%",
+          "—",
+          "—"
+        ]
+      }
+    },
+    {
+      "model": {
+        "id": "full8-pref-c4001a5ffa28e6e0",
+        "name": "Claude Fable 5.2",
+        "provider": "Anthropic",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 50.8,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Kombai Design Creativity Bench native160-brief UI generation and appropriateness/diversity evaluation",
+        "split": "80 open-ended UI tasks across two product domains each; live official full leaderboard, not20-prompt public subset",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Primary methodology: highest available reasoning configuration where exposed. Exact effort retained only where the official model-config table supplies it; otherwise undisclosed."
+      },
+      "source_model_id": "Claude Fable 5.2",
+      "source_record": {
+        "visible_leaderboard_row": [
+          "Claude Fable 5.2",
+          "50.8",
+          "0.563",
+          "0.582",
+          "98.8%",
+          "$2.430",
+          "8.9"
+        ],
+        "published_columns": [
+          "Model",
+          "Creativity Score",
+          "Originality",
+          "Creative Range",
+          "Appropriateness",
+          "Median Cost ($)",
+          "Median Time (min)"
+        ],
+        "configuration_document": null,
+        "human_reference": [
+          "Human reference",
+          "92.3",
+          "0.764",
+          "0.902",
+          "98.0%",
+          "—",
+          "—"
+        ]
+      }
+    },
+    {
+      "model": {
+        "id": "full8-pref-0bac2ce7be31add5",
+        "name": "Gemini 4 Hydrogen",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 49.4,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Kombai Design Creativity Bench native160-brief UI generation and appropriateness/diversity evaluation",
+        "split": "80 open-ended UI tasks across two product domains each; live official full leaderboard, not20-prompt public subset",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Primary methodology: highest available reasoning configuration where exposed. Exact effort retained only where the official model-config table supplies it; otherwise undisclosed."
+      },
+      "source_model_id": "Gemini 4 Hydrogen",
+      "source_record": {
+        "visible_leaderboard_row": [
+          "Gemini 4 Hydrogen",
+          "49.4",
+          "0.558",
+          "0.550",
+          "98.9%",
+          "$0.390",
+          "3.4"
+        ],
+        "published_columns": [
+          "Model",
+          "Creativity Score",
+          "Originality",
+          "Creative Range",
+          "Appropriateness",
+          "Median Cost ($)",
+          "Median Time (min)"
+        ],
+        "configuration_document": null,
+        "human_reference": [
+          "Human reference",
+          "92.3",
+          "0.764",
+          "0.902",
+          "98.0%",
+          "—",
+          "—"
+        ]
+      }
+    },
+    {
+      "model": {
+        "id": "full8-pref-4193fcac01bb98b0",
+        "name": "Kimi K3.1 Pro",
+        "provider": "Moonshot",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 45.8,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Kombai Design Creativity Bench native160-brief UI generation and appropriateness/diversity evaluation",
+        "split": "80 open-ended UI tasks across two product domains each; live official full leaderboard, not20-prompt public subset",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Primary methodology: highest available reasoning configuration where exposed. Exact effort retained only where the official model-config table supplies it; otherwise undisclosed."
+      },
+      "source_model_id": "Kimi K3.1 Pro",
+      "source_record": {
+        "visible_leaderboard_row": [
+          "Kimi K3.1 Pro",
+          "45.8",
+          "0.549",
+          "0.523",
+          "98.5%",
+          "$0.466",
+          "8.9"
+        ],
+        "published_columns": [
+          "Model",
+          "Creativity Score",
+          "Originality",
+          "Creative Range",
+          "Appropriateness",
+          "Median Cost ($)",
+          "Median Time (min)"
+        ],
+        "configuration_document": null,
+        "human_reference": [
+          "Human reference",
+          "92.3",
+          "0.764",
+          "0.902",
+          "98.0%",
+          "—",
+          "—"
+        ]
+      }
+    },
+    {
+      "model": {
+        "id": "full8-pref-4a9da7f0cc1f6b84",
+        "name": "Qwen4 Max",
+        "provider": "Alibaba",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 45.5,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Kombai Design Creativity Bench native160-brief UI generation and appropriateness/diversity evaluation",
+        "split": "80 open-ended UI tasks across two product domains each; live official full leaderboard, not20-prompt public subset",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Primary methodology: highest available reasoning configuration where exposed. Exact effort retained only where the official model-config table supplies it; otherwise undisclosed."
+      },
+      "source_model_id": "Qwen4 Max",
+      "source_record": {
+        "visible_leaderboard_row": [
+          "Qwen4 Max",
+          "45.5",
+          "0.538",
+          "0.592",
+          "98.6%",
+          "$0.320",
+          "20.6"
+        ],
+        "published_columns": [
+          "Model",
+          "Creativity Score",
+          "Originality",
+          "Creative Range",
+          "Appropriateness",
+          "Median Cost ($)",
+          "Median Time (min)"
+        ],
+        "configuration_document": null,
+        "human_reference": [
+          "Human reference",
+          "92.3",
+          "0.764",
+          "0.902",
+          "98.0%",
+          "—",
+          "—"
+        ]
+      }
+    },
+    {
+      "model": {
+        "id": "full8-pref-1205c9c497819781",
+        "name": "DeepSeek V4.1 Flash 1214",
+        "provider": "DeepSeek",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 43.3,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Kombai Design Creativity Bench native160-brief UI generation and appropriateness/diversity evaluation",
+        "split": "80 open-ended UI tasks across two product domains each; live official full leaderboard, not20-prompt public subset",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Primary methodology: highest available reasoning configuration where exposed. Exact effort retained only where the official model-config table supplies it; otherwise undisclosed."
+      },
+      "source_model_id": "DeepSeek V4.1 Flash 1214",
+      "source_record": {
+        "visible_leaderboard_row": [
+          "DeepSeek V4.1 Flash 1214",
+          "43.3",
+          "0.551",
+          "0.593",
+          "97.5%",
+          "$0.060",
+          "3.2"
+        ],
+        "published_columns": [
+          "Model",
+          "Creativity Score",
+          "Originality",
+          "Creative Range",
+          "Appropriateness",
+          "Median Cost ($)",
+          "Median Time (min)"
+        ],
+        "configuration_document": null,
+        "human_reference": [
+          "Human reference",
+          "92.3",
+          "0.764",
+          "0.902",
+          "98.0%",
+          "—",
+          "—"
+        ]
+      }
+    },
+    {
+      "model": {
+        "id": "full8-pref-36b0847cc54339da",
+        "name": "GLM-5.4",
+        "provider": "Z.ai",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 42.8,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Kombai Design Creativity Bench native160-brief UI generation and appropriateness/diversity evaluation",
+        "split": "80 open-ended UI tasks across two product domains each; live official full leaderboard, not20-prompt public subset",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Primary methodology: highest available reasoning configuration where exposed. Exact effort retained only where the official model-config table supplies it; otherwise undisclosed."
+      },
+      "source_model_id": "GLM-5.4",
+      "source_record": {
+        "visible_leaderboard_row": [
+          "GLM-5.4",
+          "42.8",
+          "0.559",
+          "0.601",
+          "96.9%",
+          "$0.217",
+          "3.0"
+        ],
+        "published_columns": [
+          "Model",
+          "Creativity Score",
+          "Originality",
+          "Creative Range",
+          "Appropriateness",
+          "Median Cost ($)",
+          "Median Time (min)"
+        ],
+        "configuration_document": null,
+        "human_reference": [
+          "Human reference",
+          "92.3",
+          "0.764",
+          "0.902",
+          "98.0%",
+          "—",
+          "—"
+        ]
+      }
+    }
+  ],
+  "normalization_evidence": {
+    "primary_source_id": "kombai-frozen-t-score",
+    "native_field_binding_source_id": "kombai-native-overall-binding",
+    "formula": "T = 50 + 10*z",
+    "center_semantics": "50 is the mean of the original fifteen-model reference panel.",
+    "scale_semantics": "10 published T-score points equal one standard deviation of that frozen panel. AA fixed logistic utility now uses one published standard deviation as its scale.",
+    "protocol_binding": "Native component module30600 labels overall as Creativity Score, links paper2610.11539, and retains the original panel scores. All39existing card measurements match its overall records exactly. AppendixB9 applies the original panel constants to later models using the same full benchmark protocol. No public twenty-prompt results were joined.",
+    "published_frozen_constants": {
+      "diversity_mean": 0.5917,
+      "diversity_sd": 0.0307,
+      "appropriateness_pct_mean": 97.21,
+      "appropriateness_pct_sd": 1.59,
+      "final_mean": 0,
+      "final_sd": 0.773
+    },
+    "limits": "The old scale25 lacked a published unit anchor. The native bar ticks alone do not imply raw bounds; min/max remain null. Negative scores are compatible with the T-score formula. The logistic mapping is AA utility, not a source probability."
+  }
+}

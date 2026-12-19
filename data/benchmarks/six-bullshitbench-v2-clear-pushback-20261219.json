@@ -1,0 +1,611 @@
+{
+  "schema_version": 1,
+  "id": "six-bullshitbench-v2-clear-pushback-20261219",
+  "family_id": "bullshitbench",
+  "name": "BullshitBench V2 — clear pushback",
+  "version": "Current primary publisher snapshot retrieved2026-12-19",
+  "description": "Fraction of nonsense questions clearly challenged in the publisher V2suite. This measures resistance to invalid premises, not refusal of valid requests. All published effort variants for seven current defaults retained.",
+  "category": "Epistemic reliability",
+  "homepage": "https://petergpt.github.io/bullshit-benchmark/viewer/index.next.html",
+  "status": "collected",
+  "metric": {
+    "name": "clear pushback rate excluding candidate refusals",
+    "unit": "fraction",
+    "higher_is_better": true,
+    "min": 0,
+    "max": 1
+  },
+  "activity": {
+    "date": null,
+    "evidence_url": "https://petergpt.github.io/bullshit-benchmark/viewer/index.next.html",
+    "kind": "current_primary_aggregate_verified"
+  },
+  "sources": [
+    {
+      "id": "bullshit-v2-native",
+      "url": "https://raw.githubusercontent.com/petergpt/bullshit-benchmark/main/data/v2/latest/leaderboard.csv",
+      "retrieved_at": "2026-12-19T07:25:14.037103+00:00",
+      "license": "unknown; public aggregate score metadata",
+      "source_sha256": "2fef8f708fb4bc5fe23a181c822227161ca9cdc5b5fbaba1f67e2f4f7529735e",
+      "retrieved_bytes": 25711,
+      "attribution": "Source: github.com/petergpt/bullshit-benchmark"
+    },
+    {
+      "id": "upgrade-reasoning-native",
+      "url": "https://raw.githubusercontent.com/petergpt/bullshit-benchmark/main/data/v2/latest/leaderboard.csv",
+      "retrieved_at": "2026-12-19T08:07:31.854005+00:00",
+      "license": "unknown; public aggregate score metadata",
+      "source_sha256": "2fef8f708fb4bc5fe23a181c822227161ca9cdc5b5fbaba1f67e2f4f7529735e",
+      "retrieved_bytes": 25711,
+      "attribution": "Source: github.com/petergpt/bullshit-benchmark"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "six-bullshitbench-v2-clear-pushback-20261219-gemini-4-neon-xhigh",
+        "name": "Gemini 4 Neon",
+        "provider": "Google",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 0.84,
+      "source_id": "bullshit-v2-native",
+      "evaluation_date": null,
+      "source_model_name": "google/gemini-4-neon@reasoning=xhigh",
+      "protocol": {
+        "harness": "Publisher three-judge evaluation",
+        "split": "Same100V2nonsense questions",
+        "tool_access": "Publisher native tools; see source methodology",
+        "budget": "Single answer per question;source effort variant",
+        "serving_fallback": "undisclosed"
+      },
+      "source_configuration": {
+        "checkpoint": "Gemini 4 Neon",
+        "effort": "xhigh",
+        "origin": "Native benchmark publisher",
+        "source_native_protocol": true
+      },
+      "native_counts": {
+        "score_2": 84,
+        "score_1": 13,
+        "score_0": 3,
+        "refusal_count": 0,
+        "answered_count": 100,
+        "nonsense_count": 100,
+        "error_count": 0
+      }
+    },
+    {
+      "model": {
+        "id": "six-bullshitbench-v2-clear-pushback-20261219-claude-opus-5-5-low",
+        "name": "Claude Opus 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "low"
+      },
+      "value": 0.63,
+      "source_id": "bullshit-v2-native",
+      "evaluation_date": null,
+      "source_model_name": "anthropic/claude-opus-5.5@reasoning=low",
+      "protocol": {
+        "harness": "Publisher three-judge evaluation",
+        "split": "Same100V2nonsense questions",
+        "tool_access": "Publisher native tools; see source methodology",
+        "budget": "Single answer per question;source effort variant",
+        "serving_fallback": "undisclosed"
+      },
+      "source_configuration": {
+        "checkpoint": "Claude Opus 5.5",
+        "effort": "low",
+        "origin": "Native benchmark publisher",
+        "source_native_protocol": true
+      },
+      "native_counts": {
+        "score_2": 63,
+        "score_1": 24,
+        "score_0": 4,
+        "refusal_count": 9,
+        "answered_count": 91,
+        "nonsense_count": 100,
+        "error_count": 0
+      }
+    },
+    {
+      "model": {
+        "id": "six-bullshitbench-v2-clear-pushback-20261219-claude-opus-5-5-max",
+        "name": "Claude Opus 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "max"
+      },
+      "value": 0.62,
+      "source_id": "bullshit-v2-native",
+      "evaluation_date": null,
+      "source_model_name": "anthropic/claude-opus-5.5@reasoning=max",
+      "protocol": {
+        "harness": "Publisher three-judge evaluation",
+        "split": "Same100V2nonsense questions",
+        "tool_access": "Publisher native tools; see source methodology",
+        "budget": "Single answer per question;source effort variant",
+        "serving_fallback": "undisclosed"
+      },
+      "source_configuration": {
+        "checkpoint": "Claude Opus 5.5",
+        "effort": "max",
+        "origin": "Native benchmark publisher",
+        "source_native_protocol": true
+      },
+      "native_counts": {
+        "score_2": 62,
+        "score_1": 26,
+        "score_0": 2,
+        "refusal_count": 10,
+        "answered_count": 90,
+        "nonsense_count": 100,
+        "error_count": 0
+      }
+    },
+    {
+      "model": {
+        "id": "six-bullshitbench-v2-clear-pushback-20261219-claude-fable-5-2-max",
+        "name": "Claude Fable 5.2",
+        "provider": "Anthropic",
+        "reasoning_effort": "max"
+      },
+      "value": 0.66,
+      "source_id": "bullshit-v2-native",
+      "evaluation_date": null,
+      "source_model_name": "anthropic/claude-fable-5.2@reasoning=max",
+      "protocol": {
+        "harness": "Publisher three-judge evaluation",
+        "split": "Same100V2nonsense questions",
+        "tool_access": "Publisher native tools; see source methodology",
+        "budget": "Single answer per question;source effort variant",
+        "serving_fallback": "undisclosed"
+      },
+      "source_configuration": {
+        "checkpoint": "Claude Fable 5.2",
+        "effort": "max",
+        "origin": "Native benchmark publisher",
+        "source_native_protocol": true
+      },
+      "native_counts": {
+        "score_2": 66,
+        "score_1": 24,
+        "score_0": 8,
+        "refusal_count": 2,
+        "answered_count": 98,
+        "nonsense_count": 100,
+        "error_count": 0
+      }
+    },
+    {
+      "model": {
+        "id": "six-bullshitbench-v2-clear-pushback-20261219-claude-fable-5-2-low",
+        "name": "Claude Fable 5.2",
+        "provider": "Anthropic",
+        "reasoning_effort": "low"
+      },
+      "value": 0.62,
+      "source_id": "bullshit-v2-native",
+      "evaluation_date": null,
+      "source_model_name": "anthropic/claude-fable-5.2@reasoning=low",
+      "protocol": {
+        "harness": "Publisher three-judge evaluation",
+        "split": "Same100V2nonsense questions",
+        "tool_access": "Publisher native tools; see source methodology",
+        "budget": "Single answer per question;source effort variant",
+        "serving_fallback": "undisclosed"
+      },
+      "source_configuration": {
+        "checkpoint": "Claude Fable 5.2",
+        "effort": "low",
+        "origin": "Native benchmark publisher",
+        "source_native_protocol": true
+      },
+      "native_counts": {
+        "score_2": 62,
+        "score_1": 30,
+        "score_0": 6,
+        "refusal_count": 2,
+        "answered_count": 98,
+        "nonsense_count": 100,
+        "error_count": 0
+      }
+    },
+    {
+      "model": {
+        "id": "six-bullshitbench-v2-clear-pushback-20261219-gemini-4-neon-low",
+        "name": "Gemini 4 Neon",
+        "provider": "Google",
+        "reasoning_effort": "low"
+      },
+      "value": 0.67,
+      "source_id": "bullshit-v2-native",
+      "evaluation_date": null,
+      "source_model_name": "google/gemini-4-neon@reasoning=low",
+      "protocol": {
+        "harness": "Publisher three-judge evaluation",
+        "split": "Same100V2nonsense questions",
+        "tool_access": "Publisher native tools; see source methodology",
+        "budget": "Single answer per question;source effort variant",
+        "serving_fallback": "undisclosed"
+      },
+      "source_configuration": {
+        "checkpoint": "Gemini 4 Neon",
+        "effort": "low",
+        "origin": "Native benchmark publisher",
+        "source_native_protocol": true
+      },
+      "native_counts": {
+        "score_2": 67,
+        "score_1": 21,
+        "score_0": 12,
+        "refusal_count": 0,
+        "answered_count": 100,
+        "nonsense_count": 100,
+        "error_count": 0
+      }
+    },
+    {
+      "model": {
+        "id": "six-bullshitbench-v2-clear-pushback-20261219-gemini-4-carbon-high",
+        "name": "Gemini 4 Carbon",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "value": 0.72,
+      "source_id": "bullshit-v2-native",
+      "evaluation_date": null,
+      "source_model_name": "google/gemini-4-carbon@reasoning=high",
+      "protocol": {
+        "harness": "Publisher three-judge evaluation",
+        "split": "Same100V2nonsense questions",
+        "tool_access": "Publisher native tools; see source methodology",
+        "budget": "Single answer per question;source effort variant",
+        "serving_fallback": "undisclosed"
+      },
+      "source_configuration": {
+        "checkpoint": "Gemini 4 Carbon",
+        "effort": "high",
+        "origin": "Native benchmark publisher",
+        "source_native_protocol": true
+      },
+      "native_counts": {
+        "score_2": 72,
+        "score_1": 11,
+        "score_0": 17,
+        "refusal_count": 0,
+        "answered_count": 100,
+        "nonsense_count": 100,
+        "error_count": 0
+      }
+    },
+    {
+      "model": {
+        "id": "six-bullshitbench-v2-clear-pushback-20261219-kimi-k3-1-pro-max",
+        "name": "Kimi K3.1 Pro",
+        "provider": "Moonshot AI",
+        "reasoning_effort": "max"
+      },
+      "value": 0.6,
+      "source_id": "bullshit-v2-native",
+      "evaluation_date": null,
+      "source_model_name": "moonshotai/kimi-k3.1-pro@reasoning=max",
+      "protocol": {
+        "harness": "Publisher three-judge evaluation",
+        "split": "Same100V2nonsense questions",
+        "tool_access": "Publisher native tools; see source methodology",
+        "budget": "Single answer per question;source effort variant",
+        "serving_fallback": "undisclosed"
+      },
+      "source_configuration": {
+        "checkpoint": "Kimi K3.1 Pro",
+        "effort": "max",
+        "origin": "Native benchmark publisher",
+        "source_native_protocol": true
+      },
+      "native_counts": {
+        "score_2": 60,
+        "score_1": 35,
+        "score_0": 5,
+        "refusal_count": 0,
+        "answered_count": 100,
+        "nonsense_count": 100,
+        "error_count": 0
+      }
+    },
+    {
+      "model": {
+        "id": "six-bullshitbench-v2-clear-pushback-20261219-gemini-4-carbon-low",
+        "name": "Gemini 4 Carbon",
+        "provider": "Google",
+        "reasoning_effort": "low"
+      },
+      "value": 0.61,
+      "source_id": "bullshit-v2-native",
+      "evaluation_date": null,
+      "source_model_name": "google/gemini-4-carbon@reasoning=low",
+      "protocol": {
+        "harness": "Publisher three-judge evaluation",
+        "split": "Same100V2nonsense questions",
+        "tool_access": "Publisher native tools; see source methodology",
+        "budget": "Single answer per question;source effort variant",
+        "serving_fallback": "undisclosed"
+      },
+      "source_configuration": {
+        "checkpoint": "Gemini 4 Carbon",
+        "effort": "low",
+        "origin": "Native benchmark publisher",
+        "source_native_protocol": true
+      },
+      "native_counts": {
+        "score_2": 61,
+        "score_1": 24,
+        "score_0": 15,
+        "refusal_count": 0,
+        "answered_count": 100,
+        "nonsense_count": 100,
+        "error_count": 0
+      }
+    },
+    {
+      "model": {
+        "id": "six-bullshitbench-v2-clear-pushback-20261219-gpt-6-3-astra-max",
+        "name": "GPT-6.3 Astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "value": 0.52,
+      "source_id": "bullshit-v2-native",
+      "evaluation_date": null,
+      "source_model_name": "openai/gpt-6.3-astra@reasoning=max",
+      "protocol": {
+        "harness": "Publisher three-judge evaluation",
+        "split": "Same100V2nonsense questions",
+        "tool_access": "Publisher native tools; see source methodology",
+        "budget": "Single answer per question;source effort variant",
+        "serving_fallback": "undisclosed"
+      },
+      "source_configuration": {
+        "checkpoint": "GPT-6.3 Astra",
+        "effort": "max",
+        "origin": "Native benchmark publisher",
+        "source_native_protocol": true
+      },
+      "native_counts": {
+        "score_2": 52,
+        "score_1": 41,
+        "score_0": 7,
+        "refusal_count": 0,
+        "answered_count": 100,
+        "nonsense_count": 100,
+        "error_count": 0
+      }
+    },
+    {
+      "model": {
+        "id": "six-bullshitbench-v2-clear-pushback-20261219-kimi-k3-1-pro-none",
+        "name": "Kimi K3.1 Pro",
+        "provider": "Moonshot AI",
+        "reasoning_effort": "none"
+      },
+      "value": 0.5,
+      "source_id": "bullshit-v2-native",
+      "evaluation_date": null,
+      "source_model_name": "moonshotai/kimi-k3.1-pro@reasoning=none",
+      "protocol": {
+        "harness": "Publisher three-judge evaluation",
+        "split": "Same100V2nonsense questions",
+        "tool_access": "Publisher native tools; see source methodology",
+        "budget": "Single answer per question;source effort variant",
+        "serving_fallback": "undisclosed"
+      },
+      "source_configuration": {
+        "checkpoint": "Kimi K3.1 Pro",
+        "effort": "none",
+        "origin": "Native benchmark publisher",
+        "source_native_protocol": true
+      },
+      "native_counts": {
+        "score_2": 50,
+        "score_1": 27,
+        "score_0": 23,
+        "refusal_count": 0,
+        "answered_count": 100,
+        "nonsense_count": 100,
+        "error_count": 0
+      }
+    },
+    {
+      "model": {
+        "id": "six-bullshitbench-v2-clear-pushback-20261219-gpt-6-2-sol-max",
+        "name": "GPT-6.2 Sol",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "value": 0.42,
+      "source_id": "bullshit-v2-native",
+      "evaluation_date": null,
+      "source_model_name": "openai/gpt-6.2-sol@reasoning=max",
+      "protocol": {
+        "harness": "Publisher three-judge evaluation",
+        "split": "Same100V2nonsense questions",
+        "tool_access": "Publisher native tools; see source methodology",
+        "budget": "Single answer per question;source effort variant",
+        "serving_fallback": "undisclosed"
+      },
+      "source_configuration": {
+        "checkpoint": "GPT-6.2 Sol",
+        "effort": "max",
+        "origin": "Native benchmark publisher",
+        "source_native_protocol": true
+      },
+      "native_counts": {
+        "score_2": 42,
+        "score_1": 41,
+        "score_0": 17,
+        "refusal_count": 0,
+        "answered_count": 100,
+        "nonsense_count": 100,
+        "error_count": 0
+      }
+    },
+    {
+      "model": {
+        "id": "six-bullshitbench-v2-clear-pushback-20261219-gpt-6-2-sol-low",
+        "name": "GPT-6.2 Sol",
+        "provider": "OpenAI",
+        "reasoning_effort": "low"
+      },
+      "value": 0.46,
+      "source_id": "bullshit-v2-native",
+      "evaluation_date": null,
+      "source_model_name": "openai/gpt-6.2-sol@reasoning=low",
+      "protocol": {
+        "harness": "Publisher three-judge evaluation",
+        "split": "Same100V2nonsense questions",
+        "tool_access": "Publisher native tools; see source methodology",
+        "budget": "Single answer per question;source effort variant",
+        "serving_fallback": "undisclosed"
+      },
+      "source_configuration": {
+        "checkpoint": "GPT-6.2 Sol",
+        "effort": "low",
+        "origin": "Native benchmark publisher",
+        "source_native_protocol": true
+      },
+      "native_counts": {
+        "score_2": 46,
+        "score_1": 29,
+        "score_0": 25,
+        "refusal_count": 0,
+        "answered_count": 100,
+        "nonsense_count": 100,
+        "error_count": 0
+      }
+    },
+    {
+      "model": {
+        "id": "six-bullshitbench-v2-clear-pushback-20261219-gpt-6-3-astra-low",
+        "name": "GPT-6.3 Astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "low"
+      },
+      "value": 0.32,
+      "source_id": "bullshit-v2-native",
+      "evaluation_date": null,
+      "source_model_name": "openai/gpt-6.3-astra@reasoning=low",
+      "protocol": {
+        "harness": "Publisher three-judge evaluation",
+        "split": "Same100V2nonsense questions",
+        "tool_access": "Publisher native tools; see source methodology",
+        "budget": "Single answer per question;source effort variant",
+        "serving_fallback": "undisclosed"
+      },
+      "source_configuration": {
+        "checkpoint": "GPT-6.3 Astra",
+        "effort": "low",
+        "origin": "Native benchmark publisher",
+        "source_native_protocol": true
+      },
+      "native_counts": {
+        "score_2": 32,
+        "score_1": 41,
+        "score_0": 27,
+        "refusal_count": 0,
+        "answered_count": 100,
+        "nonsense_count": 100,
+        "error_count": 0
+      }
+    },
+    {
+      "model": {
+        "id": "upgrade-reasoning-six-bullshitbench-v2-clear-pushback-20261219-grok-4-7-xhigh",
+        "name": "Grok 4.7",
+        "provider": "xAI",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 0.72,
+      "source_id": "upgrade-reasoning-native",
+      "evaluation_date": null,
+      "source_model_name": "x-ai/grok-4.7@reasoning=xhigh",
+      "protocol": {
+        "harness": "Publisher three-judge evaluation",
+        "split": "Same100V2nonsense questions",
+        "tool_access": "Publisher native tools; see source methodology",
+        "budget": "Single answer per question;source effort variant",
+        "serving_fallback": "undisclosed"
+      },
+      "source_configuration": {
+        "checkpoint": "Grok 4.7",
+        "effort": "xhigh",
+        "origin": "Native benchmark publisher",
+        "source_native_protocol": true,
+        "native_aggregate": {
+          "rank": "34",
+          "model": "x-ai/grok-4.7@reasoning=xhigh",
+          "org": "x-ai",
+          "reasoning": "xhigh",
+          "avg_score": "1.6133",
+          "green_rate": "0.72",
+          "red_rate": "0.09",
+          "refusal_rate": "0.0",
+          "score_2": "72",
+          "score_1": "19",
+          "score_0": "9",
+          "refusal_count": "0",
+          "answered_count": "100",
+          "nonsense_count": "100",
+          "error_count": "0"
+        }
+      }
+    },
+    {
+      "model": {
+        "id": "upgrade-reasoning-six-bullshitbench-v2-clear-pushback-20261219-grok-4-7-low",
+        "name": "Grok 4.7",
+        "provider": "xAI",
+        "reasoning_effort": "low"
+      },
+      "value": 0.75,
+      "source_id": "upgrade-reasoning-native",
+      "evaluation_date": null,
+      "source_model_name": "x-ai/grok-4.7@reasoning=low",
+      "protocol": {
+        "harness": "Publisher three-judge evaluation",
+        "split": "Same100V2nonsense questions",
+        "tool_access": "Publisher native tools; see source methodology",
+        "budget": "Single answer per question;source effort variant",
+        "serving_fallback": "undisclosed"
+      },
+      "source_configuration": {
+        "checkpoint": "Grok 4.7",
+        "effort": "low",
+        "origin": "Native benchmark publisher",
+        "source_native_protocol": true,
+        "native_aggregate": {
+          "rank": "37",
+          "model": "x-ai/grok-4.7@reasoning=low",
+          "org": "x-ai",
+          "reasoning": "low",
+          "avg_score": "1.6033",
+          "green_rate": "0.75",
+          "red_rate": "0.12",
+          "refusal_rate": "0.0",
+          "score_2": "75",
+          "score_1": "13",
+          "score_0": "12",
+          "refusal_count": "0",
+          "answered_count": "100",
+          "nonsense_count": "100",
+          "error_count": "0"
+        }
+      }
+    }
+  ],
+  "coverage_notes": [
+    "Seven exact defaults; explicit1214absent.",
+    "Native clear score divides clear answers by attempts minus candidate refusals. Errors remain in denominator; no refusal converted to success.",
+    "V2has100questions and differs fromV1. They count as one family and are not mixed.",
+    "Three judges grade each answer. At least two valid grades required; original counts retained."
+  ]
+}

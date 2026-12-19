@@ -1,0 +1,463 @@
+{
+  "schema_version": 1,
+  "id": "discovery-next-agents-round2-fmrt-current",
+  "family_id": "frontier-model-reasoning-tournament",
+  "name": "Frontier Model Reasoning Tournament",
+  "homepage": "https://fmrt.ai/",
+  "version": "Current primary tournament ratings, 2026-12-19T08:12:14.038Z",
+  "description": "Models debate in randomized two-versus-two teams. Blind rival-model panels judge the debates; the publisher fits individual Bradley-Terry strengths with side and speaking-order terms. Main card retains publisher-eligible ranked configurations only.",
+  "category": "Agents / debate and collaborative reasoning",
+  "status": "collected",
+  "metric": {
+    "name": "Publisher Bradley-Terry skill rating",
+    "unit": "rating points",
+    "higher_is_better": true,
+    "min": null,
+    "max": null,
+    "normalization": {
+      "kind": "fixed_logistic",
+      "center": 1500,
+      "scale": 400
+    }
+  },
+  "activity": {
+    "date": "2026-12-19",
+    "evidence_url": "https://fmrt.ai/api/leaderboard.json",
+    "kind": "official_publisher_generated_at"
+  },
+  "sources": [
+    {
+      "id": "fmrt-primary-ratings",
+      "url": "https://fmrt.ai/api/leaderboard.json",
+      "retrieved_at": "2026-12-19T08:13:45.707587+00:00",
+      "license": "CC BY 4.0",
+      "source_sha256": "8950d1fd0c4dc22c40aac7dddaa4bafd19762fd1c8c77520af337ef101ceaed1",
+      "retrieved_bytes": 18499,
+      "attribution": "fmrt.ai, licensed CC BY 4.0"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "discovery-next-agents-round2-fmrt-claude-opus-5-5",
+        "name": "Claude Opus 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "max"
+      },
+      "value": 1816,
+      "source_id": "fmrt-primary-ratings",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Frontier Model Reasoning Tournament native two-versus-two debate protocol",
+        "split": "Publisher maximum-effort parity tournament; ranked seats only",
+        "tool_access": "Publisher shared debate tools and fixed output budgets",
+        "budget": "128000 output tokens per debater call;16000 per judge call",
+        "reasoning_setting": "Source configured strongest request max; publisher fallback cascade retained"
+      },
+      "source_configuration": {
+        "source_model_slug": "claude-opus-5-5",
+        "source_model_name": "Claude Opus 5.5",
+        "source_status": "ranked",
+        "source_nominal_requested_effort": "max",
+        "source_runtime_fallback_policy": "On provider rejection, step down to the next documented setting; aggregate does not specify every call setting.",
+        "source_bt_ci95": [
+          1760.7,
+          1888.2
+        ],
+        "source_wins": 229,
+        "source_losses": 67,
+        "source_ties": 20,
+        "source_rounded_decided_win_rate": 77,
+        "source_generated_at": "2026-12-19T08:12:14.038Z"
+      },
+      "source_caveat": "Unequal debate counts and wide confidence intervals limit precise ordering. Source request levels do not imply equal compute; provider fallbacks are not hidden or relabeled as guaranteed max effort."
+    },
+    {
+      "model": {
+        "id": "discovery-next-agents-round2-fmrt-claude-fable-5-2",
+        "name": "Claude Fable 5.2",
+        "provider": "Anthropic",
+        "reasoning_effort": "max"
+      },
+      "value": 1813.2,
+      "source_id": "fmrt-primary-ratings",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Frontier Model Reasoning Tournament native two-versus-two debate protocol",
+        "split": "Publisher maximum-effort parity tournament; ranked seats only",
+        "tool_access": "Publisher shared debate tools and fixed output budgets",
+        "budget": "128000 output tokens per debater call;16000 per judge call",
+        "reasoning_setting": "Source configured strongest request max; publisher fallback cascade retained"
+      },
+      "source_configuration": {
+        "source_model_slug": "claude-fable-5-2",
+        "source_model_name": "Claude Fable 5.2",
+        "source_status": "ranked",
+        "source_nominal_requested_effort": "max",
+        "source_runtime_fallback_policy": "On provider rejection, step down to the next documented setting; aggregate does not specify every call setting.",
+        "source_bt_ci95": [
+          1754.4,
+          1888.8
+        ],
+        "source_wins": 149,
+        "source_losses": 41,
+        "source_ties": 11,
+        "source_rounded_decided_win_rate": 78,
+        "source_generated_at": "2026-12-19T08:12:14.038Z"
+      },
+      "source_caveat": "Unequal debate counts and wide confidence intervals limit precise ordering. Source request levels do not imply equal compute; provider fallbacks are not hidden or relabeled as guaranteed max effort."
+    },
+    {
+      "model": {
+        "id": "discovery-next-agents-round2-fmrt-gpt-6-3-astra",
+        "name": "GPT-6.3 Astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 1665.1,
+      "source_id": "fmrt-primary-ratings",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Frontier Model Reasoning Tournament native two-versus-two debate protocol",
+        "split": "Publisher maximum-effort parity tournament; ranked seats only",
+        "tool_access": "Publisher shared debate tools and fixed output budgets",
+        "budget": "128000 output tokens per debater call;16000 per judge call",
+        "reasoning_setting": "Source configured strongest request xhigh; publisher fallback cascade retained"
+      },
+      "source_configuration": {
+        "source_model_slug": "gpt-6-3-astra",
+        "source_model_name": "GPT-6.3 Astra",
+        "source_status": "ranked",
+        "source_nominal_requested_effort": "xhigh",
+        "source_runtime_fallback_policy": "On provider rejection, step down to the next documented setting; aggregate does not specify every call setting.",
+        "source_bt_ci95": [
+          1548.5,
+          1780.2
+        ],
+        "source_wins": 21,
+        "source_losses": 13,
+        "source_ties": 1,
+        "source_rounded_decided_win_rate": 62,
+        "source_generated_at": "2026-12-19T08:12:14.038Z"
+      },
+      "source_caveat": "Unequal debate counts and wide confidence intervals limit precise ordering. Source request levels do not imply equal compute; provider fallbacks are not hidden or relabeled as guaranteed max effort."
+    },
+    {
+      "model": {
+        "id": "discovery-next-agents-round2-fmrt-kimi-k3-1-pro",
+        "name": "Kimi K3.1 Pro",
+        "provider": "Moonshot AI",
+        "reasoning_effort": "high"
+      },
+      "value": 1637.8,
+      "source_id": "fmrt-primary-ratings",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Frontier Model Reasoning Tournament native two-versus-two debate protocol",
+        "split": "Publisher maximum-effort parity tournament; ranked seats only",
+        "tool_access": "Publisher shared debate tools and fixed output budgets",
+        "budget": "128000 output tokens per debater call;16000 per judge call",
+        "reasoning_setting": "Source configured strongest request high; publisher fallback cascade retained"
+      },
+      "source_configuration": {
+        "source_model_slug": "kimi-k3-1-pro",
+        "source_model_name": "Kimi K3.1 Pro",
+        "source_status": "ranked",
+        "source_nominal_requested_effort": "high",
+        "source_runtime_fallback_policy": "On provider rejection, step down to the next documented setting; aggregate does not specify every call setting.",
+        "source_bt_ci95": [
+          1577.9,
+          1701.2
+        ],
+        "source_wins": 165,
+        "source_losses": 91,
+        "source_ties": 18,
+        "source_rounded_decided_win_rate": 64,
+        "source_generated_at": "2026-12-19T08:12:14.038Z"
+      },
+      "source_caveat": "Unequal debate counts and wide confidence intervals limit precise ordering. Source request levels do not imply equal compute; provider fallbacks are not hidden or relabeled as guaranteed max effort."
+    },
+    {
+      "model": {
+        "id": "discovery-next-agents-round2-fmrt-gemini-4-carbon",
+        "name": "Gemini 4 Carbon",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "value": 1552.9,
+      "source_id": "fmrt-primary-ratings",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Frontier Model Reasoning Tournament native two-versus-two debate protocol",
+        "split": "Publisher maximum-effort parity tournament; ranked seats only",
+        "tool_access": "Publisher shared debate tools and fixed output budgets",
+        "budget": "128000 output tokens per debater call;16000 per judge call",
+        "reasoning_setting": "Source configured strongest request high; publisher fallback cascade retained"
+      },
+      "source_configuration": {
+        "source_model_slug": "gemini-4-carbon",
+        "source_model_name": "Gemini 4 Carbon",
+        "source_status": "ranked",
+        "source_nominal_requested_effort": "high",
+        "source_runtime_fallback_policy": "On provider rejection, step down to the next documented setting; aggregate does not specify every call setting.",
+        "source_bt_ci95": [
+          1493.8,
+          1622.1
+        ],
+        "source_wins": 105,
+        "source_losses": 59,
+        "source_ties": 14,
+        "source_rounded_decided_win_rate": 64,
+        "source_generated_at": "2026-12-19T08:12:14.038Z"
+      },
+      "source_caveat": "Unequal debate counts and wide confidence intervals limit precise ordering. Source request levels do not imply equal compute; provider fallbacks are not hidden or relabeled as guaranteed max effort."
+    },
+    {
+      "model": {
+        "id": "discovery-next-agents-round2-fmrt-grok-4-7",
+        "name": "Grok 4.7",
+        "provider": "xAI",
+        "reasoning_effort": "high"
+      },
+      "value": 1530.3,
+      "source_id": "fmrt-primary-ratings",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Frontier Model Reasoning Tournament native two-versus-two debate protocol",
+        "split": "Publisher maximum-effort parity tournament; ranked seats only",
+        "tool_access": "Publisher shared debate tools and fixed output budgets",
+        "budget": "128000 output tokens per debater call;16000 per judge call",
+        "reasoning_setting": "Source configured strongest request high; publisher fallback cascade retained"
+      },
+      "source_configuration": {
+        "source_model_slug": "grok-4-7",
+        "source_model_name": "Grok 4.7",
+        "source_status": "ranked",
+        "source_nominal_requested_effort": "high",
+        "source_runtime_fallback_policy": "On provider rejection, step down to the next documented setting; aggregate does not specify every call setting.",
+        "source_bt_ci95": [
+          1490.6,
+          1588.9
+        ],
+        "source_wins": 200,
+        "source_losses": 143,
+        "source_ties": 23,
+        "source_rounded_decided_win_rate": 58,
+        "source_generated_at": "2026-12-19T08:12:14.038Z"
+      },
+      "source_caveat": "Unequal debate counts and wide confidence intervals limit precise ordering. Source request levels do not imply equal compute; provider fallbacks are not hidden or relabeled as guaranteed max effort."
+    },
+    {
+      "model": {
+        "id": "discovery-next-agents-round2-fmrt-glm-5-4",
+        "name": "GLM 5.4",
+        "provider": "Z.ai",
+        "reasoning_effort": "high"
+      },
+      "value": 1483.2,
+      "source_id": "fmrt-primary-ratings",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Frontier Model Reasoning Tournament native two-versus-two debate protocol",
+        "split": "Publisher maximum-effort parity tournament; ranked seats only",
+        "tool_access": "Publisher shared debate tools and fixed output budgets",
+        "budget": "128000 output tokens per debater call;16000 per judge call",
+        "reasoning_setting": "Source configured strongest request high; publisher fallback cascade retained"
+      },
+      "source_configuration": {
+        "source_model_slug": "glm-5-4",
+        "source_model_name": "GLM 5.4",
+        "source_status": "ranked",
+        "source_nominal_requested_effort": "high",
+        "source_runtime_fallback_policy": "On provider rejection, step down to the next documented setting; aggregate does not specify every call setting.",
+        "source_bt_ci95": [
+          1369.1,
+          1583.9
+        ],
+        "source_wins": 18,
+        "source_losses": 19,
+        "source_ties": 4,
+        "source_rounded_decided_win_rate": 49,
+        "source_generated_at": "2026-12-19T08:12:14.038Z",
+        "source_provider": "Zhipu AI"
+      },
+      "source_caveat": "Unequal debate counts and wide confidence intervals limit precise ordering. Source request levels do not imply equal compute; provider fallbacks are not hidden or relabeled as guaranteed max effort."
+    },
+    {
+      "model": {
+        "id": "discovery-next-agents-round2-fmrt-deepseek-v4-1-flash-1214",
+        "name": "DeepSeek V4.1 Flash 1214",
+        "provider": "DeepSeek",
+        "reasoning_effort": "high"
+      },
+      "value": 1471.1,
+      "source_id": "fmrt-primary-ratings",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Frontier Model Reasoning Tournament native two-versus-two debate protocol",
+        "split": "Publisher maximum-effort parity tournament; ranked seats only",
+        "tool_access": "Publisher shared debate tools and fixed output budgets",
+        "budget": "128000 output tokens per debater call;16000 per judge call",
+        "reasoning_setting": "Source configured strongest request high; publisher fallback cascade retained"
+      },
+      "source_configuration": {
+        "source_model_slug": "deepseek-v4-1-flash-1214",
+        "source_model_name": "DeepSeek V4.1 Flash 1214",
+        "source_status": "ranked",
+        "source_nominal_requested_effort": "high",
+        "source_runtime_fallback_policy": "On provider rejection, step down to the next documented setting; aggregate does not specify every call setting.",
+        "source_bt_ci95": [
+          1351.3,
+          1574.2
+        ],
+        "source_wins": 19,
+        "source_losses": 23,
+        "source_ties": 3,
+        "source_rounded_decided_win_rate": 45,
+        "source_generated_at": "2026-12-19T08:12:14.038Z"
+      },
+      "source_caveat": "Unequal debate counts and wide confidence intervals limit precise ordering. Source request levels do not imply equal compute; provider fallbacks are not hidden or relabeled as guaranteed max effort."
+    },
+    {
+      "model": {
+        "id": "discovery-next-agents-round2-fmrt-qwen4-max",
+        "name": "Qwen4 Max",
+        "provider": "Alibaba",
+        "reasoning_effort": "high"
+      },
+      "value": 1550.7,
+      "source_id": "fmrt-primary-ratings",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Frontier Model Reasoning Tournament native two-versus-two debate protocol",
+        "split": "Publisher maximum-effort parity tournament; ranked seats only",
+        "tool_access": "Publisher shared debate tools and fixed output budgets",
+        "budget": "128000 output tokens per debater call;16000 per judge call",
+        "reasoning_setting": "Source configured strongest request high; publisher fallback cascade retained"
+      },
+      "source_configuration": {
+        "source_model_slug": "qwen4-max",
+        "source_model_name": "Qwen4 Max",
+        "source_status": "ranked",
+        "source_nominal_requested_effort": "high",
+        "source_runtime_fallback_policy": "On provider rejection, step down to the next documented setting; aggregate does not specify every call setting.",
+        "source_bt_ci95": [
+          1454.7,
+          1663.7
+        ],
+        "source_wins": 21,
+        "source_losses": 18,
+        "source_ties": 3,
+        "source_rounded_decided_win_rate": 54,
+        "source_generated_at": "2026-12-19T08:12:14.038Z"
+      },
+      "source_caveat": "Unequal debate counts and wide confidence intervals limit precise ordering. Source request levels do not imply equal compute; provider fallbacks are not hidden or relabeled as guaranteed max effort."
+    },
+    {
+      "model": {
+        "id": "discovery-next-agents-round2-fmrt-minimax-m4",
+        "name": "MiniMax M4",
+        "provider": "MiniMax",
+        "reasoning_effort": "high"
+      },
+      "value": 1520.2,
+      "source_id": "fmrt-primary-ratings",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Frontier Model Reasoning Tournament native two-versus-two debate protocol",
+        "split": "Publisher maximum-effort parity tournament; ranked seats only",
+        "tool_access": "Publisher shared debate tools and fixed output budgets",
+        "budget": "128000 output tokens per debater call;16000 per judge call",
+        "reasoning_setting": "Source configured strongest request high; publisher fallback cascade retained"
+      },
+      "source_configuration": {
+        "source_model_slug": "minimax-m4",
+        "source_model_name": "MiniMax M4",
+        "source_status": "ranked",
+        "source_nominal_requested_effort": "high",
+        "source_runtime_fallback_policy": "On provider rejection, step down to the next documented setting; aggregate does not specify every call setting.",
+        "source_bt_ci95": [
+          1435.6,
+          1608.4
+        ],
+        "source_wins": 20,
+        "source_losses": 18,
+        "source_ties": 3,
+        "source_rounded_decided_win_rate": 53,
+        "source_generated_at": "2026-12-19T08:12:14.038Z"
+      },
+      "source_caveat": "Unequal debate counts and wide confidence intervals limit precise ordering. Source request levels do not imply equal compute; provider fallbacks are not hidden or relabeled as guaranteed max effort."
+    },
+    {
+      "model": {
+        "id": "discovery-next-agents-round2-fmrt-muse-wonder",
+        "name": "Muse Wonder",
+        "provider": "Meta",
+        "reasoning_effort": "high"
+      },
+      "value": 1508.3,
+      "source_id": "fmrt-primary-ratings",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Frontier Model Reasoning Tournament native two-versus-two debate protocol",
+        "split": "Publisher maximum-effort parity tournament; ranked seats only",
+        "tool_access": "Publisher shared debate tools and fixed output budgets",
+        "budget": "128000 output tokens per debater call;16000 per judge call",
+        "reasoning_setting": "Source configured strongest request high; publisher fallback cascade retained"
+      },
+      "source_configuration": {
+        "source_model_slug": "muse-wonder",
+        "source_model_name": "Muse Wonder",
+        "source_status": "ranked",
+        "source_nominal_requested_effort": "high",
+        "source_runtime_fallback_policy": "On provider rejection, step down to the next documented setting; aggregate does not specify every call setting.",
+        "source_bt_ci95": [
+          1450.6,
+          1570.6
+        ],
+        "source_wins": 138,
+        "source_losses": 117,
+        "source_ties": 19,
+        "source_rounded_decided_win_rate": 54,
+        "source_generated_at": "2026-12-19T08:12:14.038Z"
+      },
+      "source_caveat": "Unequal debate counts and wide confidence intervals limit precise ordering. Source request levels do not imply equal compute; provider fallbacks are not hidden or relabeled as guaranteed max effort."
+    },
+    {
+      "model": {
+        "id": "discovery-next-agents-round2-fmrt-amazon-ergo",
+        "name": "Amazon Ergo",
+        "provider": "Amazon",
+        "reasoning_effort": "high"
+      },
+      "value": 1437.3,
+      "source_id": "fmrt-primary-ratings",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Frontier Model Reasoning Tournament native two-versus-two debate protocol",
+        "split": "Publisher maximum-effort parity tournament; ranked seats only",
+        "tool_access": "Publisher shared debate tools and fixed output budgets",
+        "budget": "128000 output tokens per debater call;16000 per judge call",
+        "reasoning_setting": "Source configured strongest request high; publisher fallback cascade retained"
+      },
+      "source_configuration": {
+        "source_model_slug": "amazon-ergo",
+        "source_model_name": "Amazon Ergo",
+        "source_status": "ranked",
+        "source_nominal_requested_effort": "high",
+        "source_runtime_fallback_policy": "On provider rejection, step down to the next documented setting; aggregate does not specify every call setting.",
+        "source_bt_ci95": [
+          1347.9,
+          1507.6
+        ],
+        "source_wins": 38,
+        "source_losses": 46,
+        "source_ties": 11,
+        "source_rounded_decided_win_rate": 45,
+        "source_generated_at": "2026-12-19T08:12:14.038Z"
+      },
+      "source_caveat": "Unequal debate counts and wide confidence intervals limit precise ordering. Source request levels do not imply equal compute; provider fallbacks are not hidden or relabeled as guaranteed max effort."
+    }
+  ],
+  "collection_notes": "One independently authored tournament family, not the Lech Mazur debate benchmark. Scores are publisher BT ratings, not raw vote-win rates. Generic fixed logistic center1500/scale400 is declared utility, not individual win probability; publisher explicitly warns that team effects prevent directly treating an individual-rating gap as team win odds. No observed minimum/maximum fit. Provisional and experimental seats are excluded from this main card."
+}

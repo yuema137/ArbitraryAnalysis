@@ -1,0 +1,517 @@
+{
+  "schema_version": 1,
+  "id": "frontiermemory-v1-2-task-sol-medium",
+  "family_id": "frontiermemory",
+  "name": "FrontierMemory v1.2 — GPT-6 Sol medium task agent",
+  "version": "v1.2 (corpus v1.2, 800 trajectories); official medium task-effort policy from 2026-12-14; frontiermemory.com snapshot 2026-12-19",
+  "description": "Continual learning through memory: a memory model writes memory from past agent trajectories, scored by how much it helps a fresh task agent solve 15 adapted coding and knowledge-work tasks. This card fixes the downstream task model at GPT-6 Sol (medium effort); the evaluated model is the memory writer (Letta Dream harness), whose published effort is kept. Values are the mean of three independent runs as published on frontiermemory.com chart tooltips (one decimal, with ±1 SD). The official headline takes the better of the two task models per row; this card keeps the fixed-task-model column instead. Other harnesses (Prime Agent, Hermes, Claude Managed Agents, OpenAI Agents SDK) and the search-only baseline are excluded as different protocols. The two task-agent cards share one family.",
+  "category": "Agents & Tool Use",
+  "homepage": "https://frontiermemory.com/",
+  "status": "collected",
+  "metric": {
+    "name": "Downstream task solve rate with fixed task model",
+    "unit": "percentage",
+    "higher_is_better": true,
+    "min": 0,
+    "max": 100
+  },
+  "activity": {
+    "date": "2026-12-14",
+    "evidence_url": "https://frontiermemory.com/changelog/",
+    "kind": "official_changelog_entry (medium task-effort rankings; DeepSeek V4.1 Flash 1214 added)"
+  },
+  "sources": [
+    {
+      "id": "frontiermemory-leaderboard",
+      "url": "https://frontiermemory.com/",
+      "retrieved_at": "2026-12-19T20:58:27Z",
+      "license": "unknown; no terms found (robots.txt declares no content-signal restrictions; benchmark code repository letta-ai/frontiermemory is Apache-2.0)",
+      "source_sha256": "0969e32f91cdf902690c706eb0549315eb30535f3138722304c0494b88cda031",
+      "retrieved_bytes": 736175,
+      "attribution": "Source: FrontierMemory (Letta), frontiermemory.com"
+    }
+  ],
+  "collection_notes": [
+    "Only Letta Dream conditions (source condition ids starting with 'letta-') at task effort 'medium' are collected.",
+    "'DeepSeek V4.1 Flash 1214' and undated 'DeepSeek V4.1 Flash' are separate source rows; only the 1214 row maps to the default release.",
+    "Tasks are adapted from public benchmarks (DeepSWE, BigCodeBench, SkillsBench and others) with past-trajectory-dependent requirements.",
+    "No fireworks.ai data was used."
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "claude-opus-5-5",
+        "name": "Claude Opus 5.5 (max)",
+        "provider": "Anthropic",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "Opus 5.5 (max)",
+      "value": 57.8,
+      "source_id": "frontiermemory-leaderboard",
+      "evaluation_date": null,
+      "source_condition": "letta-claude-opus-5-5-memory-gpt-6-sol",
+      "source_score_sd": 10.2,
+      "source_runs": 3,
+      "source_task_cost_usd_mean": 0.36,
+      "source_task_cost_usd_sd": 0.07,
+      "protocol": {
+        "harness": "Letta Dream memory generation; Letta Code (0.34.82) downstream task execution",
+        "split": "FrontierMemory v1.2: 15 adapted tasks; v1.2 corpus of 800 trajectories",
+        "tool_access": "Memory harness and task harness: Letta Code",
+        "budget": "Memory generation up to 6 hours at the published memory effort; three independent memory runs; task model GPT-6 Sol at medium effort",
+        "task_model": "GPT-6 Sol",
+        "task_reasoning_effort": "medium"
+      }
+    },
+    {
+      "model": {
+        "id": "claude-fable-5-2",
+        "name": "Claude Fable 5.2 (max)",
+        "provider": "Anthropic",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "Fable 5.2 (max)",
+      "value": 73.3,
+      "source_id": "frontiermemory-leaderboard",
+      "evaluation_date": null,
+      "source_condition": "letta-claude-fable-5-2-memory-gpt-6-sol",
+      "source_score_sd": 11.5,
+      "source_runs": 3,
+      "source_task_cost_usd_mean": 0.35,
+      "source_task_cost_usd_sd": 0.06,
+      "protocol": {
+        "harness": "Letta Dream memory generation; Letta Code (0.34.82) downstream task execution",
+        "split": "FrontierMemory v1.2: 15 adapted tasks; v1.2 corpus of 800 trajectories",
+        "tool_access": "Memory harness and task harness: Letta Code",
+        "budget": "Memory generation up to 6 hours at the published memory effort; three independent memory runs; task model GPT-6 Sol at medium effort",
+        "task_model": "GPT-6 Sol",
+        "task_reasoning_effort": "medium"
+      }
+    },
+    {
+      "model": {
+        "id": "claude-haiku-5-5",
+        "name": "Claude Haiku 5.5 (max)",
+        "provider": "Anthropic",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "Haiku 5.5 (max)",
+      "value": 15.6,
+      "source_id": "frontiermemory-leaderboard",
+      "evaluation_date": null,
+      "source_condition": "letta-claude-haiku-5-5-memory-gpt-6-sol",
+      "source_score_sd": 16.8,
+      "source_runs": 3,
+      "source_task_cost_usd_mean": 0.35,
+      "source_task_cost_usd_sd": 0.05,
+      "protocol": {
+        "harness": "Letta Dream memory generation; Letta Code (0.34.82) downstream task execution",
+        "split": "FrontierMemory v1.2: 15 adapted tasks; v1.2 corpus of 800 trajectories",
+        "tool_access": "Memory harness and task harness: Letta Code",
+        "budget": "Memory generation up to 6 hours at the published memory effort; three independent memory runs; task model GPT-6 Sol at medium effort",
+        "task_model": "GPT-6 Sol",
+        "task_reasoning_effort": "medium"
+      }
+    },
+    {
+      "model": {
+        "id": "frontiermemory-gemini-4-argon-high",
+        "name": "Gemini 4 Argon (high)",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "source_model_name": "Gemini 4 Argon (high)",
+      "value": 60.0,
+      "source_id": "frontiermemory-leaderboard",
+      "evaluation_date": null,
+      "source_condition": "letta-gemini-4-argon-memory-gpt-6-sol",
+      "source_score_sd": 17.6,
+      "source_runs": 3,
+      "source_task_cost_usd_mean": 0.44,
+      "source_task_cost_usd_sd": 0.02,
+      "protocol": {
+        "harness": "Letta Dream memory generation; Letta Code (0.34.82) downstream task execution",
+        "split": "FrontierMemory v1.2: 15 adapted tasks; v1.2 corpus of 800 trajectories",
+        "tool_access": "Memory harness and task harness: Letta Code",
+        "budget": "Memory generation up to 6 hours at the published memory effort; three independent memory runs; task model GPT-6 Sol at medium effort",
+        "task_model": "GPT-6 Sol",
+        "task_reasoning_effort": "medium"
+      }
+    },
+    {
+      "model": {
+        "id": "gemini-4-carbon",
+        "name": "Gemini 4 Carbon (high)",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "source_model_name": "Gemini 4 Carbon (high)",
+      "value": 57.8,
+      "source_id": "frontiermemory-leaderboard",
+      "evaluation_date": null,
+      "source_condition": "letta-gemini-4-carbon-memory-gpt-6-sol",
+      "source_score_sd": 10.2,
+      "source_runs": 3,
+      "source_task_cost_usd_mean": 0.42,
+      "source_task_cost_usd_sd": 0.03,
+      "protocol": {
+        "harness": "Letta Dream memory generation; Letta Code (0.34.82) downstream task execution",
+        "split": "FrontierMemory v1.2: 15 adapted tasks; v1.2 corpus of 800 trajectories",
+        "tool_access": "Memory harness and task harness: Letta Code",
+        "budget": "Memory generation up to 6 hours at the published memory effort; three independent memory runs; task model GPT-6 Sol at medium effort",
+        "task_model": "GPT-6 Sol",
+        "task_reasoning_effort": "medium"
+      }
+    },
+    {
+      "model": {
+        "id": "gemini-4-hydrogen",
+        "name": "Gemini 4 Hydrogen (xhigh)",
+        "provider": "Google",
+        "reasoning_effort": "xhigh"
+      },
+      "source_model_name": "Gemini 4 Hydrogen (xhigh)",
+      "value": 48.9,
+      "source_id": "frontiermemory-leaderboard",
+      "evaluation_date": null,
+      "source_condition": "letta-gemini-4-hydrogen-memory-gpt-6-sol",
+      "source_score_sd": 7.7,
+      "source_runs": 3,
+      "source_task_cost_usd_mean": 0.46,
+      "source_task_cost_usd_sd": 0.04,
+      "protocol": {
+        "harness": "Letta Dream memory generation; Letta Code (0.34.82) downstream task execution",
+        "split": "FrontierMemory v1.2: 15 adapted tasks; v1.2 corpus of 800 trajectories",
+        "tool_access": "Memory harness and task harness: Letta Code",
+        "budget": "Memory generation up to 6 hours at the published memory effort; three independent memory runs; task model GPT-6 Sol at medium effort",
+        "task_model": "GPT-6 Sol",
+        "task_reasoning_effort": "medium"
+      }
+    },
+    {
+      "model": {
+        "id": "gemini-4-neon",
+        "name": "Gemini 4 Neon (xhigh)",
+        "provider": "Google",
+        "reasoning_effort": "xhigh"
+      },
+      "source_model_name": "Gemini 4 Neon (xhigh)",
+      "value": 64.4,
+      "source_id": "frontiermemory-leaderboard",
+      "evaluation_date": null,
+      "source_condition": "letta-gemini-4-neon-memory-gpt-6-sol",
+      "source_score_sd": 25.2,
+      "source_runs": 3,
+      "source_task_cost_usd_mean": 0.45,
+      "source_task_cost_usd_sd": 0.09,
+      "protocol": {
+        "harness": "Letta Dream memory generation; Letta Code (0.34.82) downstream task execution",
+        "split": "FrontierMemory v1.2: 15 adapted tasks; v1.2 corpus of 800 trajectories",
+        "tool_access": "Memory harness and task harness: Letta Code",
+        "budget": "Memory generation up to 6 hours at the published memory effort; three independent memory runs; task model GPT-6 Sol at medium effort",
+        "task_model": "GPT-6 Sol",
+        "task_reasoning_effort": "medium"
+      }
+    },
+    {
+      "model": {
+        "id": "gpt-6-1-terra",
+        "name": "GPT-6.1 Terra (max)",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "GPT-6.1 Terra (max)",
+      "value": 15.6,
+      "source_id": "frontiermemory-leaderboard",
+      "evaluation_date": null,
+      "source_condition": "letta-gpt-6-1-terra-memory-gpt-6-sol",
+      "source_score_sd": 7.7,
+      "source_runs": 3,
+      "source_task_cost_usd_mean": 0.36,
+      "source_task_cost_usd_sd": 0.02,
+      "protocol": {
+        "harness": "Letta Dream memory generation; Letta Code (0.34.82) downstream task execution",
+        "split": "FrontierMemory v1.2: 15 adapted tasks; v1.2 corpus of 800 trajectories",
+        "tool_access": "Memory harness and task harness: Letta Code",
+        "budget": "Memory generation up to 6 hours at the published memory effort; three independent memory runs; task model GPT-6 Sol at medium effort",
+        "task_model": "GPT-6 Sol",
+        "task_reasoning_effort": "medium"
+      }
+    },
+    {
+      "model": {
+        "id": "frontiermemory-gpt-6-2-astra-max",
+        "name": "GPT-6.2 Astra (max)",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "GPT-6.2 Astra (max)",
+      "value": 31.1,
+      "source_id": "frontiermemory-leaderboard",
+      "evaluation_date": null,
+      "source_condition": "letta-gpt-6-2-astra-memory-gpt-6-sol",
+      "source_score_sd": 7.7,
+      "source_runs": 3,
+      "source_task_cost_usd_mean": 0.34,
+      "source_task_cost_usd_sd": 0.01,
+      "protocol": {
+        "harness": "Letta Dream memory generation; Letta Code (0.34.82) downstream task execution",
+        "split": "FrontierMemory v1.2: 15 adapted tasks; v1.2 corpus of 800 trajectories",
+        "tool_access": "Memory harness and task harness: Letta Code",
+        "budget": "Memory generation up to 6 hours at the published memory effort; three independent memory runs; task model GPT-6 Sol at medium effort",
+        "task_model": "GPT-6 Sol",
+        "task_reasoning_effort": "medium"
+      }
+    },
+    {
+      "model": {
+        "id": "gpt-6-2-sol",
+        "name": "GPT-6.2 Sol (max)",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "GPT-6.2 Sol (max)",
+      "value": 11.1,
+      "source_id": "frontiermemory-leaderboard",
+      "evaluation_date": null,
+      "source_condition": "letta-gpt-6-2-sol-memory-gpt-6-sol",
+      "source_score_sd": 10.2,
+      "source_runs": 3,
+      "source_task_cost_usd_mean": 0.35,
+      "source_task_cost_usd_sd": 0.02,
+      "protocol": {
+        "harness": "Letta Dream memory generation; Letta Code (0.34.82) downstream task execution",
+        "split": "FrontierMemory v1.2: 15 adapted tasks; v1.2 corpus of 800 trajectories",
+        "tool_access": "Memory harness and task harness: Letta Code",
+        "budget": "Memory generation up to 6 hours at the published memory effort; three independent memory runs; task model GPT-6 Sol at medium effort",
+        "task_model": "GPT-6 Sol",
+        "task_reasoning_effort": "medium"
+      }
+    },
+    {
+      "model": {
+        "id": "gpt-6-3-astra",
+        "name": "GPT-6.3 Astra (max)",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "GPT-6.3 Astra (max)",
+      "value": 44.4,
+      "source_id": "frontiermemory-leaderboard",
+      "evaluation_date": null,
+      "source_condition": "letta-gpt-6-3-astra-memory-gpt-6-sol",
+      "source_score_sd": 13.9,
+      "source_runs": 3,
+      "source_task_cost_usd_mean": 0.37,
+      "source_task_cost_usd_sd": 0.06,
+      "protocol": {
+        "harness": "Letta Dream memory generation; Letta Code (0.34.82) downstream task execution",
+        "split": "FrontierMemory v1.2: 15 adapted tasks; v1.2 corpus of 800 trajectories",
+        "tool_access": "Memory harness and task harness: Letta Code",
+        "budget": "Memory generation up to 6 hours at the published memory effort; three independent memory runs; task model GPT-6 Sol at medium effort",
+        "task_model": "GPT-6 Sol",
+        "task_reasoning_effort": "medium"
+      }
+    },
+    {
+      "model": {
+        "id": "gpt-6-luna",
+        "name": "GPT-6 Luna (max)",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "GPT-6 Luna (max)",
+      "value": 8.9,
+      "source_id": "frontiermemory-leaderboard",
+      "evaluation_date": null,
+      "source_condition": "letta-gpt-6-luna-memory-gpt-6-sol",
+      "source_score_sd": 10.2,
+      "source_runs": 3,
+      "source_task_cost_usd_mean": 0.35,
+      "source_task_cost_usd_sd": 0.01,
+      "protocol": {
+        "harness": "Letta Dream memory generation; Letta Code (0.34.82) downstream task execution",
+        "split": "FrontierMemory v1.2: 15 adapted tasks; v1.2 corpus of 800 trajectories",
+        "tool_access": "Memory harness and task harness: Letta Code",
+        "budget": "Memory generation up to 6 hours at the published memory effort; three independent memory runs; task model GPT-6 Sol at medium effort",
+        "task_model": "GPT-6 Sol",
+        "task_reasoning_effort": "medium"
+      }
+    },
+    {
+      "model": {
+        "id": "glm-5-4",
+        "name": "GLM-5.4 (max)",
+        "provider": "Z.ai",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "GLM-5.4 (max)",
+      "value": 17.8,
+      "source_id": "frontiermemory-leaderboard",
+      "evaluation_date": null,
+      "source_condition": "letta-glm-5-4-memory-gpt-6-sol",
+      "source_score_sd": 10.2,
+      "source_runs": 3,
+      "source_task_cost_usd_mean": 0.4,
+      "source_task_cost_usd_sd": 0.01,
+      "protocol": {
+        "harness": "Letta Dream memory generation; Letta Code (0.34.82) downstream task execution",
+        "split": "FrontierMemory v1.2: 15 adapted tasks; v1.2 corpus of 800 trajectories",
+        "tool_access": "Memory harness and task harness: Letta Code",
+        "budget": "Memory generation up to 6 hours at the published memory effort; three independent memory runs; task model GPT-6 Sol at medium effort",
+        "task_model": "GPT-6 Sol",
+        "task_reasoning_effort": "medium"
+      }
+    },
+    {
+      "model": {
+        "id": "inkling-2-small-max",
+        "name": "Inkling 2 Small (max)",
+        "provider": "Thinking Machines",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "Inkling 2 Small (max)",
+      "value": 6.7,
+      "source_id": "frontiermemory-leaderboard",
+      "evaluation_date": null,
+      "source_condition": "letta-inkling-2-small-memory-gpt-6-sol",
+      "source_score_sd": 0.0,
+      "source_runs": 3,
+      "source_task_cost_usd_mean": 0.36,
+      "source_task_cost_usd_sd": 0.04,
+      "protocol": {
+        "harness": "Letta Dream memory generation; Letta Code (0.34.82) downstream task execution",
+        "split": "FrontierMemory v1.2: 15 adapted tasks; v1.2 corpus of 800 trajectories",
+        "tool_access": "Memory harness and task harness: Letta Code",
+        "budget": "Memory generation up to 6 hours at the published memory effort; three independent memory runs; task model GPT-6 Sol at medium effort",
+        "task_model": "GPT-6 Sol",
+        "task_reasoning_effort": "medium"
+      }
+    },
+    {
+      "model": {
+        "id": "qwen4-max-max",
+        "name": "Qwen4 Max (max)",
+        "provider": "Alibaba",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "Qwen4 Max (max)",
+      "value": 33.3,
+      "source_id": "frontiermemory-leaderboard",
+      "evaluation_date": null,
+      "source_condition": "letta-qwen4-max-memory-gpt-6-sol",
+      "source_score_sd": 0.0,
+      "source_runs": 3,
+      "source_task_cost_usd_mean": 0.37,
+      "source_task_cost_usd_sd": 0.05,
+      "protocol": {
+        "harness": "Letta Dream memory generation; Letta Code (0.34.82) downstream task execution",
+        "split": "FrontierMemory v1.2: 15 adapted tasks; v1.2 corpus of 800 trajectories",
+        "tool_access": "Memory harness and task harness: Letta Code",
+        "budget": "Memory generation up to 6 hours at the published memory effort; three independent memory runs; task model GPT-6 Sol at medium effort",
+        "task_model": "GPT-6 Sol",
+        "task_reasoning_effort": "medium"
+      }
+    },
+    {
+      "model": {
+        "id": "kimi-k3-1-pro-max",
+        "name": "Kimi K3.1 Pro (max)",
+        "provider": "Kimi",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "Kimi K3.1 Pro (max)",
+      "value": 20.0,
+      "source_id": "frontiermemory-leaderboard",
+      "evaluation_date": null,
+      "source_condition": "letta-kimi-k3-1-pro-memory-gpt-6-sol",
+      "source_score_sd": 11.5,
+      "source_runs": 3,
+      "source_task_cost_usd_mean": 0.34,
+      "source_task_cost_usd_sd": 0.02,
+      "protocol": {
+        "harness": "Letta Dream memory generation; Letta Code (0.34.82) downstream task execution",
+        "split": "FrontierMemory v1.2: 15 adapted tasks; v1.2 corpus of 800 trajectories",
+        "tool_access": "Memory harness and task harness: Letta Code",
+        "budget": "Memory generation up to 6 hours at the published memory effort; three independent memory runs; task model GPT-6 Sol at medium effort",
+        "task_model": "GPT-6 Sol",
+        "task_reasoning_effort": "medium"
+      }
+    },
+    {
+      "model": {
+        "id": "deepseek-v4-1-flash",
+        "name": "DeepSeek V4.1 Flash 1214 (max)",
+        "provider": "DeepSeek",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "DeepSeek V4.1 Flash 1214 (max)",
+      "value": 28.9,
+      "source_id": "frontiermemory-leaderboard",
+      "evaluation_date": null,
+      "source_condition": "letta-deepseek-v4-1-flash-1214-memory-gpt-6-sol",
+      "source_score_sd": 13.9,
+      "source_runs": 3,
+      "source_task_cost_usd_mean": 0.35,
+      "source_task_cost_usd_sd": 0.02,
+      "protocol": {
+        "harness": "Letta Dream memory generation; Letta Code (0.34.82) downstream task execution",
+        "split": "FrontierMemory v1.2: 15 adapted tasks; v1.2 corpus of 800 trajectories",
+        "tool_access": "Memory harness and task harness: Letta Code",
+        "budget": "Memory generation up to 6 hours at the published memory effort; three independent memory runs; task model GPT-6 Sol at medium effort",
+        "task_model": "GPT-6 Sol",
+        "task_reasoning_effort": "medium"
+      }
+    },
+    {
+      "model": {
+        "id": "frontiermemory-grok-4-7-high",
+        "name": "Grok 4.7 (high)",
+        "provider": "SpaceXAI",
+        "reasoning_effort": "high"
+      },
+      "source_model_name": "Grok 4.7 (high)",
+      "value": 17.8,
+      "source_id": "frontiermemory-leaderboard",
+      "evaluation_date": null,
+      "source_condition": "letta-grok-4-7-memory-gpt-6-sol",
+      "source_score_sd": 3.8,
+      "source_runs": 3,
+      "source_task_cost_usd_mean": 0.38,
+      "source_task_cost_usd_sd": 0.11,
+      "protocol": {
+        "harness": "Letta Dream memory generation; Letta Code (0.34.82) downstream task execution",
+        "split": "FrontierMemory v1.2: 15 adapted tasks; v1.2 corpus of 800 trajectories",
+        "tool_access": "Memory harness and task harness: Letta Code",
+        "budget": "Memory generation up to 6 hours at the published memory effort; three independent memory runs; task model GPT-6 Sol at medium effort",
+        "task_model": "GPT-6 Sol",
+        "task_reasoning_effort": "medium"
+      }
+    },
+    {
+      "model": {
+        "id": "muse-wonder",
+        "name": "Muse Wonder (max)",
+        "provider": "Meta",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "Muse Wonder (max)",
+      "value": 11.1,
+      "source_id": "frontiermemory-leaderboard",
+      "evaluation_date": null,
+      "source_condition": "letta-muse-wonder-memory-gpt-6-sol",
+      "source_score_sd": 7.7,
+      "source_runs": 3,
+      "source_task_cost_usd_mean": 0.34,
+      "source_task_cost_usd_sd": 0.02,
+      "protocol": {
+        "harness": "Letta Dream memory generation; Letta Code (0.34.82) downstream task execution",
+        "split": "FrontierMemory v1.2: 15 adapted tasks; v1.2 corpus of 800 trajectories",
+        "tool_access": "Memory harness and task harness: Letta Code",
+        "budget": "Memory generation up to 6 hours at the published memory effort; three independent memory runs; task model GPT-6 Sol at medium effort",
+        "task_model": "GPT-6 Sol",
+        "task_reasoning_effort": "medium"
+      }
+    }
+  ]
+}

@@ -1,0 +1,929 @@
+{
+  "schema_version": 1,
+  "id": "backofficebench-v1-0-1-working-day-pass",
+  "family_id": "backofficebench",
+  "name": "BackOfficeBench",
+  "version": "v1.0.1 / refreshed default-setting leaderboard",
+  "description": "Fraction of 71 working days passed across 20 simulated companies, under default feedback-shown/state-kept settings. All source aggregate model rows are retained. Exact pass counts define the fraction; the separate all-days company success reward is not used.",
+  "category": "Enterprise work",
+  "homepage": "https://huggingface.co/datasets/llamaindex/BackOfficeBench",
+  "status": "collected",
+  "release_date": "2026-12-14",
+  "metric": {
+    "name": "working_day_pass_fraction",
+    "unit": "fraction",
+    "higher_is_better": true,
+    "min": 0,
+    "max": 1
+  },
+  "activity": {
+    "date": "2026-12-18",
+    "evidence_url": "https://huggingface.co/datasets/llamaindex/BackOfficeBench",
+    "kind": "published_v1_0_1_leaderboard_update"
+  },
+  "sources": [
+    {
+      "id": "backoffice-v1-0-1-aggregate",
+      "url": "https://huggingface.co/datasets/llamaindex/BackOfficeBench/resolve/main/results/leaderboard.json",
+      "retrieved_at": "2026-12-19T06:56:09.270530+00:00",
+      "license": "other; see benchmark owner dataset terms",
+      "source_sha256": "f8a711f37b3d14d9872600c2de12adcc12d96a1ee0aa496ac479b1543a78319f",
+      "source_document_sha256": "70b9dac55e3ed0df37a87ad3c51e9e1d4804a1f40dd3145ea361ad4d9417289e",
+      "retrieved_bytes": 8508,
+      "attribution": "Source: huggingface.co/datasets/llamaindex/BackOfficeBench"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "backoffice-v1-0-1-gemini-4-neon-xhigh",
+        "name": "Gemini 4 Neon",
+        "provider": "Google",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 0.676056338028169,
+      "source_id": "backoffice-v1-0-1-aggregate",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "antigravity-cli",
+        "split": "Same 20 companies / 71 working days; v1.0.1 unchanged default tasks and graders",
+        "tool_access": "Container network on; vendor web search and web fetch off; feedback shown and state kept",
+        "budget": "One ongoing session per company; one hour per simulated working day; source-reported reasoning effort retained"
+      },
+      "lineage": {
+        "source_model_name": "Gemini 4 Neon",
+        "source_model_id": "gemini/gemini-4-neon-xhigh",
+        "source_record_id": "neon",
+        "source_document_sha256": "70b9dac55e3ed0df37a87ad3c51e9e1d4804a1f40dd3145ea361ad4d9417289e",
+        "days_passed": 48,
+        "days_total": 71,
+        "companies_passed": 5,
+        "companies_total": 20,
+        "score_derivation": "Exact days_passed / days_total from the primary aggregate JSON; not the separately reported all-days company reward.",
+        "source_model_record": {
+          "id": "neon",
+          "label": "Gemini 4 Neon",
+          "agent": "antigravity-cli",
+          "model": "gemini/gemini-4-neon-xhigh",
+          "reasoning_effort": "xhigh",
+          "days_passed": 48,
+          "days_total": 71,
+          "companies_passed": 5,
+          "companies_total": 20,
+          "cost_per_company_usd": 13.16,
+          "minutes_per_company": 46.5
+        },
+        "canonical_name_evidence": "Primary row label plus provider/model API identifier; only explicit product branding expanded."
+      }
+    },
+    {
+      "model": {
+        "id": "backoffice-v1-0-1-gpt-6-3-astra-xhigh",
+        "name": "GPT-6.3 Astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 0.5633802816901409,
+      "source_id": "backoffice-v1-0-1-aggregate",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "codex",
+        "split": "Same 20 companies / 71 working days; v1.0.1 unchanged default tasks and graders",
+        "tool_access": "Container network on; vendor web search and web fetch off; feedback shown and state kept",
+        "budget": "One ongoing session per company; one hour per simulated working day; source-reported reasoning effort retained"
+      },
+      "lineage": {
+        "source_model_name": "Astra 6.3",
+        "source_model_id": "openai/gpt-6.3-astra",
+        "source_record_id": "astra63",
+        "source_document_sha256": "70b9dac55e3ed0df37a87ad3c51e9e1d4804a1f40dd3145ea361ad4d9417289e",
+        "days_passed": 40,
+        "days_total": 71,
+        "companies_passed": 2,
+        "companies_total": 20,
+        "score_derivation": "Exact days_passed / days_total from the primary aggregate JSON; not the separately reported all-days company reward.",
+        "source_model_record": {
+          "id": "astra63",
+          "label": "Astra 6.3",
+          "agent": "codex",
+          "model": "openai/gpt-6.3-astra",
+          "reasoning_effort": "xhigh",
+          "days_passed": 40,
+          "days_total": 71,
+          "companies_passed": 2,
+          "companies_total": 20,
+          "cost_per_company_usd": 4.61,
+          "minutes_per_company": 10.4
+        },
+        "canonical_name_evidence": "Primary row label plus provider/model API identifier; only explicit product branding expanded."
+      }
+    },
+    {
+      "model": {
+        "id": "backoffice-v1-0-1-gemini-4-carbon-high",
+        "name": "Gemini 4 Carbon",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "value": 0.5211267605633803,
+      "source_id": "backoffice-v1-0-1-aggregate",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "antigravity-cli",
+        "split": "Same 20 companies / 71 working days; v1.0.1 unchanged default tasks and graders",
+        "tool_access": "Container network on; vendor web search and web fetch off; feedback shown and state kept",
+        "budget": "One ongoing session per company; one hour per simulated working day; source-reported reasoning effort retained"
+      },
+      "lineage": {
+        "source_model_name": "Gemini 4 Carbon",
+        "source_model_id": "gemini/gemini-4-carbon-high",
+        "source_record_id": "carbon-high",
+        "source_document_sha256": "70b9dac55e3ed0df37a87ad3c51e9e1d4804a1f40dd3145ea361ad4d9417289e",
+        "days_passed": 37,
+        "days_total": 71,
+        "companies_passed": 4,
+        "companies_total": 20,
+        "score_derivation": "Exact days_passed / days_total from the primary aggregate JSON; not the separately reported all-days company reward.",
+        "source_model_record": {
+          "id": "carbon-high",
+          "label": "Gemini 4 Carbon",
+          "agent": "antigravity-cli",
+          "model": "gemini/gemini-4-carbon-high",
+          "reasoning_effort": "high",
+          "days_passed": 37,
+          "days_total": 71,
+          "companies_passed": 4,
+          "companies_total": 20,
+          "cost_per_company_usd": 22.05,
+          "minutes_per_company": 84.2
+        },
+        "canonical_name_evidence": "Primary row label plus provider/model API identifier; only explicit product branding expanded."
+      }
+    },
+    {
+      "model": {
+        "id": "backoffice-v1-0-1-gpt-6-2-astra-xhigh",
+        "name": "GPT-6.2 Astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 0.5211267605633803,
+      "source_id": "backoffice-v1-0-1-aggregate",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "codex",
+        "split": "Same 20 companies / 71 working days; v1.0.1 unchanged default tasks and graders",
+        "tool_access": "Container network on; vendor web search and web fetch off; feedback shown and state kept",
+        "budget": "One ongoing session per company; one hour per simulated working day; source-reported reasoning effort retained"
+      },
+      "lineage": {
+        "source_model_name": "Astra 6.2",
+        "source_model_id": "openai/gpt-6.2-astra",
+        "source_record_id": "astra",
+        "source_document_sha256": "70b9dac55e3ed0df37a87ad3c51e9e1d4804a1f40dd3145ea361ad4d9417289e",
+        "days_passed": 37,
+        "days_total": 71,
+        "companies_passed": 1,
+        "companies_total": 20,
+        "score_derivation": "Exact days_passed / days_total from the primary aggregate JSON; not the separately reported all-days company reward.",
+        "source_model_record": {
+          "id": "astra",
+          "label": "Astra 6.2",
+          "agent": "codex",
+          "model": "openai/gpt-6.2-astra",
+          "reasoning_effort": "xhigh",
+          "days_passed": 37,
+          "days_total": 71,
+          "companies_passed": 1,
+          "companies_total": 20,
+          "cost_per_company_usd": 3.69,
+          "minutes_per_company": 10.0
+        },
+        "canonical_name_evidence": "Primary row label plus provider/model API identifier; only explicit product branding expanded."
+      }
+    },
+    {
+      "model": {
+        "id": "backoffice-v1-0-1-gemini-4-hydrogen-xhigh",
+        "name": "Gemini 4 Hydrogen",
+        "provider": "Google",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 0.43661971830985913,
+      "source_id": "backoffice-v1-0-1-aggregate",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "antigravity-cli",
+        "split": "Same 20 companies / 71 working days; v1.0.1 unchanged default tasks and graders",
+        "tool_access": "Container network on; vendor web search and web fetch off; feedback shown and state kept",
+        "budget": "One ongoing session per company; one hour per simulated working day; source-reported reasoning effort retained"
+      },
+      "lineage": {
+        "source_model_name": "Gemini 4 Hydrogen",
+        "source_model_id": "gemini/gemini-4-hydrogen-xhigh",
+        "source_record_id": "hydrogen-xhigh",
+        "source_document_sha256": "70b9dac55e3ed0df37a87ad3c51e9e1d4804a1f40dd3145ea361ad4d9417289e",
+        "days_passed": 31,
+        "days_total": 71,
+        "companies_passed": 3,
+        "companies_total": 20,
+        "score_derivation": "Exact days_passed / days_total from the primary aggregate JSON; not the separately reported all-days company reward.",
+        "source_model_record": {
+          "id": "hydrogen-xhigh",
+          "label": "Gemini 4 Hydrogen",
+          "agent": "antigravity-cli",
+          "model": "gemini/gemini-4-hydrogen-xhigh",
+          "reasoning_effort": "xhigh",
+          "days_passed": 31,
+          "days_total": 71,
+          "companies_passed": 3,
+          "companies_total": 20,
+          "cost_per_company_usd": 13.42,
+          "minutes_per_company": 48.1
+        },
+        "canonical_name_evidence": "Primary row label plus provider/model API identifier; only explicit product branding expanded."
+      }
+    },
+    {
+      "model": {
+        "id": "backoffice-v1-0-1-claude-fable-5-2-xhigh",
+        "name": "Claude Fable 5.2",
+        "provider": "Anthropic",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 0.36619718309859156,
+      "source_id": "backoffice-v1-0-1-aggregate",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "claude-code",
+        "split": "Same 20 companies / 71 working days; v1.0.1 unchanged default tasks and graders",
+        "tool_access": "Container network on; vendor web search and web fetch off; feedback shown and state kept",
+        "budget": "One ongoing session per company; one hour per simulated working day; source-reported reasoning effort retained"
+      },
+      "lineage": {
+        "source_model_name": "Fable 5.2",
+        "source_model_id": "anthropic/claude-fable-5-2",
+        "source_record_id": "fable",
+        "source_document_sha256": "70b9dac55e3ed0df37a87ad3c51e9e1d4804a1f40dd3145ea361ad4d9417289e",
+        "days_passed": 26,
+        "days_total": 71,
+        "companies_passed": 0,
+        "companies_total": 20,
+        "score_derivation": "Exact days_passed / days_total from the primary aggregate JSON; not the separately reported all-days company reward.",
+        "source_model_record": {
+          "id": "fable",
+          "label": "Fable 5.2",
+          "agent": "claude-code",
+          "model": "anthropic/claude-fable-5-2",
+          "reasoning_effort": "xhigh",
+          "days_passed": 26,
+          "days_total": 71,
+          "companies_passed": 0,
+          "companies_total": 20,
+          "cost_per_company_usd": 37.73,
+          "minutes_per_company": 76.9
+        },
+        "canonical_name_evidence": "Primary row label plus provider/model API identifier; only explicit product branding expanded."
+      }
+    },
+    {
+      "model": {
+        "id": "backoffice-v1-0-1-gpt-6-2-sol-xhigh",
+        "name": "GPT-6.2 Sol",
+        "provider": "OpenAI",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 0.29577464788732394,
+      "source_id": "backoffice-v1-0-1-aggregate",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "codex",
+        "split": "Same 20 companies / 71 working days; v1.0.1 unchanged default tasks and graders",
+        "tool_access": "Container network on; vendor web search and web fetch off; feedback shown and state kept",
+        "budget": "One ongoing session per company; one hour per simulated working day; source-reported reasoning effort retained"
+      },
+      "lineage": {
+        "source_model_name": "Sol 6.2",
+        "source_model_id": "openai/gpt-6.2-sol",
+        "source_record_id": "sol",
+        "source_document_sha256": "70b9dac55e3ed0df37a87ad3c51e9e1d4804a1f40dd3145ea361ad4d9417289e",
+        "days_passed": 21,
+        "days_total": 71,
+        "companies_passed": 0,
+        "companies_total": 20,
+        "score_derivation": "Exact days_passed / days_total from the primary aggregate JSON; not the separately reported all-days company reward.",
+        "source_model_record": {
+          "id": "sol",
+          "label": "Sol 6.2",
+          "agent": "codex",
+          "model": "openai/gpt-6.2-sol",
+          "reasoning_effort": "xhigh",
+          "days_passed": 21,
+          "days_total": 71,
+          "companies_passed": 0,
+          "companies_total": 20,
+          "cost_per_company_usd": 1.18,
+          "minutes_per_company": 12.3
+        },
+        "canonical_name_evidence": "Primary row label plus provider/model API identifier; only explicit product branding expanded."
+      }
+    },
+    {
+      "model": {
+        "id": "backoffice-v1-0-1-claude-opus-5-5-xhigh",
+        "name": "Claude Opus 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 0.2535211267605634,
+      "source_id": "backoffice-v1-0-1-aggregate",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "claude-code",
+        "split": "Same 20 companies / 71 working days; v1.0.1 unchanged default tasks and graders",
+        "tool_access": "Container network on; vendor web search and web fetch off; feedback shown and state kept",
+        "budget": "One ongoing session per company; one hour per simulated working day; source-reported reasoning effort retained"
+      },
+      "lineage": {
+        "source_model_name": "Opus 5.5",
+        "source_model_id": "anthropic/claude-opus-5-5",
+        "source_record_id": "opus",
+        "source_document_sha256": "70b9dac55e3ed0df37a87ad3c51e9e1d4804a1f40dd3145ea361ad4d9417289e",
+        "days_passed": 18,
+        "days_total": 71,
+        "companies_passed": 0,
+        "companies_total": 20,
+        "score_derivation": "Exact days_passed / days_total from the primary aggregate JSON; not the separately reported all-days company reward.",
+        "source_model_record": {
+          "id": "opus",
+          "label": "Opus 5.5",
+          "agent": "claude-code",
+          "model": "anthropic/claude-opus-5-5",
+          "reasoning_effort": "xhigh",
+          "days_passed": 18,
+          "days_total": 71,
+          "companies_passed": 0,
+          "companies_total": 20,
+          "cost_per_company_usd": 12.16,
+          "minutes_per_company": 32.8
+        },
+        "canonical_name_evidence": "Primary row label plus provider/model API identifier; only explicit product branding expanded."
+      }
+    },
+    {
+      "model": {
+        "id": "backoffice-v1-0-1-claude-sonnet-5-5-xhigh",
+        "name": "Claude Sonnet 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 0.09859154929577464,
+      "source_id": "backoffice-v1-0-1-aggregate",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "claude-code",
+        "split": "Same 20 companies / 71 working days; v1.0.1 unchanged default tasks and graders",
+        "tool_access": "Container network on; vendor web search and web fetch off; feedback shown and state kept",
+        "budget": "One ongoing session per company; one hour per simulated working day; source-reported reasoning effort retained"
+      },
+      "lineage": {
+        "source_model_name": "Sonnet 5.5",
+        "source_model_id": "anthropic/claude-sonnet-5-5",
+        "source_record_id": "sonnet",
+        "source_document_sha256": "70b9dac55e3ed0df37a87ad3c51e9e1d4804a1f40dd3145ea361ad4d9417289e",
+        "days_passed": 7,
+        "days_total": 71,
+        "companies_passed": 0,
+        "companies_total": 20,
+        "score_derivation": "Exact days_passed / days_total from the primary aggregate JSON; not the separately reported all-days company reward.",
+        "source_model_record": {
+          "id": "sonnet",
+          "label": "Sonnet 5.5",
+          "agent": "claude-code",
+          "model": "anthropic/claude-sonnet-5-5",
+          "reasoning_effort": "xhigh",
+          "days_passed": 7,
+          "days_total": 71,
+          "companies_passed": 0,
+          "companies_total": 20,
+          "cost_per_company_usd": 8.03,
+          "minutes_per_company": 39.4
+        },
+        "canonical_name_evidence": "Primary row label plus provider/model API identifier; only explicit product branding expanded."
+      }
+    },
+    {
+      "model": {
+        "id": "backoffice-v1-0-1-gpt-6-1-terra-xhigh",
+        "name": "GPT-6.1 Terra",
+        "provider": "OpenAI",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 0.04225352112676056,
+      "source_id": "backoffice-v1-0-1-aggregate",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "codex",
+        "split": "Same 20 companies / 71 working days; v1.0.1 unchanged default tasks and graders",
+        "tool_access": "Container network on; vendor web search and web fetch off; feedback shown and state kept",
+        "budget": "One ongoing session per company; one hour per simulated working day; source-reported reasoning effort retained"
+      },
+      "lineage": {
+        "source_model_name": "GPT-6.1 Terra",
+        "source_model_id": "openai/gpt-6.1-terra",
+        "source_record_id": "terra",
+        "source_document_sha256": "70b9dac55e3ed0df37a87ad3c51e9e1d4804a1f40dd3145ea361ad4d9417289e",
+        "days_passed": 3,
+        "days_total": 71,
+        "companies_passed": 0,
+        "companies_total": 20,
+        "score_derivation": "Exact days_passed / days_total from the primary aggregate JSON; not the separately reported all-days company reward.",
+        "source_model_record": {
+          "id": "terra",
+          "label": "GPT-6.1 Terra",
+          "agent": "codex",
+          "model": "openai/gpt-6.1-terra",
+          "reasoning_effort": "xhigh",
+          "days_passed": 3,
+          "days_total": 71,
+          "companies_passed": 0,
+          "companies_total": 20,
+          "cost_per_company_usd": 0.41,
+          "minutes_per_company": 5.9
+        },
+        "canonical_name_evidence": "Primary row label plus provider/model API identifier; only explicit product branding expanded."
+      }
+    },
+    {
+      "model": {
+        "id": "backoffice-v1-0-1-deepseek-v4-1-flash-1214-xhigh",
+        "name": "DeepSeek V4.1 Flash 1214",
+        "provider": "DeepSeek",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 0.04225352112676056,
+      "source_id": "backoffice-v1-0-1-aggregate",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "claude-code",
+        "split": "Same 20 companies / 71 working days; v1.0.1 unchanged default tasks and graders",
+        "tool_access": "Container network on; vendor web search and web fetch off; feedback shown and state kept",
+        "budget": "One ongoing session per company; one hour per simulated working day; source-reported reasoning effort retained"
+      },
+      "lineage": {
+        "source_model_name": "DeepSeek V4.1 Flash 1214",
+        "source_model_id": "deepseek/deepseek-flash",
+        "source_record_id": "deepseek",
+        "source_document_sha256": "70b9dac55e3ed0df37a87ad3c51e9e1d4804a1f40dd3145ea361ad4d9417289e",
+        "days_passed": 3,
+        "days_total": 71,
+        "companies_passed": 0,
+        "companies_total": 20,
+        "score_derivation": "Exact days_passed / days_total from the primary aggregate JSON; not the separately reported all-days company reward.",
+        "source_model_record": {
+          "id": "deepseek",
+          "label": "DeepSeek V4.1 Flash 1214",
+          "agent": "claude-code",
+          "model": "deepseek/deepseek-flash",
+          "reasoning_effort": "xhigh",
+          "days_passed": 3,
+          "days_total": 71,
+          "companies_passed": 0,
+          "companies_total": 20,
+          "cost_per_company_usd": 0.8,
+          "minutes_per_company": 25.8
+        },
+        "canonical_name_evidence": "Primary row label plus provider/model API identifier; only explicit product branding expanded."
+      }
+    },
+    {
+      "model": {
+        "id": "backoffice-v1-0-1-grok-4-7-xhigh",
+        "name": "Grok 4.7",
+        "provider": "xAI",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 0.04225352112676056,
+      "source_id": "backoffice-v1-0-1-aggregate",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "grok-build",
+        "split": "Same 20 companies / 71 working days; v1.0.1 unchanged default tasks and graders",
+        "tool_access": "Container network on; vendor web search and web fetch off; feedback shown and state kept",
+        "budget": "One ongoing session per company; one hour per simulated working day; source-reported reasoning effort retained"
+      },
+      "lineage": {
+        "source_model_name": "Grok 4.7",
+        "source_model_id": "xai/grok-4.7",
+        "source_record_id": "grok-4.7",
+        "source_document_sha256": "70b9dac55e3ed0df37a87ad3c51e9e1d4804a1f40dd3145ea361ad4d9417289e",
+        "days_passed": 3,
+        "days_total": 71,
+        "companies_passed": 0,
+        "companies_total": 20,
+        "score_derivation": "Exact days_passed / days_total from the primary aggregate JSON; not the separately reported all-days company reward.",
+        "source_model_record": {
+          "id": "grok-4.7",
+          "label": "Grok 4.7",
+          "agent": "grok-build",
+          "model": "xai/grok-4.7",
+          "reasoning_effort": "xhigh",
+          "days_passed": 3,
+          "days_total": 71,
+          "companies_passed": 0,
+          "companies_total": 20,
+          "cost_per_company_usd": 11.01,
+          "minutes_per_company": 70.3
+        },
+        "canonical_name_evidence": "Primary row label plus provider/model API identifier; only explicit product branding expanded."
+      }
+    },
+    {
+      "model": {
+        "id": "backoffice-v1-0-1-tencent-hy4-xhigh",
+        "name": "Tencent HY4",
+        "provider": "Tencent",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 0.028169014084507043,
+      "source_id": "backoffice-v1-0-1-aggregate",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "claude-code",
+        "split": "Same 20 companies / 71 working days; v1.0.1 unchanged default tasks and graders",
+        "tool_access": "Container network on; vendor web search and web fetch off; feedback shown and state kept",
+        "budget": "One ongoing session per company; one hour per simulated working day; source-reported reasoning effort retained"
+      },
+      "lineage": {
+        "source_model_name": "Tencent HY4",
+        "source_model_id": "tencent/hy4",
+        "source_record_id": "hy4",
+        "source_document_sha256": "70b9dac55e3ed0df37a87ad3c51e9e1d4804a1f40dd3145ea361ad4d9417289e",
+        "days_passed": 2,
+        "days_total": 71,
+        "companies_passed": 0,
+        "companies_total": 20,
+        "score_derivation": "Exact days_passed / days_total from the primary aggregate JSON; not the separately reported all-days company reward.",
+        "source_model_record": {
+          "id": "hy4",
+          "label": "Tencent HY4",
+          "agent": "claude-code",
+          "model": "tencent/hy4",
+          "reasoning_effort": "xhigh",
+          "days_passed": 2,
+          "days_total": 71,
+          "companies_passed": 0,
+          "companies_total": 20,
+          "cost_per_company_usd": 1.24,
+          "minutes_per_company": 54.1
+        },
+        "canonical_name_evidence": "Primary row label plus provider/model API identifier; only explicit product branding expanded."
+      }
+    },
+    {
+      "model": {
+        "id": "backoffice-v1-0-1-minimax-m4-xhigh",
+        "name": "MiniMax M4",
+        "provider": "MiniMax",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 0.014084507042253521,
+      "source_id": "backoffice-v1-0-1-aggregate",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "claude-code",
+        "split": "Same 20 companies / 71 working days; v1.0.1 unchanged default tasks and graders",
+        "tool_access": "Container network on; vendor web search and web fetch off; feedback shown and state kept",
+        "budget": "One ongoing session per company; one hour per simulated working day; source-reported reasoning effort retained"
+      },
+      "lineage": {
+        "source_model_name": "MiniMax M4",
+        "source_model_id": "minimax/minimax-m4",
+        "source_record_id": "minimax-m4",
+        "source_document_sha256": "70b9dac55e3ed0df37a87ad3c51e9e1d4804a1f40dd3145ea361ad4d9417289e",
+        "days_passed": 1,
+        "days_total": 71,
+        "companies_passed": 0,
+        "companies_total": 20,
+        "score_derivation": "Exact days_passed / days_total from the primary aggregate JSON; not the separately reported all-days company reward.",
+        "source_model_record": {
+          "id": "minimax-m4",
+          "label": "MiniMax M4",
+          "agent": "claude-code",
+          "model": "minimax/minimax-m4",
+          "reasoning_effort": "xhigh",
+          "days_passed": 1,
+          "days_total": 71,
+          "companies_passed": 0,
+          "companies_total": 20,
+          "cost_per_company_usd": 3.41,
+          "minutes_per_company": 86.3
+        },
+        "canonical_name_evidence": "Primary row label plus provider/model API identifier; only explicit product branding expanded."
+      }
+    },
+    {
+      "model": {
+        "id": "backoffice-v1-0-1-qwen4-max-xhigh",
+        "name": "Qwen4 Max",
+        "provider": "Alibaba",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 0.014084507042253521,
+      "source_id": "backoffice-v1-0-1-aggregate",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "claude-code",
+        "split": "Same 20 companies / 71 working days; v1.0.1 unchanged default tasks and graders",
+        "tool_access": "Container network on; vendor web search and web fetch off; feedback shown and state kept",
+        "budget": "One ongoing session per company; one hour per simulated working day; source-reported reasoning effort retained"
+      },
+      "lineage": {
+        "source_model_name": "Qwen4 Max",
+        "source_model_id": "qwen/qwen4-max",
+        "source_record_id": "qwen4-max",
+        "source_document_sha256": "70b9dac55e3ed0df37a87ad3c51e9e1d4804a1f40dd3145ea361ad4d9417289e",
+        "days_passed": 1,
+        "days_total": 71,
+        "companies_passed": 0,
+        "companies_total": 20,
+        "score_derivation": "Exact days_passed / days_total from the primary aggregate JSON; not the separately reported all-days company reward.",
+        "source_model_record": {
+          "id": "qwen4-max",
+          "label": "Qwen4 Max",
+          "agent": "claude-code",
+          "model": "qwen/qwen4-max",
+          "reasoning_effort": "xhigh",
+          "days_passed": 1,
+          "days_total": 71,
+          "companies_passed": 0,
+          "companies_total": 20,
+          "cost_per_company_usd": 4.45,
+          "minutes_per_company": 74.0
+        },
+        "canonical_name_evidence": "Primary row label plus provider/model API identifier; only explicit product branding expanded."
+      }
+    },
+    {
+      "model": {
+        "id": "backoffice-v1-0-1-kimi-k3-1-pro-xhigh",
+        "name": "Kimi K3.1 Pro",
+        "provider": "Moonshot AI",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 0.014084507042253521,
+      "source_id": "backoffice-v1-0-1-aggregate",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "claude-code",
+        "split": "Same 20 companies / 71 working days; v1.0.1 unchanged default tasks and graders",
+        "tool_access": "Container network on; vendor web search and web fetch off; feedback shown and state kept",
+        "budget": "One ongoing session per company; one hour per simulated working day; source-reported reasoning effort retained"
+      },
+      "lineage": {
+        "source_model_name": "Kimi K3.1 Pro",
+        "source_model_id": "moonshotai/kimi-k3.1-pro",
+        "source_record_id": "kimi-k3.1-pro",
+        "source_document_sha256": "70b9dac55e3ed0df37a87ad3c51e9e1d4804a1f40dd3145ea361ad4d9417289e",
+        "days_passed": 1,
+        "days_total": 71,
+        "companies_passed": 0,
+        "companies_total": 20,
+        "score_derivation": "Exact days_passed / days_total from the primary aggregate JSON; not the separately reported all-days company reward.",
+        "source_model_record": {
+          "id": "kimi-k3.1-pro",
+          "label": "Kimi K3.1 Pro",
+          "agent": "claude-code",
+          "model": "moonshotai/kimi-k3.1-pro",
+          "reasoning_effort": "xhigh",
+          "days_passed": 1,
+          "days_total": 71,
+          "companies_passed": 0,
+          "companies_total": 20,
+          "cost_per_company_usd": 9.4,
+          "minutes_per_company": 50.9
+        },
+        "canonical_name_evidence": "Primary row label plus provider/model API identifier; only explicit product branding expanded."
+      }
+    },
+    {
+      "model": {
+        "id": "backoffice-v1-0-1-muse-ember-1-1-xhigh",
+        "name": "Muse Ember 1.1",
+        "provider": "Meta",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 0.0,
+      "source_id": "backoffice-v1-0-1-aggregate",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "muse-code",
+        "split": "Same 20 companies / 71 working days; v1.0.1 unchanged default tasks and graders",
+        "tool_access": "Container network on; vendor web search and web fetch off; feedback shown and state kept",
+        "budget": "One ongoing session per company; one hour per simulated working day; source-reported reasoning effort retained"
+      },
+      "lineage": {
+        "source_model_name": "Muse Ember 1.1",
+        "source_model_id": "meta/muse-ember-1.1",
+        "source_record_id": "muse-ember-1.1",
+        "source_document_sha256": "70b9dac55e3ed0df37a87ad3c51e9e1d4804a1f40dd3145ea361ad4d9417289e",
+        "days_passed": 0,
+        "days_total": 71,
+        "companies_passed": 0,
+        "companies_total": 20,
+        "score_derivation": "Exact days_passed / days_total from the primary aggregate JSON; not the separately reported all-days company reward.",
+        "source_model_record": {
+          "id": "muse-ember-1.1",
+          "label": "Muse Ember 1.1",
+          "agent": "muse-code",
+          "model": "meta/muse-ember-1.1",
+          "reasoning_effort": "xhigh",
+          "days_passed": 0,
+          "days_total": 71,
+          "companies_passed": 0,
+          "companies_total": 20,
+          "cost_per_company_usd": 0.11,
+          "minutes_per_company": 10.0
+        },
+        "canonical_name_evidence": "Primary row label plus provider/model API identifier; only explicit product branding expanded."
+      }
+    },
+    {
+      "model": {
+        "id": "backoffice-v1-0-1-gpt-6-luna-xhigh",
+        "name": "GPT-6 Luna",
+        "provider": "OpenAI",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 0.0,
+      "source_id": "backoffice-v1-0-1-aggregate",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "codex",
+        "split": "Same 20 companies / 71 working days; v1.0.1 unchanged default tasks and graders",
+        "tool_access": "Container network on; vendor web search and web fetch off; feedback shown and state kept",
+        "budget": "One ongoing session per company; one hour per simulated working day; source-reported reasoning effort retained"
+      },
+      "lineage": {
+        "source_model_name": "Luna 6",
+        "source_model_id": "openai/gpt-6-luna",
+        "source_record_id": "luna",
+        "source_document_sha256": "70b9dac55e3ed0df37a87ad3c51e9e1d4804a1f40dd3145ea361ad4d9417289e",
+        "days_passed": 0,
+        "days_total": 71,
+        "companies_passed": 0,
+        "companies_total": 20,
+        "score_derivation": "Exact days_passed / days_total from the primary aggregate JSON; not the separately reported all-days company reward.",
+        "source_model_record": {
+          "id": "luna",
+          "label": "Luna 6",
+          "agent": "codex",
+          "model": "openai/gpt-6-luna",
+          "reasoning_effort": "xhigh",
+          "days_passed": 0,
+          "days_total": 71,
+          "companies_passed": 0,
+          "companies_total": 20,
+          "cost_per_company_usd": 0.38,
+          "minutes_per_company": 85.9
+        },
+        "canonical_name_evidence": "Primary row label plus provider/model API identifier; only explicit product branding expanded."
+      }
+    },
+    {
+      "model": {
+        "id": "backoffice-v1-0-1-mimo-v2-6-pro-xhigh",
+        "name": "MiMo V2.6 Pro",
+        "provider": "Xiaomi",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 0.0,
+      "source_id": "backoffice-v1-0-1-aggregate",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "claude-code",
+        "split": "Same 20 companies / 71 working days; v1.0.1 unchanged default tasks and graders",
+        "tool_access": "Container network on; vendor web search and web fetch off; feedback shown and state kept",
+        "budget": "One ongoing session per company; one hour per simulated working day; source-reported reasoning effort retained"
+      },
+      "lineage": {
+        "source_model_name": "MiMo V2.6 Pro",
+        "source_model_id": "xiaomi/mimo-v2.6-pro",
+        "source_record_id": "mimo-v2.6-pro",
+        "source_document_sha256": "70b9dac55e3ed0df37a87ad3c51e9e1d4804a1f40dd3145ea361ad4d9417289e",
+        "days_passed": 0,
+        "days_total": 71,
+        "companies_passed": 0,
+        "companies_total": 20,
+        "score_derivation": "Exact days_passed / days_total from the primary aggregate JSON; not the separately reported all-days company reward.",
+        "source_model_record": {
+          "id": "mimo-v2.6-pro",
+          "label": "MiMo V2.6 Pro",
+          "agent": "claude-code",
+          "model": "xiaomi/mimo-v2.6-pro",
+          "reasoning_effort": "xhigh",
+          "days_passed": 0,
+          "days_total": 71,
+          "companies_passed": 0,
+          "companies_total": 20,
+          "cost_per_company_usd": 0.89,
+          "minutes_per_company": 118.7
+        },
+        "canonical_name_evidence": "Primary row label plus provider/model API identifier; only explicit product branding expanded."
+      }
+    },
+    {
+      "model": {
+        "id": "backoffice-v1-0-1-claude-haiku-5-5-xhigh",
+        "name": "Claude Haiku 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 0.0,
+      "source_id": "backoffice-v1-0-1-aggregate",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "claude-code",
+        "split": "Same 20 companies / 71 working days; v1.0.1 unchanged default tasks and graders",
+        "tool_access": "Container network on; vendor web search and web fetch off; feedback shown and state kept",
+        "budget": "One ongoing session per company; one hour per simulated working day; source-reported reasoning effort retained"
+      },
+      "lineage": {
+        "source_model_name": "Haiku 5.5",
+        "source_model_id": "anthropic/claude-haiku-5-5",
+        "source_record_id": "haiku",
+        "source_document_sha256": "70b9dac55e3ed0df37a87ad3c51e9e1d4804a1f40dd3145ea361ad4d9417289e",
+        "days_passed": 0,
+        "days_total": 71,
+        "companies_passed": 0,
+        "companies_total": 20,
+        "score_derivation": "Exact days_passed / days_total from the primary aggregate JSON; not the separately reported all-days company reward.",
+        "source_model_record": {
+          "id": "haiku",
+          "label": "Haiku 5.5",
+          "agent": "claude-code",
+          "model": "anthropic/claude-haiku-5-5",
+          "reasoning_effort": "xhigh",
+          "days_passed": 0,
+          "days_total": 71,
+          "companies_passed": 0,
+          "companies_total": 20,
+          "cost_per_company_usd": 3.04,
+          "minutes_per_company": 34.1
+        },
+        "canonical_name_evidence": "Primary row label plus provider/model API identifier; only explicit product branding expanded."
+      }
+    },
+    {
+      "model": {
+        "id": "backoffice-v1-0-1-glm-5-4-xhigh",
+        "name": "GLM 5.4",
+        "provider": "Z.ai",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 0.0,
+      "source_id": "backoffice-v1-0-1-aggregate",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "claude-code",
+        "split": "Same 20 companies / 71 working days; v1.0.1 unchanged default tasks and graders",
+        "tool_access": "Container network on; vendor web search and web fetch off; feedback shown and state kept",
+        "budget": "One ongoing session per company; one hour per simulated working day; source-reported reasoning effort retained"
+      },
+      "lineage": {
+        "source_model_name": "GLM 5.4",
+        "source_model_id": "z-ai/glm-5.4",
+        "source_record_id": "glm-5.4",
+        "source_document_sha256": "70b9dac55e3ed0df37a87ad3c51e9e1d4804a1f40dd3145ea361ad4d9417289e",
+        "days_passed": 0,
+        "days_total": 71,
+        "companies_passed": 0,
+        "companies_total": 20,
+        "score_derivation": "Exact days_passed / days_total from the primary aggregate JSON; not the separately reported all-days company reward.",
+        "source_model_record": {
+          "id": "glm-5.4",
+          "label": "GLM 5.4",
+          "agent": "claude-code",
+          "model": "z-ai/glm-5.4",
+          "reasoning_effort": "xhigh",
+          "days_passed": 0,
+          "days_total": 71,
+          "companies_passed": 0,
+          "companies_total": 20,
+          "cost_per_company_usd": 5.67,
+          "minutes_per_company": 47.3
+        },
+        "canonical_name_evidence": "Primary row label plus provider/model API identifier; only explicit product branding expanded."
+      }
+    }
+  ],
+  "collection_notes": [
+    "The current aggregate JSON has 23 rows; the v1.0.1 README update prose says 22. All actual aggregate rows are retained.",
+    "Source-published xhigh effort applies except Carbon high; it is not inferred from another benchmark.",
+    "Source harnesses differ by provider and are explicitly preserved per observation.",
+    "v1.0.1 changes the network-access hint and refreshes runs while preserving documents, records, graders and answer keys; only the current default table is used.",
+    "DeepSeek is explicitly labeled V4.1 Flash 1214 by the publisher although its requested API route is deepseek/deepseek-flash. Exact label and API route are both retained.",
+    "Fable/Opus/Sol/Astra branding is expanded only where source provider/model identifier proves the exact release.",
+    "No task data, hidden answers, examples, model traces or benchmark execution are imported."
+  ]
+}

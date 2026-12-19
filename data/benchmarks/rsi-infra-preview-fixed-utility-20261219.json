@@ -1,0 +1,222 @@
+{
+  "schema_version": 1,
+  "id": "rsi-infra-preview-fixed-utility-20261219",
+  "family_id": "rsi-infra-bench",
+  "name": "RSI-Infra Bench Preview — anchored utility",
+  "version": "Current8-workload20-entry author board retrieved2026-12-19",
+  "description": "Native cohort-fitted score over eight training optimization workloads. Source anchors Opus5.5at40andKimi3.1Proat10. Fixed logistic utility center25andscale15uses only that declared midpoint and half-span, chosen before optimization. It is declared utility, not probability or accuracy.",
+  "category": "AI infrastructure research",
+  "homepage": "https://ai4ai-for-anything.github.io/blog/rsi-infra-bench/leaderboard/index.html",
+  "status": "collected",
+  "metric": {
+    "name": "source cohort-fitted score; fixed anchored logistic utility",
+    "unit": "source index points",
+    "higher_is_better": true,
+    "min": null,
+    "max": null,
+    "normalization": {
+      "kind": "fixed_logistic",
+      "center": 25,
+      "scale": 15
+    }
+  },
+  "activity": {
+    "date": null,
+    "evidence_url": "https://ai4ai-for-anything.github.io/blog/rsi-infra-bench/leaderboard/index.html",
+    "kind": "current_primary_aggregate_table_verified"
+  },
+  "sources": [
+    {
+      "id": "rsi-infra-primary",
+      "url": "https://ai4ai-for-anything.github.io/blog/rsi-infra-bench/leaderboard/index.html",
+      "retrieved_at": "2026-12-19T07:02:08.862880+00:00",
+      "license": "unknown; public aggregate score metadata",
+      "source_sha256": "cfa5af44a7f54fb0a4feac8bab31aa3f600a8aa916a31fcfdb1f6b8bbc9e62d4",
+      "retrieved_bytes": 2061,
+      "attribution": "Source: ai4ai-for-anything.github.io"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "rsi-infra-preview-fixed-utility-20261219-gemini-4-neon-undisclosed",
+        "name": "Gemini 4 Neon",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 43.32,
+      "source_id": "rsi-infra-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Antigravity CLI",
+        "split": "Same8training workloads",
+        "tool_access": "Publisher native tools; see primary methodology",
+        "budget": "10hours/task;source-native context limits and undisclosed effort",
+        "serving_fallback": "undisclosed"
+      },
+      "source_configuration": {
+        "checkpoint": "Gemini 4 Neon",
+        "effort": "undisclosed",
+        "origin": "Native benchmark publisher",
+        "source_native_protocol": true
+      },
+      "source_model_name": "Gemini 4 Neon"
+    },
+    {
+      "model": {
+        "id": "rsi-infra-preview-fixed-utility-20261219-claude-opus-5-5-undisclosed",
+        "name": "Claude Opus 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 40.0,
+      "source_id": "rsi-infra-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Claude Code",
+        "split": "Same8training workloads",
+        "tool_access": "Publisher native tools; see primary methodology",
+        "budget": "10hours/task;source-native context limits and undisclosed effort",
+        "serving_fallback": "undisclosed"
+      },
+      "source_configuration": {
+        "checkpoint": "Claude Opus 5.5",
+        "effort": "undisclosed",
+        "origin": "Native benchmark publisher",
+        "source_native_protocol": true
+      },
+      "source_model_name": "Claude Opus 5.5"
+    },
+    {
+      "model": {
+        "id": "rsi-infra-preview-fixed-utility-20261219-gpt-6-3-astra-undisclosed",
+        "name": "GPT-6.3 Astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 35.06,
+      "source_id": "rsi-infra-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Codex",
+        "split": "Same8training workloads",
+        "tool_access": "Publisher native tools; see primary methodology",
+        "budget": "10hours/task;source-native context limits and undisclosed effort",
+        "serving_fallback": "undisclosed"
+      },
+      "source_configuration": {
+        "checkpoint": "GPT-6.3 Astra",
+        "effort": "undisclosed",
+        "origin": "Native benchmark publisher",
+        "source_native_protocol": true
+      },
+      "source_model_name": "GPT-6.3 Astra"
+    },
+    {
+      "model": {
+        "id": "rsi-infra-preview-fixed-utility-20261219-gemini-4-carbon-undisclosed",
+        "name": "Gemini 4 Carbon",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 31.9,
+      "source_id": "rsi-infra-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Antigravity CLI",
+        "split": "Same8training workloads",
+        "tool_access": "Publisher native tools; see primary methodology",
+        "budget": "10hours/task;source-native context limits and undisclosed effort",
+        "serving_fallback": "undisclosed"
+      },
+      "source_configuration": {
+        "checkpoint": "Gemini 4 Carbon",
+        "effort": "undisclosed",
+        "origin": "Native benchmark publisher",
+        "source_native_protocol": true
+      },
+      "source_model_name": "Gemini 4 Carbon"
+    },
+    {
+      "model": {
+        "id": "rsi-infra-preview-fixed-utility-20261219-deepseek-v4-1-flash-1214-undisclosed",
+        "name": "DeepSeek V4.1 Flash-1214",
+        "provider": "DeepSeek",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 25.94,
+      "source_id": "rsi-infra-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Codex",
+        "split": "Same8training workloads",
+        "tool_access": "Publisher native tools; see primary methodology",
+        "budget": "10hours/task;source-native context limits and undisclosed effort",
+        "serving_fallback": "undisclosed"
+      },
+      "source_configuration": {
+        "checkpoint": "DeepSeek V4.1 Flash-1214",
+        "effort": "undisclosed",
+        "origin": "Native benchmark publisher",
+        "source_native_protocol": true
+      },
+      "source_model_name": "DeepSeek V4.1 Flash-1214"
+    },
+    {
+      "model": {
+        "id": "rsi-infra-preview-fixed-utility-20261219-gpt-6-2-sol-undisclosed",
+        "name": "GPT-6.2 Sol",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 22.11,
+      "source_id": "rsi-infra-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Codex",
+        "split": "Same8training workloads",
+        "tool_access": "Publisher native tools; see primary methodology",
+        "budget": "10hours/task;source-native context limits and undisclosed effort",
+        "serving_fallback": "undisclosed"
+      },
+      "source_configuration": {
+        "checkpoint": "GPT-6.2 Sol",
+        "effort": "undisclosed",
+        "origin": "Native benchmark publisher",
+        "source_native_protocol": true
+      },
+      "source_model_name": "GPT-6.2 Sol"
+    },
+    {
+      "model": {
+        "id": "rsi-infra-preview-fixed-utility-20261219-kimi-k3-1-pro-undisclosed",
+        "name": "Kimi k3.1-pro",
+        "provider": "Moonshot AI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 10.0,
+      "source_id": "rsi-infra-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Claude Code",
+        "split": "Same8training workloads",
+        "tool_access": "Publisher native tools; see primary methodology",
+        "budget": "10hours/task;source-native context limits and undisclosed effort",
+        "serving_fallback": "undisclosed"
+      },
+      "source_configuration": {
+        "checkpoint": "Kimi k3.1-pro",
+        "effort": "undisclosed",
+        "origin": "Native benchmark publisher",
+        "source_native_protocol": true
+      },
+      "source_model_name": "Kimi k3.1-pro"
+    }
+  ],
+  "coverage_notes": [
+    "Seven exact defaults; Fable5.2absent.",
+    "Utility parameters derive solely from fixed source calibration anchors10and40. They are not fitted to observed extrema, a target ranking or selected scores.",
+    "Source refits its index when models join. Comparisons apply to this frozen snapshot.",
+    "The overall score and eight workloads count as one family; no task/source duplication."
+  ]
+}

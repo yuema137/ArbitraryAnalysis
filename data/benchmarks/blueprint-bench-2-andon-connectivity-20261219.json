@@ -1,0 +1,321 @@
+{
+  "schema_version": 1,
+  "id": "blueprint-bench-2-andon-connectivity-20261219",
+  "family_id": "blueprint-bench-2",
+  "name": "Blueprint-Bench 2 — connectivity similarity (Andon Labs)",
+  "version": "Blueprint-Bench 2 (released May 2026); leaderboard snapshot 2026-12-19",
+  "description": "Blueprint-Bench 2 by Andon Labs: an agent processes 50 apartments sequentially, examining about 20 interior photographs per apartment, and must output a 2D floor plan (rooms, doorways, relative sizes), keeping a persistent notepad across apartments. Plans are scored by comparing their connectivity graph against ground truth (Jaccard 50%, degree 20%, density 10%, room count 10%, door count 5%, orientation 5%, matched under D4 symmetry), normalized so the random baseline is 0 and a perfect plan is 1. Values are the official leaderboard scores; rows marked ** are at or below the random baseline and published as 0.000. The human baseline (12-apartment subset) is not imported. Reasoning effort is not disclosed. Kimi K3 is not Kimi K3.1 Pro and is kept separately; Gemini 4 Neon, Kimi K3.1 Pro and DeepSeek V4.1 Flash 1214 are absent.",
+  "category": "Spatial reasoning / vision",
+  "homepage": "https://andonlabs.com/evals/blueprint-bench-2",
+  "status": "collected",
+  "metric": {
+    "name": "Connectivity similarity score (random baseline = 0, perfect = 1)",
+    "unit": "normalized score",
+    "higher_is_better": true,
+    "min": 0,
+    "max": 1
+  },
+  "activity": {
+    "date": null,
+    "evidence_url": "https://andonlabs.com/evals/blueprint-bench-2",
+    "kind": "current_official_board_no_dated_activity_found"
+  },
+  "sources": [
+    {
+      "id": "andon-blueprint-bench-2",
+      "url": "https://andonlabs.com/evals/blueprint-bench-2",
+      "retrieved_at": "2026-12-19T21:01:54+00:00",
+      "license": "unknown; no terms found (andonlabs.com has no terms page; /terms returns 404; privacy policy only)",
+      "source_sha256": "566e924928f81667f22d1cd54b2d1d8a489a92c2d280ba9de007db919070b419",
+      "retrieved_bytes": 110541,
+      "attribution": "Source: andonlabs.com (Andon Labs, Blueprint-Bench 2)"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "andon-bp2-gpt-6-2-astra",
+        "name": "GPT-6.2 Astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "source_model_name": "GPT-6.2 Astra",
+      "value": 0.614,
+      "source_id": "andon-blueprint-bench-2",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Andon Labs Blueprint-Bench 2 agent harness with persistent cross-apartment notepad",
+        "split": "50 apartments, ~20 interior photos each",
+        "tool_access": "Image inputs plus persistent notepad; structured floor-plan output",
+        "budget": "Reasoning effort not disclosed by source"
+      },
+      "source_rank": "1"
+    },
+    {
+      "model": {
+        "id": "gpt-6-3-astra-undisclosed-andon-bp2",
+        "name": "GPT-6.3 Astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "source_model_name": "GPT-6.3 Astra",
+      "value": 0.612,
+      "source_id": "andon-blueprint-bench-2",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Andon Labs Blueprint-Bench 2 agent harness with persistent cross-apartment notepad",
+        "split": "50 apartments, ~20 interior photos each",
+        "tool_access": "Image inputs plus persistent notepad; structured floor-plan output",
+        "budget": "Reasoning effort not disclosed by source"
+      },
+      "source_rank": "2"
+    },
+    {
+      "model": {
+        "id": "gemini-4-carbon-undisclosed-andon-bp2",
+        "name": "Gemini 4 Carbon",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "source_model_name": "Gemini 4 Carbon",
+      "value": 0.586,
+      "source_id": "andon-blueprint-bench-2",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Andon Labs Blueprint-Bench 2 agent harness with persistent cross-apartment notepad",
+        "split": "50 apartments, ~20 interior photos each",
+        "tool_access": "Image inputs plus persistent notepad; structured floor-plan output",
+        "budget": "Reasoning effort not disclosed by source"
+      },
+      "source_rank": "T3"
+    },
+    {
+      "model": {
+        "id": "gpt-6-2-sol-undisclosed-andon-bp2",
+        "name": "GPT-6.2 Sol",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "source_model_name": "GPT-6.2 Sol",
+      "value": 0.57,
+      "source_id": "andon-blueprint-bench-2",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Andon Labs Blueprint-Bench 2 agent harness with persistent cross-apartment notepad",
+        "split": "50 apartments, ~20 interior photos each",
+        "tool_access": "Image inputs plus persistent notepad; structured floor-plan output",
+        "budget": "Reasoning effort not disclosed by source"
+      },
+      "source_rank": "5"
+    },
+    {
+      "model": {
+        "id": "claude-fable-5-2-undisclosed-andon-bp2",
+        "name": "Claude Fable 5.2",
+        "provider": "Anthropic",
+        "reasoning_effort": "undisclosed"
+      },
+      "source_model_name": "Claude Fable 5.2",
+      "value": 0.566,
+      "source_id": "andon-blueprint-bench-2",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Andon Labs Blueprint-Bench 2 agent harness with persistent cross-apartment notepad",
+        "split": "50 apartments, ~20 interior photos each",
+        "tool_access": "Image inputs plus persistent notepad; structured floor-plan output",
+        "budget": "Reasoning effort not disclosed by source"
+      },
+      "source_rank": "6"
+    },
+    {
+      "model": {
+        "id": "andon-bp2-gemini-4-argon",
+        "name": "Gemini 4 Argon",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "source_model_name": "Gemini 4 Argon",
+      "value": 0.544,
+      "source_id": "andon-blueprint-bench-2",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Andon Labs Blueprint-Bench 2 agent harness with persistent cross-apartment notepad",
+        "split": "50 apartments, ~20 interior photos each",
+        "tool_access": "Image inputs plus persistent notepad; structured floor-plan output",
+        "budget": "Reasoning effort not disclosed by source"
+      },
+      "source_rank": "7"
+    },
+    {
+      "model": {
+        "id": "claude-opus-5-5-undisclosed-andon-bp2",
+        "name": "Claude Opus 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "undisclosed"
+      },
+      "source_model_name": "Claude Opus 5.5",
+      "value": 0.512,
+      "source_id": "andon-blueprint-bench-2",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Andon Labs Blueprint-Bench 2 agent harness with persistent cross-apartment notepad",
+        "split": "50 apartments, ~20 interior photos each",
+        "tool_access": "Image inputs plus persistent notepad; structured floor-plan output",
+        "budget": "Reasoning effort not disclosed by source"
+      },
+      "source_rank": "8"
+    },
+    {
+      "model": {
+        "id": "gpt-6-1-terra-undisclosed-andon-bp2",
+        "name": "GPT-6.1 Terra",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "source_model_name": "GPT-6.1 Terra",
+      "value": 0.421,
+      "source_id": "andon-blueprint-bench-2",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Andon Labs Blueprint-Bench 2 agent harness with persistent cross-apartment notepad",
+        "split": "50 apartments, ~20 interior photos each",
+        "tool_access": "Image inputs plus persistent notepad; structured floor-plan output",
+        "budget": "Reasoning effort not disclosed by source"
+      },
+      "source_rank": "11"
+    },
+    {
+      "model": {
+        "id": "claude-sonnet-5-5-undisclosed-andon-bp2",
+        "name": "Claude Sonnet 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "undisclosed"
+      },
+      "source_model_name": "Claude Sonnet 5.5",
+      "value": 0.393,
+      "source_id": "andon-blueprint-bench-2",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Andon Labs Blueprint-Bench 2 agent harness with persistent cross-apartment notepad",
+        "split": "50 apartments, ~20 interior photos each",
+        "tool_access": "Image inputs plus persistent notepad; structured floor-plan output",
+        "budget": "Reasoning effort not disclosed by source"
+      },
+      "source_rank": "13"
+    },
+    {
+      "model": {
+        "id": "andon-bp2-gemini-3-8-flash",
+        "name": "Gemini 3.8 Flash",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "source_model_name": "Gemini 3.8 Flash",
+      "value": 0.386,
+      "source_id": "andon-blueprint-bench-2",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Andon Labs Blueprint-Bench 2 agent harness with persistent cross-apartment notepad",
+        "split": "50 apartments, ~20 interior photos each",
+        "tool_access": "Image inputs plus persistent notepad; structured floor-plan output",
+        "budget": "Reasoning effort not disclosed by source"
+      },
+      "source_rank": "T14"
+    },
+    {
+      "model": {
+        "id": "glm-5-4-undisclosed-andon-bp2",
+        "name": "GLM-5.4",
+        "provider": "Z.ai",
+        "reasoning_effort": "undisclosed"
+      },
+      "source_model_name": "GLM-5.4",
+      "value": 0.369,
+      "source_id": "andon-blueprint-bench-2",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Andon Labs Blueprint-Bench 2 agent harness with persistent cross-apartment notepad",
+        "split": "50 apartments, ~20 interior photos each",
+        "tool_access": "Image inputs plus persistent notepad; structured floor-plan output",
+        "budget": "Reasoning effort not disclosed by source"
+      },
+      "source_rank": "T16"
+    },
+    {
+      "model": {
+        "id": "claude-haiku-5-5-undisclosed-andon-bp2",
+        "name": "Claude Haiku 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "undisclosed"
+      },
+      "source_model_name": "Claude Haiku 5.5",
+      "value": 0.33,
+      "source_id": "andon-blueprint-bench-2",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Andon Labs Blueprint-Bench 2 agent harness with persistent cross-apartment notepad",
+        "split": "50 apartments, ~20 interior photos each",
+        "tool_access": "Image inputs plus persistent notepad; structured floor-plan output",
+        "budget": "Reasoning effort not disclosed by source"
+      },
+      "source_rank": "22"
+    },
+    {
+      "model": {
+        "id": "grok-4-7-undisclosed-andon-bp2",
+        "name": "Grok 4.7",
+        "provider": "SpaceXAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "source_model_name": "Grok 4.7",
+      "value": 0.325,
+      "source_id": "andon-blueprint-bench-2",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Andon Labs Blueprint-Bench 2 agent harness with persistent cross-apartment notepad",
+        "split": "50 apartments, ~20 interior photos each",
+        "tool_access": "Image inputs plus persistent notepad; structured floor-plan output",
+        "budget": "Reasoning effort not disclosed by source"
+      },
+      "source_rank": "23"
+    },
+    {
+      "model": {
+        "id": "muse-wonder-undisclosed-andon-bp2",
+        "name": "Muse Wonder",
+        "provider": "Meta",
+        "reasoning_effort": "undisclosed"
+      },
+      "source_model_name": "Muse Wonder",
+      "value": 0.317,
+      "source_id": "andon-blueprint-bench-2",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Andon Labs Blueprint-Bench 2 agent harness with persistent cross-apartment notepad",
+        "split": "50 apartments, ~20 interior photos each",
+        "tool_access": "Image inputs plus persistent notepad; structured floor-plan output",
+        "budget": "Reasoning effort not disclosed by source"
+      },
+      "source_rank": "24"
+    },
+    {
+      "model": {
+        "id": "gpt-6-luna-undisclosed-andon-bp2",
+        "name": "GPT-6 Luna",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "source_model_name": "GPT-6 Luna",
+      "value": 0.312,
+      "source_id": "andon-blueprint-bench-2",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Andon Labs Blueprint-Bench 2 agent harness with persistent cross-apartment notepad",
+        "split": "50 apartments, ~20 interior photos each",
+        "tool_access": "Image inputs plus persistent notepad; structured floor-plan output",
+        "budget": "Reasoning effort not disclosed by source"
+      },
+      "source_rank": "T25"
+    }
+  ]
+}

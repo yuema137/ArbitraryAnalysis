@@ -1,0 +1,630 @@
+{
+  "schema_version": 1,
+  "id": "cursorbench-4-1",
+  "family_id": "cursorbench",
+  "name": "CursorBench 4.1",
+  "version": "4.1",
+  "description": "Official CursorBench 4.1 leaderboard: ambiguous, multi-file tasks drawn from real Cursor sessions. Source reports model effort, score, cost, tokens and steps. The v4.1 changelog modifies instruction-following problems and increases the agent time limit. Scores are collected as published, without inferring an undisclosed harness version or evaluation date. Only the eight default models' published figures are cited here, with credit; see the source for the full leaderboard.",
+  "category": "Software engineering",
+  "homepage": "https://cursor.com/cursorbench",
+  "status": "collected",
+  "metric": {
+    "name": "CursorBench score",
+    "unit": "percentage_points",
+    "higher_is_better": true,
+    "min": 0,
+    "max": 100
+  },
+  "activity": {
+    "date": "2026-11-18",
+    "evidence_url": "https://cursor.com/cursorbench",
+    "kind": "task_version_update"
+  },
+  "sources": [
+    {
+      "id": "cursorbench-4-1-official",
+      "url": "https://cursor.com/cursorbench",
+      "retrieved_at": "2026-12-19T04:51:42.899824+00:00",
+      "license": "Quoted figures only. Terms restrict reproducing or creating derivative works of the Service; only a few published figures are cited with credit.",
+      "source_sha256": "c10cf1c5735a13af34b44b06fa924b24b5192489df83490c2ea25cb8b939d08b",
+      "retrieved_bytes": 10785,
+      "attribution": "Source: cursor.com"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "gpt-6-3-astra",
+        "name": "GPT-6.3 Astra (max)",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "GPT-6.3 Astra Max",
+      "value": 67.7,
+      "source_id": "cursorbench-4-1-official",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "undisclosed",
+        "split": "CursorBench 4.1 official task set",
+        "tool_access": "undisclosed",
+        "budget": "undisclosed; source changelog states agent time limit increased for v4.1"
+      },
+      "source_rank": 1,
+      "reported_cost_usd_per_task": 11.36,
+      "reported_tokens_per_task": 57249,
+      "reported_steps_per_task": 86
+    },
+    {
+      "model": {
+        "id": "gemini-4-neon",
+        "name": "Gemini 4 Neon (xhigh)",
+        "provider": "Google",
+        "reasoning_effort": "xhigh"
+      },
+      "source_model_name": "Gemini Neon Extra High",
+      "value": 65.4,
+      "source_id": "cursorbench-4-1-official",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "undisclosed",
+        "split": "CursorBench 4.1 official task set",
+        "tool_access": "undisclosed",
+        "budget": "undisclosed; source changelog states agent time limit increased for v4.1"
+      },
+      "source_rank": 2,
+      "reported_cost_usd_per_task": 10.67,
+      "reported_tokens_per_task": 136273,
+      "reported_steps_per_task": 73,
+      "identity_evidence_urls": [
+        "https://cursor.com/cursorbench",
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/"
+      ]
+    },
+    {
+      "model": {
+        "id": "gemini-4-carbon",
+        "name": "Gemini 4 Carbon (high)",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "source_model_name": "Gemini Carbon High",
+      "value": 61.5,
+      "source_id": "cursorbench-4-1-official",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "undisclosed",
+        "split": "CursorBench 4.1 official task set",
+        "tool_access": "undisclosed",
+        "budget": "undisclosed; source changelog states agent time limit increased for v4.1"
+      },
+      "source_rank": 9,
+      "reported_cost_usd_per_task": 8.52,
+      "reported_tokens_per_task": 114518,
+      "reported_steps_per_task": 97,
+      "identity_evidence_urls": [
+        "https://cursor.com/cursorbench",
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/"
+      ]
+    },
+    {
+      "model": {
+        "id": "claude-fable-5-2",
+        "name": "Claude Fable 5.2 (max)",
+        "provider": "Anthropic",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "Fable 5.2 Max",
+      "value": 61.3,
+      "source_id": "cursorbench-4-1-official",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "undisclosed",
+        "split": "CursorBench 4.1 official task set",
+        "tool_access": "undisclosed",
+        "budget": "undisclosed; source changelog states agent time limit increased for v4.1"
+      },
+      "source_rank": 11,
+      "reported_cost_usd_per_task": 48.11,
+      "reported_tokens_per_task": 541003,
+      "reported_steps_per_task": 295,
+      "identity_evidence_urls": [
+        "https://cursor.com/cursorbench",
+        "https://www.anthropic.com/news/models"
+      ]
+    },
+    {
+      "model": {
+        "id": "claude-opus-5-5",
+        "name": "Claude Opus 5.5 (max)",
+        "provider": "Anthropic",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "Opus 5.5 Max",
+      "value": 58.1,
+      "source_id": "cursorbench-4-1-official",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "undisclosed",
+        "split": "CursorBench 4.1 official task set",
+        "tool_access": "undisclosed",
+        "budget": "undisclosed; source changelog states agent time limit increased for v4.1"
+      },
+      "source_rank": 15,
+      "reported_cost_usd_per_task": 11.88,
+      "reported_tokens_per_task": 213070,
+      "reported_steps_per_task": 144,
+      "identity_evidence_urls": [
+        "https://cursor.com/cursorbench",
+        "https://www.anthropic.com/news/models"
+      ]
+    },
+    {
+      "model": {
+        "id": "gpt-6-2-sol",
+        "name": "GPT-6.2 Sol (max)",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "GPT-6.2 Sol Max",
+      "value": 57.3,
+      "source_id": "cursorbench-4-1-official",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "undisclosed",
+        "split": "CursorBench 4.1 official task set",
+        "tool_access": "undisclosed",
+        "budget": "undisclosed; source changelog states agent time limit increased for v4.1"
+      },
+      "source_rank": 18,
+      "reported_cost_usd_per_task": 1.67,
+      "reported_tokens_per_task": 37923,
+      "reported_steps_per_task": 78
+    }
+  ],
+  "identity_mapping": {
+    "exact_cohort_matches": [
+      {
+        "source_name": "GPT-6.3 Astra Max",
+        "model_id": "gpt-6-3-astra",
+        "match": "Exact base model name plus explicit effort (Extra High = xhigh)."
+      },
+      {
+        "source_name": "GPT-6.2 Sol Max",
+        "model_id": "gpt-6-2-sol",
+        "match": "Exact base model name plus explicit effort (Extra High = xhigh)."
+      },
+      {
+        "source_name": "GPT-6.1 Terra Max",
+        "model_id": "gpt-6-1-terra",
+        "match": "Exact base model name plus explicit effort (Extra High = xhigh)."
+      },
+      {
+        "source_name": "Grok 4.7 Extra High",
+        "model_id": "grok-4-7",
+        "match": "Exact base model name plus explicit effort (Extra High = xhigh)."
+      },
+      {
+        "source_name": "Muse Ember 1.1 Max",
+        "model_id": "muse-ember-1-1",
+        "match": "Exact base model name plus explicit effort (Extra High = xhigh)."
+      },
+      {
+        "source_name": "GPT-6 Luna Max",
+        "model_id": "gpt-6-luna",
+        "match": "Exact base model name plus explicit effort (Extra High = xhigh)."
+      }
+    ],
+    "unresolved_alias_candidates": [],
+    "reviewed_aliases": [
+      {
+        "source_name": "Gemini Neon Extra High",
+        "model_id": "gemini-4-neon",
+        "canonical_name": "Gemini 4 Neon (xhigh)",
+        "effort": "xhigh",
+        "provider": "Google",
+        "evidence_urls": [
+          "https://cursor.com/cursorbench",
+          "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/"
+        ],
+        "rationale": "Vendor launch identifies Carbon/Neon/Hydrogen as Gemini 4 models; Cursor publishes same named model and exact explicit effort; Extra High is normalized to xhigh.",
+        "reviewed_at": "2026-12-19"
+      },
+      {
+        "source_name": "Gemini Carbon High",
+        "model_id": "gemini-4-carbon",
+        "canonical_name": "Gemini 4 Carbon (high)",
+        "effort": "high",
+        "provider": "Google",
+        "evidence_urls": [
+          "https://cursor.com/cursorbench",
+          "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/"
+        ],
+        "rationale": "Vendor launch identifies Carbon/Neon/Hydrogen as Gemini 4 models; Cursor publishes same named model and exact explicit effort; Extra High is normalized to xhigh.",
+        "reviewed_at": "2026-12-19"
+      },
+      {
+        "source_name": "Gemini Hydrogen Extra High",
+        "model_id": "gemini-4-hydrogen",
+        "canonical_name": "Gemini 4 Hydrogen (xhigh)",
+        "effort": "xhigh",
+        "provider": "Google",
+        "evidence_urls": [
+          "https://cursor.com/cursorbench",
+          "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/"
+        ],
+        "rationale": "Vendor launch identifies Carbon/Neon/Hydrogen as Gemini 4 models; Cursor publishes same named model and exact explicit effort; Extra High is normalized to xhigh.",
+        "reviewed_at": "2026-12-19"
+      },
+      {
+        "source_name": "Fable 5.2 Max",
+        "model_id": "claude-fable-5-2",
+        "canonical_name": "Claude Fable 5.2 (max)",
+        "effort": "max",
+        "provider": "Anthropic",
+        "evidence_urls": [
+          "https://cursor.com/cursorbench",
+          "https://www.anthropic.com/claude-fable-and-mythos-5-2"
+        ],
+        "rationale": "Claude brand prefix omitted by Cursor; exact provider family/version and explicit effort match vendor model release. No checkpoint or effort substitution.",
+        "reviewed_at": "2026-12-19"
+      },
+      {
+        "source_name": "Opus 5.5 Max",
+        "model_id": "claude-opus-5-5",
+        "canonical_name": "Claude Opus 5.5 (max)",
+        "effort": "max",
+        "provider": "Anthropic",
+        "evidence_urls": [
+          "https://cursor.com/cursorbench",
+          "https://www.anthropic.com/claude-opus-5-5"
+        ],
+        "rationale": "Claude brand prefix omitted by Cursor; exact provider family/version and explicit effort match vendor model release. No checkpoint or effort substitution.",
+        "reviewed_at": "2026-12-19"
+      },
+      {
+        "source_name": "Sonnet 5.5 Max",
+        "model_id": "claude-sonnet-5-5",
+        "canonical_name": "Claude Sonnet 5.5 (max)",
+        "effort": "max",
+        "provider": "Anthropic",
+        "evidence_urls": [
+          "https://cursor.com/cursorbench",
+          "https://www.anthropic.com/claude-sonnet-5-5"
+        ],
+        "rationale": "Claude brand prefix omitted by Cursor; exact provider family/version and explicit effort match vendor model release. No checkpoint or effort substitution.",
+        "reviewed_at": "2026-12-19"
+      },
+      {
+        "source_name": "Haiku 5.5 Max",
+        "model_id": "claude-haiku-5-5",
+        "canonical_name": "Claude Haiku 5.5 (max)",
+        "effort": "max",
+        "provider": "Anthropic",
+        "evidence_urls": [
+          "https://cursor.com/cursorbench",
+          "https://www.anthropic.com/news/models"
+        ],
+        "rationale": "Claude brand prefix omitted by Cursor; exact provider family/version and explicit effort match vendor model release. No checkpoint or effort substitution.",
+        "reviewed_at": "2026-12-19"
+      }
+    ],
+    "all_reviewed_brand_abbreviations": [
+      {
+        "source_name": "Gemini Neon Extra High",
+        "canonical_display_name": "Gemini 4 Neon (xhigh)",
+        "model_id": "gemini-4-neon",
+        "effort": "xhigh",
+        "evidence_urls": [
+          "https://cursor.com/cursorbench",
+          "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/"
+        ]
+      },
+      {
+        "source_name": "Gemini Neon High",
+        "canonical_display_name": "Gemini 4 Neon (high)",
+        "model_id": "cursorbench-4-1-gemini-neon-high",
+        "effort": "high",
+        "evidence_urls": [
+          "https://cursor.com/cursorbench",
+          "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/"
+        ]
+      },
+      {
+        "source_name": "Gemini Carbon High",
+        "canonical_display_name": "Gemini 4 Carbon (high)",
+        "model_id": "gemini-4-carbon",
+        "effort": "high",
+        "evidence_urls": [
+          "https://cursor.com/cursorbench",
+          "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/"
+        ]
+      },
+      {
+        "source_name": "Gemini Hydrogen Extra High",
+        "canonical_display_name": "Gemini 4 Hydrogen (xhigh)",
+        "model_id": "gemini-4-hydrogen",
+        "effort": "xhigh",
+        "evidence_urls": [
+          "https://cursor.com/cursorbench",
+          "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/"
+        ]
+      },
+      {
+        "source_name": "Fable 5.2 Max",
+        "canonical_display_name": "Claude Fable 5.2 (max)",
+        "model_id": "claude-fable-5-2",
+        "effort": "max",
+        "evidence_urls": [
+          "https://cursor.com/cursorbench",
+          "https://www.anthropic.com/news/models"
+        ]
+      },
+      {
+        "source_name": "Gemini Carbon Medium",
+        "canonical_display_name": "Gemini 4 Carbon (medium)",
+        "model_id": "cursorbench-4-1-gemini-carbon-medium",
+        "effort": "medium",
+        "evidence_urls": [
+          "https://cursor.com/cursorbench",
+          "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/"
+        ]
+      },
+      {
+        "source_name": "Fable 5.2 Extra High",
+        "canonical_display_name": "Claude Fable 5.2 (xhigh)",
+        "model_id": "cursorbench-4-1-fable-5-2-extra-high",
+        "effort": "xhigh",
+        "evidence_urls": [
+          "https://cursor.com/cursorbench",
+          "https://www.anthropic.com/news/models"
+        ]
+      },
+      {
+        "source_name": "Opus 5.5 Max",
+        "canonical_display_name": "Claude Opus 5.5 (max)",
+        "model_id": "claude-opus-5-5",
+        "effort": "max",
+        "evidence_urls": [
+          "https://cursor.com/cursorbench",
+          "https://www.anthropic.com/news/models"
+        ]
+      },
+      {
+        "source_name": "Gemini Neon Medium",
+        "canonical_display_name": "Gemini 4 Neon (medium)",
+        "model_id": "cursorbench-4-1-gemini-neon-medium",
+        "effort": "medium",
+        "evidence_urls": [
+          "https://cursor.com/cursorbench",
+          "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/"
+        ]
+      },
+      {
+        "source_name": "Gemini Hydrogen High",
+        "canonical_display_name": "Gemini 4 Hydrogen (high)",
+        "model_id": "cursorbench-4-1-gemini-hydrogen-high",
+        "effort": "high",
+        "evidence_urls": [
+          "https://cursor.com/cursorbench",
+          "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/"
+        ]
+      },
+      {
+        "source_name": "Opus 5.5 Extra High",
+        "canonical_display_name": "Claude Opus 5.5 (xhigh)",
+        "model_id": "cursorbench-4-1-opus-5-5-extra-high",
+        "effort": "xhigh",
+        "evidence_urls": [
+          "https://cursor.com/cursorbench",
+          "https://www.anthropic.com/news/models"
+        ]
+      },
+      {
+        "source_name": "Fable 5.2 High",
+        "canonical_display_name": "Claude Fable 5.2 (high)",
+        "model_id": "cursorbench-4-1-fable-5-2-high",
+        "effort": "high",
+        "evidence_urls": [
+          "https://cursor.com/cursorbench",
+          "https://www.anthropic.com/news/models"
+        ]
+      },
+      {
+        "source_name": "Gemini Carbon Low",
+        "canonical_display_name": "Gemini 4 Carbon (low)",
+        "model_id": "cursorbench-4-1-gemini-carbon-low",
+        "effort": "low",
+        "evidence_urls": [
+          "https://cursor.com/cursorbench",
+          "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/"
+        ]
+      },
+      {
+        "source_name": "Opus 5.5 High",
+        "canonical_display_name": "Claude Opus 5.5 (high)",
+        "model_id": "cursorbench-4-1-opus-5-5-high",
+        "effort": "high",
+        "evidence_urls": [
+          "https://cursor.com/cursorbench",
+          "https://www.anthropic.com/news/models"
+        ]
+      },
+      {
+        "source_name": "Sonnet 5.5 Max",
+        "canonical_display_name": "Claude Sonnet 5.5 (max)",
+        "model_id": "claude-sonnet-5-5",
+        "effort": "max",
+        "evidence_urls": [
+          "https://cursor.com/cursorbench",
+          "https://www.anthropic.com/news/models"
+        ]
+      },
+      {
+        "source_name": "Fable 5.2 Medium",
+        "canonical_display_name": "Claude Fable 5.2 (medium)",
+        "model_id": "cursorbench-4-1-fable-5-2-medium",
+        "effort": "medium",
+        "evidence_urls": [
+          "https://cursor.com/cursorbench",
+          "https://www.anthropic.com/news/models"
+        ]
+      },
+      {
+        "source_name": "Fable 5.2 Low",
+        "canonical_display_name": "Claude Fable 5.2 (low)",
+        "model_id": "cursorbench-4-1-fable-5-2-low",
+        "effort": "low",
+        "evidence_urls": [
+          "https://cursor.com/cursorbench",
+          "https://www.anthropic.com/news/models"
+        ]
+      },
+      {
+        "source_name": "Opus 5.5 Medium",
+        "canonical_display_name": "Claude Opus 5.5 (medium)",
+        "model_id": "cursorbench-4-1-opus-5-5-medium",
+        "effort": "medium",
+        "evidence_urls": [
+          "https://cursor.com/cursorbench",
+          "https://www.anthropic.com/news/models"
+        ]
+      },
+      {
+        "source_name": "Sonnet 5.5 Extra High",
+        "canonical_display_name": "Claude Sonnet 5.5 (xhigh)",
+        "model_id": "cursorbench-4-1-sonnet-5-5-extra-high",
+        "effort": "xhigh",
+        "evidence_urls": [
+          "https://cursor.com/cursorbench",
+          "https://www.anthropic.com/news/models"
+        ]
+      },
+      {
+        "source_name": "Haiku 5.5 Max",
+        "canonical_display_name": "Claude Haiku 5.5 (max)",
+        "model_id": "claude-haiku-5-5",
+        "effort": "max",
+        "evidence_urls": [
+          "https://cursor.com/cursorbench",
+          "https://www.anthropic.com/news/models"
+        ]
+      },
+      {
+        "source_name": "Gemini Hydrogen Medium",
+        "canonical_display_name": "Gemini 4 Hydrogen (medium)",
+        "model_id": "cursorbench-4-1-gemini-hydrogen-medium",
+        "effort": "medium",
+        "evidence_urls": [
+          "https://cursor.com/cursorbench",
+          "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/"
+        ]
+      },
+      {
+        "source_name": "Gemini Neon Low",
+        "canonical_display_name": "Gemini 4 Neon (low)",
+        "model_id": "cursorbench-4-1-gemini-neon-low",
+        "effort": "low",
+        "evidence_urls": [
+          "https://cursor.com/cursorbench",
+          "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/"
+        ]
+      },
+      {
+        "source_name": "Haiku 5.5 Extra High",
+        "canonical_display_name": "Claude Haiku 5.5 (xhigh)",
+        "model_id": "cursorbench-4-1-haiku-5-5-extra-high",
+        "effort": "xhigh",
+        "evidence_urls": [
+          "https://cursor.com/cursorbench",
+          "https://www.anthropic.com/news/models"
+        ]
+      },
+      {
+        "source_name": "Sonnet 5.5 High",
+        "canonical_display_name": "Claude Sonnet 5.5 (high)",
+        "model_id": "cursorbench-4-1-sonnet-5-5-high",
+        "effort": "high",
+        "evidence_urls": [
+          "https://cursor.com/cursorbench",
+          "https://www.anthropic.com/news/models"
+        ]
+      },
+      {
+        "source_name": "Opus 5.5 Low",
+        "canonical_display_name": "Claude Opus 5.5 (low)",
+        "model_id": "cursorbench-4-1-opus-5-5-low",
+        "effort": "low",
+        "evidence_urls": [
+          "https://cursor.com/cursorbench",
+          "https://www.anthropic.com/news/models"
+        ]
+      },
+      {
+        "source_name": "Haiku 5.5 High",
+        "canonical_display_name": "Claude Haiku 5.5 (high)",
+        "model_id": "cursorbench-4-1-haiku-5-5-high",
+        "effort": "high",
+        "evidence_urls": [
+          "https://cursor.com/cursorbench",
+          "https://www.anthropic.com/news/models"
+        ]
+      },
+      {
+        "source_name": "Sonnet 5.5 Medium",
+        "canonical_display_name": "Claude Sonnet 5.5 (medium)",
+        "model_id": "cursorbench-4-1-sonnet-5-5-medium",
+        "effort": "medium",
+        "evidence_urls": [
+          "https://cursor.com/cursorbench",
+          "https://www.anthropic.com/news/models"
+        ]
+      },
+      {
+        "source_name": "Haiku 5.5 Medium",
+        "canonical_display_name": "Claude Haiku 5.5 (medium)",
+        "model_id": "cursorbench-4-1-haiku-5-5-medium",
+        "effort": "medium",
+        "evidence_urls": [
+          "https://cursor.com/cursorbench",
+          "https://www.anthropic.com/news/models"
+        ]
+      },
+      {
+        "source_name": "Sonnet 5.5 Low",
+        "canonical_display_name": "Claude Sonnet 5.5 (low)",
+        "model_id": "cursorbench-4-1-sonnet-5-5-low",
+        "effort": "low",
+        "evidence_urls": [
+          "https://cursor.com/cursorbench",
+          "https://www.anthropic.com/news/models"
+        ]
+      },
+      {
+        "source_name": "Haiku 5.5 Low",
+        "canonical_display_name": "Claude Haiku 5.5 (low)",
+        "model_id": "cursorbench-4-1-haiku-5-5-low",
+        "effort": "low",
+        "evidence_urls": [
+          "https://cursor.com/cursorbench",
+          "https://www.anthropic.com/news/models"
+        ]
+      },
+      {
+        "source_name": "Gemini Hydrogen Low",
+        "canonical_display_name": "Gemini 4 Hydrogen (low)",
+        "model_id": "cursorbench-4-1-gemini-hydrogen-low",
+        "effort": "low",
+        "evidence_urls": [
+          "https://cursor.com/cursorbench",
+          "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/"
+        ]
+      }
+    ]
+  },
+  "collection_notes": [
+    "This is a fresh official-source snapshot, not relabeled data from the local CursorBench4.0 record.",
+    "Thirteen source model/effort pairs map to the base cohort: six exact display-name matches plus seven vendor-supported brand/generation abbreviations. Other configurations retain source-specific IDs.",
+    "Task-version activity date is distinct from per-model score evaluation/publication dates, which are undisclosed.",
+    "This card is a source contribution to Arbitrary Analysis (AA); Ranking2Index is a UI subtitle, not the data source identity."
+  ]
+}

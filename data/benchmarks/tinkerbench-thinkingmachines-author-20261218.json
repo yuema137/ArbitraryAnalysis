@@ -1,0 +1,289 @@
+{
+  "schema_version": 1,
+  "id": "tinkerbench-thinkingmachines-author-20261218",
+  "family_id": "tinkerbench",
+  "name": "TinkerBench - Thinking Machines author results",
+  "version": "Launch release, Dec 18 2026 (Expanded TinkerBench results table)",
+  "description": "TinkerBench (Thinking Machines Lab) measures how well a coding agent can fine-tune a model end-to-end on Tinker for a specific use case; each task scores the fine-tuned model by Pareto lift (performance vs serving cost) over off-the-shelf open models. Values are the author-published mean Pareto lift (0-100) over 3 independent runs with a $250 Tinker budget on 20 tasks, each trainer model run in its vendor agent harness.",
+  "category": "Agentic ML engineering",
+  "homepage": "https://thinkingmachines.ai/news/tinkerbench/",
+  "status": "collected",
+  "metric": {
+    "name": "Mean Pareto lift",
+    "unit": "points (0-100)",
+    "higher_is_better": true,
+    "min": 0,
+    "max": 100
+  },
+  "activity": {
+    "date": "2026-12-18",
+    "evidence_url": "https://thinkingmachines.ai/news/tinkerbench/",
+    "kind": "benchmark_release_post"
+  },
+  "sources": [
+    {
+      "id": "tinkerbench-thinkingmachines-2026-12-18",
+      "url": "https://thinkingmachines.ai/news/tinkerbench/",
+      "retrieved_at": "2026-12-19T20:30:45Z",
+      "license": "unknown (no results license stated; task repo github.com/thinking-machines-lab/tinkerbench is Apache-2.0; site Terms of Service restrict scraping of the Tinker Services, robots.txt allows all; single manual fetch)",
+      "source_sha256": "de8b02ed5e7c13cc1506198a0b5bcee4c727e78223313c08f23501ac786f00fc",
+      "retrieved_bytes": 655413,
+      "attribution": "Source: thinkingmachines.ai"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "gpt-6-3-astra-undisclosed",
+        "name": "GPT-6.3 Astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "source_model_name": "GPT-6.3 Astra",
+      "value": 31.4,
+      "source_id": "tinkerbench-thinkingmachines-2026-12-18",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Codex 0.163.0",
+        "split": "TinkerBench full 20-task set (author-run; 10 tasks public)",
+        "tool_access": "Agent harness with Tinker fine-tuning API; offline task environments",
+        "budget": "$250 Tinker credit per run; mean over 3 independent runs; reasoning effort not disclosed"
+      },
+      "reported_performance_gain": 28.2,
+      "reported_cost_reduction_x": 29,
+      "reported_tinker_cost_usd": 242,
+      "reported_inference_cost_usd": 32,
+      "reported_avg_completion_hours": 6.5
+    },
+    {
+      "model": {
+        "id": "claude-fable-5-2-undisclosed",
+        "name": "Claude Fable 5.2",
+        "provider": "Anthropic",
+        "reasoning_effort": "undisclosed"
+      },
+      "source_model_name": "Fable 5.2",
+      "value": 28.7,
+      "source_id": "tinkerbench-thinkingmachines-2026-12-18",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Claude Code 2.1.154",
+        "split": "TinkerBench full 20-task set (author-run; 10 tasks public)",
+        "tool_access": "Agent harness with Tinker fine-tuning API; offline task environments",
+        "budget": "$250 Tinker credit per run; mean over 3 independent runs; reasoning effort not disclosed"
+      },
+      "reported_performance_gain": 27.9,
+      "reported_cost_reduction_x": 23,
+      "reported_tinker_cost_usd": 232,
+      "reported_inference_cost_usd": 131,
+      "reported_avg_completion_hours": 14.9
+    },
+    {
+      "model": {
+        "id": "claude-opus-5-5-undisclosed",
+        "name": "Claude Opus 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "undisclosed"
+      },
+      "source_model_name": "Opus 5.5",
+      "value": 26.9,
+      "source_id": "tinkerbench-thinkingmachines-2026-12-18",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Claude Code 2.1.154",
+        "split": "TinkerBench full 20-task set (author-run; 10 tasks public)",
+        "tool_access": "Agent harness with Tinker fine-tuning API; offline task environments",
+        "budget": "$250 Tinker credit per run; mean over 3 independent runs; reasoning effort not disclosed"
+      },
+      "reported_performance_gain": 25.5,
+      "reported_cost_reduction_x": 19,
+      "reported_tinker_cost_usd": 224,
+      "reported_inference_cost_usd": 36,
+      "reported_avg_completion_hours": 9.8
+    },
+    {
+      "model": {
+        "id": "gpt-6-2-astra",
+        "name": "GPT-6.2 Astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "source_model_name": "GPT-6.2 Astra",
+      "value": 24.6,
+      "source_id": "tinkerbench-thinkingmachines-2026-12-18",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Codex 0.163.0",
+        "split": "TinkerBench full 20-task set (author-run; 10 tasks public)",
+        "tool_access": "Agent harness with Tinker fine-tuning API; offline task environments",
+        "budget": "$250 Tinker credit per run; mean over 3 independent runs; reasoning effort not disclosed"
+      },
+      "reported_performance_gain": 21.5,
+      "reported_cost_reduction_x": 19,
+      "reported_tinker_cost_usd": 247,
+      "reported_inference_cost_usd": 30,
+      "reported_avg_completion_hours": 3.7
+    },
+    {
+      "model": {
+        "id": "gemini-4-neon-undisclosed",
+        "name": "Gemini 4 Neon",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "source_model_name": "Gemini 4 Neon",
+      "value": 24.2,
+      "source_id": "tinkerbench-thinkingmachines-2026-12-18",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Antigravity 1.5.27",
+        "split": "TinkerBench full 20-task set (author-run; 10 tasks public)",
+        "tool_access": "Agent harness with Tinker fine-tuning API; offline task environments",
+        "budget": "$250 Tinker credit per run; mean over 3 independent runs; reasoning effort not disclosed"
+      },
+      "reported_performance_gain": 23.5,
+      "reported_cost_reduction_x": 18,
+      "reported_tinker_cost_usd": 237,
+      "reported_inference_cost_usd": 36,
+      "reported_avg_completion_hours": 8.6
+    },
+    {
+      "model": {
+        "id": "gpt-6-2-sol-undisclosed",
+        "name": "GPT-6.2 Sol",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "source_model_name": "GPT-6.2 Sol",
+      "value": 19.7,
+      "source_id": "tinkerbench-thinkingmachines-2026-12-18",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Codex 0.163.0",
+        "split": "TinkerBench full 20-task set (author-run; 10 tasks public)",
+        "tool_access": "Agent harness with Tinker fine-tuning API; offline task environments",
+        "budget": "$250 Tinker credit per run; mean over 3 independent runs; reasoning effort not disclosed"
+      },
+      "reported_performance_gain": 15.5,
+      "reported_cost_reduction_x": 17,
+      "reported_tinker_cost_usd": 218,
+      "reported_inference_cost_usd": 9,
+      "reported_avg_completion_hours": 3.9
+    },
+    {
+      "model": {
+        "id": "gemini-4-carbon-undisclosed",
+        "name": "Gemini 4 Carbon",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "source_model_name": "Gemini 4 Carbon",
+      "value": 18.2,
+      "source_id": "tinkerbench-thinkingmachines-2026-12-18",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Antigravity 1.5.27",
+        "split": "TinkerBench full 20-task set (author-run; 10 tasks public)",
+        "tool_access": "Agent harness with Tinker fine-tuning API; offline task environments",
+        "budget": "$250 Tinker credit per run; mean over 3 independent runs; reasoning effort not disclosed"
+      },
+      "reported_performance_gain": 18.4,
+      "reported_cost_reduction_x": 12,
+      "reported_tinker_cost_usd": 207,
+      "reported_inference_cost_usd": 46,
+      "reported_avg_completion_hours": 5.8
+    },
+    {
+      "model": {
+        "id": "claude-haiku-5-5-undisclosed",
+        "name": "Claude Haiku 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "undisclosed"
+      },
+      "source_model_name": "Haiku 5.5",
+      "value": 16.5,
+      "source_id": "tinkerbench-thinkingmachines-2026-12-18",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Claude Code 2.1.154",
+        "split": "TinkerBench full 20-task set (author-run; 10 tasks public)",
+        "tool_access": "Agent harness with Tinker fine-tuning API; offline task environments",
+        "budget": "$250 Tinker credit per run; mean over 3 independent runs; reasoning effort not disclosed"
+      },
+      "reported_performance_gain": 11.2,
+      "reported_cost_reduction_x": 13,
+      "reported_tinker_cost_usd": 158,
+      "reported_inference_cost_usd": 3,
+      "reported_avg_completion_hours": 6.3
+    },
+    {
+      "model": {
+        "id": "kimi-k3-1-pro",
+        "name": "Kimi K3.1 Pro",
+        "provider": "Kimi",
+        "reasoning_effort": "undisclosed"
+      },
+      "source_model_name": "Kimi K3.1 Pro",
+      "value": 12.4,
+      "source_id": "tinkerbench-thinkingmachines-2026-12-18",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Kimi Code 2.10.0",
+        "split": "TinkerBench full 20-task set (author-run; 10 tasks public)",
+        "tool_access": "Agent harness with Tinker fine-tuning API; offline task environments",
+        "budget": "$250 Tinker credit per run; mean over 3 independent runs; reasoning effort not disclosed"
+      },
+      "reported_performance_gain": 6.0,
+      "reported_cost_reduction_x": 12,
+      "reported_tinker_cost_usd": 108,
+      "reported_inference_cost_usd": 21,
+      "reported_avg_completion_hours": 3.4
+    },
+    {
+      "model": {
+        "id": "deepseek-v4-1-flash-undisclosed",
+        "name": "DeepSeek V4.1 Flash 1214",
+        "provider": "DeepSeek",
+        "reasoning_effort": "undisclosed"
+      },
+      "source_model_name": "DeepSeek V4.1 Flash 1214",
+      "value": 11.1,
+      "source_id": "tinkerbench-thinkingmachines-2026-12-18",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "OpenCode 2.5.1",
+        "split": "TinkerBench full 20-task set (author-run; 10 tasks public)",
+        "tool_access": "Agent harness with Tinker fine-tuning API; offline task environments",
+        "budget": "$250 Tinker credit per run; mean over 3 independent runs; reasoning effort not disclosed"
+      },
+      "reported_performance_gain": 6.0,
+      "reported_cost_reduction_x": 15,
+      "reported_tinker_cost_usd": 97,
+      "reported_inference_cost_usd": 1,
+      "reported_avg_completion_hours": 6.3
+    },
+    {
+      "model": {
+        "id": "inkling-2-small",
+        "name": "Inkling 2 Small",
+        "provider": "Thinking Machines",
+        "reasoning_effort": "undisclosed"
+      },
+      "source_model_name": "Inkling 2 Small",
+      "value": 11.0,
+      "source_id": "tinkerbench-thinkingmachines-2026-12-18",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "OpenCode 2.5.1",
+        "split": "TinkerBench full 20-task set (author-run; 10 tasks public)",
+        "tool_access": "Agent harness with Tinker fine-tuning API; offline task environments",
+        "budget": "$250 Tinker credit per run; mean over 3 independent runs; reasoning effort not disclosed"
+      },
+      "reported_performance_gain": 3.9,
+      "reported_cost_reduction_x": 11,
+      "reported_tinker_cost_usd": 145,
+      "reported_inference_cost_usd": 1,
+      "reported_avg_completion_hours": 10.6
+    }
+  ]
+}

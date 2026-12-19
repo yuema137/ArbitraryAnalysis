@@ -1,0 +1,389 @@
+{
+  "schema_version": 1,
+  "id": "full100-science-newtonometry",
+  "family_id": "newtonometry",
+  "name": "Newtonometry",
+  "version": "Current primary leaderboard / retrievedDecember2026",
+  "description": "Scientific investigations requiring evidence analysis, methodological decisions and defensible conclusions, evaluated against expert rubrics and computational checks. The author blog calls the headline a strict pass rate. Only the first main benchmark graph is used. The same page embeds many unrelated benchmark tables; those rows are excluded. Explicit DeepSeek1214 is required; older1017 is never substituted. Fresh primary rows explicitly include DeepSeekV4.1Flash1214max, unlike the stale third-party discovery summary.",
+  "category": "Science / research",
+  "homepage": "https://surgehq.ai/benchmarks/newtonometry",
+  "status": "collected",
+  "metric": {
+    "name": "strict pass rate",
+    "unit": "percentage_points",
+    "higher_is_better": true,
+    "min": 0,
+    "max": 100
+  },
+  "metric_scope": "whole-benchmark",
+  "activity": {
+    "date": null,
+    "evidence_url": null,
+    "kind": "current_primary_score_table_without_dated_update"
+  },
+  "sources": [
+    {
+      "id": "newtonometry-primary",
+      "url": "https://surgehq.ai/benchmarks/newtonometry",
+      "retrieved_at": "2026-12-19T07:04:59.962535+00:00",
+      "license": "unknown; published aggregate scores, Surge AI attribution retained; no task content",
+      "source_sha256": "716afa2949d42e3d5fa066daa6b168c4e32684cc7a9fa61073bcbba3a0af9b7c",
+      "retrieved_bytes": 1871,
+      "attribution": "Source: surgehq.ai"
+    },
+    {
+      "id": "science-upgrade-newtonometry-extras",
+      "url": "https://surgehq.ai/benchmarks/newtonometry",
+      "retrieved_at": "2026-12-19T08:06:50.782558+00:00",
+      "license": "unknown; published aggregate scores, Surge AI attribution retained; no task content",
+      "source_sha256": "a4bf6355d6f16aef26fc2fa3189270c2ed40dbcf1784f03fcaf8a1845e69532a",
+      "retrieved_bytes": 587,
+      "attribution": "Source: surgehq.ai"
+    },
+    {
+      "id": "science-round3-cohort28",
+      "url": "https://surgehq.ai/benchmarks/newtonometry",
+      "retrieved_at": "2026-12-19T08:15:52.739041+00:00",
+      "license": "unknown; published aggregate scores, Surge AI attribution retained; no task content",
+      "source_sha256": "746e6b445bda73d90c61fb261666bddd8f77955d09029c0212ddb2127ef6a662",
+      "retrieved_bytes": 1503,
+      "attribution": "Source: surgehq.ai"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "full100-newtonometry-astra-max",
+        "name": "GPT-6.3 Astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "value": 40.7,
+      "source_id": "newtonometry-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Surge AI agent evaluation; specific harness undisclosed in aggregate board",
+        "split": "Full current private scientific-investigation evaluation; task count not verified from aggregate board",
+        "tool_access": "Source-native protocol; benchmark task files and traces not collected",
+        "budget": "undisclosed"
+      },
+      "source_settings": {
+        "source_model_name": "GPT 6.3 Astra",
+        "source_display_effort": "Max reasoning",
+        "thinking_mode": "undisclosed",
+        "source_graph_row": "GPT 6.3 Astra (Max reasoning) 40.7 %",
+        "fallback_route": "undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "full100-newtonometry-neon-high",
+        "name": "Gemini 4 Neon",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "value": 37.4,
+      "source_id": "newtonometry-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Surge AI agent evaluation; specific harness undisclosed in aggregate board",
+        "split": "Full current private scientific-investigation evaluation; task count not verified from aggregate board",
+        "tool_access": "Source-native protocol; benchmark task files and traces not collected",
+        "budget": "undisclosed"
+      },
+      "source_settings": {
+        "source_model_name": "Gemini 4 Neon",
+        "source_display_effort": "High reasoning",
+        "thinking_mode": "undisclosed",
+        "source_graph_row": "Gemini 4 Neon (High reasoning) 37.4 %",
+        "fallback_route": "undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "full100-newtonometry-fable-max",
+        "name": "Claude Fable 5.2",
+        "provider": "Anthropic",
+        "reasoning_effort": "max"
+      },
+      "value": 35.0,
+      "source_id": "newtonometry-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Surge AI agent evaluation; specific harness undisclosed in aggregate board",
+        "split": "Full current private scientific-investigation evaluation; task count not verified from aggregate board",
+        "tool_access": "Source-native protocol; benchmark task files and traces not collected",
+        "budget": "undisclosed"
+      },
+      "source_settings": {
+        "source_model_name": "Claude Fable 5.2",
+        "source_display_effort": "Adaptive/Max",
+        "thinking_mode": "adaptive",
+        "source_graph_row": "Claude Fable 5.2 (Adaptive/Max) 35 %",
+        "fallback_route": "undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "full100-newtonometry-opus-max",
+        "name": "Claude Opus 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "max"
+      },
+      "value": 33.3,
+      "source_id": "newtonometry-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Surge AI agent evaluation; specific harness undisclosed in aggregate board",
+        "split": "Full current private scientific-investigation evaluation; task count not verified from aggregate board",
+        "tool_access": "Source-native protocol; benchmark task files and traces not collected",
+        "budget": "undisclosed"
+      },
+      "source_settings": {
+        "source_model_name": "Claude Opus 5.5",
+        "source_display_effort": "Adaptive/Max",
+        "thinking_mode": "adaptive",
+        "source_graph_row": "Claude Opus 5.5 (Adaptive/Max) 33.3 %",
+        "fallback_route": "undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "full100-newtonometry-carbon-high",
+        "name": "Gemini 4 Carbon",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "value": 28.5,
+      "source_id": "newtonometry-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Surge AI agent evaluation; specific harness undisclosed in aggregate board",
+        "split": "Full current private scientific-investigation evaluation; task count not verified from aggregate board",
+        "tool_access": "Source-native protocol; benchmark task files and traces not collected",
+        "budget": "undisclosed"
+      },
+      "source_settings": {
+        "source_model_name": "Gemini 4 Carbon",
+        "source_display_effort": "High reasoning",
+        "thinking_mode": "undisclosed",
+        "source_graph_row": "Gemini 4 Carbon (High reasoning) 28.5 %",
+        "fallback_route": "undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "full100-newtonometry-sol-max",
+        "name": "GPT-6.2 Sol",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "value": 19.5,
+      "source_id": "newtonometry-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Surge AI agent evaluation; specific harness undisclosed in aggregate board",
+        "split": "Full current private scientific-investigation evaluation; task count not verified from aggregate board",
+        "tool_access": "Source-native protocol; benchmark task files and traces not collected",
+        "budget": "undisclosed"
+      },
+      "source_settings": {
+        "source_model_name": "GPT 6.2 Sol",
+        "source_display_effort": "Max reasoning",
+        "thinking_mode": "undisclosed",
+        "source_graph_row": "GPT 6.2 Sol (Max reasoning) 19.5 %",
+        "fallback_route": "undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "full100-newtonometry-deepseek-max",
+        "name": "DeepSeek V4.1 Flash 1214",
+        "provider": "DeepSeek",
+        "reasoning_effort": "max"
+      },
+      "value": 6.5,
+      "source_id": "newtonometry-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Surge AI agent evaluation; specific harness undisclosed in aggregate board",
+        "split": "Full current private scientific-investigation evaluation; task count not verified from aggregate board",
+        "tool_access": "Source-native protocol; benchmark task files and traces not collected",
+        "budget": "undisclosed"
+      },
+      "source_settings": {
+        "source_model_name": "DeepSeek V4.1 Flash 1214",
+        "source_display_effort": "Max reasoning",
+        "thinking_mode": "undisclosed",
+        "source_graph_row": "DeepSeek V4.1 Flash 1214 (Max reasoning) 6.5 %",
+        "fallback_route": "undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "full100-newtonometry-kimi-max",
+        "name": "Kimi K3.1 Pro",
+        "provider": "Moonshot AI",
+        "reasoning_effort": "max"
+      },
+      "value": 2.4,
+      "source_id": "newtonometry-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Surge AI agent evaluation; specific harness undisclosed in aggregate board",
+        "split": "Full current private scientific-investigation evaluation; task count not verified from aggregate board",
+        "tool_access": "Source-native protocol; benchmark task files and traces not collected",
+        "budget": "undisclosed"
+      },
+      "source_settings": {
+        "source_model_name": "Kimi K3.1 Pro",
+        "source_display_effort": "Max reasoning",
+        "thinking_mode": "undisclosed",
+        "source_graph_row": "Kimi K3.1 Pro (Max reasoning) 2.4 %",
+        "fallback_route": "undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "science-upgrade-newtonometry-grok-4-7-xhigh",
+        "name": "Grok 4.7",
+        "provider": "xAI",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 2.4,
+      "source_id": "science-upgrade-newtonometry-extras",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Surge AI agent evaluation; specific harness undisclosed in aggregate board",
+        "split": "Full current private scientific-investigation evaluation; task count not verified from aggregate board",
+        "tool_access": "Source-native protocol; benchmark task files and traces not collected",
+        "budget": "undisclosed"
+      },
+      "source_settings": {
+        "source_graph_row": "Grok 4.7 (xHigh reasoning) 2.4 %",
+        "source_display_effort": "xHigh reasoning",
+        "fallback_route": "undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "science-upgrade-newtonometry-glm-5-4-max",
+        "name": "GLM 5.4",
+        "provider": "Z.ai",
+        "reasoning_effort": "max"
+      },
+      "value": 2.4,
+      "source_id": "science-upgrade-newtonometry-extras",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Surge AI agent evaluation; specific harness undisclosed in aggregate board",
+        "split": "Full current private scientific-investigation evaluation; task count not verified from aggregate board",
+        "tool_access": "Source-native protocol; benchmark task files and traces not collected",
+        "budget": "undisclosed"
+      },
+      "source_settings": {
+        "source_graph_row": "GLM 5.4 (Max reasoning) 2.4 %",
+        "source_display_effort": "Max reasoning",
+        "fallback_route": "undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "science-round3-newtonometry-gemini-4-hydrogen-xhigh",
+        "name": "Gemini 4 Hydrogen",
+        "provider": "Google",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 19.5,
+      "source_id": "science-round3-cohort28",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Surge AI agent evaluation; specific harness undisclosed in aggregate board",
+        "split": "Full current private scientific-investigation evaluation; task count not verified from aggregate board",
+        "tool_access": "Source-native protocol; benchmark task files and traces not collected",
+        "budget": "undisclosed"
+      },
+      "source_settings": {
+        "source_published_aggregate_row": "Gemini 4 Hydrogen (xHigh reasoning) 19.5 %",
+        "cohort_checkpoint_id": "gemini-4-hydrogen",
+        "identity_review": "Exact released checkpoint name; punctuation-only spacing normalization explicitly reviewed where applicable. No model revision or effort inferred.",
+        "selection": "All source-published effort rows for this exact AA28 checkpoint are preserved when available in this same native table.",
+        "fallback_route": "undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "science-round3-newtonometry-qwen4-max-xhigh",
+        "name": "Qwen4 Max",
+        "provider": "Alibaba",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 7.3,
+      "source_id": "science-round3-cohort28",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Surge AI agent evaluation; specific harness undisclosed in aggregate board",
+        "split": "Full current private scientific-investigation evaluation; task count not verified from aggregate board",
+        "tool_access": "Source-native protocol; benchmark task files and traces not collected",
+        "budget": "undisclosed"
+      },
+      "source_settings": {
+        "source_published_aggregate_row": "Qwen 4 Max (xHigh reasoning) 7.3 %",
+        "cohort_checkpoint_id": "qwen4-max",
+        "identity_review": "Exact released checkpoint name; punctuation-only spacing normalization explicitly reviewed where applicable. No model revision or effort inferred.",
+        "selection": "All source-published effort rows for this exact AA28 checkpoint are preserved when available in this same native table.",
+        "fallback_route": "undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "science-round3-newtonometry-inkling-2-small-xhigh",
+        "name": "Inkling 2 Small",
+        "provider": "Thinking Machines",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 0.8,
+      "source_id": "science-round3-cohort28",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Surge AI agent evaluation; specific harness undisclosed in aggregate board",
+        "split": "Full current private scientific-investigation evaluation; task count not verified from aggregate board",
+        "tool_access": "Source-native protocol; benchmark task files and traces not collected",
+        "budget": "undisclosed"
+      },
+      "source_settings": {
+        "source_published_aggregate_row": "Inkling 2 Small (xHigh reasoning) 0.8 %",
+        "cohort_checkpoint_id": "inkling-2-small",
+        "identity_review": "Exact released checkpoint name; punctuation-only spacing normalization explicitly reviewed where applicable. No model revision or effort inferred.",
+        "selection": "All source-published effort rows for this exact AA28 checkpoint are preserved when available in this same native table.",
+        "fallback_route": "undisclosed"
+      }
+    }
+  ],
+  "collection_notes": {
+    "selected_checkpoint_coverage": 8,
+    "full8": true,
+    "missing_selected_checkpoints": [],
+    "no_imputation": true,
+    "family_policy": "One independent family; alternate months, task groups, metrics, budgets and source copies do not count as additional families.",
+    "settings_policy": "Exact current foundation checkpoint required; actual source effort/harness preserved, including undisclosed values. No default max or AA fallback inference.",
+    "details": [
+      "Primary full-document hash retained in aggregate-only raw snapshot.",
+      "Source effort Adaptive/Max is represented asmax plus explicit adaptive thinking mode, not an AA fallback route."
+    ],
+    "extra_tracked_models": {
+      "policy": "Grok4.7/GLM5.4 are added as separate actual published measurements; original eight-model coverage is unchanged.",
+      "added_models": [
+        "Grok 4.7",
+        "GLM 5.4"
+      ]
+    },
+    "cohort28_expansion": {
+      "retrieved_at": "2026-12-19T08:15:52.739041+00:00",
+      "added_actual_rows": 4,
+      "cohort": "data/cohorts/tracked-models.json",
+      "no_imputation": true,
+      "scope": "Additional checkpoint/effort rows in the same original family and protocol. Original default-eight coverage is unchanged."
+    }
+  }
+}

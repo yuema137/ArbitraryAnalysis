@@ -1,0 +1,519 @@
+{
+  "schema_version": 1,
+  "id": "llm2014-logic-2026-12-median",
+  "family_id": "llm2014-logic",
+  "name": "llm2014 LLM benchmark — logic board, December 2026 (median of 3)",
+  "version": "Monthly archive docs/data/logic/2026-12.csv (repository main, retrieved 2026-12-19)",
+  "description": "A personal long-running benchmark (github.com/llm2014/llm_benchmark) with a private, monthly-rolling question set (up to 28 questions / 270 test cases) on logic, maths, programming and intuition puzzles. Each question has scoring points normalised to 10; derivations must be correct and answers must follow format constraints exactly. Each question is run three times; this card records the published median score (\"中位分数\", 0–100); the best-of-3 score is kept per observation as source_max_score_of_3. From December 2026 no penalty is applied for very long thinking. Models whose effort the source marks \"~Estimated\" are recorded with undisclosed effort. The archive is updated during the month, so values are as of retrieval. Claude Fable 5.2, GPT-6.3 Astra and Gemini 4 Neon are absent.",
+  "category": "Reasoning (logic puzzles)",
+  "homepage": "https://llm2014.github.io/llm_benchmark/",
+  "status": "collected",
+  "metric": {
+    "name": "Median score over 3 runs (each question scored out of 10, total scaled to 100)",
+    "unit": "points",
+    "higher_is_better": true,
+    "min": 0,
+    "max": 100
+  },
+  "activity": {
+    "date": "2026-12-19",
+    "evidence_url": "https://github.com/llm2014/llm_benchmark",
+    "kind": "repository last push (GitHub pushed_at)"
+  },
+  "sources": [
+    {
+      "id": "llm2014-logic-2026-12",
+      "url": "https://raw.githubusercontent.com/llm2014/llm_benchmark/main/docs/data/logic/2026-12.csv",
+      "retrieved_at": "2026-12-19T21:04:24+00:00",
+      "license": "unknown; no terms found (repository has no LICENSE file; README states no reuse terms)",
+      "source_sha256": "1cedee76e0f534c1af3d0dbd89c3205a80b5c77d5b4c7d24bee0ea56d8589cf3",
+      "retrieved_bytes": 4154,
+      "attribution": "Source: github.com/llm2014/llm_benchmark"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "gpt-6-2-sol-xhigh-llm2014",
+        "name": "GPT-6.2 Sol (xhigh)",
+        "provider": "OpenAI",
+        "reasoning_effort": "xhigh"
+      },
+      "source_model_name": "GPT-6.2 Sol (xhigh)",
+      "value": 68.86,
+      "source_id": "llm2014-logic-2026-12",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "llm2014 private logic benchmark; OpenRouter/Zenmux routed to the official provider; official decode parameters or provider defaults; max output tokens",
+        "split": "December 2026 monthly archive; private rolling question set (≤28 questions / 270 cases)",
+        "tool_access": "No tools (single-response answers)",
+        "budget": "Each question run 3 times; this card uses the median score; no long-thinking penalty from 2026-12"
+      },
+      "source_max_score_of_3": 80.55,
+      "source_release_date": "26-11-18",
+      "source_think_flag": "1"
+    },
+    {
+      "model": {
+        "id": "gemini-4-carbon",
+        "name": "Gemini 4 Carbon (high)",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "source_model_name": "Gemini 4 Carbon (high)",
+      "value": 61.73,
+      "source_id": "llm2014-logic-2026-12",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "llm2014 private logic benchmark; OpenRouter/Zenmux routed to the official provider; official decode parameters or provider defaults; max output tokens",
+        "split": "December 2026 monthly archive; private rolling question set (≤28 questions / 270 cases)",
+        "tool_access": "No tools (single-response answers)",
+        "budget": "Each question run 3 times; this card uses the median score; no long-thinking penalty from 2026-12"
+      },
+      "source_max_score_of_3": 74.27,
+      "source_release_date": "26-11-10",
+      "source_think_flag": "1"
+    },
+    {
+      "model": {
+        "id": "deepseek-v4-1-flash",
+        "name": "DeepSeek V4.1 Flash 1214 (max)",
+        "provider": "DeepSeek",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "DeepSeek V4.1 Flash 1214 (max)",
+      "value": 59.47,
+      "source_id": "llm2014-logic-2026-12",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "llm2014 private logic benchmark; OpenRouter/Zenmux routed to the official provider; official decode parameters or provider defaults; max output tokens",
+        "split": "December 2026 monthly archive; private rolling question set (≤28 questions / 270 cases)",
+        "tool_access": "No tools (single-response answers)",
+        "budget": "Each question run 3 times; this card uses the median score; no long-thinking penalty from 2026-12"
+      },
+      "source_max_score_of_3": 68.79,
+      "source_release_date": "26-12-14",
+      "source_think_flag": "1"
+    },
+    {
+      "model": {
+        "id": "gemini-4-hydrogen-high-llm2014",
+        "name": "Gemini 4 Hydrogen (high)",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "source_model_name": "Gemini 4 Hydrogen (high)",
+      "value": 53.44,
+      "source_id": "llm2014-logic-2026-12",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "llm2014 private logic benchmark; OpenRouter/Zenmux routed to the official provider; official decode parameters or provider defaults; max output tokens",
+        "split": "December 2026 monthly archive; private rolling question set (≤28 questions / 270 cases)",
+        "tool_access": "No tools (single-response answers)",
+        "budget": "Each question run 3 times; this card uses the median score; no long-thinking penalty from 2026-12"
+      },
+      "source_max_score_of_3": 66.52,
+      "source_release_date": "26-11-12",
+      "source_think_flag": "1"
+    },
+    {
+      "model": {
+        "id": "muse-wonder-xhigh-llm2014",
+        "name": "Muse Wonder (xhigh)",
+        "provider": "Meta",
+        "reasoning_effort": "xhigh"
+      },
+      "source_model_name": "Muse Wonder 1.0 (xhigh)",
+      "value": 49.35,
+      "source_id": "llm2014-logic-2026-12",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "llm2014 private logic benchmark; OpenRouter/Zenmux routed to the official provider; official decode parameters or provider defaults; max output tokens",
+        "split": "December 2026 monthly archive; private rolling question set (≤28 questions / 270 cases)",
+        "tool_access": "No tools (single-response answers)",
+        "budget": "Each question run 3 times; this card uses the median score; no long-thinking penalty from 2026-12"
+      },
+      "source_max_score_of_3": 57.15,
+      "source_release_date": "26-10-13",
+      "source_think_flag": "1"
+    },
+    {
+      "model": {
+        "id": "kimi-k3-1-pro-max-llm2014",
+        "name": "Kimi K3.1 Pro (max)",
+        "provider": "Kimi",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "Kimi-K3.1-Pro (max)",
+      "value": 48.32,
+      "source_id": "llm2014-logic-2026-12",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "llm2014 private logic benchmark; OpenRouter/Zenmux routed to the official provider; official decode parameters or provider defaults; max output tokens",
+        "split": "December 2026 monthly archive; private rolling question set (≤28 questions / 270 cases)",
+        "tool_access": "No tools (single-response answers)",
+        "budget": "Each question run 3 times; this card uses the median score; no long-thinking penalty from 2026-12"
+      },
+      "source_max_score_of_3": 57.51,
+      "source_release_date": "26-10-24",
+      "source_think_flag": "1"
+    },
+    {
+      "model": {
+        "id": "qwen4-max-xhigh-llm2014",
+        "name": "Qwen4 Max (xhigh)",
+        "provider": "Alibaba",
+        "reasoning_effort": "xhigh"
+      },
+      "source_model_name": "Qwen4-Max (xhigh)",
+      "value": 46.28,
+      "source_id": "llm2014-logic-2026-12",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "llm2014 private logic benchmark; OpenRouter/Zenmux routed to the official provider; official decode parameters or provider defaults; max output tokens",
+        "split": "December 2026 monthly archive; private rolling question set (≤28 questions / 270 cases)",
+        "tool_access": "No tools (single-response answers)",
+        "budget": "Each question run 3 times; this card uses the median score; no long-thinking penalty from 2026-12"
+      },
+      "source_max_score_of_3": 55.04,
+      "source_release_date": "26-11-16",
+      "source_think_flag": "1"
+    },
+    {
+      "model": {
+        "id": "muse-ember-1-1",
+        "name": "Muse Ember 1.1 (max)",
+        "provider": "Meta",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "Muse Ember 1.1 (max)",
+      "value": 45.17,
+      "source_id": "llm2014-logic-2026-12",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "llm2014 private logic benchmark; OpenRouter/Zenmux routed to the official provider; official decode parameters or provider defaults; max output tokens",
+        "split": "December 2026 monthly archive; private rolling question set (≤28 questions / 270 cases)",
+        "tool_access": "No tools (single-response answers)",
+        "budget": "Each question run 3 times; this card uses the median score; no long-thinking penalty from 2026-12"
+      },
+      "source_max_score_of_3": 60.76,
+      "source_release_date": "26-12-09",
+      "source_think_flag": "1"
+    },
+    {
+      "model": {
+        "id": "minimax-m4",
+        "name": "MiniMax-M4 (max)",
+        "provider": "MiniMax",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "MiniMax-M4 (max)",
+      "value": 45.08,
+      "source_id": "llm2014-logic-2026-12",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "llm2014 private logic benchmark; OpenRouter/Zenmux routed to the official provider; official decode parameters or provider defaults; max output tokens",
+        "split": "December 2026 monthly archive; private rolling question set (≤28 questions / 270 cases)",
+        "tool_access": "No tools (single-response answers)",
+        "budget": "Each question run 3 times; this card uses the median score; no long-thinking penalty from 2026-12"
+      },
+      "source_max_score_of_3": 54.37,
+      "source_release_date": "26-12-03",
+      "source_think_flag": "1"
+    },
+    {
+      "model": {
+        "id": "tencent-hy4-high-llm2014",
+        "name": "Tencent Hy4 (high)",
+        "provider": "Tencent",
+        "reasoning_effort": "high"
+      },
+      "source_model_name": "Hy4 (high)",
+      "value": 44.06,
+      "source_id": "llm2014-logic-2026-12",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "llm2014 private logic benchmark; OpenRouter/Zenmux routed to the official provider; official decode parameters or provider defaults; max output tokens",
+        "split": "December 2026 monthly archive; private rolling question set (≤28 questions / 270 cases)",
+        "tool_access": "No tools (single-response answers)",
+        "budget": "Each question run 3 times; this card uses the median score; no long-thinking penalty from 2026-12"
+      },
+      "source_max_score_of_3": 55.36,
+      "source_release_date": "26-11-04",
+      "source_think_flag": "1"
+    },
+    {
+      "model": {
+        "id": "claude-opus-5-5-low-llm2014",
+        "name": "Claude Opus 5.5 (low)",
+        "provider": "Anthropic",
+        "reasoning_effort": "low"
+      },
+      "source_model_name": "Opus 5.5 (low)",
+      "value": 43.02,
+      "source_id": "llm2014-logic-2026-12",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "llm2014 private logic benchmark; OpenRouter/Zenmux routed to the official provider; official decode parameters or provider defaults; max output tokens",
+        "split": "December 2026 monthly archive; private rolling question set (≤28 questions / 270 cases)",
+        "tool_access": "No tools (single-response answers)",
+        "budget": "Each question run 3 times; this card uses the median score; no long-thinking penalty from 2026-12"
+      },
+      "source_max_score_of_3": 50.23,
+      "source_release_date": "26-09-23",
+      "source_think_flag": "1"
+    },
+    {
+      "model": {
+        "id": "claude-sonnet-5-5-xhigh-llm2014",
+        "name": "Claude Sonnet 5.5 (xhigh)",
+        "provider": "Anthropic",
+        "reasoning_effort": "xhigh"
+      },
+      "source_model_name": "Sonnet 5.5 (xhigh)",
+      "value": 39.6,
+      "source_id": "llm2014-logic-2026-12",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "llm2014 private logic benchmark; OpenRouter/Zenmux routed to the official provider; official decode parameters or provider defaults; max output tokens",
+        "split": "December 2026 monthly archive; private rolling question set (≤28 questions / 270 cases)",
+        "tool_access": "No tools (single-response answers)",
+        "budget": "Each question run 3 times; this card uses the median score; no long-thinking penalty from 2026-12"
+      },
+      "source_max_score_of_3": 42.63,
+      "source_release_date": "26-09-29",
+      "source_think_flag": "1"
+    },
+    {
+      "model": {
+        "id": "mistral-5-0-flash",
+        "name": "Mistral 5 Flash (max)",
+        "provider": "Mistral",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "Mistral 5 Flash (max)",
+      "value": 39.44,
+      "source_id": "llm2014-logic-2026-12",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "llm2014 private logic benchmark; OpenRouter/Zenmux routed to the official provider; official decode parameters or provider defaults; max output tokens",
+        "split": "December 2026 monthly archive; private rolling question set (≤28 questions / 270 cases)",
+        "tool_access": "No tools (single-response answers)",
+        "budget": "Each question run 3 times; this card uses the median score; no long-thinking penalty from 2026-12"
+      },
+      "source_max_score_of_3": 54.54,
+      "source_release_date": "26-12-18",
+      "source_think_flag": "1"
+    },
+    {
+      "model": {
+        "id": "grok-4-7",
+        "name": "Grok 4.7 (xhigh)",
+        "provider": "SpaceXAI",
+        "reasoning_effort": "xhigh"
+      },
+      "source_model_name": "Grok 4.7 (xhigh)",
+      "value": 38.68,
+      "source_id": "llm2014-logic-2026-12",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "llm2014 private logic benchmark; OpenRouter/Zenmux routed to the official provider; official decode parameters or provider defaults; max output tokens",
+        "split": "December 2026 monthly archive; private rolling question set (≤28 questions / 270 cases)",
+        "tool_access": "No tools (single-response answers)",
+        "budget": "Each question run 3 times; this card uses the median score; no long-thinking penalty from 2026-12"
+      },
+      "source_max_score_of_3": 57.7,
+      "source_release_date": "26-09-22",
+      "source_think_flag": "1"
+    },
+    {
+      "model": {
+        "id": "glm-5-4",
+        "name": "GLM-5.4 (max)",
+        "provider": "Z.ai",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "GLM-5.4 (max)",
+      "value": 37.77,
+      "source_id": "llm2014-logic-2026-12",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "llm2014 private logic benchmark; OpenRouter/Zenmux routed to the official provider; official decode parameters or provider defaults; max output tokens",
+        "split": "December 2026 monthly archive; private rolling question set (≤28 questions / 270 cases)",
+        "tool_access": "No tools (single-response answers)",
+        "budget": "Each question run 3 times; this card uses the median score; no long-thinking penalty from 2026-12"
+      },
+      "source_max_score_of_3": 53.09,
+      "source_release_date": "26-11-23",
+      "source_think_flag": "1"
+    },
+    {
+      "model": {
+        "id": "amazon-ergo-max-llm2014",
+        "name": "Amazon Ergo (max)",
+        "provider": "Amazon",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "Amazon Ergo (max)",
+      "value": 37.14,
+      "source_id": "llm2014-logic-2026-12",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "llm2014 private logic benchmark; OpenRouter/Zenmux routed to the official provider; official decode parameters or provider defaults; max output tokens",
+        "split": "December 2026 monthly archive; private rolling question set (≤28 questions / 270 cases)",
+        "tool_access": "No tools (single-response answers)",
+        "budget": "Each question run 3 times; this card uses the median score; no long-thinking penalty from 2026-12"
+      },
+      "source_max_score_of_3": 40.34,
+      "source_release_date": "26-12-02",
+      "source_think_flag": "1"
+    },
+    {
+      "model": {
+        "id": "deepseek-v4-1-flash-low-llm2014",
+        "name": "DeepSeek V4.1 Flash 1214 (low)",
+        "provider": "DeepSeek",
+        "reasoning_effort": "low"
+      },
+      "source_model_name": "DeepSeek V4.1 Flash 1214 (low)",
+      "value": 35.55,
+      "source_id": "llm2014-logic-2026-12",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "llm2014 private logic benchmark; OpenRouter/Zenmux routed to the official provider; official decode parameters or provider defaults; max output tokens",
+        "split": "December 2026 monthly archive; private rolling question set (≤28 questions / 270 cases)",
+        "tool_access": "No tools (single-response answers)",
+        "budget": "Each question run 3 times; this card uses the median score; no long-thinking penalty from 2026-12"
+      },
+      "source_max_score_of_3": 56.46,
+      "source_release_date": "26-12-14",
+      "source_think_flag": "1"
+    },
+    {
+      "model": {
+        "id": "claude-haiku-5-5-xhigh-llm2014",
+        "name": "Claude Haiku 5.5 (xhigh)",
+        "provider": "Anthropic",
+        "reasoning_effort": "xhigh"
+      },
+      "source_model_name": "Haiku 5.5 (xhigh)",
+      "value": 24.5,
+      "source_id": "llm2014-logic-2026-12",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "llm2014 private logic benchmark; OpenRouter/Zenmux routed to the official provider; official decode parameters or provider defaults; max output tokens",
+        "split": "December 2026 monthly archive; private rolling question set (≤28 questions / 270 cases)",
+        "tool_access": "No tools (single-response answers)",
+        "budget": "Each question run 3 times; this card uses the median score; no long-thinking penalty from 2026-12"
+      },
+      "source_max_score_of_3": 29.86,
+      "source_release_date": "26-10-08",
+      "source_think_flag": "1"
+    },
+    {
+      "model": {
+        "id": "kimi-k3-1-pro-low-llm2014",
+        "name": "Kimi K3.1 Pro (low)",
+        "provider": "Kimi",
+        "reasoning_effort": "low"
+      },
+      "source_model_name": "Kimi-K3.1-Pro (low)",
+      "value": 23.26,
+      "source_id": "llm2014-logic-2026-12",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "llm2014 private logic benchmark; OpenRouter/Zenmux routed to the official provider; official decode parameters or provider defaults; max output tokens",
+        "split": "December 2026 monthly archive; private rolling question set (≤28 questions / 270 cases)",
+        "tool_access": "No tools (single-response answers)",
+        "budget": "Each question run 3 times; this card uses the median score; no long-thinking penalty from 2026-12"
+      },
+      "source_max_score_of_3": 29.31,
+      "source_release_date": "26-10-24",
+      "source_think_flag": "1"
+    },
+    {
+      "model": {
+        "id": "gpt-6-luna-xhigh-llm2014",
+        "name": "GPT-6 Luna (xhigh)",
+        "provider": "OpenAI",
+        "reasoning_effort": "xhigh"
+      },
+      "source_model_name": "GPT-6 Luna (xhigh)",
+      "value": 18.9,
+      "source_id": "llm2014-logic-2026-12",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "llm2014 private logic benchmark; OpenRouter/Zenmux routed to the official provider; official decode parameters or provider defaults; max output tokens",
+        "split": "December 2026 monthly archive; private rolling question set (≤28 questions / 270 cases)",
+        "tool_access": "No tools (single-response answers)",
+        "budget": "Each question run 3 times; this card uses the median score; no long-thinking penalty from 2026-12"
+      },
+      "source_max_score_of_3": 27.13,
+      "source_release_date": "26-09-23",
+      "source_think_flag": "1"
+    },
+    {
+      "model": {
+        "id": "glm-5-4-low-llm2014",
+        "name": "GLM-5.4 (low)",
+        "provider": "Z.ai",
+        "reasoning_effort": "low"
+      },
+      "source_model_name": "GLM-5.4 (low)",
+      "value": 18.69,
+      "source_id": "llm2014-logic-2026-12",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "llm2014 private logic benchmark; OpenRouter/Zenmux routed to the official provider; official decode parameters or provider defaults; max output tokens",
+        "split": "December 2026 monthly archive; private rolling question set (≤28 questions / 270 cases)",
+        "tool_access": "No tools (single-response answers)",
+        "budget": "Each question run 3 times; this card uses the median score; no long-thinking penalty from 2026-12"
+      },
+      "source_max_score_of_3": 26.66,
+      "source_release_date": "26-11-23",
+      "source_think_flag": "1"
+    },
+    {
+      "model": {
+        "id": "gpt-6-2-sol-low-llm2014",
+        "name": "GPT-6.2 Sol (low)",
+        "provider": "OpenAI",
+        "reasoning_effort": "low"
+      },
+      "source_model_name": "GPT-6.2 Sol (low)",
+      "value": 16.41,
+      "source_id": "llm2014-logic-2026-12",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "llm2014 private logic benchmark; OpenRouter/Zenmux routed to the official provider; official decode parameters or provider defaults; max output tokens",
+        "split": "December 2026 monthly archive; private rolling question set (≤28 questions / 270 cases)",
+        "tool_access": "No tools (single-response answers)",
+        "budget": "Each question run 3 times; this card uses the median score; no long-thinking penalty from 2026-12"
+      },
+      "source_max_score_of_3": 20.39,
+      "source_release_date": "26-11-18",
+      "source_think_flag": "1"
+    },
+    {
+      "model": {
+        "id": "llm2014-mistral-large-4-high",
+        "name": "Mistral Large 4 (high)",
+        "provider": "Mistral",
+        "reasoning_effort": "high"
+      },
+      "source_model_name": "Mistral Large 4 (high)",
+      "value": 2.95,
+      "source_id": "llm2014-logic-2026-12",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "llm2014 private logic benchmark; OpenRouter/Zenmux routed to the official provider; official decode parameters or provider defaults; max output tokens",
+        "split": "December 2026 monthly archive; private rolling question set (≤28 questions / 270 cases)",
+        "tool_access": "No tools (single-response answers)",
+        "budget": "Each question run 3 times; this card uses the median score; no long-thinking penalty from 2026-12"
+      },
+      "source_max_score_of_3": 10.75,
+      "source_release_date": "26-10-06",
+      "source_think_flag": "1"
+    }
+  ]
+}

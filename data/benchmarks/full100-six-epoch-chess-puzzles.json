@@ -1,0 +1,468 @@
+{
+  "schema_version": 1,
+  "id": "full100-six-epoch-chess-puzzles",
+  "family_id": "epoch-chess-puzzles",
+  "name": "Epoch Chess Puzzles — Published performance",
+  "version": "Published leaderboard snapshot 2026-12-19",
+  "description": "Native unadjusted benchmark_runs mean_score; no ECI/chance adjustment or rescaling imported. Author-published aggregate performance, with exact checkpoint and effort identified by the official model-version registry. Seven current defaults are covered; DeepSeek1214 is absent. Kimi K3.1 Pro via Together is explicitly named in the registry and is not KimiK3. This authored puzzle task set is a distinct family; no hidden puzzle contents or benchmark answers were accessed.",
+  "category": "Games and reasoning",
+  "homepage": "https://epoch.ai/benchmarks/chess-puzzles",
+  "status": "collected",
+  "metric": {
+    "name": "Native published performance fraction",
+    "unit": "fraction",
+    "higher_is_better": true,
+    "min": 0,
+    "max": 1
+  },
+  "activity": {
+    "date": "2026-12-12",
+    "evidence_url": "https://epoch.ai/data/processed_data_for_eci.csv",
+    "kind": "Explicit dated author release or scoreboard update"
+  },
+  "sources": [
+    {
+      "id": "primary",
+      "url": "https://epoch.ai/data/benchmark_runs/chess-puzzles.csv",
+      "retrieved_at": "2026-12-19T07:27:26.254310+00:00",
+      "license": "unknown",
+      "source_sha256": "43fa7c720606d74f80c1f9889a35cdd97ba299d4a50be3761d0dea1abeb7bb39",
+      "retrieved_bytes": 337420,
+      "attribution": "Source: epoch.ai"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "full100-six-pref-5c0d9fcae0a18320",
+        "name": "GPT-6.3 Astra (max)",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "value": 0.85,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Epoch AI Chess Puzzles native benchmark harness",
+        "split": "Original benchmark_runs CSV mean_score; native unadjusted published fraction, not ECI chance adjustment",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Literal model version gpt-6.3-astra_max; effort and provider source-native"
+      },
+      "source_model_id": "gpt-6.3-astra_max"
+    },
+    {
+      "model": {
+        "id": "full100-six-pref-5b67f61e82bc02df",
+        "name": "Muse Ember 1.1 (max)",
+        "provider": "Meta AI",
+        "reasoning_effort": "max"
+      },
+      "value": 0.47,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Epoch AI Chess Puzzles native benchmark harness",
+        "split": "Original benchmark_runs CSV mean_score; native unadjusted published fraction, not ECI chance adjustment",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Literal model version muse-ember-1.1_max; effort and provider source-native"
+      },
+      "source_model_id": "muse-ember-1.1_max"
+    },
+    {
+      "model": {
+        "id": "full100-six-pref-112ff639ca329da8",
+        "name": "Tencent Hy4 (FP8, high)",
+        "provider": "Tencent",
+        "reasoning_effort": "high"
+      },
+      "value": 0.48,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Epoch AI Chess Puzzles native benchmark harness",
+        "split": "Original benchmark_runs CSV mean_score; native unadjusted published fraction, not ECI chance adjustment",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Literal model version hy4-fp8-modal_high; effort and provider source-native"
+      },
+      "source_model_id": "hy4-fp8-modal_high"
+    },
+    {
+      "model": {
+        "id": "full100-six-pref-3c1d0f52312419c4",
+        "name": "Qwen4-35B-A3B (xhigh)",
+        "provider": "Alibaba",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 0.2,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Epoch AI Chess Puzzles native benchmark harness",
+        "split": "Original benchmark_runs CSV mean_score; native unadjusted published fraction, not ECI chance adjustment",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Literal model version Qwen4-35B-A3B_xhigh; effort and provider source-native"
+      },
+      "source_model_id": "Qwen4-35B-A3B_xhigh"
+    },
+    {
+      "model": {
+        "id": "full100-six-pref-41394ccf5c0d7128",
+        "name": "Amazon Ergo",
+        "provider": "Amazon",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 0.4,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Epoch AI Chess Puzzles native benchmark harness",
+        "split": "Original benchmark_runs CSV mean_score; native unadjusted published fraction, not ECI chance adjustment",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Literal model version Ergo; effort and provider source-native"
+      },
+      "source_model_id": "Ergo"
+    },
+    {
+      "model": {
+        "id": "full100-six-pref-28b0d891b47662c9",
+        "name": "GPT-6.2 Sol (max)",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "value": 0.78,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Epoch AI Chess Puzzles native benchmark harness",
+        "split": "Original benchmark_runs CSV mean_score; native unadjusted published fraction, not ECI chance adjustment",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Literal model version gpt-6.2-sol_max; effort and provider source-native"
+      },
+      "source_model_id": "gpt-6.2-sol_max"
+    },
+    {
+      "model": {
+        "id": "full100-six-pref-28b0493ebca610c8",
+        "name": "Qwen4-Max (xhigh)",
+        "provider": "Alibaba",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 0.36,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Epoch AI Chess Puzzles native benchmark harness",
+        "split": "Original benchmark_runs CSV mean_score; native unadjusted published fraction, not ECI chance adjustment",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Literal model version qwen4-max_xhigh; effort and provider source-native"
+      },
+      "source_model_id": "qwen4-max_xhigh"
+    },
+    {
+      "model": {
+        "id": "full100-six-pref-a89aaf284de6c20b",
+        "name": "Gemini 4 Neon (xhigh)",
+        "provider": "Google DeepMind",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 0.83,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Epoch AI Chess Puzzles native benchmark harness",
+        "split": "Original benchmark_runs CSV mean_score; native unadjusted published fraction, not ECI chance adjustment",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Literal model version gemini-4-neon_xhigh; effort and provider source-native"
+      },
+      "source_model_id": "gemini-4-neon_xhigh"
+    },
+    {
+      "model": {
+        "id": "full100-six-pref-35e7348db6b7c9f4",
+        "name": "Gemini 4 Hydrogen (xhigh)",
+        "provider": "Google DeepMind",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 0.6,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Epoch AI Chess Puzzles native benchmark harness",
+        "split": "Original benchmark_runs CSV mean_score; native unadjusted published fraction, not ECI chance adjustment",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Literal model version gemini-4-hydrogen_xhigh; effort and provider source-native"
+      },
+      "source_model_id": "gemini-4-hydrogen_xhigh"
+    },
+    {
+      "model": {
+        "id": "full100-six-pref-2881446fb8873e60",
+        "name": "Claude Fable 5.2 (max)",
+        "provider": "Anthropic",
+        "reasoning_effort": "max"
+      },
+      "value": 0.79,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Epoch AI Chess Puzzles native benchmark harness",
+        "split": "Original benchmark_runs CSV mean_score; native unadjusted published fraction, not ECI chance adjustment",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Literal model version claude-fable-5-2_max; effort and provider source-native"
+      },
+      "source_model_id": "claude-fable-5-2_max"
+    },
+    {
+      "model": {
+        "id": "full100-six-pref-435a9e3a4965b196",
+        "name": "Kimi K3.1 Pro (Together, max)",
+        "provider": "Moonshot",
+        "reasoning_effort": "max"
+      },
+      "value": 0.45,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Epoch AI Chess Puzzles native benchmark harness",
+        "split": "Original benchmark_runs CSV mean_score; native unadjusted published fraction, not ECI chance adjustment",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Literal model version kimi-k3.1-pro-together_max; effort and provider source-native"
+      },
+      "source_model_id": "kimi-k3.1-pro-together_max"
+    },
+    {
+      "model": {
+        "id": "full100-six-pref-ca879b9d06990a28",
+        "name": "Gemini 4 Carbon (high)",
+        "provider": "Google DeepMind",
+        "reasoning_effort": "high"
+      },
+      "value": 0.78,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Epoch AI Chess Puzzles native benchmark harness",
+        "split": "Original benchmark_runs CSV mean_score; native unadjusted published fraction, not ECI chance adjustment",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Literal model version gemini-4-carbon_high; effort and provider source-native"
+      },
+      "source_model_id": "gemini-4-carbon_high"
+    },
+    {
+      "model": {
+        "id": "full100-six-pref-63e668727da1d7f7",
+        "name": "Mistral Large 4 (high)",
+        "provider": "Mistral AI",
+        "reasoning_effort": "high"
+      },
+      "value": 0.29,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Epoch AI Chess Puzzles native benchmark harness",
+        "split": "Original benchmark_runs CSV mean_score; native unadjusted published fraction, not ECI chance adjustment",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Literal model version mistral-large-4-0-oss_high; effort and provider source-native"
+      },
+      "source_model_id": "mistral-large-4-0-oss_high"
+    },
+    {
+      "model": {
+        "id": "full100-six-pref-888252f3ea379bb2",
+        "name": "GPT-6.2 Astra (max)",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "value": 0.78,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Epoch AI Chess Puzzles native benchmark harness",
+        "split": "Original benchmark_runs CSV mean_score; native unadjusted published fraction, not ECI chance adjustment",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Literal model version gpt-6.2-astra_max; effort and provider source-native"
+      },
+      "source_model_id": "gpt-6.2-astra_max"
+    },
+    {
+      "model": {
+        "id": "full100-six-pref-1f3379271122b2de",
+        "name": "GPT-6.1 Terra (max)",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "value": 0.66,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Epoch AI Chess Puzzles native benchmark harness",
+        "split": "Original benchmark_runs CSV mean_score; native unadjusted published fraction, not ECI chance adjustment",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Literal model version gpt-6.1-terra_max; effort and provider source-native"
+      },
+      "source_model_id": "gpt-6.1-terra_max"
+    },
+    {
+      "model": {
+        "id": "full100-six-pref-13a772a46c45f62f",
+        "name": "Muse Wonder (max)",
+        "provider": "Meta AI",
+        "reasoning_effort": "max"
+      },
+      "value": 0.52,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Epoch AI Chess Puzzles native benchmark harness",
+        "split": "Original benchmark_runs CSV mean_score; native unadjusted published fraction, not ECI chance adjustment",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Literal model version muse-wonder-1.0_max; effort and provider source-native"
+      },
+      "source_model_id": "muse-wonder-1.0_max"
+    },
+    {
+      "model": {
+        "id": "full100-six-pref-1239a2a44a99b556",
+        "name": "Gemini 4 Argon (high)",
+        "provider": "Google DeepMind",
+        "reasoning_effort": "high"
+      },
+      "value": 0.59,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Epoch AI Chess Puzzles native benchmark harness",
+        "split": "Original benchmark_runs CSV mean_score; native unadjusted published fraction, not ECI chance adjustment",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Literal model version gemini-4-argon_high; effort and provider source-native"
+      },
+      "source_model_id": "gemini-4-argon_high"
+    },
+    {
+      "model": {
+        "id": "full100-six-pref-1b713b18c4079da7",
+        "name": "GPT-6 Luna (max)",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "value": 0.36,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Epoch AI Chess Puzzles native benchmark harness",
+        "split": "Original benchmark_runs CSV mean_score; native unadjusted published fraction, not ECI chance adjustment",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Literal model version gpt-6-luna_max; effort and provider source-native"
+      },
+      "source_model_id": "gpt-6-luna_max"
+    },
+    {
+      "model": {
+        "id": "full100-six-pref-a152df2cc690e9a7",
+        "name": "Claude Opus 5.5 (max)",
+        "provider": "Anthropic",
+        "reasoning_effort": "max"
+      },
+      "value": 0.67,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Epoch AI Chess Puzzles native benchmark harness",
+        "split": "Original benchmark_runs CSV mean_score; native unadjusted published fraction, not ECI chance adjustment",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Literal model version claude-opus-5-5_max; effort and provider source-native"
+      },
+      "source_model_id": "claude-opus-5-5_max"
+    },
+    {
+      "model": {
+        "id": "full100-six-pref-8fbfec05d4f17414",
+        "name": "Claude Sonnet 5.5 (max)",
+        "provider": "Anthropic",
+        "reasoning_effort": "max"
+      },
+      "value": 0.59,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Epoch AI Chess Puzzles native benchmark harness",
+        "split": "Original benchmark_runs CSV mean_score; native unadjusted published fraction, not ECI chance adjustment",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Literal model version claude-sonnet-5-5_max; effort and provider source-native"
+      },
+      "source_model_id": "claude-sonnet-5-5_max"
+    },
+    {
+      "model": {
+        "id": "full100-six-pref-55347708161fef24",
+        "name": "Claude Haiku 5.5 (max)",
+        "provider": "Anthropic",
+        "reasoning_effort": "max"
+      },
+      "value": 0.55,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Epoch AI Chess Puzzles native benchmark harness",
+        "split": "Original benchmark_runs CSV mean_score; native unadjusted published fraction, not ECI chance adjustment",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Literal model version claude-haiku-5-5_max; effort and provider source-native"
+      },
+      "source_model_id": "claude-haiku-5-5_max"
+    },
+    {
+      "model": {
+        "id": "full100-six-pref-d1e5a7291af7c131",
+        "name": "Grok 4.7 (xhigh)",
+        "provider": "xAI",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 0.41,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Epoch AI Chess Puzzles native benchmark harness",
+        "split": "Original benchmark_runs CSV mean_score; native unadjusted published fraction, not ECI chance adjustment",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Literal model version grok-4.7_xhigh; effort and provider source-native"
+      },
+      "source_model_id": "grok-4.7_xhigh"
+    },
+    {
+      "model": {
+        "id": "full100-six-pref-853fa90e7e944bd5",
+        "name": "Gemini 3.8 Flash (high)",
+        "provider": "Google DeepMind",
+        "reasoning_effort": "high"
+      },
+      "value": 0.58,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Epoch AI Chess Puzzles native benchmark harness",
+        "split": "Original benchmark_runs CSV mean_score; native unadjusted published fraction, not ECI chance adjustment",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Literal model version gemini-3.8-flash_high; effort and provider source-native"
+      },
+      "source_model_id": "gemini-3.8-flash_high"
+    },
+    {
+      "model": {
+        "id": "full100-six-pref-99386774eaf57484",
+        "name": "Claude Haiku 5.5 (low)",
+        "provider": "Anthropic",
+        "reasoning_effort": "low"
+      },
+      "value": 0.24,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Epoch AI Chess Puzzles native benchmark harness",
+        "split": "Original benchmark_runs CSV mean_score; native unadjusted published fraction, not ECI chance adjustment",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Literal model version claude-haiku-5-5_low; effort and provider source-native"
+      },
+      "source_model_id": "claude-haiku-5-5_low"
+    }
+  ]
+}

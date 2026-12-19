@@ -1,0 +1,634 @@
+{
+  "schema_version": 1,
+  "id": "rukopys-v3-test-composite-1568px",
+  "family_id": "rukopys",
+  "name": "RUKOPYS — Ukrainian handwritten full-page OCR (composite)",
+  "version": "RUKOPYS dataset v3.0 test split; leaderboard.csv as of 2026-12-19 (runs 2026-10-22 to 2026-12-04)",
+  "description": "RUKOPYS (Ukrainian Catholic University): full-page OCR of Ukrainian handwritten documents (archive, dictation, school and university sources) on the public test split of 382 pages / 8,616 regions. Models return line regions with coordinates and transcriptions. Value is the published composite score (0–1) combining region detection, classification and character error rate, as in leaderboard.csv; detection F1 and page/region CER are kept per observation. Every configuration ran at a 1568 px long side. Each model appears at each published reasoning level; \"off\", \"on\" and fixed thinking-budget settings are recorded as undisclosed effort with the setting in the name. Claude Opus 5.5 and the Fable models cannot run without thinking. One community model marked trained_on_test = confirmed (score not comparable) is excluded. GPT-6.3 Astra, GPT-6.2 Sol, Kimi K3.1 Pro and DeepSeek V4.1 Flash 1214 are not evaluated.",
+  "category": "Multimodal / multilingual (handwriting OCR, Ukrainian)",
+  "homepage": "https://huggingface.co/spaces/UkrainianCatholicUniversity/rukopys-leaderboard",
+  "status": "collected",
+  "metric": {
+    "name": "Composite OCR score",
+    "unit": "fraction",
+    "higher_is_better": true,
+    "min": 0,
+    "max": 1
+  },
+  "activity": {
+    "date": "2026-12-09",
+    "evidence_url": "https://huggingface.co/datasets/UkrainianCatholicUniversity/rukopys-leaderboard-results",
+    "kind": "latest changelog entry in dataset card"
+  },
+  "sources": [
+    {
+      "id": "rukopys-leaderboard-csv",
+      "url": "https://huggingface.co/datasets/UkrainianCatholicUniversity/rukopys-leaderboard-results/resolve/main/leaderboard.csv",
+      "retrieved_at": "2026-12-19T21:13:26+00:00",
+      "license": "CC-BY-4.0 (Hugging Face dataset card: license: cc-by-4.0)",
+      "source_sha256": "a97c66acbeee644e63e633556630eef3b12489b8ae56a5239120fed447b9f053",
+      "retrieved_bytes": 31750,
+      "attribution": "Ukrainian Catholic University, RUKOPYS Leaderboard Results (Hugging Face), CC BY 4.0"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "gemini-4-neon-medium-rukopys",
+        "name": "Gemini 4 Neon (medium)",
+        "provider": "Google",
+        "reasoning_effort": "medium"
+      },
+      "source_model_name": "Gemini 4 Neon (gemini-4-neon__medium)",
+      "value": 0.9671886809432626,
+      "source_id": "rukopys-leaderboard-csv",
+      "evaluation_date": "2026-12-04",
+      "protocol": {
+        "harness": "RUKOPYS evaluation harness (rukopys-eval), full-page OCR with region coordinates; prompt variant spec-nfrac-geom",
+        "split": "RUKOPYS v3.0 public test split (382 pages, 8,616 regions); images at 1568 px long side",
+        "tool_access": "None (single image-to-text request per page)",
+        "budget": "Source reasoning setting 'medium'"
+      },
+      "source_run_id": "gemini-4-neon__medium",
+      "source_type": "api",
+      "source_det_f1": 0.9615271313262239,
+      "source_page_cer": 0.037280207272178824,
+      "source_region_cer": 0.024671702032591933
+    },
+    {
+      "model": {
+        "id": "gemini-4-neon-low-rukopys",
+        "name": "Gemini 4 Neon (low)",
+        "provider": "Google",
+        "reasoning_effort": "low"
+      },
+      "source_model_name": "Gemini 4 Neon (gemini-4-neon__low)",
+      "value": 0.9670735422745498,
+      "source_id": "rukopys-leaderboard-csv",
+      "evaluation_date": "2026-12-04",
+      "protocol": {
+        "harness": "RUKOPYS evaluation harness (rukopys-eval), full-page OCR with region coordinates; prompt variant spec-nfrac-geom",
+        "split": "RUKOPYS v3.0 public test split (382 pages, 8,616 regions); images at 1568 px long side",
+        "tool_access": "None (single image-to-text request per page)",
+        "budget": "Source reasoning setting 'low'"
+      },
+      "source_run_id": "gemini-4-neon__low",
+      "source_type": "api",
+      "source_det_f1": 0.9630067367923414,
+      "source_page_cer": 0.03715225070562976,
+      "source_region_cer": 0.026412756455503183
+    },
+    {
+      "model": {
+        "id": "rukopys-gemini-4-argon-high",
+        "name": "Gemini 4 Argon (high)",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "source_model_name": "Gemini 4 Argon (gemini-4-argon__high)",
+      "value": 0.9636525454483331,
+      "source_id": "rukopys-leaderboard-csv",
+      "evaluation_date": "2026-10-23",
+      "protocol": {
+        "harness": "RUKOPYS evaluation harness (rukopys-eval), full-page OCR with region coordinates; prompt variant spec-nfrac-geom",
+        "split": "RUKOPYS v3.0 public test split (382 pages, 8,616 regions); images at 1568 px long side",
+        "tool_access": "None (single image-to-text request per page)",
+        "budget": "Source reasoning setting 'high'"
+      },
+      "source_run_id": "gemini-4-argon__high",
+      "source_type": "api",
+      "source_det_f1": 0.9566922117269648,
+      "source_page_cer": 0.040855928368329276,
+      "source_region_cer": 0.024373484750354224
+    },
+    {
+      "model": {
+        "id": "gemini-4-carbon-low-rukopys",
+        "name": "Gemini 4 Carbon (low)",
+        "provider": "Google",
+        "reasoning_effort": "low"
+      },
+      "source_model_name": "Gemini 4 Carbon (gemini-4-carbon__low)",
+      "value": 0.9594502806215013,
+      "source_id": "rukopys-leaderboard-csv",
+      "evaluation_date": "2026-12-04",
+      "protocol": {
+        "harness": "RUKOPYS evaluation harness (rukopys-eval), full-page OCR with region coordinates; prompt variant spec-nfrac-geom",
+        "split": "RUKOPYS v3.0 public test split (382 pages, 8,616 regions); images at 1568 px long side",
+        "tool_access": "None (single image-to-text request per page)",
+        "budget": "Source reasoning setting 'low'"
+      },
+      "source_run_id": "gemini-4-carbon__low",
+      "source_type": "api",
+      "source_det_f1": 0.9522530936259631,
+      "source_page_cer": 0.04092432814873793,
+      "source_region_cer": 0.03783395093042119
+    },
+    {
+      "model": {
+        "id": "gemini-4-carbon-medium-rukopys",
+        "name": "Gemini 4 Carbon (medium)",
+        "provider": "Google",
+        "reasoning_effort": "medium"
+      },
+      "source_model_name": "Gemini 4 Carbon (gemini-4-carbon__medium)",
+      "value": 0.959253080055646,
+      "source_id": "rukopys-leaderboard-csv",
+      "evaluation_date": "2026-12-04",
+      "protocol": {
+        "harness": "RUKOPYS evaluation harness (rukopys-eval), full-page OCR with region coordinates; prompt variant spec-nfrac-geom",
+        "split": "RUKOPYS v3.0 public test split (382 pages, 8,616 regions); images at 1568 px long side",
+        "tool_access": "None (single image-to-text request per page)",
+        "budget": "Source reasoning setting 'medium'"
+      },
+      "source_run_id": "gemini-4-carbon__medium",
+      "source_type": "api",
+      "source_det_f1": 0.9536539808545412,
+      "source_page_cer": 0.04297661726993915,
+      "source_region_cer": 0.036778675980933276
+    },
+    {
+      "model": {
+        "id": "rukopys-gemini-4-argon-medium",
+        "name": "Gemini 4 Argon (medium)",
+        "provider": "Google",
+        "reasoning_effort": "medium"
+      },
+      "source_model_name": "Gemini 4 Argon (gemini-4-argon__medium)",
+      "value": 0.9503150807943938,
+      "source_id": "rukopys-leaderboard-csv",
+      "evaluation_date": "2026-11-10",
+      "protocol": {
+        "harness": "RUKOPYS evaluation harness (rukopys-eval), full-page OCR with region coordinates; prompt variant spec-nfrac-geom",
+        "split": "RUKOPYS v3.0 public test split (382 pages, 8,616 regions); images at 1568 px long side",
+        "tool_access": "None (single image-to-text request per page)",
+        "budget": "Source reasoning setting 'medium'"
+      },
+      "source_run_id": "gemini-4-argon__medium",
+      "source_type": "api",
+      "source_det_f1": 0.9412671131393351,
+      "source_page_cer": 0.053297550242132626,
+      "source_region_cer": 0.03847976408985016
+    },
+    {
+      "model": {
+        "id": "rukopys-gemini-4-argon-low",
+        "name": "Gemini 4 Argon (low)",
+        "provider": "Google",
+        "reasoning_effort": "low"
+      },
+      "source_model_name": "Gemini 4 Argon (gemini-4-argon__low)",
+      "value": 0.9489191600603991,
+      "source_id": "rukopys-leaderboard-csv",
+      "evaluation_date": "2026-10-22",
+      "protocol": {
+        "harness": "RUKOPYS evaluation harness (rukopys-eval), full-page OCR with region coordinates; prompt variant spec-nfrac-geom",
+        "split": "RUKOPYS v3.0 public test split (382 pages, 8,616 regions); images at 1568 px long side",
+        "tool_access": "None (single image-to-text request per page)",
+        "budget": "Source reasoning setting 'low'"
+      },
+      "source_run_id": "gemini-4-argon__low",
+      "source_type": "api",
+      "source_det_f1": 0.9351001177856302,
+      "source_page_cer": 0.05609180652811507,
+      "source_region_cer": 0.03677555423947434
+    },
+    {
+      "model": {
+        "id": "gemini-4-hydrogen-low-rukopys",
+        "name": "Gemini 4 Hydrogen (low)",
+        "provider": "Google",
+        "reasoning_effort": "low"
+      },
+      "source_model_name": "Gemini 4 Hydrogen (gemini-4-hydrogen__low)",
+      "value": 0.9455249919000792,
+      "source_id": "rukopys-leaderboard-csv",
+      "evaluation_date": "2026-12-04",
+      "protocol": {
+        "harness": "RUKOPYS evaluation harness (rukopys-eval), full-page OCR with region coordinates; prompt variant spec-nfrac-geom",
+        "split": "RUKOPYS v3.0 public test split (382 pages, 8,616 regions); images at 1568 px long side",
+        "tool_access": "None (single image-to-text request per page)",
+        "budget": "Source reasoning setting 'low'"
+      },
+      "source_run_id": "gemini-4-hydrogen__low",
+      "source_type": "api",
+      "source_det_f1": 0.9082747622703915,
+      "source_page_cer": 0.04273022094485011,
+      "source_region_cer": 0.06081878871217318
+    },
+    {
+      "model": {
+        "id": "gemini-4-hydrogen-medium-rukopys",
+        "name": "Gemini 4 Hydrogen (medium)",
+        "provider": "Google",
+        "reasoning_effort": "medium"
+      },
+      "source_model_name": "Gemini 4 Hydrogen (gemini-4-hydrogen__medium)",
+      "value": 0.9413437366340565,
+      "source_id": "rukopys-leaderboard-csv",
+      "evaluation_date": "2026-12-04",
+      "protocol": {
+        "harness": "RUKOPYS evaluation harness (rukopys-eval), full-page OCR with region coordinates; prompt variant spec-nfrac-geom",
+        "split": "RUKOPYS v3.0 public test split (382 pages, 8,616 regions); images at 1568 px long side",
+        "tool_access": "None (single image-to-text request per page)",
+        "budget": "Source reasoning setting 'medium'"
+      },
+      "source_run_id": "gemini-4-hydrogen__medium",
+      "source_type": "api",
+      "source_det_f1": 0.8961613302671148,
+      "source_page_cer": 0.04404901938416445,
+      "source_region_cer": 0.06685273872555271
+    },
+    {
+      "model": {
+        "id": "rukopys-gemini-3-8-flash-high",
+        "name": "Gemini 3.8 Flash (high)",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "source_model_name": "Gemini 3.8 Flash (gemini-3.8-flash__high)",
+      "value": 0.9379569471697201,
+      "source_id": "rukopys-leaderboard-csv",
+      "evaluation_date": "2026-10-23",
+      "protocol": {
+        "harness": "RUKOPYS evaluation harness (rukopys-eval), full-page OCR with region coordinates; prompt variant spec-nfrac-geom",
+        "split": "RUKOPYS v3.0 public test split (382 pages, 8,616 regions); images at 1568 px long side",
+        "tool_access": "None (single image-to-text request per page)",
+        "budget": "Source reasoning setting 'high'"
+      },
+      "source_run_id": "gemini-3.8-flash__high",
+      "source_type": "api",
+      "source_det_f1": 0.920063713055277,
+      "source_page_cer": 0.06388790542693673,
+      "source_region_cer": 0.054933447837759074
+    },
+    {
+      "model": {
+        "id": "claude-fable-5-2-low-rukopys",
+        "name": "Claude Fable 5.2 (low)",
+        "provider": "Anthropic",
+        "reasoning_effort": "low"
+      },
+      "source_model_name": "Claude Fable 5.2 (claude-fable-5-2__low)",
+      "value": 0.9328335839676989,
+      "source_id": "rukopys-leaderboard-csv",
+      "evaluation_date": "2026-11-16",
+      "protocol": {
+        "harness": "RUKOPYS evaluation harness (rukopys-eval), full-page OCR with region coordinates; prompt variant spec-npx-geom",
+        "split": "RUKOPYS v3.0 public test split (382 pages, 8,616 regions); images at 1568 px long side",
+        "tool_access": "None (single image-to-text request per page)",
+        "budget": "Source reasoning setting 'low'"
+      },
+      "source_run_id": "claude-fable-5-2__low",
+      "source_type": "api",
+      "source_det_f1": 0.8294194778877101,
+      "source_page_cer": 0.049214094378983525,
+      "source_region_cer": 0.052981315262849014
+    },
+    {
+      "model": {
+        "id": "rukopys-gpt-6-1-terra-none",
+        "name": "GPT-6.1 Terra (reasoning off)",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "source_model_name": "GPT-6.1 Terra (gpt-6.1-terra__none)",
+      "value": 0.9164832817147874,
+      "source_id": "rukopys-leaderboard-csv",
+      "evaluation_date": "2026-11-11",
+      "protocol": {
+        "harness": "RUKOPYS evaluation harness (rukopys-eval), full-page OCR with region coordinates; prompt variant spec-npx-geom",
+        "split": "RUKOPYS v3.0 public test split (382 pages, 8,616 regions); images at 1568 px long side",
+        "tool_access": "None (single image-to-text request per page)",
+        "budget": "Source reasoning setting 'none'"
+      },
+      "source_run_id": "gpt-6.1-terra__none",
+      "source_type": "api",
+      "source_det_f1": 0.8494089834515366,
+      "source_page_cer": 0.07052710640532948,
+      "source_region_cer": 0.08141997752370332
+    },
+    {
+      "model": {
+        "id": "claude-opus-5-5-high-rukopys",
+        "name": "Claude Opus 5.5 (high)",
+        "provider": "Anthropic",
+        "reasoning_effort": "high"
+      },
+      "source_model_name": "Claude Opus 5.5 (claude-opus-5-5__high)",
+      "value": 0.8905893074896045,
+      "source_id": "rukopys-leaderboard-csv",
+      "evaluation_date": "2026-10-22",
+      "protocol": {
+        "harness": "RUKOPYS evaluation harness (rukopys-eval), full-page OCR with region coordinates; prompt variant spec-npx-geom",
+        "split": "RUKOPYS v3.0 public test split (382 pages, 8,616 regions); images at 1568 px long side",
+        "tool_access": "None (single image-to-text request per page)",
+        "budget": "Source reasoning setting 'high'"
+      },
+      "source_run_id": "claude-opus-5-5__high",
+      "source_type": "api",
+      "source_det_f1": 0.7382913626735703,
+      "source_page_cer": 0.06028069730957923,
+      "source_region_cer": 0.12748280669544584
+    },
+    {
+      "model": {
+        "id": "claude-opus-5-5-low-rukopys",
+        "name": "Claude Opus 5.5 (low)",
+        "provider": "Anthropic",
+        "reasoning_effort": "low"
+      },
+      "source_model_name": "Claude Opus 5.5 (claude-opus-5-5__low)",
+      "value": 0.8782423135175752,
+      "source_id": "rukopys-leaderboard-csv",
+      "evaluation_date": "2026-10-22",
+      "protocol": {
+        "harness": "RUKOPYS evaluation harness (rukopys-eval), full-page OCR with region coordinates; prompt variant spec-npx-geom",
+        "split": "RUKOPYS v3.0 public test split (382 pages, 8,616 regions); images at 1568 px long side",
+        "tool_access": "None (single image-to-text request per page)",
+        "budget": "Source reasoning setting 'low'"
+      },
+      "source_run_id": "claude-opus-5-5__low",
+      "source_type": "api",
+      "source_det_f1": 0.7434336198662848,
+      "source_page_cer": 0.07108036488741483,
+      "source_region_cer": 0.15206925233402727
+    },
+    {
+      "model": {
+        "id": "rukopys-gemini-3-8-flash-off",
+        "name": "Gemini 3.8 Flash (reasoning off)",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "source_model_name": "Gemini 3.8 Flash (gemini-3.8-flash__off)",
+      "value": 0.875885008545604,
+      "source_id": "rukopys-leaderboard-csv",
+      "evaluation_date": "2026-11-10",
+      "protocol": {
+        "harness": "RUKOPYS evaluation harness (rukopys-eval), full-page OCR with region coordinates; prompt variant spec-npx-geom",
+        "split": "RUKOPYS v3.0 public test split (382 pages, 8,616 regions); images at 1568 px long side",
+        "tool_access": "None (single image-to-text request per page)",
+        "budget": "Source reasoning setting 'off'"
+      },
+      "source_run_id": "gemini-3.8-flash__off",
+      "source_type": "api",
+      "source_det_f1": 0.8005495191707256,
+      "source_page_cer": 0.14893216046550545,
+      "source_region_cer": 0.05859484327269183
+    },
+    {
+      "model": {
+        "id": "claude-opus-5-5-medium-rukopys",
+        "name": "Claude Opus 5.5 (medium)",
+        "provider": "Anthropic",
+        "reasoning_effort": "medium"
+      },
+      "source_model_name": "Claude Opus 5.5 (claude-opus-5-5__medium)",
+      "value": 0.8756978711421433,
+      "source_id": "rukopys-leaderboard-csv",
+      "evaluation_date": "2026-11-16",
+      "protocol": {
+        "harness": "RUKOPYS evaluation harness (rukopys-eval), full-page OCR with region coordinates; prompt variant spec-npx-geom",
+        "split": "RUKOPYS v3.0 public test split (382 pages, 8,616 regions); images at 1568 px long side",
+        "tool_access": "None (single image-to-text request per page)",
+        "budget": "Source reasoning setting 'medium'"
+      },
+      "source_run_id": "claude-opus-5-5__medium",
+      "source_type": "api",
+      "source_det_f1": 0.7471823466603393,
+      "source_page_cer": 0.0676473542372284,
+      "source_region_cer": 0.16915235098114317
+    },
+    {
+      "model": {
+        "id": "claude-sonnet-5-5-high-rukopys",
+        "name": "Claude Sonnet 5.5 (high)",
+        "provider": "Anthropic",
+        "reasoning_effort": "high"
+      },
+      "source_model_name": "Claude Sonnet 5.5 (claude-sonnet-5-5__high)",
+      "value": 0.8744800459205089,
+      "source_id": "rukopys-leaderboard-csv",
+      "evaluation_date": "2026-10-22",
+      "protocol": {
+        "harness": "RUKOPYS evaluation harness (rukopys-eval), full-page OCR with region coordinates; prompt variant spec-npx-geom",
+        "split": "RUKOPYS v3.0 public test split (382 pages, 8,616 regions); images at 1568 px long side",
+        "tool_access": "None (single image-to-text request per page)",
+        "budget": "Source reasoning setting 'high'"
+      },
+      "source_run_id": "claude-sonnet-5-5__high",
+      "source_type": "api",
+      "source_det_f1": 0.748657940768442,
+      "source_page_cer": 0.08436054338835386,
+      "source_region_cer": 0.14654191961789773
+    },
+    {
+      "model": {
+        "id": "rukopys-gemini-3-8-flash-low",
+        "name": "Gemini 3.8 Flash (low)",
+        "provider": "Google",
+        "reasoning_effort": "low"
+      },
+      "source_model_name": "Gemini 3.8 Flash (gemini-3.8-flash__low)",
+      "value": 0.8699229929607254,
+      "source_id": "rukopys-leaderboard-csv",
+      "evaluation_date": "2026-11-10",
+      "protocol": {
+        "harness": "RUKOPYS evaluation harness (rukopys-eval), full-page OCR with region coordinates; prompt variant spec-npx-geom",
+        "split": "RUKOPYS v3.0 public test split (382 pages, 8,616 regions); images at 1568 px long side",
+        "tool_access": "None (single image-to-text request per page)",
+        "budget": "Source reasoning setting 'low'"
+      },
+      "source_run_id": "gemini-3.8-flash__low",
+      "source_type": "api",
+      "source_det_f1": 0.7948622022696096,
+      "source_page_cer": 0.15309991073800513,
+      "source_region_cer": 0.06963140829217003
+    },
+    {
+      "model": {
+        "id": "claude-sonnet-5-5-low-rukopys",
+        "name": "Claude Sonnet 5.5 (low)",
+        "provider": "Anthropic",
+        "reasoning_effort": "low"
+      },
+      "source_model_name": "Claude Sonnet 5.5 (claude-sonnet-5-5__low)",
+      "value": 0.8640039853784427,
+      "source_id": "rukopys-leaderboard-csv",
+      "evaluation_date": "2026-10-22",
+      "protocol": {
+        "harness": "RUKOPYS evaluation harness (rukopys-eval), full-page OCR with region coordinates; prompt variant spec-npx-geom",
+        "split": "RUKOPYS v3.0 public test split (382 pages, 8,616 regions); images at 1568 px long side",
+        "tool_access": "None (single image-to-text request per page)",
+        "budget": "Source reasoning setting 'low'"
+      },
+      "source_run_id": "claude-sonnet-5-5__low",
+      "source_type": "api",
+      "source_det_f1": 0.7389440156805095,
+      "source_page_cer": 0.09239659788117534,
+      "source_region_cer": 0.16310586117116124
+    },
+    {
+      "model": {
+        "id": "claude-haiku-5-5-high-rukopys",
+        "name": "Claude Haiku 5.5 (high)",
+        "provider": "Anthropic",
+        "reasoning_effort": "high"
+      },
+      "source_model_name": "Claude Haiku 5.5 (claude-haiku-5-5__high)",
+      "value": 0.8287151265033399,
+      "source_id": "rukopys-leaderboard-csv",
+      "evaluation_date": "2026-10-22",
+      "protocol": {
+        "harness": "RUKOPYS evaluation harness (rukopys-eval), full-page OCR with region coordinates; prompt variant spec-npx-geom",
+        "split": "RUKOPYS v3.0 public test split (382 pages, 8,616 regions); images at 1568 px long side",
+        "tool_access": "None (single image-to-text request per page)",
+        "budget": "Source reasoning setting 'high'"
+      },
+      "source_run_id": "claude-haiku-5-5__high",
+      "source_type": "api",
+      "source_det_f1": 0.6715919923736893,
+      "source_page_cer": 0.14106916527384988,
+      "source_region_cer": 0.16314319235757274
+    },
+    {
+      "model": {
+        "id": "rukopys-claude-sonnet-5-5-off",
+        "name": "Claude Sonnet 5.5 (reasoning off)",
+        "provider": "Anthropic",
+        "reasoning_effort": "undisclosed"
+      },
+      "source_model_name": "Claude Sonnet 5.5 (claude-sonnet-5-5__off)",
+      "value": 0.8153943144615374,
+      "source_id": "rukopys-leaderboard-csv",
+      "evaluation_date": "2026-11-16",
+      "protocol": {
+        "harness": "RUKOPYS evaluation harness (rukopys-eval), full-page OCR with region coordinates; prompt variant spec-npx-geom",
+        "split": "RUKOPYS v3.0 public test split (382 pages, 8,616 regions); images at 1568 px long side",
+        "tool_access": "None (single image-to-text request per page)",
+        "budget": "Source reasoning setting 'off'"
+      },
+      "source_run_id": "claude-sonnet-5-5__off",
+      "source_type": "api",
+      "source_det_f1": 0.6244934986392501,
+      "source_page_cer": 0.09258485000599602,
+      "source_region_cer": 0.2672866900159924
+    },
+    {
+      "model": {
+        "id": "rukopys-gpt-6-luna-none",
+        "name": "GPT-6 Luna (reasoning off)",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "source_model_name": "GPT-6 Luna (gpt-6-luna__none)",
+      "value": 0.7330936136542784,
+      "source_id": "rukopys-leaderboard-csv",
+      "evaluation_date": "2026-11-10",
+      "protocol": {
+        "harness": "RUKOPYS evaluation harness (rukopys-eval), full-page OCR with region coordinates; prompt variant spec-npx-geom",
+        "split": "RUKOPYS v3.0 public test split (382 pages, 8,616 regions); images at 1568 px long side",
+        "tool_access": "None (single image-to-text request per page)",
+        "budget": "Source reasoning setting 'none'"
+      },
+      "source_run_id": "gpt-6-luna__none",
+      "source_type": "api",
+      "source_det_f1": 0.5711609390550905,
+      "source_page_cer": 0.2342757784633296,
+      "source_region_cer": 0.28036708215729056
+    },
+    {
+      "model": {
+        "id": "claude-haiku-5-5-low-rukopys",
+        "name": "Claude Haiku 5.5 (low)",
+        "provider": "Anthropic",
+        "reasoning_effort": "low"
+      },
+      "source_model_name": "Claude Haiku 5.5 (claude-haiku-5-5__low)",
+      "value": 0.7308789163654834,
+      "source_id": "rukopys-leaderboard-csv",
+      "evaluation_date": "2026-10-22",
+      "protocol": {
+        "harness": "RUKOPYS evaluation harness (rukopys-eval), full-page OCR with region coordinates; prompt variant spec-npx-geom",
+        "split": "RUKOPYS v3.0 public test split (382 pages, 8,616 regions); images at 1568 px long side",
+        "tool_access": "None (single image-to-text request per page)",
+        "budget": "Source reasoning setting 'low'"
+      },
+      "source_run_id": "claude-haiku-5-5__low",
+      "source_type": "api",
+      "source_det_f1": 0.5660352276503822,
+      "source_page_cer": 0.16550980962114878,
+      "source_region_cer": 0.3942961400756572
+    },
+    {
+      "model": {
+        "id": "gpt-6-luna-low-rukopys",
+        "name": "GPT-6 Luna (low)",
+        "provider": "OpenAI",
+        "reasoning_effort": "low"
+      },
+      "source_model_name": "GPT-6 Luna (gpt-6-luna__low)",
+      "value": 0.696301938765939,
+      "source_id": "rukopys-leaderboard-csv",
+      "evaluation_date": "2026-11-10",
+      "protocol": {
+        "harness": "RUKOPYS evaluation harness (rukopys-eval), full-page OCR with region coordinates; prompt variant spec-npx-geom",
+        "split": "RUKOPYS v3.0 public test split (382 pages, 8,616 regions); images at 1568 px long side",
+        "tool_access": "None (single image-to-text request per page)",
+        "budget": "Source reasoning setting 'low'"
+      },
+      "source_run_id": "gpt-6-luna__low",
+      "source_type": "api",
+      "source_det_f1": 0.5769846445722416,
+      "source_page_cer": 0.29408444876675993,
+      "source_region_cer": 0.30663679558069085
+    },
+    {
+      "model": {
+        "id": "gpt-6-luna-medium-rukopys",
+        "name": "GPT-6 Luna (medium)",
+        "provider": "OpenAI",
+        "reasoning_effort": "medium"
+      },
+      "source_model_name": "GPT-6 Luna (gpt-6-luna__medium)",
+      "value": 0.6902016390384402,
+      "source_id": "rukopys-leaderboard-csv",
+      "evaluation_date": "2026-11-11",
+      "protocol": {
+        "harness": "RUKOPYS evaluation harness (rukopys-eval), full-page OCR with region coordinates; prompt variant spec-npx-geom",
+        "split": "RUKOPYS v3.0 public test split (382 pages, 8,616 regions); images at 1568 px long side",
+        "tool_access": "None (single image-to-text request per page)",
+        "budget": "Source reasoning setting 'medium'"
+      },
+      "source_run_id": "gpt-6-luna__medium",
+      "source_type": "api",
+      "source_det_f1": 0.575997167807411,
+      "source_page_cer": 0.29285538084539703,
+      "source_region_cer": 0.32853825671677767
+    },
+    {
+      "model": {
+        "id": "rukopys-claude-haiku-5-5-off",
+        "name": "Claude Haiku 5.5 (reasoning off)",
+        "provider": "Anthropic",
+        "reasoning_effort": "undisclosed"
+      },
+      "source_model_name": "Claude Haiku 5.5 (claude-haiku-5-5__off)",
+      "value": 0.5091594249760075,
+      "source_id": "rukopys-leaderboard-csv",
+      "evaluation_date": "2026-11-16",
+      "protocol": {
+        "harness": "RUKOPYS evaluation harness (rukopys-eval), full-page OCR with region coordinates; prompt variant spec-nfrac-geom",
+        "split": "RUKOPYS v3.0 public test split (382 pages, 8,616 regions); images at 1568 px long side",
+        "tool_access": "None (single image-to-text request per page)",
+        "budget": "Source reasoning setting 'off'"
+      },
+      "source_run_id": "claude-haiku-5-5__off",
+      "source_type": "api",
+      "source_det_f1": 0.33503473699135117,
+      "source_page_cer": 0.17597066551695184,
+      "source_region_cer": 1.0234403881580245
+    }
+  ]
+}

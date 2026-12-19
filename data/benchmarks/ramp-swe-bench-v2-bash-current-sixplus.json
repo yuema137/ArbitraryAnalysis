@@ -1,0 +1,410 @@
+{
+  "schema_version": 1,
+  "id": "ramp-swe-bench-v2-bash-current-sixplus",
+  "family_id": "ramp-swe-bench",
+  "name": "Ramp SWE-Bench v2 — Bash harness",
+  "version": "v2.0 Bash; one identical500-task set; explicit high effort",
+  "description": "Resolved fraction on Ramp’s fixed500-task v2 Bash evaluation, using mini-swe-agent and source-explicit high effort. Seven exact current releases share identical task IDs. Native v2.1 harness results are a parallel source protocol and are not mixed into this card. The measured DeepSeek row is1017, so1214 remains missing. Source trial timestamps are retained as evaluation lineage rather than model-release dates. The publisher default leaves Deduct flagged passes disabled; automated integrity flags are recorded separately and remain included in the resolved fraction. The optional integrity-adjusted view is a different metric. All publisher-measured exact releases from the requested28-model cohort are retained with native settings on this same task/protocol revision.",
+  "category": "Coding and software engineering",
+  "homepage": "https://labs.ramp.com/swebench",
+  "status": "collected",
+  "metric": {
+    "name": "Resolved tasks /500 (publisher default; integrity flags not deducted)",
+    "unit": "fraction",
+    "higher_is_better": true,
+    "min": 0,
+    "max": 1
+  },
+  "activity": {
+    "date": "2026-12-12",
+    "evidence_url": "https://labs.ramp.com/swebench",
+    "kind": "source_reported_run_completion"
+  },
+  "sources": [
+    {
+      "id": "ramp-v2-bash-current-aggregate",
+      "url": "https://labs.ramp.com/swebench/v2/data/results.csv.gz",
+      "retrieved_at": "2026-12-19T07:27:18.961083+00:00",
+      "license": "unknown; published aggregate score metadata",
+      "source_sha256": "30690251507107a1fc0d169825a34bad794d591651216a85afadbe433b6c20a2",
+      "retrieved_bytes": 8896,
+      "attribution": "Source: labs.ramp.com"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "full100-six-code-ramp-swe-bench-495c1fd56c7b3a30",
+        "name": "Claude Fable 5.2",
+        "provider": "Anthropic",
+        "reasoning_effort": "high"
+      },
+      "value": 0.73,
+      "source_id": "ramp-v2-bash-current-aggregate",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "mini-swe-agent",
+        "split": "Same500 Ramp SWE-Bench v2 task IDs",
+        "tool_access": "As published in the source evaluation protocol",
+        "budget": "Source-declared settings; undisclosed additional limits"
+      },
+      "source_model_key": "anthropic/claude-fable-5-2-high",
+      "source_reasoning_mode": "Explicit source effort; separate enabled flag undisclosed",
+      "source_resolved_tasks": 365,
+      "source_task_count": 500,
+      "source_task_set_sha256": "812f06cffdf95766ccdd28a9f2d4c23347b7696040b89f196ff077e06d1008a1",
+      "source_first_run_timestamp": "2026-11-07T21:19:49Z",
+      "source_last_run_timestamp": "2026-11-08T19:29:33Z",
+      "source_integrity_flagged_tasks": 3,
+      "source_integrity_flagged_resolved_tasks": 0
+    },
+    {
+      "model": {
+        "id": "full100-six-code-ramp-swe-bench-1d83d322660ea206",
+        "name": "Claude Opus 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "high"
+      },
+      "value": 0.712,
+      "source_id": "ramp-v2-bash-current-aggregate",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "mini-swe-agent",
+        "split": "Same500 Ramp SWE-Bench v2 task IDs",
+        "tool_access": "As published in the source evaluation protocol",
+        "budget": "Source-declared settings; undisclosed additional limits"
+      },
+      "source_model_key": "anthropic/claude-opus-5-5-high",
+      "source_reasoning_mode": "Explicit source effort; separate enabled flag undisclosed",
+      "source_resolved_tasks": 356,
+      "source_task_count": 500,
+      "source_task_set_sha256": "812f06cffdf95766ccdd28a9f2d4c23347b7696040b89f196ff077e06d1008a1",
+      "source_first_run_timestamp": "2026-11-06T08:04:41Z",
+      "source_last_run_timestamp": "2026-11-06T23:07:48Z",
+      "source_integrity_flagged_tasks": 2,
+      "source_integrity_flagged_resolved_tasks": 0
+    },
+    {
+      "model": {
+        "id": "full100-six-code-ramp-swe-bench-3c85b3141399dbb2",
+        "name": "Gemini 4 Carbon",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "value": 0.74,
+      "source_id": "ramp-v2-bash-current-aggregate",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "mini-swe-agent",
+        "split": "Same500 Ramp SWE-Bench v2 task IDs",
+        "tool_access": "As published in the source evaluation protocol",
+        "budget": "Source-declared settings; undisclosed additional limits"
+      },
+      "source_model_key": "google/gemini-4-carbon-high",
+      "source_reasoning_mode": "Explicit source effort; separate enabled flag undisclosed",
+      "source_resolved_tasks": 370,
+      "source_task_count": 500,
+      "source_task_set_sha256": "812f06cffdf95766ccdd28a9f2d4c23347b7696040b89f196ff077e06d1008a1",
+      "source_first_run_timestamp": "2026-11-10T21:32:58Z",
+      "source_last_run_timestamp": "2026-11-12T15:48:57Z",
+      "source_integrity_flagged_tasks": 7,
+      "source_integrity_flagged_resolved_tasks": 6
+    },
+    {
+      "model": {
+        "id": "full100-six-code-ramp-swe-bench-a0cf732d08653542",
+        "name": "Gemini 4 Neon",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "value": 0.736,
+      "source_id": "ramp-v2-bash-current-aggregate",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "mini-swe-agent",
+        "split": "Same500 Ramp SWE-Bench v2 task IDs",
+        "tool_access": "As published in the source evaluation protocol",
+        "budget": "Source-declared settings; undisclosed additional limits"
+      },
+      "source_model_key": "google/gemini-4-neon-high",
+      "source_reasoning_mode": "Explicit source effort; separate enabled flag undisclosed",
+      "source_resolved_tasks": 368,
+      "source_task_count": 500,
+      "source_task_set_sha256": "812f06cffdf95766ccdd28a9f2d4c23347b7696040b89f196ff077e06d1008a1",
+      "source_first_run_timestamp": "2026-11-19T05:16:54Z",
+      "source_last_run_timestamp": "2026-11-19T21:25:55Z",
+      "source_integrity_flagged_tasks": 4,
+      "source_integrity_flagged_resolved_tasks": 2
+    },
+    {
+      "model": {
+        "id": "full100-six-code-ramp-swe-bench-188829db0e1ae4a8",
+        "name": "Kimi K3.1 Pro",
+        "provider": "Moonshot AI",
+        "reasoning_effort": "high"
+      },
+      "value": 0.454,
+      "source_id": "ramp-v2-bash-current-aggregate",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "mini-swe-agent",
+        "split": "Same500 Ramp SWE-Bench v2 task IDs",
+        "tool_access": "As published in the source evaluation protocol",
+        "budget": "Source-declared settings; undisclosed additional limits"
+      },
+      "source_model_key": "moonshot/kimi-k3.1-pro-high",
+      "source_reasoning_mode": "Explicit source effort; separate enabled flag undisclosed",
+      "source_resolved_tasks": 227,
+      "source_task_count": 500,
+      "source_task_set_sha256": "812f06cffdf95766ccdd28a9f2d4c23347b7696040b89f196ff077e06d1008a1",
+      "source_first_run_timestamp": "2026-11-06T08:06:55Z",
+      "source_last_run_timestamp": "2026-11-07T21:08:29Z",
+      "source_integrity_flagged_tasks": 5,
+      "source_integrity_flagged_resolved_tasks": 3
+    },
+    {
+      "model": {
+        "id": "full100-six-code-ramp-swe-bench-84d73eec4c9d78a4",
+        "name": "GPT-6.2 Sol",
+        "provider": "OpenAI",
+        "reasoning_effort": "high"
+      },
+      "value": 0.724,
+      "source_id": "ramp-v2-bash-current-aggregate",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "mini-swe-agent",
+        "split": "Same500 Ramp SWE-Bench v2 task IDs",
+        "tool_access": "As published in the source evaluation protocol",
+        "budget": "Source-declared settings; undisclosed additional limits"
+      },
+      "source_model_key": "openai/gpt-6.2-sol-high",
+      "source_reasoning_mode": "Explicit source effort; separate enabled flag undisclosed",
+      "source_resolved_tasks": 362,
+      "source_task_count": 500,
+      "source_task_set_sha256": "812f06cffdf95766ccdd28a9f2d4c23347b7696040b89f196ff077e06d1008a1",
+      "source_first_run_timestamp": "2026-11-17T00:44:47Z",
+      "source_last_run_timestamp": "2026-11-17T09:35:06Z",
+      "source_integrity_flagged_tasks": 4,
+      "source_integrity_flagged_resolved_tasks": 2
+    },
+    {
+      "model": {
+        "id": "full100-six-code-ramp-swe-bench-7090e4465455657c",
+        "name": "GPT-6.3 Astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "high"
+      },
+      "value": 0.808,
+      "source_id": "ramp-v2-bash-current-aggregate",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "mini-swe-agent",
+        "split": "Same500 Ramp SWE-Bench v2 task IDs",
+        "tool_access": "As published in the source evaluation protocol",
+        "budget": "Source-declared settings; undisclosed additional limits"
+      },
+      "source_model_key": "openai/gpt-6.3-astra-high",
+      "source_reasoning_mode": "Explicit source effort; separate enabled flag undisclosed",
+      "source_resolved_tasks": 404,
+      "source_task_count": 500,
+      "source_task_set_sha256": "812f06cffdf95766ccdd28a9f2d4c23347b7696040b89f196ff077e06d1008a1",
+      "source_first_run_timestamp": "2026-12-12T01:42:21Z",
+      "source_last_run_timestamp": "2026-12-12T09:01:55Z",
+      "source_integrity_flagged_tasks": 21,
+      "source_integrity_flagged_resolved_tasks": 17
+    },
+    {
+      "model": {
+        "id": "full100-six-code-ramp-swe-bench-f5d5b02649420bce",
+        "name": "Claude Haiku 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "high"
+      },
+      "value": 0.528,
+      "source_id": "ramp-v2-bash-current-aggregate",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "mini-swe-agent",
+        "split": "Same500 Ramp SWE-Bench v2 task IDs",
+        "tool_access": "As published in the source evaluation protocol",
+        "budget": "Source-declared settings; undisclosed additional limits"
+      },
+      "source_model_key": "anthropic/claude-haiku-5-5-high",
+      "source_reasoning_mode": "Explicit source effort; separate enabled flag undisclosed",
+      "source_resolved_tasks": 264,
+      "source_task_count": 500,
+      "source_task_set_sha256": "812f06cffdf95766ccdd28a9f2d4c23347b7696040b89f196ff077e06d1008a1",
+      "source_first_run_timestamp": "2026-11-06T08:06:09Z",
+      "source_last_run_timestamp": "2026-11-06T22:54:27Z"
+    },
+    {
+      "model": {
+        "id": "full100-six-code-ramp-swe-bench-edaaf7a0f190c192",
+        "name": "Claude Sonnet 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "high"
+      },
+      "value": 0.576,
+      "source_id": "ramp-v2-bash-current-aggregate",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "mini-swe-agent",
+        "split": "Same500 Ramp SWE-Bench v2 task IDs",
+        "tool_access": "As published in the source evaluation protocol",
+        "budget": "Source-declared settings; undisclosed additional limits"
+      },
+      "source_model_key": "anthropic/claude-sonnet-5-5-high",
+      "source_reasoning_mode": "Explicit source effort; separate enabled flag undisclosed",
+      "source_resolved_tasks": 288,
+      "source_task_count": 500,
+      "source_task_set_sha256": "812f06cffdf95766ccdd28a9f2d4c23347b7696040b89f196ff077e06d1008a1",
+      "source_first_run_timestamp": "2026-11-06T08:00:31Z",
+      "source_last_run_timestamp": "2026-11-07T20:58:19Z"
+    },
+    {
+      "model": {
+        "id": "full100-six-code-ramp-swe-bench-27217c355defcc39",
+        "name": "Gemini 4 Hydrogen",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "value": 0.708,
+      "source_id": "ramp-v2-bash-current-aggregate",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "mini-swe-agent",
+        "split": "Same500 Ramp SWE-Bench v2 task IDs",
+        "tool_access": "As published in the source evaluation protocol",
+        "budget": "Source-declared settings; undisclosed additional limits"
+      },
+      "source_model_key": "google/gemini-4-hydrogen-high",
+      "source_reasoning_mode": "Explicit source effort; separate enabled flag undisclosed",
+      "source_resolved_tasks": 354,
+      "source_task_count": 500,
+      "source_task_set_sha256": "812f06cffdf95766ccdd28a9f2d4c23347b7696040b89f196ff077e06d1008a1",
+      "source_first_run_timestamp": "2026-11-10T20:45:30Z",
+      "source_last_run_timestamp": "2026-11-11T15:03:49Z"
+    },
+    {
+      "model": {
+        "id": "full100-six-code-ramp-swe-bench-fd7768dbc4da99a7",
+        "name": "Nemotron 3.5 Super VL",
+        "provider": "NVIDIA",
+        "reasoning_effort": "high"
+      },
+      "value": 0.12,
+      "source_id": "ramp-v2-bash-current-aggregate",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "mini-swe-agent",
+        "split": "Same500 Ramp SWE-Bench v2 task IDs",
+        "tool_access": "As published in the source evaluation protocol",
+        "budget": "Source-declared settings; undisclosed additional limits"
+      },
+      "source_model_key": "nvidia/nemotron-3.5-super-vl-high",
+      "source_reasoning_mode": "Explicit source effort; separate enabled flag undisclosed",
+      "source_resolved_tasks": 60,
+      "source_task_count": 500,
+      "source_task_set_sha256": "812f06cffdf95766ccdd28a9f2d4c23347b7696040b89f196ff077e06d1008a1",
+      "source_first_run_timestamp": "2026-11-06T12:14:01Z",
+      "source_last_run_timestamp": "2026-11-07T10:45:28Z"
+    },
+    {
+      "model": {
+        "id": "full100-six-code-ramp-swe-bench-6eadf541bf04f79d",
+        "name": "GPT-6 Luna",
+        "provider": "OpenAI",
+        "reasoning_effort": "high"
+      },
+      "value": 0.426,
+      "source_id": "ramp-v2-bash-current-aggregate",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "mini-swe-agent",
+        "split": "Same500 Ramp SWE-Bench v2 task IDs",
+        "tool_access": "As published in the source evaluation protocol",
+        "budget": "Source-declared settings; undisclosed additional limits"
+      },
+      "source_model_key": "openai/gpt-6-luna-high",
+      "source_reasoning_mode": "Explicit source effort; separate enabled flag undisclosed",
+      "source_resolved_tasks": 213,
+      "source_task_count": 500,
+      "source_task_set_sha256": "812f06cffdf95766ccdd28a9f2d4c23347b7696040b89f196ff077e06d1008a1",
+      "source_first_run_timestamp": "2026-11-06T07:58:40Z",
+      "source_last_run_timestamp": "2026-11-06T20:48:38Z"
+    },
+    {
+      "model": {
+        "id": "full100-six-code-ramp-swe-bench-da68355b1bd50cd2",
+        "name": "GPT-6.1 Terra",
+        "provider": "OpenAI",
+        "reasoning_effort": "high"
+      },
+      "value": 0.606,
+      "source_id": "ramp-v2-bash-current-aggregate",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "mini-swe-agent",
+        "split": "Same500 Ramp SWE-Bench v2 task IDs",
+        "tool_access": "As published in the source evaluation protocol",
+        "budget": "Source-declared settings; undisclosed additional limits"
+      },
+      "source_model_key": "openai/gpt-6.1-terra-high",
+      "source_reasoning_mode": "Explicit source effort; separate enabled flag undisclosed",
+      "source_resolved_tasks": 303,
+      "source_task_count": 500,
+      "source_task_set_sha256": "812f06cffdf95766ccdd28a9f2d4c23347b7696040b89f196ff077e06d1008a1",
+      "source_first_run_timestamp": "2026-11-06T08:01:38Z",
+      "source_last_run_timestamp": "2026-11-06T21:47:57Z"
+    },
+    {
+      "model": {
+        "id": "full100-six-code-ramp-swe-bench-9352e4b52387203a",
+        "name": "Grok 4.7",
+        "provider": "SpaceXAI",
+        "reasoning_effort": "high"
+      },
+      "value": 0.554,
+      "source_id": "ramp-v2-bash-current-aggregate",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "mini-swe-agent",
+        "split": "Same500 Ramp SWE-Bench v2 task IDs",
+        "tool_access": "As published in the source evaluation protocol",
+        "budget": "Source-declared settings; undisclosed additional limits"
+      },
+      "source_model_key": "xai/grok-4.7-high",
+      "source_reasoning_mode": "Explicit source effort; separate enabled flag undisclosed",
+      "source_resolved_tasks": 277,
+      "source_task_count": 500,
+      "source_task_set_sha256": "812f06cffdf95766ccdd28a9f2d4c23347b7696040b89f196ff077e06d1008a1",
+      "source_first_run_timestamp": "2026-11-10T21:15:29Z",
+      "source_last_run_timestamp": "2026-11-11T17:43:36Z"
+    },
+    {
+      "model": {
+        "id": "full100-six-code-ramp-swe-bench-ec0e62cd54b46692",
+        "name": "Muse Ember 1.1",
+        "provider": "Meta",
+        "reasoning_effort": "high"
+      },
+      "value": 0.646,
+      "source_id": "ramp-v2-bash-current-aggregate",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "mini-swe-agent",
+        "split": "Same500 Ramp SWE-Bench v2 task IDs",
+        "tool_access": "As published in the source evaluation protocol",
+        "budget": "Source-declared settings; undisclosed additional limits"
+      },
+      "source_model_key": "meta/muse-ember-1.1-high",
+      "source_reasoning_mode": "Explicit source effort; separate enabled flag undisclosed",
+      "source_resolved_tasks": 323,
+      "source_task_count": 500,
+      "source_task_set_sha256": "812f06cffdf95766ccdd28a9f2d4c23347b7696040b89f196ff077e06d1008a1",
+      "source_first_run_timestamp": "2026-12-09T01:06:36Z",
+      "source_last_run_timestamp": "2026-12-10T21:42:35Z"
+    }
+  ]
+}

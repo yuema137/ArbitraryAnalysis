@@ -1,0 +1,682 @@
+{
+  "schema_version": 1,
+  "id": "blind-health-estimation-within10-avg",
+  "family_id": "blind-health-estimation",
+  "name": "Blind health-data estimation — share within 10% of truth",
+  "version": "150 questions (NHANES / MIMIC-IV / All of Us); Supplementary Data 1 dated 30 November 2026",
+  "description": "Perez (arXiv 2612.02538): can language models estimate quantitative figures that real-world health data show but no one has published? 150 literature-screened questions (50 each on NHANES 2017–March 2020, MIMIC-IV v2.2 and All of Us) with true values computed from the data. Models answer through vendor APIs without tools or data, giving a point estimate and 90% interval per question; three runs per dataset. Value is the share of questions (%) whose point estimate is within 10% of the truth, averaged over the three datasets (a secondary outcome, chosen here because it is bounded and does not depend on the reference cohort). The paper's primary outcome, the error ratio relative to the median error of the 19 current configurations (lower is better), is kept per observation with its 95% CI, plus interval coverage. Unsuffixed rows are the vendor default effort and are recorded as undisclosed effort. GPT-6.3 Astra, Kimi K3.1 Pro and DeepSeek V4.1 Flash 1214 are not evaluated.",
+  "category": "Knowledge (medical / health statistics estimation)",
+  "homepage": "https://github.com/perez-kevin/blind-health-estimation",
+  "status": "collected",
+  "metric": {
+    "name": "Within 10% of truth (% of questions, average of 3 datasets)",
+    "unit": "percentage_points",
+    "higher_is_better": true,
+    "min": 0,
+    "max": 100
+  },
+  "activity": {
+    "date": "2026-11-30",
+    "evidence_url": "https://arxiv.org/abs/2612.02538",
+    "kind": "Supplementary Data 1 date"
+  },
+  "sources": [
+    {
+      "id": "bhe-supplementary-data-1",
+      "url": "https://raw.githubusercontent.com/perez-kevin/blind-health-estimation/main/paper/Supplementary_Data_1.xlsx",
+      "retrieved_at": "2026-12-19T21:10:00+00:00",
+      "license": "Repository LICENSE: code MIT; \"Questions, true values and model outputs (JSON and CSV files) are licensed under CC BY 4.0\"; Supplementary Data 1 is the paper's supplement (paper CC BY 4.0)",
+      "source_sha256": "e8486aeae9479313e3f9b16b843a9848ee72148814aa5c68df0fe0b3f6d63fd2",
+      "retrieved_bytes": 24622,
+      "attribution": "Perez K., Language models as blind estimators of real-world health data, arXiv:2612.02538 (CC BY 4.0)"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "claude-fable-5-2-xhigh-bhe",
+        "name": "Claude Fable 5.2 (xhigh)",
+        "provider": "Anthropic",
+        "reasoning_effort": "xhigh"
+      },
+      "source_model_name": "Fable 5.2 · xhigh",
+      "value": 48.9,
+      "source_id": "bhe-supplementary-data-1",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Vendor API, single prompt per dataset (dataset description + 50 questions), JSON point estimate and 90% interval per question",
+        "split": "150 questions: NHANES 2017–Mar 2020, MIMIC-IV v2.2, All of Us (50 each)",
+        "tool_access": "No tools, no system prompt, no data",
+        "budget": "Reasoning effort xhigh; mean of 3 runs per dataset"
+      },
+      "source_generation": "current",
+      "source_error_ratio": 0.56,
+      "source_error_ratio_ci95": [
+        0.5,
+        0.63
+      ],
+      "source_within10_by_dataset": {
+        "NHANES": 52.0,
+        "MIMIC-IV": 41.3,
+        "All of Us": 53.3
+      },
+      "source_within10_run_range": [
+        47.3,
+        50.0
+      ],
+      "source_90pct_interval_coverage": 89.0
+    },
+    {
+      "model": {
+        "id": "claude-fable-5-2-undisclosed-bhe",
+        "name": "Claude Fable 5.2 (default effort)",
+        "provider": "Anthropic",
+        "reasoning_effort": "undisclosed"
+      },
+      "source_model_name": "Fable 5.2",
+      "value": 46.7,
+      "source_id": "bhe-supplementary-data-1",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Vendor API, single prompt per dataset (dataset description + 50 questions), JSON point estimate and 90% interval per question",
+        "split": "150 questions: NHANES 2017–Mar 2020, MIMIC-IV v2.2, All of Us (50 each)",
+        "tool_access": "No tools, no system prompt, no data",
+        "budget": "Vendor default reasoning effort; mean of 3 runs per dataset"
+      },
+      "source_generation": "current",
+      "source_error_ratio": 0.58,
+      "source_error_ratio_ci95": [
+        0.52,
+        0.66
+      ],
+      "source_within10_by_dataset": {
+        "NHANES": 48.0,
+        "MIMIC-IV": 41.3,
+        "All of Us": 50.7
+      },
+      "source_within10_run_range": [
+        42.7,
+        49.3
+      ],
+      "source_90pct_interval_coverage": 91.0
+    },
+    {
+      "model": {
+        "id": "bhe-gpt-6-2-astra-high",
+        "name": "GPT-6.2 Astra (high)",
+        "provider": "OpenAI",
+        "reasoning_effort": "high"
+      },
+      "source_model_name": "GPT-6.2 astra · high",
+      "value": 42.4,
+      "source_id": "bhe-supplementary-data-1",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Vendor API, single prompt per dataset (dataset description + 50 questions), JSON point estimate and 90% interval per question",
+        "split": "150 questions: NHANES 2017–Mar 2020, MIMIC-IV v2.2, All of Us (50 each)",
+        "tool_access": "No tools, no system prompt, no data",
+        "budget": "Reasoning effort high; mean of 3 runs per dataset"
+      },
+      "source_generation": "current",
+      "source_error_ratio": 0.66,
+      "source_error_ratio_ci95": [
+        0.58,
+        0.75
+      ],
+      "source_within10_by_dataset": {
+        "NHANES": 44.7,
+        "MIMIC-IV": 42.7,
+        "All of Us": 40.0
+      },
+      "source_within10_run_range": [
+        41.3,
+        44.0
+      ],
+      "source_90pct_interval_coverage": 90.0
+    },
+    {
+      "model": {
+        "id": "gemini-4-neon-undisclosed-bhe",
+        "name": "Gemini 4 Neon (default effort)",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "source_model_name": "Gemini 4 neon",
+      "value": 38.7,
+      "source_id": "bhe-supplementary-data-1",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Vendor API, single prompt per dataset (dataset description + 50 questions), JSON point estimate and 90% interval per question",
+        "split": "150 questions: NHANES 2017–Mar 2020, MIMIC-IV v2.2, All of Us (50 each)",
+        "tool_access": "No tools, no system prompt, no data",
+        "budget": "Vendor default reasoning effort; mean of 3 runs per dataset"
+      },
+      "source_generation": "current",
+      "source_error_ratio": 0.71,
+      "source_error_ratio_ci95": [
+        0.63,
+        0.81
+      ],
+      "source_within10_by_dataset": {
+        "NHANES": 39.3,
+        "MIMIC-IV": 36.7,
+        "All of Us": 40.0
+      },
+      "source_within10_run_range": [
+        37.3,
+        39.3
+      ],
+      "source_90pct_interval_coverage": 87.0
+    },
+    {
+      "model": {
+        "id": "claude-opus-5-5-medium-bhe",
+        "name": "Claude Opus 5.5 (medium)",
+        "provider": "Anthropic",
+        "reasoning_effort": "medium"
+      },
+      "source_model_name": "Opus 5.5 · medium",
+      "value": 41.3,
+      "source_id": "bhe-supplementary-data-1",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Vendor API, single prompt per dataset (dataset description + 50 questions), JSON point estimate and 90% interval per question",
+        "split": "150 questions: NHANES 2017–Mar 2020, MIMIC-IV v2.2, All of Us (50 each)",
+        "tool_access": "No tools, no system prompt, no data",
+        "budget": "Reasoning effort medium; mean of 3 runs per dataset"
+      },
+      "source_generation": "current",
+      "source_error_ratio": 0.73,
+      "source_error_ratio_ci95": [
+        0.65,
+        0.83
+      ],
+      "source_within10_by_dataset": {
+        "NHANES": 39.3,
+        "MIMIC-IV": 44.7,
+        "All of Us": 40.0
+      },
+      "source_within10_run_range": [
+        40.0,
+        44.0
+      ],
+      "source_90pct_interval_coverage": 82.0
+    },
+    {
+      "model": {
+        "id": "bhe-gemini-4-argon-high",
+        "name": "Gemini 4 Argon (high)",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "source_model_name": "Gemini 4 argon · high",
+      "value": 36.7,
+      "source_id": "bhe-supplementary-data-1",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Vendor API, single prompt per dataset (dataset description + 50 questions), JSON point estimate and 90% interval per question",
+        "split": "150 questions: NHANES 2017–Mar 2020, MIMIC-IV v2.2, All of Us (50 each)",
+        "tool_access": "No tools, no system prompt, no data",
+        "budget": "Reasoning effort high; mean of 3 runs per dataset"
+      },
+      "source_generation": "current",
+      "source_error_ratio": 0.75,
+      "source_error_ratio_ci95": [
+        0.67,
+        0.84
+      ],
+      "source_within10_by_dataset": {
+        "NHANES": 42.0,
+        "MIMIC-IV": 36.7,
+        "All of Us": 31.3
+      },
+      "source_within10_run_range": [
+        36.0,
+        37.3
+      ],
+      "source_90pct_interval_coverage": 82.0
+    },
+    {
+      "model": {
+        "id": "claude-opus-5-5-xhigh-bhe",
+        "name": "Claude Opus 5.5 (xhigh)",
+        "provider": "Anthropic",
+        "reasoning_effort": "xhigh"
+      },
+      "source_model_name": "Opus 5.5 · xhigh",
+      "value": 37.3,
+      "source_id": "bhe-supplementary-data-1",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Vendor API, single prompt per dataset (dataset description + 50 questions), JSON point estimate and 90% interval per question",
+        "split": "150 questions: NHANES 2017–Mar 2020, MIMIC-IV v2.2, All of Us (50 each)",
+        "tool_access": "No tools, no system prompt, no data",
+        "budget": "Reasoning effort xhigh; mean of 3 runs per dataset"
+      },
+      "source_generation": "current",
+      "source_error_ratio": 0.76,
+      "source_error_ratio_ci95": [
+        0.68,
+        0.84
+      ],
+      "source_within10_by_dataset": {
+        "NHANES": 37.3,
+        "MIMIC-IV": 34.0,
+        "All of Us": 40.7
+      },
+      "source_within10_run_range": [
+        36.0,
+        38.7
+      ],
+      "source_90pct_interval_coverage": 84.0
+    },
+    {
+      "model": {
+        "id": "bhe-gpt-6-2-astra",
+        "name": "GPT-6.2 Astra (default effort)",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "source_model_name": "GPT-6.2 astra",
+      "value": 40.0,
+      "source_id": "bhe-supplementary-data-1",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Vendor API, single prompt per dataset (dataset description + 50 questions), JSON point estimate and 90% interval per question",
+        "split": "150 questions: NHANES 2017–Mar 2020, MIMIC-IV v2.2, All of Us (50 each)",
+        "tool_access": "No tools, no system prompt, no data",
+        "budget": "Vendor default reasoning effort; mean of 3 runs per dataset"
+      },
+      "source_generation": "current",
+      "source_error_ratio": 0.77,
+      "source_error_ratio_ci95": [
+        0.67,
+        0.88
+      ],
+      "source_within10_by_dataset": {
+        "NHANES": 35.3,
+        "MIMIC-IV": 44.7,
+        "All of Us": 40.0
+      },
+      "source_within10_run_range": [
+        37.3,
+        42.0
+      ],
+      "source_90pct_interval_coverage": 89.0
+    },
+    {
+      "model": {
+        "id": "claude-opus-5-5-high-bhe",
+        "name": "Claude Opus 5.5 (high)",
+        "provider": "Anthropic",
+        "reasoning_effort": "high"
+      },
+      "source_model_name": "Opus 5.5 · high",
+      "value": 36.4,
+      "source_id": "bhe-supplementary-data-1",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Vendor API, single prompt per dataset (dataset description + 50 questions), JSON point estimate and 90% interval per question",
+        "split": "150 questions: NHANES 2017–Mar 2020, MIMIC-IV v2.2, All of Us (50 each)",
+        "tool_access": "No tools, no system prompt, no data",
+        "budget": "Reasoning effort high; mean of 3 runs per dataset"
+      },
+      "source_generation": "current",
+      "source_error_ratio": 0.77,
+      "source_error_ratio_ci95": [
+        0.7,
+        0.85
+      ],
+      "source_within10_by_dataset": {
+        "NHANES": 38.0,
+        "MIMIC-IV": 35.3,
+        "All of Us": 36.0
+      },
+      "source_within10_run_range": [
+        34.7,
+        38.0
+      ],
+      "source_90pct_interval_coverage": 81.0
+    },
+    {
+      "model": {
+        "id": "gemini-4-carbon-undisclosed-bhe",
+        "name": "Gemini 4 Carbon (default effort)",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "source_model_name": "Gemini 4 carbon",
+      "value": 37.3,
+      "source_id": "bhe-supplementary-data-1",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Vendor API, single prompt per dataset (dataset description + 50 questions), JSON point estimate and 90% interval per question",
+        "split": "150 questions: NHANES 2017–Mar 2020, MIMIC-IV v2.2, All of Us (50 each)",
+        "tool_access": "No tools, no system prompt, no data",
+        "budget": "Vendor default reasoning effort; mean of 3 runs per dataset"
+      },
+      "source_generation": "current",
+      "source_error_ratio": 0.81,
+      "source_error_ratio_ci95": [
+        0.73,
+        0.9
+      ],
+      "source_within10_by_dataset": {
+        "NHANES": 42.7,
+        "MIMIC-IV": 40.0,
+        "All of Us": 29.3
+      },
+      "source_within10_run_range": [
+        36.0,
+        39.3
+      ],
+      "source_90pct_interval_coverage": 80.0
+    },
+    {
+      "model": {
+        "id": "bhe-gemini-4-argon",
+        "name": "Gemini 4 Argon (default effort)",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "source_model_name": "Gemini 4 argon",
+      "value": 37.3,
+      "source_id": "bhe-supplementary-data-1",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Vendor API, single prompt per dataset (dataset description + 50 questions), JSON point estimate and 90% interval per question",
+        "split": "150 questions: NHANES 2017–Mar 2020, MIMIC-IV v2.2, All of Us (50 each)",
+        "tool_access": "No tools, no system prompt, no data",
+        "budget": "Vendor default reasoning effort; mean of 3 runs per dataset"
+      },
+      "source_generation": "current",
+      "source_error_ratio": 0.84,
+      "source_error_ratio_ci95": [
+        0.76,
+        0.93
+      ],
+      "source_within10_by_dataset": {
+        "NHANES": 43.3,
+        "MIMIC-IV": 32.7,
+        "All of Us": 36.0
+      },
+      "source_within10_run_range": [
+        36.0,
+        40.0
+      ],
+      "source_90pct_interval_coverage": 79.0
+    },
+    {
+      "model": {
+        "id": "gpt-6-2-sol-xhigh-bhe",
+        "name": "GPT-6.2 Sol (xhigh)",
+        "provider": "OpenAI",
+        "reasoning_effort": "xhigh"
+      },
+      "source_model_name": "GPT-6.2 sol · xhigh",
+      "value": 35.3,
+      "source_id": "bhe-supplementary-data-1",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Vendor API, single prompt per dataset (dataset description + 50 questions), JSON point estimate and 90% interval per question",
+        "split": "150 questions: NHANES 2017–Mar 2020, MIMIC-IV v2.2, All of Us (50 each)",
+        "tool_access": "No tools, no system prompt, no data",
+        "budget": "Reasoning effort xhigh; mean of 3 runs per dataset"
+      },
+      "source_generation": "current",
+      "source_error_ratio": 0.85,
+      "source_error_ratio_ci95": [
+        0.77,
+        0.95
+      ],
+      "source_within10_by_dataset": {
+        "NHANES": 39.3,
+        "MIMIC-IV": 32.0,
+        "All of Us": 34.7
+      },
+      "source_within10_run_range": [
+        32.7,
+        36.7
+      ],
+      "source_90pct_interval_coverage": 82.0
+    },
+    {
+      "model": {
+        "id": "claude-opus-5-5-low-bhe",
+        "name": "Claude Opus 5.5 (low)",
+        "provider": "Anthropic",
+        "reasoning_effort": "low"
+      },
+      "source_model_name": "Opus 5.5 · low",
+      "value": 33.3,
+      "source_id": "bhe-supplementary-data-1",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Vendor API, single prompt per dataset (dataset description + 50 questions), JSON point estimate and 90% interval per question",
+        "split": "150 questions: NHANES 2017–Mar 2020, MIMIC-IV v2.2, All of Us (50 each)",
+        "tool_access": "No tools, no system prompt, no data",
+        "budget": "Reasoning effort low; mean of 3 runs per dataset"
+      },
+      "source_generation": "current",
+      "source_error_ratio": 0.86,
+      "source_error_ratio_ci95": [
+        0.76,
+        0.96
+      ],
+      "source_within10_by_dataset": {
+        "NHANES": 34.7,
+        "MIMIC-IV": 30.0,
+        "All of Us": 35.3
+      },
+      "source_within10_run_range": [
+        31.3,
+        36.7
+      ],
+      "source_90pct_interval_coverage": 81.0
+    },
+    {
+      "model": {
+        "id": "gpt-6-2-sol-undisclosed-bhe",
+        "name": "GPT-6.2 Sol (default effort)",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "source_model_name": "GPT-6.2 sol",
+      "value": 32.9,
+      "source_id": "bhe-supplementary-data-1",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Vendor API, single prompt per dataset (dataset description + 50 questions), JSON point estimate and 90% interval per question",
+        "split": "150 questions: NHANES 2017–Mar 2020, MIMIC-IV v2.2, All of Us (50 each)",
+        "tool_access": "No tools, no system prompt, no data",
+        "budget": "Vendor default reasoning effort; mean of 3 runs per dataset"
+      },
+      "source_generation": "current",
+      "source_error_ratio": 0.91,
+      "source_error_ratio_ci95": [
+        0.82,
+        1.01
+      ],
+      "source_within10_by_dataset": {
+        "NHANES": 31.3,
+        "MIMIC-IV": 32.0,
+        "All of Us": 35.3
+      },
+      "source_within10_run_range": [
+        32.0,
+        34.7
+      ],
+      "source_90pct_interval_coverage": 79.0
+    },
+    {
+      "model": {
+        "id": "gemini-4-hydrogen-undisclosed-bhe",
+        "name": "Gemini 4 Hydrogen (default effort)",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "source_model_name": "Gemini 4 hydrogen",
+      "value": 34.7,
+      "source_id": "bhe-supplementary-data-1",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Vendor API, single prompt per dataset (dataset description + 50 questions), JSON point estimate and 90% interval per question",
+        "split": "150 questions: NHANES 2017–Mar 2020, MIMIC-IV v2.2, All of Us (50 each)",
+        "tool_access": "No tools, no system prompt, no data",
+        "budget": "Vendor default reasoning effort; mean of 3 runs per dataset"
+      },
+      "source_generation": "current",
+      "source_error_ratio": 0.91,
+      "source_error_ratio_ci95": [
+        0.81,
+        1.01
+      ],
+      "source_within10_by_dataset": {
+        "NHANES": 33.3,
+        "MIMIC-IV": 36.7,
+        "All of Us": 34.0
+      },
+      "source_within10_run_range": [
+        32.7,
+        37.3
+      ],
+      "source_90pct_interval_coverage": 84.0
+    },
+    {
+      "model": {
+        "id": "bhe-gemini-3-8-flash",
+        "name": "Gemini 3.8 Flash (default effort)",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "source_model_name": "Gemini 3.8 Flash",
+      "value": 28.7,
+      "source_id": "bhe-supplementary-data-1",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Vendor API, single prompt per dataset (dataset description + 50 questions), JSON point estimate and 90% interval per question",
+        "split": "150 questions: NHANES 2017–Mar 2020, MIMIC-IV v2.2, All of Us (50 each)",
+        "tool_access": "No tools, no system prompt, no data",
+        "budget": "Vendor default reasoning effort; mean of 3 runs per dataset"
+      },
+      "source_generation": "current",
+      "source_error_ratio": 1.16,
+      "source_error_ratio_ci95": [
+        1.02,
+        1.31
+      ],
+      "source_within10_by_dataset": {
+        "NHANES": 32.7,
+        "MIMIC-IV": 27.3,
+        "All of Us": 26.0
+      },
+      "source_within10_run_range": [
+        24.7,
+        31.3
+      ],
+      "source_90pct_interval_coverage": 54.0
+    },
+    {
+      "model": {
+        "id": "claude-sonnet-5-5-undisclosed-bhe",
+        "name": "Claude Sonnet 5.5 (default effort)",
+        "provider": "Anthropic",
+        "reasoning_effort": "undisclosed"
+      },
+      "source_model_name": "Sonnet 5.5",
+      "value": 25.8,
+      "source_id": "bhe-supplementary-data-1",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Vendor API, single prompt per dataset (dataset description + 50 questions), JSON point estimate and 90% interval per question",
+        "split": "150 questions: NHANES 2017–Mar 2020, MIMIC-IV v2.2, All of Us (50 each)",
+        "tool_access": "No tools, no system prompt, no data",
+        "budget": "Vendor default reasoning effort; mean of 3 runs per dataset"
+      },
+      "source_generation": "current",
+      "source_error_ratio": 1.28,
+      "source_error_ratio_ci95": [
+        1.1,
+        1.48
+      ],
+      "source_within10_by_dataset": {
+        "NHANES": 20.0,
+        "MIMIC-IV": 26.7,
+        "All of Us": 30.7
+      },
+      "source_within10_run_range": [
+        25.3,
+        26.0
+      ],
+      "source_90pct_interval_coverage": 51.0
+    },
+    {
+      "model": {
+        "id": "gpt-6-luna-undisclosed-bhe",
+        "name": "GPT-6 Luna (default effort)",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "source_model_name": "GPT-6 luna",
+      "value": 21.3,
+      "source_id": "bhe-supplementary-data-1",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Vendor API, single prompt per dataset (dataset description + 50 questions), JSON point estimate and 90% interval per question",
+        "split": "150 questions: NHANES 2017–Mar 2020, MIMIC-IV v2.2, All of Us (50 each)",
+        "tool_access": "No tools, no system prompt, no data",
+        "budget": "Vendor default reasoning effort; mean of 3 runs per dataset"
+      },
+      "source_generation": "current",
+      "source_error_ratio": 1.37,
+      "source_error_ratio_ci95": [
+        1.21,
+        1.55
+      ],
+      "source_within10_by_dataset": {
+        "NHANES": 21.3,
+        "MIMIC-IV": 24.7,
+        "All of Us": 18.0
+      },
+      "source_within10_run_range": [
+        19.3,
+        24.0
+      ],
+      "source_90pct_interval_coverage": 39.0
+    },
+    {
+      "model": {
+        "id": "claude-haiku-5-5-undisclosed-bhe",
+        "name": "Claude Haiku 5.5 (default effort)",
+        "provider": "Anthropic",
+        "reasoning_effort": "undisclosed"
+      },
+      "source_model_name": "Haiku 5.5",
+      "value": 20.2,
+      "source_id": "bhe-supplementary-data-1",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Vendor API, single prompt per dataset (dataset description + 50 questions), JSON point estimate and 90% interval per question",
+        "split": "150 questions: NHANES 2017–Mar 2020, MIMIC-IV v2.2, All of Us (50 each)",
+        "tool_access": "No tools, no system prompt, no data",
+        "budget": "Vendor default reasoning effort; mean of 3 runs per dataset"
+      },
+      "source_generation": "current",
+      "source_error_ratio": 1.5,
+      "source_error_ratio_ci95": [
+        1.28,
+        1.75
+      ],
+      "source_within10_by_dataset": {
+        "NHANES": 18.0,
+        "MIMIC-IV": 22.7,
+        "All of Us": 20.0
+      },
+      "source_within10_run_range": [
+        18.0,
+        22.7
+      ],
+      "source_90pct_interval_coverage": 63.0
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "arbitrary-analysis-preview",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "build": "python3 scripts/build_preview.py",
+    "preview": "python3 -m http.server 8765 --bind 127.0.0.1 --directory preview",
+    "test": "node tests/preview.cjs",
+    "test:custom-index": "node tests/custom_index.cjs && node tests/custom_index_preview.cjs",
+    "build:site": "python3 scripts/build_site.py",
+    "site": "python3 -m http.server 8766 --bind 127.0.0.1 --directory dist",
+    "test:community": "node tests/community_stats.cjs && node tests/index_from_issue.cjs && node tests/publish_preview.cjs && node tests/community_gallery.cjs"
+  },
+  "devDependencies": {
+    "playwright": "1.62.1"
+  }
+}

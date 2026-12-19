@@ -1,0 +1,549 @@
+{
+  "schema_version": 1,
+  "id": "icelandic-llm-suite-current",
+  "family_id": "icelandic-llm-suite",
+  "name": "Icelandic LLM Benchmark Suite",
+  "version": "Official current published table, retrieved 2026-12-19",
+  "description": "Publisher-defined Icelandic knowledge and language proficiency suite. Uses the published average field across the suite; constituent tasks are not counted as independent benchmark families.",
+  "category": "Language / knowledge",
+  "homepage": "https://mideind-icelandic-llm-leaderboard.static.hf.space/",
+  "status": "collected",
+  "metric": {
+    "name": "Publisher suite average",
+    "unit": "percent",
+    "min": 0,
+    "max": 100,
+    "higher_is_better": true
+  },
+  "activity": {
+    "date": "2026-12-16",
+    "evidence_url": "https://mideind-icelandic-llm-leaderboard.static.hf.space/",
+    "kind": "official_table_update_or_generation"
+  },
+  "sources": [
+    {
+      "id": "icelandic-native-current",
+      "url": "https://mideind-icelandic-llm-leaderboard.static.hf.space/leaderboard.json",
+      "retrieved_at": "2026-12-19T07:00:33.555587+00:00",
+      "license": "CC BY 4.0 (Hugging Face Space)",
+      "source_sha256": "9472c2b038da39e2a35b1250c4172bdaa0a9e09e2a9ecc6131fb296a34d4437a",
+      "retrieved_bytes": 439047,
+      "attribution": "Miðeind Icelandic LLM Leaderboard, CC BY 4.0"
+    },
+    {
+      "id": "icelandic-extension-current",
+      "url": "https://huggingface.co/spaces/mideind/icelandic-llm-leaderboard/raw/main/leaderboard.json",
+      "retrieved_at": "2026-12-19T08:06:23.700290+00:00",
+      "license": "CC BY 4.0 (Hugging Face Space)",
+      "source_sha256": "9472c2b038da39e2a35b1250c4172bdaa0a9e09e2a9ecc6131fb296a34d4437a",
+      "retrieved_bytes": 439047,
+      "attribution": "Miðeind Icelandic LLM Leaderboard, CC BY 4.0"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "icelandic-native-claude-fable-5-2",
+        "name": "Claude Fable 5.2",
+        "provider": "Anthropic",
+        "reasoning_effort": "high"
+      },
+      "value": 78.7294,
+      "source_id": "icelandic-native-current",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Mideind Icelandic evaluation suite",
+        "tool_access": "No tools",
+        "gen_kwargs": {
+          "max_tokens": 32000,
+          "reasoning_effort": "high"
+        },
+        "thinking": "high"
+      },
+      "source_configuration": {
+        "source_slug": "claude-fable-5-2",
+        "source_checkpoint": "Claude Fable 5.2",
+        "source_api_model_id": "anthropic/claude-fable-5-2",
+        "native_average": 0.787294,
+        "benchmark_evaluated_at": {
+          "icelandic_wikiqa@v1": "2026-11-10T07:59:18Z",
+          "icelandic_song_lyrics@v1": "2026-11-10T07:59:18Z",
+          "icelandic_phrases@v1": "2026-11-10T07:59:18Z",
+          "icelandic_textiles@v1": "2026-11-10T07:59:18Z",
+          "icelandic_nature_translations@v1": "2026-11-10T07:59:18Z",
+          "generative_quality@v1": "2026-11-10T07:59:18Z",
+          "icelandic_gec@v1": "2026-11-10T07:59:18Z",
+          "icelandic_idioms_cloze@v1": "2026-11-10T07:59:18Z",
+          "icelandic_idioms_meanings@v1": "2026-11-10T07:59:18Z",
+          "icelandic_case_marking@v1": "2026-11-10T07:59:18Z"
+        },
+        "source_group_scores": {
+          "Knowledge": 0.680294,
+          "Language Proficiency": 0.867544
+        },
+        "source_tools": []
+      },
+      "source_caveat": "One native language suite family, including correlated knowledge and language tasks. Published fractional average converted to percent; no missing task imputation."
+    },
+    {
+      "model": {
+        "id": "icelandic-native-claude-fable-5-2-low-thinking",
+        "name": "Claude Fable 5.2",
+        "provider": "Anthropic",
+        "reasoning_effort": "low"
+      },
+      "value": 77.5461,
+      "source_id": "icelandic-native-current",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Mideind Icelandic evaluation suite",
+        "tool_access": "No tools",
+        "gen_kwargs": {
+          "max_tokens": 32000,
+          "reasoning_effort": "low"
+        },
+        "thinking": "low"
+      },
+      "source_configuration": {
+        "source_slug": "claude-fable-5-2-low-thinking",
+        "source_checkpoint": "Claude Fable 5.2",
+        "source_api_model_id": "anthropic/claude-fable-5-2",
+        "native_average": 0.775461,
+        "benchmark_evaluated_at": {
+          "icelandic_song_lyrics@v1": "2026-11-10T08:34:45Z",
+          "icelandic_phrases@v1": "2026-11-10T08:34:45Z",
+          "icelandic_textiles@v1": "2026-11-10T08:34:45Z",
+          "icelandic_nature_translations@v1": "2026-11-10T08:34:45Z",
+          "generative_quality@v1": "2026-11-10T08:34:45Z",
+          "icelandic_gec@v1": "2026-11-10T08:34:45Z",
+          "icelandic_idioms_cloze@v1": "2026-11-10T08:34:45Z",
+          "icelandic_idioms_meanings@v1": "2026-11-10T08:34:45Z",
+          "icelandic_case_marking@v1": "2026-11-10T08:34:45Z",
+          "icelandic_wikiqa@v1": "2026-11-10T08:57:36Z"
+        },
+        "source_group_scores": {
+          "Knowledge": 0.655597,
+          "Language Proficiency": 0.865358
+        },
+        "source_tools": []
+      },
+      "source_caveat": "One native language suite family, including correlated knowledge and language tasks. Published fractional average converted to percent; no missing task imputation."
+    },
+    {
+      "model": {
+        "id": "icelandic-native-claude-opus-5-5",
+        "name": "Claude Opus 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "high"
+      },
+      "value": 70.8666,
+      "source_id": "icelandic-native-current",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Mideind Icelandic evaluation suite",
+        "tool_access": "No tools",
+        "gen_kwargs": {
+          "max_tokens": 32000,
+          "reasoning_effort": "high"
+        },
+        "thinking": "high"
+      },
+      "source_configuration": {
+        "source_slug": "claude-opus-5-5",
+        "source_checkpoint": "Claude Opus 5.5",
+        "source_api_model_id": "anthropic/claude-opus-5-5",
+        "native_average": 0.708666,
+        "benchmark_evaluated_at": {
+          "icelandic_wikiqa@v1": "2026-09-22T18:28:18Z",
+          "icelandic_song_lyrics@v1": "2026-09-22T18:28:18Z",
+          "icelandic_phrases@v1": "2026-09-22T18:28:18Z",
+          "icelandic_textiles@v1": "2026-09-22T18:28:18Z",
+          "icelandic_nature_translations@v1": "2026-09-22T18:28:18Z",
+          "generative_quality@v1": "2026-09-22T18:28:18Z",
+          "icelandic_gec@v1": "2026-09-22T18:28:18Z",
+          "icelandic_idioms_cloze@v1": "2026-09-22T18:28:18Z",
+          "icelandic_idioms_meanings@v1": "2026-09-22T18:28:18Z",
+          "icelandic_case_marking@v1": "2026-09-22T18:28:18Z"
+        },
+        "source_group_scores": {
+          "Knowledge": 0.54585,
+          "Language Proficiency": 0.830779
+        },
+        "source_tools": []
+      },
+      "source_caveat": "One native language suite family, including correlated knowledge and language tasks. Published fractional average converted to percent; no missing task imputation."
+    },
+    {
+      "model": {
+        "id": "icelandic-native-gemini-4-neon",
+        "name": "Gemini 4 Neon",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "value": 70.06700000000001,
+      "source_id": "icelandic-native-current",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Mideind Icelandic evaluation suite",
+        "tool_access": "No tools",
+        "gen_kwargs": {
+          "max_tokens": 32000,
+          "thinkingConfig": {
+            "thinkingLevel": "high",
+            "includeThoughts": true
+          }
+        },
+        "thinking": "high"
+      },
+      "source_configuration": {
+        "source_slug": "gemini-4-neon",
+        "source_checkpoint": "Gemini 4 Neon",
+        "source_api_model_id": "gemini/gemini-4-neon",
+        "native_average": 0.70067,
+        "benchmark_evaluated_at": {
+          "icelandic_wikiqa@v1": "2026-11-20T14:08:31Z",
+          "icelandic_song_lyrics@v1": "2026-11-20T14:08:31Z",
+          "icelandic_phrases@v1": "2026-11-20T14:08:31Z",
+          "icelandic_textiles@v1": "2026-11-20T14:08:31Z",
+          "icelandic_nature_translations@v1": "2026-11-20T14:08:31Z",
+          "generative_quality@v1": "2026-11-20T14:08:31Z",
+          "icelandic_gec@v1": "2026-11-20T14:08:31Z",
+          "icelandic_idioms_cloze@v1": "2026-11-20T14:08:31Z",
+          "icelandic_idioms_meanings@v1": "2026-11-20T14:08:31Z",
+          "icelandic_case_marking@v1": "2026-11-20T14:08:31Z"
+        },
+        "source_group_scores": {
+          "Knowledge": 0.523028,
+          "Language Proficiency": 0.833902
+        },
+        "source_tools": []
+      },
+      "source_caveat": "One native language suite family, including correlated knowledge and language tasks. Published fractional average converted to percent; no missing task imputation."
+    },
+    {
+      "model": {
+        "id": "icelandic-native-gemini-4-neon-low-thinking",
+        "name": "Gemini 4 Neon",
+        "provider": "Google",
+        "reasoning_effort": "low"
+      },
+      "value": 69.6913,
+      "source_id": "icelandic-native-current",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Mideind Icelandic evaluation suite",
+        "tool_access": "No tools",
+        "gen_kwargs": {
+          "max_tokens": 32000,
+          "thinkingConfig": {
+            "thinkingLevel": "low",
+            "includeThoughts": true
+          }
+        },
+        "thinking": "low"
+      },
+      "source_configuration": {
+        "source_slug": "gemini-4-neon-low-thinking",
+        "source_checkpoint": "Gemini 4 Neon",
+        "source_api_model_id": "gemini/gemini-4-neon",
+        "native_average": 0.696913,
+        "benchmark_evaluated_at": {
+          "icelandic_wikiqa@v1": "2026-11-20T10:35:49Z",
+          "icelandic_song_lyrics@v1": "2026-11-20T10:35:49Z",
+          "icelandic_phrases@v1": "2026-11-20T10:35:49Z",
+          "icelandic_textiles@v1": "2026-11-20T10:35:49Z",
+          "icelandic_nature_translations@v1": "2026-11-20T10:35:49Z",
+          "generative_quality@v1": "2026-11-20T10:35:49Z",
+          "icelandic_gec@v1": "2026-11-20T10:35:49Z",
+          "icelandic_idioms_cloze@v1": "2026-11-20T10:35:49Z",
+          "icelandic_idioms_meanings@v1": "2026-11-20T10:35:49Z",
+          "icelandic_case_marking@v1": "2026-11-20T10:35:49Z"
+        },
+        "source_group_scores": {
+          "Knowledge": 0.512208,
+          "Language Proficiency": 0.835441
+        },
+        "source_tools": []
+      },
+      "source_caveat": "One native language suite family, including correlated knowledge and language tasks. Published fractional average converted to percent; no missing task imputation."
+    },
+    {
+      "model": {
+        "id": "icelandic-native-gpt-6-2-sol",
+        "name": "GPT-6.2 Sol",
+        "provider": "OpenAI",
+        "reasoning_effort": "high"
+      },
+      "value": 69.5332,
+      "source_id": "icelandic-native-current",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Mideind Icelandic evaluation suite",
+        "tool_access": "No tools",
+        "gen_kwargs": {
+          "max_completion_tokens": 32000,
+          "reasoning_effort": "high",
+          "allowed_openai_params": [
+            "reasoning_effort"
+          ]
+        },
+        "thinking": "high"
+      },
+      "source_configuration": {
+        "source_slug": "gpt-6.2-sol",
+        "source_checkpoint": "GPT-6.2 Sol",
+        "source_api_model_id": "openai/gpt-6.2-sol",
+        "native_average": 0.695332,
+        "benchmark_evaluated_at": {
+          "icelandic_wikiqa@v1": "2026-11-20T10:35:49Z",
+          "icelandic_song_lyrics@v1": "2026-11-20T10:35:49Z",
+          "icelandic_phrases@v1": "2026-11-20T10:35:49Z",
+          "icelandic_textiles@v1": "2026-11-20T10:35:49Z",
+          "icelandic_nature_translations@v1": "2026-11-20T10:35:49Z",
+          "generative_quality@v1": "2026-11-20T10:35:49Z",
+          "icelandic_gec@v1": "2026-11-20T10:35:49Z",
+          "icelandic_idioms_cloze@v1": "2026-11-20T10:35:49Z",
+          "icelandic_idioms_meanings@v1": "2026-11-20T10:35:49Z",
+          "icelandic_case_marking@v1": "2026-11-20T10:35:49Z"
+        },
+        "source_group_scores": {
+          "Knowledge": 0.492534,
+          "Language Proficiency": 0.84743
+        },
+        "source_tools": []
+      },
+      "source_caveat": "One native language suite family, including correlated knowledge and language tasks. Published fractional average converted to percent; no missing task imputation."
+    },
+    {
+      "model": {
+        "id": "icelandic-native-gemini-4-carbon-low-thinking",
+        "name": "Gemini 4 Carbon",
+        "provider": "Google",
+        "reasoning_effort": "low"
+      },
+      "value": 65.9475,
+      "source_id": "icelandic-native-current",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Mideind Icelandic evaluation suite",
+        "tool_access": "No tools",
+        "gen_kwargs": {
+          "max_tokens": 32000,
+          "thinkingConfig": {
+            "thinkingLevel": "low",
+            "includeThoughts": true
+          }
+        },
+        "thinking": "low"
+      },
+      "source_configuration": {
+        "source_slug": "gemini-4-carbon-low-thinking",
+        "source_checkpoint": "Gemini 4 Carbon",
+        "source_api_model_id": "gemini/gemini-4-carbon",
+        "native_average": 0.659475,
+        "benchmark_evaluated_at": {
+          "icelandic_wikiqa@v1": "2026-11-13T14:24:41Z",
+          "icelandic_song_lyrics@v1": "2026-11-13T14:24:41Z",
+          "icelandic_phrases@v1": "2026-11-13T14:24:41Z",
+          "icelandic_textiles@v1": "2026-11-13T14:24:41Z",
+          "icelandic_nature_translations@v1": "2026-11-13T14:24:41Z",
+          "generative_quality@v1": "2026-11-13T14:24:41Z",
+          "icelandic_gec@v1": "2026-11-13T14:24:41Z",
+          "icelandic_idioms_cloze@v1": "2026-11-13T14:24:41Z",
+          "icelandic_idioms_meanings@v1": "2026-11-13T14:24:41Z",
+          "icelandic_case_marking@v1": "2026-11-13T14:24:41Z"
+        },
+        "source_group_scores": {
+          "Knowledge": 0.482795,
+          "Language Proficiency": 0.791985
+        },
+        "source_tools": []
+      },
+      "source_caveat": "One native language suite family, including correlated knowledge and language tasks. Published fractional average converted to percent; no missing task imputation."
+    },
+    {
+      "model": {
+        "id": "icelandic-native-gpt-6-2-sol-low-thinking",
+        "name": "GPT-6.2 Sol",
+        "provider": "OpenAI",
+        "reasoning_effort": "low"
+      },
+      "value": 64.59819999999999,
+      "source_id": "icelandic-native-current",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Mideind Icelandic evaluation suite",
+        "tool_access": "No tools",
+        "gen_kwargs": {
+          "max_completion_tokens": 32000,
+          "reasoning_effort": "low",
+          "allowed_openai_params": [
+            "reasoning_effort"
+          ]
+        },
+        "thinking": "low"
+      },
+      "source_configuration": {
+        "source_slug": "gpt-6.2-sol-low-thinking",
+        "source_checkpoint": "GPT-6.2 Sol",
+        "source_api_model_id": "openai/gpt-6.2-sol",
+        "native_average": 0.645982,
+        "benchmark_evaluated_at": {
+          "icelandic_wikiqa@v1": "2026-11-20T10:35:49Z",
+          "icelandic_song_lyrics@v1": "2026-11-20T10:35:49Z",
+          "icelandic_phrases@v1": "2026-11-20T10:35:49Z",
+          "icelandic_textiles@v1": "2026-11-20T10:35:49Z",
+          "icelandic_nature_translations@v1": "2026-11-20T10:35:49Z",
+          "generative_quality@v1": "2026-11-20T10:35:49Z",
+          "icelandic_gec@v1": "2026-11-20T10:35:49Z",
+          "icelandic_idioms_cloze@v1": "2026-11-20T10:35:49Z",
+          "icelandic_idioms_meanings@v1": "2026-11-20T10:35:49Z",
+          "icelandic_case_marking@v1": "2026-11-20T10:35:49Z"
+        },
+        "source_group_scores": {
+          "Knowledge": 0.446292,
+          "Language Proficiency": 0.795749
+        },
+        "source_tools": []
+      },
+      "source_caveat": "One native language suite family, including correlated knowledge and language tasks. Published fractional average converted to percent; no missing task imputation."
+    },
+    {
+      "model": {
+        "id": "icelandic-native-deepseek-v4-1-flash-1214",
+        "name": "DeepSeek V4.1 Flash (1214)",
+        "provider": "DeepSeek",
+        "reasoning_effort": "high"
+      },
+      "value": 50.96960000000001,
+      "source_id": "icelandic-native-current",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Mideind Icelandic evaluation suite",
+        "tool_access": "No tools",
+        "gen_kwargs": {
+          "max_tokens": 32000,
+          "extra_body": {
+            "chat_template_kwargs": {
+              "reasoning_effort": "high"
+            }
+          }
+        },
+        "thinking": "high"
+      },
+      "source_configuration": {
+        "source_slug": "deepseek-v4.1-flash-1214",
+        "source_checkpoint": "DeepSeek V4.1 Flash (1214)",
+        "source_api_model_id": "together_ai/deepseek-ai/DeepSeek-V4.1-Flash-1214-spot",
+        "native_average": 0.509696,
+        "benchmark_evaluated_at": {
+          "icelandic_song_lyrics@v1": "2026-12-16T09:08:54Z",
+          "icelandic_phrases@v1": "2026-12-16T09:08:54Z",
+          "icelandic_textiles@v1": "2026-12-16T09:08:54Z",
+          "icelandic_nature_translations@v1": "2026-12-16T09:08:54Z",
+          "generative_quality@v1": "2026-12-16T09:08:54Z",
+          "icelandic_gec@v1": "2026-12-16T09:08:54Z",
+          "icelandic_idioms_cloze@v1": "2026-12-16T09:08:54Z",
+          "icelandic_idioms_meanings@v1": "2026-12-16T09:08:54Z",
+          "icelandic_case_marking@v1": "2026-12-16T09:08:54Z",
+          "icelandic_wikiqa@v1": "2026-12-16T11:59:57Z"
+        },
+        "source_group_scores": {
+          "Knowledge": 0.307197,
+          "Language Proficiency": 0.66157
+        },
+        "source_tools": []
+      },
+      "source_caveat": "One native language suite family, including correlated knowledge and language tasks. Published fractional average converted to percent; no missing task imputation."
+    },
+    {
+      "model": {
+        "id": "upgrade-reasoning-icelandic-llm-suite-current-grok-4-7-high",
+        "name": "Grok 4.7",
+        "provider": "xAI",
+        "reasoning_effort": "high"
+      },
+      "value": 51.7888,
+      "source_id": "icelandic-extension-current",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Mideind Icelandic evaluation suite",
+        "tool_access": "No tools",
+        "gen_kwargs": {
+          "max_tokens": 32000,
+          "reasoning_effort": "high"
+        },
+        "thinking": "high"
+      },
+      "source_configuration": {
+        "source_slug": "grok-4.7",
+        "source_checkpoint": "Grok 4.7",
+        "source_api_model_id": "xai/grok-4.7",
+        "native_average": 0.517888,
+        "benchmark_evaluated_at": {
+          "icelandic_wikiqa@v1": "2026-11-11T11:50:29Z",
+          "icelandic_song_lyrics@v1": "2026-11-11T11:50:29Z",
+          "icelandic_phrases@v1": "2026-11-11T11:50:29Z",
+          "icelandic_textiles@v1": "2026-11-11T11:50:29Z",
+          "icelandic_nature_translations@v1": "2026-11-11T11:50:29Z",
+          "generative_quality@v1": "2026-11-11T11:50:29Z",
+          "icelandic_gec@v1": "2026-11-11T11:50:29Z",
+          "icelandic_idioms_cloze@v1": "2026-11-11T11:50:29Z",
+          "icelandic_idioms_meanings@v1": "2026-11-11T11:50:29Z",
+          "icelandic_case_marking@v1": "2026-11-11T11:50:29Z"
+        },
+        "source_group_scores": {
+          "Knowledge": 0.332272,
+          "Language Proficiency": 0.6571
+        },
+        "source_tools": []
+      },
+      "source_caveat": "One native language suite family, including correlated knowledge and language tasks. Published fractional average converted to percent; no missing task imputation."
+    },
+    {
+      "model": {
+        "id": "upgrade-reasoning-icelandic-llm-suite-current-grok-4-7-low",
+        "name": "Grok 4.7",
+        "provider": "xAI",
+        "reasoning_effort": "low"
+      },
+      "value": 51.726499999999994,
+      "source_id": "icelandic-extension-current",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Mideind Icelandic evaluation suite",
+        "tool_access": "No tools",
+        "gen_kwargs": {
+          "max_tokens": 32000,
+          "reasoning_effort": "low"
+        },
+        "thinking": "low"
+      },
+      "source_configuration": {
+        "source_slug": "grok-4.7-low-thinking",
+        "source_checkpoint": "Grok 4.7",
+        "source_api_model_id": "xai/grok-4.7",
+        "native_average": 0.517265,
+        "benchmark_evaluated_at": {
+          "icelandic_wikiqa@v1": "2026-11-11T15:11:14Z",
+          "icelandic_song_lyrics@v1": "2026-11-11T15:11:14Z",
+          "icelandic_phrases@v1": "2026-11-11T15:11:14Z",
+          "icelandic_textiles@v1": "2026-11-11T15:11:14Z",
+          "icelandic_nature_translations@v1": "2026-11-11T15:11:14Z",
+          "generative_quality@v1": "2026-11-11T15:11:14Z",
+          "icelandic_gec@v1": "2026-11-11T15:11:14Z",
+          "icelandic_idioms_cloze@v1": "2026-11-11T15:11:14Z",
+          "icelandic_idioms_meanings@v1": "2026-11-11T15:11:14Z",
+          "icelandic_case_marking@v1": "2026-11-11T15:11:14Z"
+        },
+        "source_group_scores": {
+          "Knowledge": 0.33935,
+          "Language Proficiency": 0.6507
+        },
+        "source_tools": []
+      },
+      "source_caveat": "One native language suite family, including correlated knowledge and language tasks. Published fractional average converted to percent; no missing task imputation."
+    }
+  ],
+  "collection_notes": "Publisher generated_at is a table snapshot date, not an invented common evaluation date. Per-task source evaluation timestamps retained. Exact Astra6.3 and KimiK3.1Pro absent. DeepSeek undated alias off-mode omitted; version-bearing1214 source route retained."
+}

@@ -1,0 +1,277 @@
+{
+  "schema_version": 1,
+  "id": "realworkdecision-native-avg3-current",
+  "family_id": "realworkdecision",
+  "name": "RealWorkDecision — Native Avg@3",
+  "version": "Native scoreboard updated 2026-12-17",
+  "description": "Infer and predict professional decisions from workplace records. Each question passes only when every criterion is met, using majority votes across five judgments per criterion; Avg@3 averages three independent attempts. All source models run at high effort. The full set contains 48 tasks, with 47 for Gemini 4 Argon explicitly disclosed. Native Avg@3 is distinct from best-of-three and Pass^3. Exact Kimi K3.1 Pro and DeepSeek 1214 are absent; Kimi K3 is not aliased.",
+  "category": "Professional / workplace judgment",
+  "homepage": "https://www.micro1.ai/benchmarks/real-work-decision",
+  "status": "collected",
+  "metric": {
+    "name": "Avg@3 all-criterion question pass rate",
+    "unit": "percent",
+    "higher_is_better": true,
+    "min": 0,
+    "max": 100
+  },
+  "activity": {
+    "date": "2026-12-17",
+    "evidence_url": "https://www.micro1.ai/benchmarks/real-work-decision",
+    "kind": "Explicit native scoreboard update"
+  },
+  "sources": [
+    {
+      "id": "publisher",
+      "url": "https://www.micro1.ai/benchmarks/real-work-decision",
+      "retrieved_at": "2026-12-19T07:28:19.571243+00:00",
+      "license": "unknown",
+      "source_sha256": "960d1fae4f541d1f0d76420143d7d352cf1b728d976d2e7625223a8db4ebd356",
+      "extraction": "Published aggregate results only; original full document hash retained in snapshot.",
+      "retrieved_bytes": 2308,
+      "attribution": "Source: micro1.ai"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "six-pro-fa79a160760dcee6c9",
+        "name": "Claude Fable 5.2",
+        "provider": "Anthropic",
+        "reasoning_effort": "high"
+      },
+      "value": 63.2,
+      "source_id": "publisher",
+      "evaluation_date": null,
+      "source_model_name": "Claude Fable 5.2",
+      "protocol": {
+        "harness": "micro1 RealWorkDecision workplace-record sandbox and majority criterion evaluator",
+        "split": "48 workplace decision tasks, three attempts each; a question passes only if every rubric criterion passes; Gemini 4 Argon has 47 tasks",
+        "tool_access": "Publisher source protocol; aggregate collection only, no model or benchmark execution",
+        "budget": "High reasoning effort, three attempts per task"
+      },
+      "source_tooltip_id": "rwd-lb-default-tip-0",
+      "source_task_count": 48
+    },
+    {
+      "model": {
+        "id": "six-pro-bee36f2a9ba9fdc128",
+        "name": "Gemini 4 Neon",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "value": 60.4,
+      "source_id": "publisher",
+      "evaluation_date": null,
+      "source_model_name": "Gemini 4 Neon",
+      "protocol": {
+        "harness": "micro1 RealWorkDecision workplace-record sandbox and majority criterion evaluator",
+        "split": "48 workplace decision tasks, three attempts each; a question passes only if every rubric criterion passes; Gemini 4 Argon has 47 tasks",
+        "tool_access": "Publisher source protocol; aggregate collection only, no model or benchmark execution",
+        "budget": "High reasoning effort, three attempts per task"
+      },
+      "source_tooltip_id": "rwd-lb-default-tip-2",
+      "source_task_count": 48
+    },
+    {
+      "model": {
+        "id": "six-pro-26d9e24ccb4816868d",
+        "name": "Grok 4.7",
+        "provider": "xAI",
+        "reasoning_effort": "high"
+      },
+      "value": 59.7,
+      "source_id": "publisher",
+      "evaluation_date": null,
+      "source_model_name": "Grok 4.7",
+      "protocol": {
+        "harness": "micro1 RealWorkDecision workplace-record sandbox and majority criterion evaluator",
+        "split": "48 workplace decision tasks, three attempts each; a question passes only if every rubric criterion passes; Gemini 4 Argon has 47 tasks",
+        "tool_access": "Publisher source protocol; aggregate collection only, no model or benchmark execution",
+        "budget": "High reasoning effort, three attempts per task"
+      },
+      "source_tooltip_id": "rwd-lb-default-tip-3",
+      "source_task_count": 48
+    },
+    {
+      "model": {
+        "id": "six-pro-e6f80beec5fcae6aed",
+        "name": "Gemini 4 Carbon",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "value": 59.7,
+      "source_id": "publisher",
+      "evaluation_date": null,
+      "source_model_name": "Gemini 4 Carbon",
+      "protocol": {
+        "harness": "micro1 RealWorkDecision workplace-record sandbox and majority criterion evaluator",
+        "split": "48 workplace decision tasks, three attempts each; a question passes only if every rubric criterion passes; Gemini 4 Argon has 47 tasks",
+        "tool_access": "Publisher source protocol; aggregate collection only, no model or benchmark execution",
+        "budget": "High reasoning effort, three attempts per task"
+      },
+      "source_tooltip_id": "rwd-lb-default-tip-4",
+      "source_task_count": 48
+    },
+    {
+      "model": {
+        "id": "six-pro-c428fa59b344ea85f6",
+        "name": "GPT-6.3 Astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "high"
+      },
+      "value": 59.0,
+      "source_id": "publisher",
+      "evaluation_date": null,
+      "source_model_name": "GPT-6.3 Astra",
+      "protocol": {
+        "harness": "micro1 RealWorkDecision workplace-record sandbox and majority criterion evaluator",
+        "split": "48 workplace decision tasks, three attempts each; a question passes only if every rubric criterion passes; Gemini 4 Argon has 47 tasks",
+        "tool_access": "Publisher source protocol; aggregate collection only, no model or benchmark execution",
+        "budget": "High reasoning effort, three attempts per task"
+      },
+      "source_tooltip_id": "rwd-lb-default-tip-5",
+      "source_task_count": 48
+    },
+    {
+      "model": {
+        "id": "six-pro-2a456e420c6b64915b",
+        "name": "Gemini 4 Argon",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "value": 56.7,
+      "source_id": "publisher",
+      "evaluation_date": null,
+      "source_model_name": "Gemini 4 Argon",
+      "protocol": {
+        "harness": "micro1 RealWorkDecision workplace-record sandbox and majority criterion evaluator",
+        "split": "48 workplace decision tasks, three attempts each; a question passes only if every rubric criterion passes; Gemini 4 Argon has 47 tasks",
+        "tool_access": "Publisher source protocol; aggregate collection only, no model or benchmark execution",
+        "budget": "High reasoning effort, three attempts per task"
+      },
+      "source_tooltip_id": "rwd-lb-default-tip-6",
+      "source_task_count": 47
+    },
+    {
+      "model": {
+        "id": "six-pro-c91d66f8b40292f488",
+        "name": "GPT-6.2 Astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "high"
+      },
+      "value": 56.2,
+      "source_id": "publisher",
+      "evaluation_date": null,
+      "source_model_name": "GPT-6.2 Astra",
+      "protocol": {
+        "harness": "micro1 RealWorkDecision workplace-record sandbox and majority criterion evaluator",
+        "split": "48 workplace decision tasks, three attempts each; a question passes only if every rubric criterion passes; Gemini 4 Argon has 47 tasks",
+        "tool_access": "Publisher source protocol; aggregate collection only, no model or benchmark execution",
+        "budget": "High reasoning effort, three attempts per task"
+      },
+      "source_tooltip_id": "rwd-lb-default-tip-7",
+      "source_task_count": 48
+    },
+    {
+      "model": {
+        "id": "six-pro-832f94b4eb7a157c7e",
+        "name": "Gemini 4 Hydrogen",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "value": 56.2,
+      "source_id": "publisher",
+      "evaluation_date": null,
+      "source_model_name": "Gemini 4 Hydrogen",
+      "protocol": {
+        "harness": "micro1 RealWorkDecision workplace-record sandbox and majority criterion evaluator",
+        "split": "48 workplace decision tasks, three attempts each; a question passes only if every rubric criterion passes; Gemini 4 Argon has 47 tasks",
+        "tool_access": "Publisher source protocol; aggregate collection only, no model or benchmark execution",
+        "budget": "High reasoning effort, three attempts per task"
+      },
+      "source_tooltip_id": "rwd-lb-default-tip-8",
+      "source_task_count": 48
+    },
+    {
+      "model": {
+        "id": "six-pro-baeee12924f71d0314",
+        "name": "Claude Opus 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "high"
+      },
+      "value": 55.6,
+      "source_id": "publisher",
+      "evaluation_date": null,
+      "source_model_name": "Claude Opus 5.5",
+      "protocol": {
+        "harness": "micro1 RealWorkDecision workplace-record sandbox and majority criterion evaluator",
+        "split": "48 workplace decision tasks, three attempts each; a question passes only if every rubric criterion passes; Gemini 4 Argon has 47 tasks",
+        "tool_access": "Publisher source protocol; aggregate collection only, no model or benchmark execution",
+        "budget": "High reasoning effort, three attempts per task"
+      },
+      "source_tooltip_id": "rwd-lb-default-tip-9",
+      "source_task_count": 48
+    },
+    {
+      "model": {
+        "id": "six-pro-aa1f57e7d71e083d29",
+        "name": "GPT-6.2 Sol",
+        "provider": "OpenAI",
+        "reasoning_effort": "high"
+      },
+      "value": 54.9,
+      "source_id": "publisher",
+      "evaluation_date": null,
+      "source_model_name": "GPT-6.2 Sol",
+      "protocol": {
+        "harness": "micro1 RealWorkDecision workplace-record sandbox and majority criterion evaluator",
+        "split": "48 workplace decision tasks, three attempts each; a question passes only if every rubric criterion passes; Gemini 4 Argon has 47 tasks",
+        "tool_access": "Publisher source protocol; aggregate collection only, no model or benchmark execution",
+        "budget": "High reasoning effort, three attempts per task"
+      },
+      "source_tooltip_id": "rwd-lb-default-tip-11",
+      "source_task_count": 48
+    },
+    {
+      "model": {
+        "id": "six-pro-b24ac47397978bbca5",
+        "name": "Claude Sonnet 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "high"
+      },
+      "value": 47.2,
+      "source_id": "publisher",
+      "evaluation_date": null,
+      "source_model_name": "Claude Sonnet 5.5",
+      "protocol": {
+        "harness": "micro1 RealWorkDecision workplace-record sandbox and majority criterion evaluator",
+        "split": "48 workplace decision tasks, three attempts each; a question passes only if every rubric criterion passes; Gemini 4 Argon has 47 tasks",
+        "tool_access": "Publisher source protocol; aggregate collection only, no model or benchmark execution",
+        "budget": "High reasoning effort, three attempts per task"
+      },
+      "source_tooltip_id": "rwd-lb-default-tip-14",
+      "source_task_count": 48
+    },
+    {
+      "model": {
+        "id": "six-pro-3c54238c713194c23a",
+        "name": "Claude Haiku 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "high"
+      },
+      "value": 40.3,
+      "source_id": "publisher",
+      "evaluation_date": null,
+      "source_model_name": "Claude Haiku 5.5",
+      "protocol": {
+        "harness": "micro1 RealWorkDecision workplace-record sandbox and majority criterion evaluator",
+        "split": "48 workplace decision tasks, three attempts each; a question passes only if every rubric criterion passes; Gemini 4 Argon has 47 tasks",
+        "tool_access": "Publisher source protocol; aggregate collection only, no model or benchmark execution",
+        "budget": "High reasoning effort, three attempts per task"
+      },
+      "source_tooltip_id": "rwd-lb-default-tip-15",
+      "source_task_count": 48
+    }
+  ]
+}

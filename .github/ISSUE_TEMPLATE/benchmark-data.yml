@@ -1,0 +1,43 @@
+name: Benchmark data correction or addition
+description: Report a wrong score, a missing model configuration, or a benchmark to add.
+title: "[Data] "
+labels: ["benchmark-data"]
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Request type
+      options:
+        - Correct an existing score or source
+        - Add a model configuration to an existing benchmark
+        - Add a new benchmark
+    validations:
+      required: true
+  - type: input
+    id: benchmark
+    attributes:
+      label: Benchmark
+      description: Benchmark name or card ID (see data/benchmarks/).
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Official source URL
+      description: A primary, published source (leaderboard, paper, or official results). Scores without a public source cannot be added.
+    validations:
+      required: true
+  - type: input
+    id: terms
+    attributes:
+      label: Source license or terms
+      description: The results license (e.g. CC BY 4.0, MIT) or a link to the site's terms of use, or "no terms found". We can't use sources whose terms forbid scraping or republishing.
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: Model configuration (name, effort, evaluation setting), the published value and unit, and what is wrong or missing.
+    validations:
+      required: true

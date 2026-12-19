@@ -1,0 +1,191 @@
+{
+  "schema_version": 1,
+  "id": "personal-style-imitation-53-current",
+  "family_id": "personal-style-imitation",
+  "name": "Personal Style Imitation — 53 Texts",
+  "homepage": "https://theaggregate.ai/benchmark?slug=the-aggregate-personal-style-imitation-53-texts",
+  "description": "Publisher-run evaluation: rewrite neutral drafts in one author's style using held-out example messages. Native authorship-classifier probability, with meaning-changing rewrites assigned zero. This is a direct task score, not the Aggregate intelligence index. Only the eight default models' published figures are cited here, with credit; see the source for the full leaderboard.",
+  "version": "Current official published leaderboard",
+  "category": "Writing / style",
+  "status": "collected",
+  "metric": {
+    "name": "Mean style match",
+    "unit": "percent",
+    "min": 0.0,
+    "max": 100.0,
+    "higher_is_better": true
+  },
+  "activity": {
+    "date": "2026-12-17",
+    "evidence_url": "https://theaggregate.ai/benchmark?slug=the-aggregate-personal-style-imitation-53-texts",
+    "kind": "official_score_record_update"
+  },
+  "sources": [
+    {
+      "id": "personal-style-native",
+      "url": "https://theaggregate.ai/nodes/benchmarks/the-aggregate-personal-style-imitation-53-texts.json",
+      "retrieved_at": "2026-12-19T07:06:00.196349+00:00",
+      "license": "Quoted figures only. Terms require permission for bulk republishing; only a few figures are cited.",
+      "source_sha256": "de92f82f4b8b39c337913653ce12af5a73c9f1539515887b9917ef065453cee8",
+      "retrieved_bytes": 5491,
+      "attribution": "Source: theaggregate.ai"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "personal-style-native-gpt-6-3-astra--max-",
+        "name": "GPT-6.3 Astra (Max)",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "value": 77.7,
+      "source_id": "personal-style-native",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Publisher Personal Style Imitation evaluator",
+        "split": "53 drafts; 30 author messages as examples",
+        "tool_access": "No task tool use reported",
+        "reasoning_setting": "Publisher highest reasoning effort; explicit setting retained"
+      },
+      "source_configuration": {
+        "source_model_label": "GPT-6.3 Astra (Max)",
+        "source_measurement": "Observed score, excluding predicted/percentile/residual metrics"
+      },
+      "source_caveat": "One author only; close scores do not establish ordering. DS source row1017 is excluded, never mapped1214."
+    },
+    {
+      "model": {
+        "id": "personal-style-native-gpt-6-2-sol--max-",
+        "name": "GPT-6.2 Sol (Max)",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "value": 75.1,
+      "source_id": "personal-style-native",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Publisher Personal Style Imitation evaluator",
+        "split": "53 drafts; 30 author messages as examples",
+        "tool_access": "No task tool use reported",
+        "reasoning_setting": "Publisher highest reasoning effort; explicit setting retained"
+      },
+      "source_configuration": {
+        "source_model_label": "GPT-6.2 Sol (Max)",
+        "source_measurement": "Observed score, excluding predicted/percentile/residual metrics"
+      },
+      "source_caveat": "One author only; close scores do not establish ordering. DS source row1017 is excluded, never mapped1214."
+    },
+    {
+      "model": {
+        "id": "personal-style-native-claude-opus-5-5--max-",
+        "name": "Claude Opus 5.5 (Max)",
+        "provider": "Anthropic",
+        "reasoning_effort": "max"
+      },
+      "value": 73.7,
+      "source_id": "personal-style-native",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Publisher Personal Style Imitation evaluator",
+        "split": "53 drafts; 30 author messages as examples",
+        "tool_access": "No task tool use reported",
+        "reasoning_setting": "Publisher highest reasoning effort; explicit setting retained"
+      },
+      "source_configuration": {
+        "source_model_label": "Claude Opus 5.5 (Max)",
+        "source_measurement": "Observed score, excluding predicted/percentile/residual metrics"
+      },
+      "source_caveat": "One author only; close scores do not establish ordering. DS source row1017 is excluded, never mapped1214."
+    },
+    {
+      "model": {
+        "id": "personal-style-native-claude-fable-5-2--max-",
+        "name": "Claude Fable 5.2 (Max)",
+        "provider": "Anthropic",
+        "reasoning_effort": "max"
+      },
+      "value": 73.0,
+      "source_id": "personal-style-native",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Publisher Personal Style Imitation evaluator",
+        "split": "53 drafts; 30 author messages as examples",
+        "tool_access": "No task tool use reported",
+        "reasoning_setting": "Publisher highest reasoning effort; explicit setting retained"
+      },
+      "source_configuration": {
+        "source_model_label": "Claude Fable 5.2 (Max)",
+        "source_measurement": "Observed score, excluding predicted/percentile/residual metrics"
+      },
+      "source_caveat": "One author only; close scores do not establish ordering. DS source row1017 is excluded, never mapped1214."
+    },
+    {
+      "model": {
+        "id": "personal-style-native-gemini-4-neon--xhigh-",
+        "name": "Gemini 4 Neon (xHigh)",
+        "provider": "Google",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 67.8,
+      "source_id": "personal-style-native",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Publisher Personal Style Imitation evaluator",
+        "split": "53 drafts; 30 author messages as examples",
+        "tool_access": "No task tool use reported",
+        "reasoning_setting": "Publisher highest reasoning effort; explicit setting retained"
+      },
+      "source_configuration": {
+        "source_model_label": "Gemini 4 Neon (xHigh)",
+        "source_measurement": "Observed score, excluding predicted/percentile/residual metrics"
+      },
+      "source_caveat": "One author only; close scores do not establish ordering. DS source row1017 is excluded, never mapped1214."
+    },
+    {
+      "model": {
+        "id": "personal-style-native-gemini-4-carbon--high-",
+        "name": "Gemini 4 Carbon (High)",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "value": 67.0,
+      "source_id": "personal-style-native",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Publisher Personal Style Imitation evaluator",
+        "split": "53 drafts; 30 author messages as examples",
+        "tool_access": "No task tool use reported",
+        "reasoning_setting": "Publisher highest reasoning effort; explicit setting retained"
+      },
+      "source_configuration": {
+        "source_model_label": "Gemini 4 Carbon (High)",
+        "source_measurement": "Observed score, excluding predicted/percentile/residual metrics"
+      },
+      "source_caveat": "One author only; close scores do not establish ordering. DS source row1017 is excluded, never mapped1214."
+    },
+    {
+      "model": {
+        "id": "personal-style-native-kimi-k3-1-pro--max-",
+        "name": "Kimi K3.1 Pro (Max)",
+        "provider": "Moonshot AI",
+        "reasoning_effort": "max"
+      },
+      "value": 63.1,
+      "source_id": "personal-style-native",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Publisher Personal Style Imitation evaluator",
+        "split": "53 drafts; 30 author messages as examples",
+        "tool_access": "No task tool use reported",
+        "reasoning_setting": "Publisher highest reasoning effort; explicit setting retained"
+      },
+      "source_configuration": {
+        "source_model_label": "Kimi K3.1 Pro (Max)",
+        "source_measurement": "Observed score, excluding predicted/percentile/residual metrics"
+      },
+      "source_caveat": "One author only; close scores do not establish ordering. DS source row1017 is excluded, never mapped1214."
+    }
+  ],
+  "collection_notes": "The Aggregate is primary for its own Personal Style Imitation task only. No other imported scores or unified index values collected. Source effort annotations retained. One author and53messages limit generality."
+}

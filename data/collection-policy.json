@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "target_complete_default_model_families": 100,
+  "minimum_default_model_coverage": 4,
+  "default_model_count": 8,
+  "additional_tracked_model_releases": [
+    "Grok 4.7",
+    "GLM-5.4"
+  ],
+  "tracked_model_cohort_path": "data/cohorts/tracked-models.json",
+  "tracked_model_count": 30,
+  "tracked_model_coverage_policy": "Cards keep published scores (at every published effort) only for the tracked model releases in data/cohorts/tracked-models.json, about thirty commonly used models. Other models are not collected. Full coverage of every tracked release is not required.",
+  "source_policy": "A primary author website, official leaderboard, official repository, or arXiv paper must substantiate published scores. Discovery aggregators alone are insufficient. Check each source's terms before collecting: only public sources whose terms do not forbid automated access or republishing; credit every source.",
+  "coverage_policy": "Count exact released models using source-published settings. Admit tables covering at least four of the eight default releases; four-to-seven-model tables are partial coverage, and only eight-of-eight tables count toward the 100 complete-family target. Never impute missing scores or substitute older checkpoints.",
+  "family_policy": "Count a benchmark once across sources, versions, protocols and subtasks. Distinct authored task sets may have separate families; statistical dependence is disclosed. Derived indexes over existing benchmarks are excluded."
+}

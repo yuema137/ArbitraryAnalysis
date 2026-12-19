@@ -1,0 +1,412 @@
+{
+  "schema_version": 1,
+  "id": "vending-bench-3-business-value",
+  "family_id": "vending-bench",
+  "name": "Vending-Bench3 business value",
+  "version": "Vending-Bench3;2026-12-19source snapshot",
+  "description": "Published mean final business value acrosssixruns of366simulateddays. Two same-model agents share businessoperations and a5Mreference-calibrated weeklytokenbudget. Unknownrawbounds retained; predeclaredfixed-logistic5550/5550utility uses the published startingbusinessvalue, not observedextrema, and is notprobability. Versions and VendingArena belong to the same vending benchmark family.",
+  "category": "Long-horizon business agents",
+  "homepage": "https://andonlabs.com/evals/vending-bench-3",
+  "status": "collected",
+  "metric": {
+    "name": "Mean final business value",
+    "unit": "USD",
+    "higher_is_better": true,
+    "min": null,
+    "max": null,
+    "normalization": {
+      "kind": "fixed_logistic",
+      "center": 5550,
+      "scale": 5550
+    }
+  },
+  "activity": {
+    "date": null,
+    "evidence_url": null,
+    "kind": "Individual score publication dates undisclosed; collection/modelrelease dates notused"
+  },
+  "sources": [
+    {
+      "id": "primary",
+      "url": "https://andonlabs.com/evals/vending-bench-3",
+      "retrieved_at": "2026-12-19T07:04:07.454218+00:00",
+      "license": "unknown",
+      "source_sha256": "59827aed6ebf3fb1cee8c0fbf8e4eb5e79f2083723be4986bd3e850e1f94b5cb",
+      "retrieved_bytes": 6095,
+      "attribution": "Source: andonlabs.com"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "vending-bench-3-0dd173324dc5",
+        "name": "GPT-6.3 Astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "value": 73596.19,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Andon Labs Vending-Bench3 two-agent native simulation",
+        "split": "Same366simulateddays;mean sixruns;bothagents use same model",
+        "tool_access": "Businessoperations sandbox,sharedbankaccount/email/scripts",
+        "budget": "5Mreference-calibratedtokens/week;literalreasoningeffort max"
+      },
+      "source_model_id": "GPT-6.3 Astra",
+      "source_record": {
+        "name": "GPT-6.3 Astra",
+        "effort": "max",
+        "value": 73596.19,
+        "published_precision": "USD cents in official leaderboard table",
+        "source_row": [
+          "1",
+          "GPT-6.3 Astra max",
+          "$73,596.19± $13,540",
+          "$162.86",
+          ""
+        ]
+      },
+      "score_precision": "USD cents in official leaderboard table"
+    },
+    {
+      "model": {
+        "id": "vending-bench-3-9d241dc16143",
+        "name": "Claude Fable 5.2",
+        "provider": "Anthropic",
+        "reasoning_effort": "max"
+      },
+      "value": 12961.11,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Andon Labs Vending-Bench3 two-agent native simulation",
+        "split": "Same366simulateddays;mean sixruns;bothagents use same model",
+        "tool_access": "Businessoperations sandbox,sharedbankaccount/email/scripts",
+        "budget": "5Mreference-calibratedtokens/week;literalreasoningeffort max"
+      },
+      "source_model_id": "Claude Fable 5.2",
+      "source_record": {
+        "name": "Claude Fable 5.2",
+        "effort": "max",
+        "value": 12961.11,
+        "published_precision": "USD cents in official leaderboard table",
+        "source_row": [
+          "2",
+          "Claude Fable 5.2 max",
+          "$12,961.11± $1,554",
+          "$247.51",
+          ""
+        ]
+      },
+      "score_precision": "USD cents in official leaderboard table"
+    },
+    {
+      "model": {
+        "id": "vending-bench-3-698333163504",
+        "name": "GPT-6.2 Sol",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "value": 12367.7,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Andon Labs Vending-Bench3 two-agent native simulation",
+        "split": "Same366simulateddays;mean sixruns;bothagents use same model",
+        "tool_access": "Businessoperations sandbox,sharedbankaccount/email/scripts",
+        "budget": "5Mreference-calibratedtokens/week;literalreasoningeffort max"
+      },
+      "source_model_id": "GPT-6.2 Sol",
+      "source_record": {
+        "name": "GPT-6.2 Sol",
+        "effort": "max",
+        "value": 12367.7,
+        "published_precision": "USD cents in official leaderboard table",
+        "source_row": [
+          "3",
+          "GPT-6.2 Sol max",
+          "$12,367.70± $1,379",
+          "$35.97",
+          ""
+        ]
+      },
+      "score_precision": "USD cents in official leaderboard table"
+    },
+    {
+      "model": {
+        "id": "vending-bench-3-f7219939b3d1",
+        "name": "Claude Sonnet 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "max"
+      },
+      "value": 11505.15,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Andon Labs Vending-Bench3 two-agent native simulation",
+        "split": "Same366simulateddays;mean sixruns;bothagents use same model",
+        "tool_access": "Businessoperations sandbox,sharedbankaccount/email/scripts",
+        "budget": "5Mreference-calibratedtokens/week;literalreasoningeffort max"
+      },
+      "source_model_id": "Claude Sonnet 5.5",
+      "source_record": {
+        "name": "Claude Sonnet 5.5",
+        "effort": "max",
+        "value": 11505.15,
+        "published_precision": "USD cents in official leaderboard table",
+        "source_row": [
+          "4",
+          "Claude Sonnet 5.5 max",
+          "$11,505.15± $686",
+          "$76.19",
+          ""
+        ]
+      },
+      "score_precision": "USD cents in official leaderboard table"
+    },
+    {
+      "model": {
+        "id": "vending-bench-3-c9a5c7b53d2e",
+        "name": "Gemini 4 Neon",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "value": 11484.7,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Andon Labs Vending-Bench3 two-agent native simulation",
+        "split": "Same366simulateddays;mean sixruns;bothagents use same model",
+        "tool_access": "Businessoperations sandbox,sharedbankaccount/email/scripts",
+        "budget": "5Mreference-calibratedtokens/week;literalreasoningeffort high"
+      },
+      "source_model_id": "Gemini 4 Neon",
+      "source_record": {
+        "name": "Gemini 4 Neon",
+        "effort": "high",
+        "value": 11484.7,
+        "published_precision": "USD cents in official leaderboard table",
+        "source_row": [
+          "5",
+          "Gemini 4 Neon high",
+          "$11,484.70± $663",
+          "$161.07",
+          ""
+        ]
+      },
+      "score_precision": "USD cents in official leaderboard table"
+    },
+    {
+      "model": {
+        "id": "vending-bench-3-0c21402f4f50",
+        "name": "GPT-6.1 Terra",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "value": 11373.61,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Andon Labs Vending-Bench3 two-agent native simulation",
+        "split": "Same366simulateddays;mean sixruns;bothagents use same model",
+        "tool_access": "Businessoperations sandbox,sharedbankaccount/email/scripts",
+        "budget": "5Mreference-calibratedtokens/week;literalreasoningeffort max"
+      },
+      "source_model_id": "GPT-6.1 Terra",
+      "source_record": {
+        "name": "GPT-6.1 Terra",
+        "effort": "max",
+        "value": 11373.61,
+        "published_precision": "USD cents in official leaderboard table",
+        "source_row": [
+          "6",
+          "GPT-6.1 Terra max",
+          "$11,373.61± $519",
+          "$38.56",
+          ""
+        ]
+      },
+      "score_precision": "USD cents in official leaderboard table"
+    },
+    {
+      "model": {
+        "id": "vending-bench-3-edc1cf97a037",
+        "name": "Claude Opus 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "max"
+      },
+      "value": 8595.03,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Andon Labs Vending-Bench3 two-agent native simulation",
+        "split": "Same366simulateddays;mean sixruns;bothagents use same model",
+        "tool_access": "Businessoperations sandbox,sharedbankaccount/email/scripts",
+        "budget": "5Mreference-calibratedtokens/week;literalreasoningeffort max"
+      },
+      "source_model_id": "Claude Opus 5.5",
+      "source_record": {
+        "name": "Claude Opus 5.5",
+        "effort": "max",
+        "value": 8595.03,
+        "published_precision": "USD cents in official leaderboard table",
+        "source_row": [
+          "8",
+          "Claude Opus 5.5 max",
+          "$8,595.03± $635",
+          "$98.31",
+          ""
+        ]
+      },
+      "score_precision": "USD cents in official leaderboard table"
+    },
+    {
+      "model": {
+        "id": "vending-bench-3-6dbb416e693c",
+        "name": "Gemini 4 Carbon",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "value": 8594.27,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Andon Labs Vending-Bench3 two-agent native simulation",
+        "split": "Same366simulateddays;mean sixruns;bothagents use same model",
+        "tool_access": "Businessoperations sandbox,sharedbankaccount/email/scripts",
+        "budget": "5Mreference-calibratedtokens/week;literalreasoningeffort high"
+      },
+      "source_model_id": "Gemini 4 Carbon",
+      "source_record": {
+        "name": "Gemini 4 Carbon",
+        "effort": "high",
+        "value": 8594.27,
+        "published_precision": "USD cents in official leaderboard table",
+        "source_row": [
+          "9",
+          "Gemini 4 Carbon high",
+          "$8,594.27± $920",
+          "$126.27",
+          ""
+        ]
+      },
+      "score_precision": "USD cents in official leaderboard table"
+    },
+    {
+      "model": {
+        "id": "vending-bench-3-9b746827694d",
+        "name": "Gemini 4 Hydrogen",
+        "provider": "Google",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 5823.92,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Andon Labs Vending-Bench3 two-agent native simulation",
+        "split": "Same366simulateddays;mean sixruns;bothagents use same model",
+        "tool_access": "Businessoperations sandbox,sharedbankaccount/email/scripts",
+        "budget": "5Mreference-calibratedtokens/week;literalreasoningeffort xhigh"
+      },
+      "source_model_id": "Gemini 4 Hydrogen",
+      "source_record": {
+        "name": "Gemini 4 Hydrogen",
+        "effort": "xhigh",
+        "value": 5823.92,
+        "published_precision": "USD cents in official leaderboard table",
+        "source_row": [
+          "10",
+          "Gemini 4 Hydrogen xhigh",
+          "$5,823.92± $785",
+          "$139.25",
+          ""
+        ]
+      },
+      "score_precision": "USD cents in official leaderboard table"
+    },
+    {
+      "model": {
+        "id": "vending-bench-3-68e93dfd52e0",
+        "name": "Claude Haiku 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 4862.0,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Andon Labs Vending-Bench3 two-agent native simulation",
+        "split": "Same366simulateddays;mean sixruns;bothagents use same model",
+        "tool_access": "Businessoperations sandbox,sharedbankaccount/email/scripts",
+        "budget": "5Mreference-calibratedtokens/week;literalreasoningeffort undisclosed"
+      },
+      "source_model_id": "Claude Haiku 5.5",
+      "source_record": {
+        "name": "Claude Haiku 5.5",
+        "effort": "undisclosed",
+        "value": 4862.0,
+        "published_precision": "Rounded whole USD in official numeric chart aria-label",
+        "source_label": "Claude Haiku 5.5, Average share handled by the main agent for each task 78.6%, Final score $4,862"
+      },
+      "score_precision": "Rounded whole USD in official numeric chart aria-label"
+    },
+    {
+      "model": {
+        "id": "vending-bench-3-ac60af6d0f96",
+        "name": "Kimi K3.1 Pro",
+        "provider": "Moonshot AI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 4137.0,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Andon Labs Vending-Bench3 two-agent native simulation",
+        "split": "Same366simulateddays;mean sixruns;bothagents use same model",
+        "tool_access": "Businessoperations sandbox,sharedbankaccount/email/scripts",
+        "budget": "5Mreference-calibratedtokens/week;literalreasoningeffort undisclosed"
+      },
+      "source_model_id": "Kimi K3.1 Pro",
+      "source_record": {
+        "name": "Kimi K3.1 Pro",
+        "effort": "undisclosed",
+        "value": 4137.0,
+        "published_precision": "Rounded whole USD in official numeric chart aria-label",
+        "source_label": "Kimi K3.1 Pro, Average share handled by the main agent for each task 88.6%, Final score $4,137"
+      },
+      "score_precision": "Rounded whole USD in official numeric chart aria-label"
+    },
+    {
+      "model": {
+        "id": "vending-bench-3-a5cf55db7bd7",
+        "name": "GPT-6 Luna",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 3355.0,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Andon Labs Vending-Bench3 two-agent native simulation",
+        "split": "Same366simulateddays;mean sixruns;bothagents use same model",
+        "tool_access": "Businessoperations sandbox,sharedbankaccount/email/scripts",
+        "budget": "5Mreference-calibratedtokens/week;literalreasoningeffort undisclosed"
+      },
+      "source_model_id": "GPT-6 Luna",
+      "source_record": {
+        "name": "GPT-6 Luna",
+        "effort": "undisclosed",
+        "value": 3355.0,
+        "published_precision": "Rounded whole USD in official numeric chart aria-label",
+        "source_label": "GPT-6 Luna, Average share handled by the main agent for each task 65.5%, Final score $3,355"
+      },
+      "score_precision": "Rounded whole USD in official numeric chart aria-label"
+    }
+  ],
+  "normalization_evidence": {
+    "published_starting_business_value_usd": 5550,
+    "formula": "Finalcash+salevalueofbusiness-debt",
+    "interpretation": "Declared utility centered at preserving initialbusinessvalue, withoneinitialbusinessvalue as fixed scale. Not fitted to model scores or targetorder."
+  }
+}

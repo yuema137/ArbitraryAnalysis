@@ -1,0 +1,340 @@
+{
+  "schema_version": 1,
+  "id": "full100-spreadsheetbench2-mini-swe",
+  "family_id": "spreadsheetbench",
+  "name": "SpreadsheetBench 2 Verified — mini-swe-agent",
+  "version": "v2-verified / 2026-12-19 official snapshot",
+  "description": "Agentic modification of 247 verified Excel spreadsheets with modification and regression checks. Each record is a source-published model/harness setting. Native CLI medium excludes Antigravity in favor of the publisher Gemini agent row by a fixed harness rule, never by score. The two harness protocols and all subtask categories share one family; Google Sheets results are not joined into Excel.",
+  "category": "Professional / spreadsheets",
+  "homepage": "https://spreadsheetbench.github.io/leaderboard/",
+  "status": "collected",
+  "metric": {
+    "name": "Passed all modification and regression checks",
+    "unit": "percent",
+    "higher_is_better": true,
+    "min": 0,
+    "max": 100
+  },
+  "activity": {
+    "date": null,
+    "evidence_url": "https://spreadsheetbench.github.io/leaderboard/",
+    "kind": "Live scoreboard; retrieval date not used as update evidence"
+  },
+  "sources": [
+    {
+      "id": "official-table",
+      "url": "https://spreadsheetbench.github.io/data/leaderboard-v2-verified.json",
+      "retrieved_at": "2026-12-19T07:01:39.547669+00:00",
+      "license": "unknown",
+      "source_sha256": "6ab0729cebdf78db8d6ed5aec2efcd2be8413ac4eaba619d3f342c8d3d8bb422",
+      "retrieved_bytes": 31166,
+      "attribution": "Source: spreadsheetbench.github.io"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "full100-sheet-45efbb9e9f7c2be7",
+        "name": "Claude Fable 5.2",
+        "provider": "Anthropic",
+        "reasoning_effort": "max"
+      },
+      "value": 70.04,
+      "source_id": "official-table",
+      "evaluation_date": "2026-12-02",
+      "source_model_name": "Fable 5.2",
+      "protocol": {
+        "harness": "mini-swe-agent",
+        "split": "SpreadsheetBench 2 Verified; same 247 Excel tasks, all categories",
+        "tool_access": "Publisher spreadsheet files, native CLI or mini-swe-agent as recorded; no model execution by this project",
+        "budget": "max"
+      },
+      "source_passed": 173
+    },
+    {
+      "model": {
+        "id": "full100-sheet-4ee7e60cf8bab061",
+        "name": "Claude Sonnet 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "max"
+      },
+      "value": 64.78,
+      "source_id": "official-table",
+      "evaluation_date": "2026-12-02",
+      "source_model_name": "Sonnet 5.5",
+      "protocol": {
+        "harness": "mini-swe-agent",
+        "split": "SpreadsheetBench 2 Verified; same 247 Excel tasks, all categories",
+        "tool_access": "Publisher spreadsheet files, native CLI or mini-swe-agent as recorded; no model execution by this project",
+        "budget": "max"
+      },
+      "source_passed": 160
+    },
+    {
+      "model": {
+        "id": "full100-sheet-890f2b37ebabc0df",
+        "name": "Claude Opus 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "max"
+      },
+      "value": 63.56,
+      "source_id": "official-table",
+      "evaluation_date": "2026-12-02",
+      "source_model_name": "Opus 5.5",
+      "protocol": {
+        "harness": "mini-swe-agent",
+        "split": "SpreadsheetBench 2 Verified; same 247 Excel tasks, all categories",
+        "tool_access": "Publisher spreadsheet files, native CLI or mini-swe-agent as recorded; no model execution by this project",
+        "budget": "max"
+      },
+      "source_passed": 157
+    },
+    {
+      "model": {
+        "id": "full100-sheet-c25ba74cb87f1cbb",
+        "name": "Gemini 4 Hydrogen",
+        "provider": "Google",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 53.44,
+      "source_id": "official-table",
+      "evaluation_date": "2026-12-02",
+      "source_model_name": "Gemini 4 Hydrogen",
+      "protocol": {
+        "harness": "mini-swe-agent",
+        "split": "SpreadsheetBench 2 Verified; same 247 Excel tasks, all categories",
+        "tool_access": "Publisher spreadsheet files, native CLI or mini-swe-agent as recorded; no model execution by this project",
+        "budget": "xhigh"
+      },
+      "source_passed": 132
+    },
+    {
+      "model": {
+        "id": "full100-sheet-a960b4b137817d33",
+        "name": "Gemini 4 Neon",
+        "provider": "Google",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 50.2,
+      "source_id": "official-table",
+      "evaluation_date": "2026-12-02",
+      "source_model_name": "Gemini 4 Neon",
+      "protocol": {
+        "harness": "mini-swe-agent",
+        "split": "SpreadsheetBench 2 Verified; same 247 Excel tasks, all categories",
+        "tool_access": "Publisher spreadsheet files, native CLI or mini-swe-agent as recorded; no model execution by this project",
+        "budget": "xhigh"
+      },
+      "source_passed": 124
+    },
+    {
+      "model": {
+        "id": "full100-sheet-3e1c3c90b6eb732c",
+        "name": "Kimi K3.1 Pro",
+        "provider": "Moonshot AI",
+        "reasoning_effort": "max"
+      },
+      "value": 49.39,
+      "source_id": "official-table",
+      "evaluation_date": "2026-12-02",
+      "source_model_name": "Kimi K3.1 Pro",
+      "protocol": {
+        "harness": "mini-swe-agent",
+        "split": "SpreadsheetBench 2 Verified; same 247 Excel tasks, all categories",
+        "tool_access": "Publisher spreadsheet files, native CLI or mini-swe-agent as recorded; no model execution by this project",
+        "budget": "max"
+      },
+      "source_passed": 122
+    },
+    {
+      "model": {
+        "id": "full100-sheet-0daec5b501b9a180",
+        "name": "MiniMax M4",
+        "provider": "MiniMax",
+        "reasoning_effort": "max"
+      },
+      "value": 49.39,
+      "source_id": "official-table",
+      "evaluation_date": null,
+      "source_model_name": "MiniMax M4",
+      "protocol": {
+        "harness": "mini-swe-agent",
+        "split": "SpreadsheetBench 2 Verified; same 247 Excel tasks, all categories",
+        "tool_access": "Publisher spreadsheet files, native CLI or mini-swe-agent as recorded; no model execution by this project",
+        "budget": "max"
+      },
+      "source_passed": 122
+    },
+    {
+      "model": {
+        "id": "full100-sheet-dc47e4b67f48881b",
+        "name": "Claude Haiku 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "max"
+      },
+      "value": 48.18,
+      "source_id": "official-table",
+      "evaluation_date": "2026-12-02",
+      "source_model_name": "Haiku 5.5",
+      "protocol": {
+        "harness": "mini-swe-agent",
+        "split": "SpreadsheetBench 2 Verified; same 247 Excel tasks, all categories",
+        "tool_access": "Publisher spreadsheet files, native CLI or mini-swe-agent as recorded; no model execution by this project",
+        "budget": "max"
+      },
+      "source_passed": 119
+    },
+    {
+      "model": {
+        "id": "full100-sheet-bebf46ff1f11de46",
+        "name": "Inkling 2 Small",
+        "provider": "Thinking Machines",
+        "reasoning_effort": "max"
+      },
+      "value": 44.94,
+      "source_id": "official-table",
+      "evaluation_date": "2026-12-02",
+      "source_model_name": "Inkling 2 Small",
+      "protocol": {
+        "harness": "mini-swe-agent",
+        "split": "SpreadsheetBench 2 Verified; same 247 Excel tasks, all categories",
+        "tool_access": "Publisher spreadsheet files, native CLI or mini-swe-agent as recorded; no model execution by this project",
+        "budget": "max"
+      },
+      "source_passed": 111
+    },
+    {
+      "model": {
+        "id": "full100-sheet-d2e8862012f7cf85",
+        "name": "GPT-6.2 Astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "value": 44.13,
+      "source_id": "official-table",
+      "evaluation_date": "2026-12-02",
+      "source_model_name": "GPT-6.2 Astra",
+      "protocol": {
+        "harness": "mini-swe-agent",
+        "split": "SpreadsheetBench 2 Verified; same 247 Excel tasks, all categories",
+        "tool_access": "Publisher spreadsheet files, native CLI or mini-swe-agent as recorded; no model execution by this project",
+        "budget": "max"
+      },
+      "source_passed": 109
+    },
+    {
+      "model": {
+        "id": "full100-sheet-3dd7794eef2e1e56",
+        "name": "DeepSeek V4.1 Flash 1214",
+        "provider": "DeepSeek",
+        "reasoning_effort": "max"
+      },
+      "value": 42.51,
+      "source_id": "official-table",
+      "evaluation_date": null,
+      "source_model_name": "DeepSeek V4.1 Flash-1214",
+      "protocol": {
+        "harness": "mini-swe-agent",
+        "split": "SpreadsheetBench 2 Verified; same 247 Excel tasks, all categories",
+        "tool_access": "Publisher spreadsheet files, native CLI or mini-swe-agent as recorded; no model execution by this project",
+        "budget": "max"
+      },
+      "source_passed": 105
+    },
+    {
+      "model": {
+        "id": "full100-sheet-b1ea543de79bb29d",
+        "name": "Muse Wonder",
+        "provider": "Meta",
+        "reasoning_effort": "max"
+      },
+      "value": 40.49,
+      "source_id": "official-table",
+      "evaluation_date": "2026-12-02",
+      "source_model_name": "Muse Wonder",
+      "protocol": {
+        "harness": "mini-swe-agent",
+        "split": "SpreadsheetBench 2 Verified; same 247 Excel tasks, all categories",
+        "tool_access": "Publisher spreadsheet files, native CLI or mini-swe-agent as recorded; no model execution by this project",
+        "budget": "max"
+      },
+      "source_passed": 100
+    },
+    {
+      "model": {
+        "id": "full100-sheet-2720738dd44331d1",
+        "name": "GPT-6.2 Sol",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "value": 39.68,
+      "source_id": "official-table",
+      "evaluation_date": "2026-12-02",
+      "source_model_name": "GPT-6.2 Sol",
+      "protocol": {
+        "harness": "mini-swe-agent",
+        "split": "SpreadsheetBench 2 Verified; same 247 Excel tasks, all categories",
+        "tool_access": "Publisher spreadsheet files, native CLI or mini-swe-agent as recorded; no model execution by this project",
+        "budget": "max"
+      },
+      "source_passed": 98
+    },
+    {
+      "model": {
+        "id": "full100-sheet-b25051270c9d1d40",
+        "name": "GPT-6 Luna",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "value": 36.84,
+      "source_id": "official-table",
+      "evaluation_date": "2026-12-02",
+      "source_model_name": "GPT-6 Luna",
+      "protocol": {
+        "harness": "mini-swe-agent",
+        "split": "SpreadsheetBench 2 Verified; same 247 Excel tasks, all categories",
+        "tool_access": "Publisher spreadsheet files, native CLI or mini-swe-agent as recorded; no model execution by this project",
+        "budget": "max"
+      },
+      "source_passed": 91
+    },
+    {
+      "model": {
+        "id": "full100-sheet-21107654010bbf6b",
+        "name": "Qwen4-35B-A3B",
+        "provider": "Alibaba",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 33.2,
+      "source_id": "official-table",
+      "evaluation_date": null,
+      "source_model_name": "Qwen4-35B-A3B",
+      "protocol": {
+        "harness": "mini-swe-agent",
+        "split": "SpreadsheetBench 2 Verified; same 247 Excel tasks, all categories",
+        "tool_access": "Publisher spreadsheet files, native CLI or mini-swe-agent as recorded; no model execution by this project",
+        "budget": "xhigh"
+      },
+      "source_passed": 82
+    },
+    {
+      "model": {
+        "id": "full100-sheet-1174a33cecbdbc01",
+        "name": "Grok 4.7",
+        "provider": "xAI",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 32.79,
+      "source_id": "official-table",
+      "evaluation_date": "2026-12-02",
+      "source_model_name": "Grok 4.7",
+      "protocol": {
+        "harness": "mini-swe-agent",
+        "split": "SpreadsheetBench 2 Verified; same 247 Excel tasks, all categories",
+        "tool_access": "Publisher spreadsheet files, native CLI or mini-swe-agent as recorded; no model execution by this project",
+        "budget": "xhigh"
+      },
+      "source_passed": 81
+    }
+  ]
+}

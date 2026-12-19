@@ -1,0 +1,625 @@
+{
+  "schema_version": 1,
+  "id": "daxbench-v2-current-cohort-primary",
+  "family_id": "daxbench",
+  "name": "DAXBench v2 — Current cohort",
+  "version": "v2.0; 94 tasks; primary overall leaderboard",
+  "description": "Published DAXBench v2 overallScore on the complete 94-task version. All source entries share v2.0, the same task count, full coverage, and needsRevaluation=false. Overall score is kept distinct from accuracy, syntax and style components. Source reasoningEffort values auto/high are preserved; auto is not relabeled medium or max. The original 101-row score table is retained in the source snapshot. All exact requested28-cohort releases measured on this same94-task revision are retained.",
+  "category": "Coding and software engineering",
+  "homepage": "https://www.daxbench.com/",
+  "status": "collected",
+  "metric": {
+    "name": "Published v2 overall score",
+    "unit": "percentage_points",
+    "higher_is_better": true,
+    "min": 0,
+    "max": 100
+  },
+  "activity": {
+    "date": "2026-12-14",
+    "evidence_url": "https://www.daxbench.com/",
+    "kind": "source_published_evaluation_update"
+  },
+  "sources": [
+    {
+      "id": "daxbench-v2-primary",
+      "url": "https://www.daxbench.com/",
+      "retrieved_at": "2026-12-19T06:57:50.615424+00:00",
+      "license": "unknown; published aggregate score metadata",
+      "source_sha256": "c78999d240c3aa8d7e00e3a78250e8ba413432c022d0b6b4456a71b65abb6564",
+      "retrieved_bytes": 283960,
+      "attribution": "Source: daxbench.com"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "full50-code-6409c70ead585cdd072e",
+        "name": "GPT-6.3 Astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "auto"
+      },
+      "value": 98.61105693587744,
+      "source_id": "daxbench-v2-primary",
+      "evaluation_date": "2026-12-14",
+      "source_preferred": true,
+      "protocol": {
+        "harness": "DAXBench native v2 pipeline; implementation details in primary methodology",
+        "split": "DAXBench v2.0; all 94 tasks",
+        "tool_access": "Source-published benchmark protocol",
+        "budget": "undisclosed unless stated in source metadata"
+      },
+      "source_model_id": "openai/gpt-6.3-astra",
+      "source_benchmark_version": "v2.0",
+      "source_components": {
+        "accuracyScore": 98.93617021276596,
+        "syntaxScore": 100,
+        "tasksCorrect": 93,
+        "totalTasks": 94,
+        "pointsScore": 98.51432998552283,
+        "maxPossiblePoints": 147.36,
+        "avgStyleScore": 96.72695035460993,
+        "coverage": 1,
+        "needsRevaluation": false
+      }
+    },
+    {
+      "model": {
+        "id": "full50-code-c03c75741e422a9768e4",
+        "name": "Claude Opus 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "auto"
+      },
+      "value": 97.4128084567965,
+      "source_id": "daxbench-v2-primary",
+      "evaluation_date": "2026-10-11",
+      "source_preferred": true,
+      "protocol": {
+        "harness": "DAXBench native v2 pipeline; implementation details in primary methodology",
+        "split": "DAXBench v2.0; all 94 tasks",
+        "tool_access": "Source-published benchmark protocol",
+        "budget": "undisclosed unless stated in source metadata"
+      },
+      "source_model_id": "anthropic/claude-opus-5.5",
+      "source_benchmark_version": "v2.0",
+      "source_components": {
+        "accuracyScore": 97.87234042553192,
+        "syntaxScore": 100,
+        "tasksCorrect": 92,
+        "totalTasks": 94,
+        "pointsScore": 97.31701275787177,
+        "maxPossiblePoints": 147.36,
+        "avgStyleScore": 95.79569892473118,
+        "coverage": 1,
+        "needsRevaluation": false
+      }
+    },
+    {
+      "model": {
+        "id": "full50-code-4a612164a77058a63f81",
+        "name": "Gemini 4 Neon",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "value": 97.08251110995592,
+      "source_id": "daxbench-v2-primary",
+      "evaluation_date": "2026-11-27",
+      "source_preferred": true,
+      "protocol": {
+        "harness": "DAXBench native v2 pipeline; implementation details in primary methodology",
+        "split": "DAXBench v2.0; all 94 tasks",
+        "tool_access": "Source-published benchmark protocol",
+        "budget": "undisclosed unless stated in source metadata"
+      },
+      "source_model_id": "google/gemini-4-neon",
+      "source_benchmark_version": "v2.0",
+      "source_components": {
+        "accuracyScore": 97.87234042553192,
+        "syntaxScore": 100,
+        "tasksCorrect": 92,
+        "totalTasks": 94,
+        "pointsScore": 96.98675579080698,
+        "maxPossiblePoints": 147.36,
+        "avgStyleScore": 95.75531914893617,
+        "coverage": 1,
+        "needsRevaluation": false
+      }
+    },
+    {
+      "model": {
+        "id": "full50-code-f58ff9308a19cfae41d8",
+        "name": "Gemini 4 Carbon",
+        "provider": "Google",
+        "reasoning_effort": "auto"
+      },
+      "value": 93.98411187115444,
+      "source_id": "daxbench-v2-primary",
+      "evaluation_date": "2026-11-14",
+      "source_preferred": true,
+      "protocol": {
+        "harness": "DAXBench native v2 pipeline; implementation details in primary methodology",
+        "split": "DAXBench v2.0; all 94 tasks",
+        "tool_access": "Source-published benchmark protocol",
+        "budget": "undisclosed unless stated in source metadata"
+      },
+      "source_model_id": "google/gemini-4-carbon",
+      "source_benchmark_version": "v2.0",
+      "source_components": {
+        "accuracyScore": 94.6808510638298,
+        "syntaxScore": 96.80851063829788,
+        "tasksCorrect": 89,
+        "totalTasks": 94,
+        "pointsScore": 93.88830076004332,
+        "maxPossiblePoints": 147.36,
+        "avgStyleScore": 95.81111111111112,
+        "coverage": 1,
+        "needsRevaluation": false
+      }
+    },
+    {
+      "model": {
+        "id": "full50-code-cdd750b3312ab468a306",
+        "name": "GPT-6.2 Sol",
+        "provider": "OpenAI",
+        "reasoning_effort": "auto"
+      },
+      "value": 91.96764840123357,
+      "source_id": "daxbench-v2-primary",
+      "evaluation_date": "2026-11-18",
+      "source_preferred": true,
+      "protocol": {
+        "harness": "DAXBench native v2 pipeline; implementation details in primary methodology",
+        "split": "DAXBench v2.0; all 94 tasks",
+        "tool_access": "Source-published benchmark protocol",
+        "budget": "undisclosed unless stated in source metadata"
+      },
+      "source_model_id": "openai/gpt-6.2-sol",
+      "source_benchmark_version": "v2.0",
+      "source_components": {
+        "accuracyScore": 92.5531914893617,
+        "syntaxScore": 97.87234042553192,
+        "tasksCorrect": 87,
+        "totalTasks": 94,
+        "pointsScore": 91.87555419833502,
+        "maxPossiblePoints": 147.36,
+        "avgStyleScore": 92.09420289855076,
+        "coverage": 1,
+        "needsRevaluation": false
+      }
+    },
+    {
+      "model": {
+        "id": "full50-code-6d35c3636843c3ce54fe",
+        "name": "Claude Fable 5.2",
+        "provider": "Anthropic",
+        "reasoning_effort": "auto"
+      },
+      "value": 88.9818180027383,
+      "source_id": "daxbench-v2-primary",
+      "evaluation_date": "2026-11-10",
+      "source_preferred": true,
+      "protocol": {
+        "harness": "DAXBench native v2 pipeline; implementation details in primary methodology",
+        "split": "DAXBench v2.0; all 94 tasks",
+        "tool_access": "Source-published benchmark protocol",
+        "budget": "undisclosed unless stated in source metadata"
+      },
+      "source_model_id": "anthropic/claude-fable-5.2",
+      "source_benchmark_version": "v2.0",
+      "source_components": {
+        "accuracyScore": 89.36170212765957,
+        "syntaxScore": 89.36170212765957,
+        "tasksCorrect": 84,
+        "totalTasks": 94,
+        "pointsScore": 88.88369752081059,
+        "maxPossiblePoints": 147.36,
+        "avgStyleScore": 98.12048192771084,
+        "coverage": 1,
+        "needsRevaluation": false
+      }
+    },
+    {
+      "model": {
+        "id": "full50-code-07311bd967cf279c9e9d",
+        "name": "Kimi K3.1 Pro",
+        "provider": "Moonshot AI",
+        "reasoning_effort": "auto"
+      },
+      "value": 85.27136703306526,
+      "source_id": "daxbench-v2-primary",
+      "evaluation_date": "2026-10-24",
+      "source_preferred": true,
+      "protocol": {
+        "harness": "DAXBench native v2 pipeline; implementation details in primary methodology",
+        "split": "DAXBench v2.0; all 94 tasks",
+        "tool_access": "Source-published benchmark protocol",
+        "budget": "undisclosed unless stated in source metadata"
+      },
+      "source_model_id": "moonshotai/kimi-k3.1-pro",
+      "source_benchmark_version": "v2.0",
+      "source_components": {
+        "accuracyScore": 87.2340425531915,
+        "syntaxScore": 94.6808510638298,
+        "tasksCorrect": 82,
+        "totalTasks": 94,
+        "pointsScore": 85.18150560984428,
+        "maxPossiblePoints": 147.36,
+        "avgStyleScore": 89.86142322097382,
+        "coverage": 1,
+        "needsRevaluation": false
+      }
+    },
+    {
+      "model": {
+        "id": "full50-code-8fb4e8fbc784a30f056d",
+        "name": "DeepSeek V4.1 Flash 1214",
+        "provider": "DeepSeek",
+        "reasoning_effort": "auto"
+      },
+      "value": 78.63845780620308,
+      "source_id": "daxbench-v2-primary",
+      "evaluation_date": "2026-12-14",
+      "source_preferred": true,
+      "protocol": {
+        "harness": "DAXBench native v2 pipeline; implementation details in primary methodology",
+        "split": "DAXBench v2.0; all 94 tasks",
+        "tool_access": "Source-published benchmark protocol",
+        "budget": "undisclosed unless stated in source metadata"
+      },
+      "source_model_id": "deepseek/deepseek-v4.1-flash-1214",
+      "source_benchmark_version": "v2.0",
+      "source_components": {
+        "accuracyScore": 80.85106382978722,
+        "syntaxScore": 94.6808510638298,
+        "tasksCorrect": 76,
+        "totalTasks": 94,
+        "pointsScore": 78.55549900470496,
+        "maxPossiblePoints": 147.36,
+        "avgStyleScore": 82.95880149812734,
+        "coverage": 1,
+        "needsRevaluation": false
+      }
+    },
+    {
+      "model": {
+        "id": "full50-cohort28-e3e6356d0fdbac3be17b",
+        "name": "Gemini 4 Hydrogen",
+        "provider": "Google",
+        "reasoning_effort": "auto"
+      },
+      "value": 92.87215106059878,
+      "source_id": "daxbench-v2-primary",
+      "evaluation_date": "2026-11-16",
+      "source_preferred": true,
+      "protocol": {
+        "harness": "DAXBench native v2 pipeline; implementation details in primary methodology",
+        "split": "DAXBench v2.0; all 94 tasks",
+        "tool_access": "Source-published benchmark protocol",
+        "budget": "undisclosed unless stated in source metadata"
+      },
+      "source_model_id": "google/gemini-4-hydrogen",
+      "source_benchmark_version": "v2.0",
+      "source_components": {
+        "accuracyScore": 93.61702127659576,
+        "syntaxScore": 97.87234042553192,
+        "tasksCorrect": 88,
+        "totalTasks": 94,
+        "pointsScore": 92.77852424900458,
+        "maxPossiblePoints": 147.36,
+        "avgStyleScore": 93.62681159420288,
+        "coverage": 1,
+        "needsRevaluation": false
+      }
+    },
+    {
+      "model": {
+        "id": "full50-cohort28-8f7f8122a503272fd31e",
+        "name": "GPT-6.1 Terra",
+        "provider": "OpenAI",
+        "reasoning_effort": "auto"
+      },
+      "value": 92.01317386142618,
+      "source_id": "daxbench-v2-primary",
+      "evaluation_date": "2026-10-27",
+      "source_preferred": true,
+      "protocol": {
+        "harness": "DAXBench native v2 pipeline; implementation details in primary methodology",
+        "split": "DAXBench v2.0; all 94 tasks",
+        "tool_access": "Source-published benchmark protocol",
+        "budget": "undisclosed unless stated in source metadata"
+      },
+      "source_model_id": "openai/gpt-6.1-terra",
+      "source_benchmark_version": "v2.0",
+      "source_components": {
+        "accuracyScore": 93.61702127659576,
+        "syntaxScore": 96.80851063829788,
+        "tasksCorrect": 88,
+        "totalTasks": 94,
+        "pointsScore": 91.91917752442984,
+        "maxPossiblePoints": 147.36,
+        "avgStyleScore": 93.996336996337,
+        "coverage": 1,
+        "needsRevaluation": false
+      }
+    },
+    {
+      "model": {
+        "id": "full50-cohort28-21a3d8c090fe0ea5291f",
+        "name": "Grok 4.7",
+        "provider": "SpaceXAI",
+        "reasoning_effort": "auto"
+      },
+      "value": 91.31327996665657,
+      "source_id": "daxbench-v2-primary",
+      "evaluation_date": "2026-10-11",
+      "source_preferred": true,
+      "protocol": {
+        "harness": "DAXBench native v2 pipeline; implementation details in primary methodology",
+        "split": "DAXBench v2.0; all 94 tasks",
+        "tool_access": "Source-published benchmark protocol",
+        "budget": "undisclosed unless stated in source metadata"
+      },
+      "source_model_id": "x-ai/grok-4.7",
+      "source_benchmark_version": "v2.0",
+      "source_components": {
+        "accuracyScore": 92.5531914893617,
+        "syntaxScore": 100,
+        "tasksCorrect": 87,
+        "totalTasks": 94,
+        "pointsScore": 91.22277642055728,
+        "maxPossiblePoints": 147.36,
+        "avgStyleScore": 90.5035460992908,
+        "coverage": 1,
+        "needsRevaluation": false
+      }
+    },
+    {
+      "model": {
+        "id": "full50-cohort28-3bd2a4ab8f11a2e53e03",
+        "name": "Claude Sonnet 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "auto"
+      },
+      "value": 85.73322567802636,
+      "source_id": "daxbench-v2-primary",
+      "evaluation_date": "2026-10-12",
+      "source_preferred": true,
+      "protocol": {
+        "harness": "DAXBench native v2 pipeline; implementation details in primary methodology",
+        "split": "DAXBench v2.0; all 94 tasks",
+        "tool_access": "Source-published benchmark protocol",
+        "budget": "undisclosed unless stated in source metadata"
+      },
+      "source_model_id": "anthropic/claude-sonnet-5.5",
+      "source_benchmark_version": "v2.0",
+      "source_components": {
+        "accuracyScore": 87.2340425531915,
+        "syntaxScore": 98.93617021276596,
+        "tasksCorrect": 82,
+        "totalTasks": 94,
+        "pointsScore": 85.64739413680772,
+        "maxPossiblePoints": 147.36,
+        "avgStyleScore": 85.831541218638,
+        "coverage": 1,
+        "needsRevaluation": false
+      }
+    },
+    {
+      "model": {
+        "id": "full50-cohort28-eff06bce2f635ca5336d",
+        "name": "Muse Wonder",
+        "provider": "Meta",
+        "reasoning_effort": "auto"
+      },
+      "value": 84.22077531832979,
+      "source_id": "daxbench-v2-primary",
+      "evaluation_date": "2026-10-13",
+      "source_preferred": true,
+      "protocol": {
+        "harness": "DAXBench native v2 pipeline; implementation details in primary methodology",
+        "split": "DAXBench v2.0; all 94 tasks",
+        "tool_access": "Source-published benchmark protocol",
+        "budget": "undisclosed unless stated in source metadata"
+      },
+      "source_model_id": "meta/muse-wonder",
+      "source_benchmark_version": "v2.0",
+      "source_components": {
+        "accuracyScore": 86.17021276595744,
+        "syntaxScore": 94.6808510638298,
+        "tasksCorrect": 81,
+        "totalTasks": 94,
+        "pointsScore": 84.13246471226918,
+        "maxPossiblePoints": 147.36,
+        "avgStyleScore": 88.31060606060606,
+        "coverage": 1,
+        "needsRevaluation": false
+      }
+    },
+    {
+      "model": {
+        "id": "full50-cohort28-705c2a9541671335d1cb",
+        "name": "GPT-6 Luna",
+        "provider": "OpenAI",
+        "reasoning_effort": "auto"
+      },
+      "value": 83.08513223439599,
+      "source_id": "daxbench-v2-primary",
+      "evaluation_date": "2026-10-11",
+      "source_preferred": true,
+      "protocol": {
+        "harness": "DAXBench native v2 pipeline; implementation details in primary methodology",
+        "split": "DAXBench v2.0; all 94 tasks",
+        "tool_access": "Source-published benchmark protocol",
+        "budget": "undisclosed unless stated in source metadata"
+      },
+      "source_model_id": "openai/gpt-6-luna",
+      "source_benchmark_version": "v2.0",
+      "source_components": {
+        "accuracyScore": 85.1063829787234,
+        "syntaxScore": 93.61702127659576,
+        "tasksCorrect": 80,
+        "totalTasks": 94,
+        "pointsScore": 82.99686708288084,
+        "maxPossiblePoints": 147.36,
+        "avgStyleScore": 88.26515151515153,
+        "coverage": 1,
+        "needsRevaluation": false
+      }
+    },
+    {
+      "model": {
+        "id": "full50-cohort28-d94108efb4d1ecd25431",
+        "name": "Qwen4 Max",
+        "provider": "Qwen",
+        "reasoning_effort": "auto"
+      },
+      "value": 82.9718098202436,
+      "source_id": "daxbench-v2-primary",
+      "evaluation_date": "2026-11-16",
+      "source_preferred": true,
+      "protocol": {
+        "harness": "DAXBench native v2 pipeline; implementation details in primary methodology",
+        "split": "DAXBench v2.0; all 94 tasks",
+        "tool_access": "Source-published benchmark protocol",
+        "budget": "undisclosed unless stated in source metadata"
+      },
+      "source_model_id": "qwen/qwen4-max",
+      "source_benchmark_version": "v2.0",
+      "source_components": {
+        "accuracyScore": 85.1063829787234,
+        "syntaxScore": 95.74468085106383,
+        "tasksCorrect": 80,
+        "totalTasks": 94,
+        "pointsScore": 82.88481722765101,
+        "maxPossiblePoints": 147.36,
+        "avgStyleScore": 86.99259259259262,
+        "coverage": 1,
+        "needsRevaluation": false
+      }
+    },
+    {
+      "model": {
+        "id": "full50-cohort28-87d9cd796fb60be373af",
+        "name": "MiniMax M4",
+        "provider": "Minimax",
+        "reasoning_effort": "auto"
+      },
+      "value": 81.74447208494006,
+      "source_id": "daxbench-v2-primary",
+      "evaluation_date": "2026-12-08",
+      "source_preferred": true,
+      "protocol": {
+        "harness": "DAXBench native v2 pipeline; implementation details in primary methodology",
+        "split": "DAXBench v2.0; all 94 tasks",
+        "tool_access": "Source-published benchmark protocol",
+        "budget": "undisclosed unless stated in source metadata"
+      },
+      "source_model_id": "minimax/minimax-m4",
+      "source_benchmark_version": "v2.0",
+      "source_components": {
+        "accuracyScore": 82.97872340425532,
+        "syntaxScore": 92.5531914893617,
+        "tasksCorrect": 78,
+        "totalTasks": 94,
+        "pointsScore": 81.65720005428872,
+        "maxPossiblePoints": 147.36,
+        "avgStyleScore": 87.27203065134103,
+        "coverage": 1,
+        "needsRevaluation": false
+      }
+    },
+    {
+      "model": {
+        "id": "full50-cohort28-a631a06c23a79acc1e4f",
+        "name": "Claude Haiku 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "auto"
+      },
+      "value": 79.45077685722819,
+      "source_id": "daxbench-v2-primary",
+      "evaluation_date": "2026-10-11",
+      "source_preferred": true,
+      "protocol": {
+        "harness": "DAXBench native v2 pipeline; implementation details in primary methodology",
+        "split": "DAXBench v2.0; all 94 tasks",
+        "tool_access": "Source-published benchmark protocol",
+        "budget": "undisclosed unless stated in source metadata"
+      },
+      "source_model_id": "anthropic/claude-haiku-5.5",
+      "source_benchmark_version": "v2.0",
+      "source_components": {
+        "accuracyScore": 81.91489361702128,
+        "syntaxScore": 97.87234042553192,
+        "tasksCorrect": 77,
+        "totalTasks": 94,
+        "pointsScore": 79.36945801664848,
+        "maxPossiblePoints": 147.36,
+        "avgStyleScore": 81.31884057971016,
+        "coverage": 1,
+        "needsRevaluation": false
+      }
+    },
+    {
+      "model": {
+        "id": "full50-cohort28-e2e6573c4784cc42c496",
+        "name": "GLM 5.4",
+        "provider": "Z.AI",
+        "reasoning_effort": "auto"
+      },
+      "value": 72.2034123738287,
+      "source_id": "daxbench-v2-primary",
+      "evaluation_date": "2026-12-07",
+      "source_preferred": true,
+      "protocol": {
+        "harness": "DAXBench native v2 pipeline; implementation details in primary methodology",
+        "split": "DAXBench v2.0; all 94 tasks",
+        "tool_access": "Source-published benchmark protocol",
+        "budget": "undisclosed unless stated in source metadata"
+      },
+      "source_model_id": "z-ai/glm-5.4",
+      "source_benchmark_version": "v2.0",
+      "source_components": {
+        "accuracyScore": 74.46808510638297,
+        "syntaxScore": 87.2340425531915,
+        "tasksCorrect": 70,
+        "totalTasks": 94,
+        "pointsScore": 72.12009138617438,
+        "maxPossiblePoints": 147.36,
+        "avgStyleScore": 83.32098765432099,
+        "coverage": 1,
+        "needsRevaluation": false
+      }
+    },
+    {
+      "model": {
+        "id": "full50-cohort28-9cbfc7b77c4d2281cd8e",
+        "name": "Qwen4 35B A3B",
+        "provider": "Qwen",
+        "reasoning_effort": "auto"
+      },
+      "value": 64.88044915168203,
+      "source_id": "daxbench-v2-primary",
+      "evaluation_date": "2026-12-04",
+      "source_preferred": true,
+      "protocol": {
+        "harness": "DAXBench native v2 pipeline; implementation details in primary methodology",
+        "split": "DAXBench v2.0; all 94 tasks",
+        "tool_access": "Source-published benchmark protocol",
+        "budget": "undisclosed unless stated in source metadata"
+      },
+      "source_model_id": "qwen/qwen4-35b-a3b",
+      "source_benchmark_version": "v2.0",
+      "source_components": {
+        "accuracyScore": 68.08510638297872,
+        "syntaxScore": 87.2340425531915,
+        "tasksCorrect": 64,
+        "totalTasks": 94,
+        "pointsScore": 64.80400606225113,
+        "maxPossiblePoints": 147.36,
+        "avgStyleScore": 76.44308943089433,
+        "coverage": 1,
+        "needsRevaluation": false
+      }
+    }
+  ]
+}

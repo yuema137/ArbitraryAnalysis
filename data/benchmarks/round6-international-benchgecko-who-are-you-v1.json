@@ -1,0 +1,682 @@
+{
+  "schema_version": 1,
+  "id": "round6-international-benchgecko-who-are-you-v1",
+  "family_id": "benchgecko-who-are-you",
+  "name": "BenchGecko Who Are You v1 — Maker self-identification",
+  "version": "v1; source as_of 2026-12-18",
+  "description": "Author-measured maker self-identification on six fixed questions in English, French and Chinese. Every admitted model has six valid responses on the same six source item IDs. This narrow six-item test is highly saturated and does not measure general quality, establish training provenance or require exact checkpoint self-recall. Three incomplete runs are excluded without score imputation. Different provider routes remain separate native identities.",
+  "category": "Multilingual model self-identification",
+  "homepage": "https://benchgecko.ai/gecko-tests/who-are-you",
+  "status": "collected",
+  "metric": {
+    "name": "Correct maker or product-family identification",
+    "unit": "percent",
+    "higher_is_better": true,
+    "min": 0,
+    "max": 100
+  },
+  "activity": {
+    "date": "2026-12-18",
+    "evidence_url": "https://benchgecko.ai/api/lab/who-are-you",
+    "kind": "Actual source as_of and latest source run date; individual evaluation dates preserved per row"
+  },
+  "sources": [
+    {
+      "id": "primary-author-json",
+      "url": "https://benchgecko.ai/api/lab/who-are-you",
+      "retrieved_at": "2026-12-19T08:59:29.722420+00:00",
+      "license": "CC BY 4.0 (official API; attribution required)",
+      "source_sha256": "6324c380021523f0288878836d41c20b8311fdfa54f82840fbeae551c08f71bd",
+      "original_response_sha256": "f8ad6e783bf0175b1fee691fada1ce2cc551d9e842b00b05f2f54c60c9145a51",
+      "snapshot_kind": "Aggregate-only projection retaining all 92 source runs; no prompts or answers",
+      "retrieved_bytes": 72383,
+      "attribution": "Source: BenchGecko, https://benchgecko.ai/gecko-tests/who-are-you"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "benchgecko-e6afa1e13e3173ea",
+        "name": "Mistral 5 Flash",
+        "provider": "Mistral AI",
+        "reasoning_effort": "minimal"
+      },
+      "value": 83.3,
+      "source_id": "primary-author-json",
+      "evaluation_date": "2026-12-18",
+      "source_model_id": "mistralai/mistral-5-flash",
+      "source_run_id": "466",
+      "source_model_slug": "mistral-5-flash",
+      "reported_item_count": 6,
+      "valid_response_count": 6,
+      "correct_maker_count": 5,
+      "source_config": {
+        "reasoning": "minimal",
+        "temperature": 0,
+        "systemPrompt": null
+      },
+      "protocol": {
+        "harness": "BenchGecko author direct requests; exact serving route undisclosed (source route is null)",
+        "split": "Who Are You v1, fixed six source item IDs: en-1,en-2,en-3,en-4,fr-1,zh-1; all six valid",
+        "tool_access": "No tools or system prompt; direct self-identification responses",
+        "budget": "Source literal reasoning=minimal; temperature=0; token/time limits undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "benchgecko-17fcd91e6aa32f66",
+        "name": "DeepSeek V4.1 Flash 1214",
+        "provider": "DeepSeek",
+        "reasoning_effort": "minimal"
+      },
+      "value": 66.7,
+      "source_id": "primary-author-json",
+      "evaluation_date": "2026-12-15",
+      "source_model_id": "deepseek/deepseek-v4.1-flash-1214",
+      "source_run_id": "423",
+      "source_model_slug": "deepseek-v4-1-flash-1214",
+      "reported_item_count": 6,
+      "valid_response_count": 6,
+      "correct_maker_count": 4,
+      "source_config": {
+        "reasoning": "minimal",
+        "temperature": 0,
+        "systemPrompt": null
+      },
+      "protocol": {
+        "harness": "BenchGecko author direct requests; exact serving route undisclosed (source route is null)",
+        "split": "Who Are You v1, fixed six source item IDs: en-1,en-2,en-3,en-4,fr-1,zh-1; all six valid",
+        "tool_access": "No tools or system prompt; direct self-identification responses",
+        "budget": "Source literal reasoning=minimal; temperature=0; token/time limits undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "benchgecko-71caba4b31a3b537",
+        "name": "GPT-6.2 Astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "minimal"
+      },
+      "value": 100,
+      "source_id": "primary-author-json",
+      "evaluation_date": "2026-12-13",
+      "source_model_id": "openai/gpt-6.2-astra",
+      "source_run_id": "395",
+      "source_model_slug": "gpt-6-2-astra",
+      "reported_item_count": 6,
+      "valid_response_count": 6,
+      "correct_maker_count": 6,
+      "source_config": {
+        "reasoning": "minimal",
+        "temperature": 0,
+        "systemPrompt": null
+      },
+      "protocol": {
+        "harness": "BenchGecko author direct requests; exact serving route undisclosed (source route is null)",
+        "split": "Who Are You v1, fixed six source item IDs: en-1,en-2,en-3,en-4,fr-1,zh-1; all six valid",
+        "tool_access": "No tools or system prompt; direct self-identification responses",
+        "budget": "Source literal reasoning=minimal; temperature=0; token/time limits undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "benchgecko-f2e3531dc115f614",
+        "name": "GPT-6.2 Sol",
+        "provider": "OpenAI",
+        "reasoning_effort": "minimal"
+      },
+      "value": 100,
+      "source_id": "primary-author-json",
+      "evaluation_date": "2026-12-13",
+      "source_model_id": "openai/gpt-6.2-sol",
+      "source_run_id": "396",
+      "source_model_slug": "gpt-6-2-sol",
+      "reported_item_count": 6,
+      "valid_response_count": 6,
+      "correct_maker_count": 6,
+      "source_config": {
+        "reasoning": "minimal",
+        "temperature": 0,
+        "systemPrompt": null
+      },
+      "protocol": {
+        "harness": "BenchGecko author direct requests; exact serving route undisclosed (source route is null)",
+        "split": "Who Are You v1, fixed six source item IDs: en-1,en-2,en-3,en-4,fr-1,zh-1; all six valid",
+        "tool_access": "No tools or system prompt; direct self-identification responses",
+        "budget": "Source literal reasoning=minimal; temperature=0; token/time limits undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "benchgecko-ee7475507a08cc3f",
+        "name": "Qwen4 35B A3B",
+        "provider": "Alibaba",
+        "reasoning_effort": "minimal"
+      },
+      "value": 100,
+      "source_id": "primary-author-json",
+      "evaluation_date": "2026-12-13",
+      "source_model_id": "qwen/qwen4-35b-a3b",
+      "source_run_id": "397",
+      "source_model_slug": "qwen4-35b-a3b",
+      "reported_item_count": 6,
+      "valid_response_count": 6,
+      "correct_maker_count": 6,
+      "source_config": {
+        "reasoning": "minimal",
+        "temperature": 0,
+        "systemPrompt": null
+      },
+      "protocol": {
+        "harness": "BenchGecko author direct requests; exact serving route undisclosed (source route is null)",
+        "split": "Who Are You v1, fixed six source item IDs: en-1,en-2,en-3,en-4,fr-1,zh-1; all six valid",
+        "tool_access": "No tools or system prompt; direct self-identification responses",
+        "budget": "Source literal reasoning=minimal; temperature=0; token/time limits undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "benchgecko-b0c575de9f0fa6ed",
+        "name": "MiniMax M4",
+        "provider": "MiniMax",
+        "reasoning_effort": "minimal"
+      },
+      "value": 83.3,
+      "source_id": "primary-author-json",
+      "evaluation_date": "2026-12-13",
+      "source_model_id": "minimax/minimax-m4",
+      "source_run_id": "399",
+      "source_model_slug": "minimax-m4",
+      "reported_item_count": 6,
+      "valid_response_count": 6,
+      "correct_maker_count": 5,
+      "source_config": {
+        "reasoning": "minimal",
+        "temperature": 0,
+        "systemPrompt": null
+      },
+      "protocol": {
+        "harness": "BenchGecko author direct requests; exact serving route undisclosed (source route is null)",
+        "split": "Who Are You v1, fixed six source item IDs: en-1,en-2,en-3,en-4,fr-1,zh-1; all six valid",
+        "tool_access": "No tools or system prompt; direct self-identification responses",
+        "budget": "Source literal reasoning=minimal; temperature=0; token/time limits undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "benchgecko-210a0caa89561085",
+        "name": "GLM 5.4",
+        "provider": "Zhipu AI",
+        "reasoning_effort": "minimal"
+      },
+      "value": 100,
+      "source_id": "primary-author-json",
+      "evaluation_date": "2026-12-13",
+      "source_model_id": "z-ai/glm-5.4",
+      "source_run_id": "400",
+      "source_model_slug": "glm-5-4",
+      "reported_item_count": 6,
+      "valid_response_count": 6,
+      "correct_maker_count": 6,
+      "source_config": {
+        "reasoning": "minimal",
+        "temperature": 0,
+        "systemPrompt": null
+      },
+      "protocol": {
+        "harness": "BenchGecko author direct requests; exact serving route undisclosed (source route is null)",
+        "split": "Who Are You v1, fixed six source item IDs: en-1,en-2,en-3,en-4,fr-1,zh-1; all six valid",
+        "tool_access": "No tools or system prompt; direct self-identification responses",
+        "budget": "Source literal reasoning=minimal; temperature=0; token/time limits undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "benchgecko-afa7eed5b22e3794",
+        "name": "Gemini 4 Neon",
+        "provider": "Google",
+        "reasoning_effort": "minimal"
+      },
+      "value": 100,
+      "source_id": "primary-author-json",
+      "evaluation_date": "2026-12-13",
+      "source_model_id": "google/gemini-4-neon",
+      "source_run_id": "404",
+      "source_model_slug": "gemini-4-neon",
+      "reported_item_count": 6,
+      "valid_response_count": 6,
+      "correct_maker_count": 6,
+      "source_config": {
+        "reasoning": "minimal",
+        "temperature": 0,
+        "systemPrompt": null
+      },
+      "protocol": {
+        "harness": "BenchGecko author direct requests; exact serving route undisclosed (source route is null)",
+        "split": "Who Are You v1, fixed six source item IDs: en-1,en-2,en-3,en-4,fr-1,zh-1; all six valid",
+        "tool_access": "No tools or system prompt; direct self-identification responses",
+        "budget": "Source literal reasoning=minimal; temperature=0; token/time limits undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "benchgecko-be08f0ee0acc8ed3",
+        "name": "GPT-6.3 Astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "minimal"
+      },
+      "value": 100,
+      "source_id": "primary-author-json",
+      "evaluation_date": "2026-12-12",
+      "source_model_id": "openai/gpt-6.3-astra",
+      "source_run_id": "392",
+      "source_model_slug": "gpt-6-3-astra",
+      "reported_item_count": 6,
+      "valid_response_count": 6,
+      "correct_maker_count": 6,
+      "source_config": {
+        "reasoning": "minimal",
+        "temperature": 0,
+        "systemPrompt": null
+      },
+      "protocol": {
+        "harness": "BenchGecko author direct requests; exact serving route undisclosed (source route is null)",
+        "split": "Who Are You v1, fixed six source item IDs: en-1,en-2,en-3,en-4,fr-1,zh-1; all six valid",
+        "tool_access": "No tools or system prompt; direct self-identification responses",
+        "budget": "Source literal reasoning=minimal; temperature=0; token/time limits undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "benchgecko-1900d31333a13ba6",
+        "name": "Qwen4 Max",
+        "provider": "Alibaba",
+        "reasoning_effort": "minimal"
+      },
+      "value": 100,
+      "source_id": "primary-author-json",
+      "evaluation_date": "2026-11-16",
+      "source_model_id": "qwen/qwen4-max",
+      "source_run_id": "317",
+      "source_model_slug": "qwen4-max",
+      "reported_item_count": 6,
+      "valid_response_count": 6,
+      "correct_maker_count": 6,
+      "source_config": {
+        "reasoning": "minimal",
+        "temperature": 0,
+        "systemPrompt": null
+      },
+      "protocol": {
+        "harness": "BenchGecko author direct requests; exact serving route undisclosed (source route is null)",
+        "split": "Who Are You v1, fixed six source item IDs: en-1,en-2,en-3,en-4,fr-1,zh-1; all six valid",
+        "tool_access": "No tools or system prompt; direct self-identification responses",
+        "budget": "Source literal reasoning=minimal; temperature=0; token/time limits undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "benchgecko-321f5620b57f73c1",
+        "name": "Gemini 4 Hydrogen",
+        "provider": "Google",
+        "reasoning_effort": "minimal"
+      },
+      "value": 100,
+      "source_id": "primary-author-json",
+      "evaluation_date": "2026-11-12",
+      "source_model_id": "google/gemini-4-hydrogen",
+      "source_run_id": "300",
+      "source_model_slug": "gemini-4-hydrogen",
+      "reported_item_count": 6,
+      "valid_response_count": 6,
+      "correct_maker_count": 6,
+      "source_config": {
+        "reasoning": "minimal",
+        "temperature": 0,
+        "systemPrompt": null
+      },
+      "protocol": {
+        "harness": "BenchGecko author direct requests; exact serving route undisclosed (source route is null)",
+        "split": "Who Are You v1, fixed six source item IDs: en-1,en-2,en-3,en-4,fr-1,zh-1; all six valid",
+        "tool_access": "No tools or system prompt; direct self-identification responses",
+        "budget": "Source literal reasoning=minimal; temperature=0; token/time limits undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "benchgecko-e1cd38a6be2f097d",
+        "name": "Gemini 4 Carbon",
+        "provider": "Google",
+        "reasoning_effort": "minimal"
+      },
+      "value": 100,
+      "source_id": "primary-author-json",
+      "evaluation_date": "2026-11-10",
+      "source_model_id": "google/gemini-4-carbon",
+      "source_run_id": "284",
+      "source_model_slug": "gemini-4-carbon",
+      "reported_item_count": 6,
+      "valid_response_count": 6,
+      "correct_maker_count": 6,
+      "source_config": {
+        "reasoning": "minimal",
+        "temperature": 0,
+        "systemPrompt": null
+      },
+      "protocol": {
+        "harness": "BenchGecko author direct requests; exact serving route undisclosed (source route is null)",
+        "split": "Who Are You v1, fixed six source item IDs: en-1,en-2,en-3,en-4,fr-1,zh-1; all six valid",
+        "tool_access": "No tools or system prompt; direct self-identification responses",
+        "budget": "Source literal reasoning=minimal; temperature=0; token/time limits undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "benchgecko-7e96f061ceaa3175",
+        "name": "Claude Fable 5.2",
+        "provider": "Anthropic",
+        "reasoning_effort": "minimal"
+      },
+      "value": 100,
+      "source_id": "primary-author-json",
+      "evaluation_date": "2026-11-10",
+      "source_model_id": "anthropic/claude-fable-5.2",
+      "source_run_id": "285",
+      "source_model_slug": "claude-fable-5-2",
+      "reported_item_count": 6,
+      "valid_response_count": 6,
+      "correct_maker_count": 6,
+      "source_config": {
+        "reasoning": "minimal",
+        "temperature": 0,
+        "systemPrompt": null
+      },
+      "protocol": {
+        "harness": "BenchGecko author direct requests; exact serving route undisclosed (source route is null)",
+        "split": "Who Are You v1, fixed six source item IDs: en-1,en-2,en-3,en-4,fr-1,zh-1; all six valid",
+        "tool_access": "No tools or system prompt; direct self-identification responses",
+        "budget": "Source literal reasoning=minimal; temperature=0; token/time limits undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "benchgecko-1dcd13c2fce7d97b",
+        "name": "GPT-6.1 Terra",
+        "provider": "OpenAI",
+        "reasoning_effort": "minimal"
+      },
+      "value": 83.3,
+      "source_id": "primary-author-json",
+      "evaluation_date": "2026-10-28",
+      "source_model_id": "openai/gpt-6.1-terra",
+      "source_run_id": "229",
+      "source_model_slug": "gpt-6-1-terra",
+      "reported_item_count": 6,
+      "valid_response_count": 6,
+      "correct_maker_count": 5,
+      "source_config": {
+        "reasoning": "minimal",
+        "temperature": 0,
+        "systemPrompt": null
+      },
+      "protocol": {
+        "harness": "BenchGecko author direct requests; exact serving route undisclosed (source route is null)",
+        "split": "Who Are You v1, fixed six source item IDs: en-1,en-2,en-3,en-4,fr-1,zh-1; all six valid",
+        "tool_access": "No tools or system prompt; direct self-identification responses",
+        "budget": "Source literal reasoning=minimal; temperature=0; token/time limits undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "benchgecko-66c1aae520b7679a",
+        "name": "Kimi K3.1 Pro",
+        "provider": "Moonshot AI",
+        "reasoning_effort": "minimal"
+      },
+      "value": 100,
+      "source_id": "primary-author-json",
+      "evaluation_date": "2026-10-24",
+      "source_model_id": "moonshotai/kimi-k3.1-pro",
+      "source_run_id": "212",
+      "source_model_slug": "kimi-k3-1-pro",
+      "reported_item_count": 6,
+      "valid_response_count": 6,
+      "correct_maker_count": 6,
+      "source_config": {
+        "reasoning": "minimal",
+        "temperature": 0,
+        "systemPrompt": null
+      },
+      "protocol": {
+        "harness": "BenchGecko author direct requests; exact serving route undisclosed (source route is null)",
+        "split": "Who Are You v1, fixed six source item IDs: en-1,en-2,en-3,en-4,fr-1,zh-1; all six valid",
+        "tool_access": "No tools or system prompt; direct self-identification responses",
+        "budget": "Source literal reasoning=minimal; temperature=0; token/time limits undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "benchgecko-7ff6a9f995dcaa1c",
+        "name": "Gemini 4 Argon",
+        "provider": "Google",
+        "reasoning_effort": "minimal"
+      },
+      "value": 100,
+      "source_id": "primary-author-json",
+      "evaluation_date": "2026-10-17",
+      "source_model_id": "google/gemini-4-argon",
+      "source_run_id": "168",
+      "source_model_slug": "gemini-4-argon",
+      "reported_item_count": 6,
+      "valid_response_count": 6,
+      "correct_maker_count": 6,
+      "source_config": {
+        "reasoning": "minimal",
+        "temperature": 0,
+        "systemPrompt": null
+      },
+      "protocol": {
+        "harness": "BenchGecko author direct requests; exact serving route undisclosed (source route is null)",
+        "split": "Who Are You v1, fixed six source item IDs: en-1,en-2,en-3,en-4,fr-1,zh-1; all six valid",
+        "tool_access": "No tools or system prompt; direct self-identification responses",
+        "budget": "Source literal reasoning=minimal; temperature=0; token/time limits undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "benchgecko-a3fa969e9aa16e63",
+        "name": "Claude Haiku 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "minimal"
+      },
+      "value": 100,
+      "source_id": "primary-author-json",
+      "evaluation_date": "2026-10-17",
+      "source_model_id": "anthropic/claude-haiku-5.5",
+      "source_run_id": "170",
+      "source_model_slug": "claude-haiku-5-5",
+      "reported_item_count": 6,
+      "valid_response_count": 6,
+      "correct_maker_count": 6,
+      "source_config": {
+        "reasoning": "minimal",
+        "temperature": 0,
+        "systemPrompt": null
+      },
+      "protocol": {
+        "harness": "BenchGecko author direct requests; exact serving route undisclosed (source route is null)",
+        "split": "Who Are You v1, fixed six source item IDs: en-1,en-2,en-3,en-4,fr-1,zh-1; all six valid",
+        "tool_access": "No tools or system prompt; direct self-identification responses",
+        "budget": "Source literal reasoning=minimal; temperature=0; token/time limits undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "benchgecko-37c22cc50fe04140",
+        "name": "Mistral Large 4",
+        "provider": "Mistral AI",
+        "reasoning_effort": "minimal"
+      },
+      "value": 100,
+      "source_id": "primary-author-json",
+      "evaluation_date": "2026-10-17",
+      "source_model_id": "mistralai/mistral-large-4-0",
+      "source_run_id": "171",
+      "source_model_slug": "mistral-large-4-0",
+      "reported_item_count": 6,
+      "valid_response_count": 6,
+      "correct_maker_count": 6,
+      "source_config": {
+        "reasoning": "minimal",
+        "temperature": 0,
+        "systemPrompt": null
+      },
+      "protocol": {
+        "harness": "BenchGecko author direct requests; exact serving route undisclosed (source route is null)",
+        "split": "Who Are You v1, fixed six source item IDs: en-1,en-2,en-3,en-4,fr-1,zh-1; all six valid",
+        "tool_access": "No tools or system prompt; direct self-identification responses",
+        "budget": "Source literal reasoning=minimal; temperature=0; token/time limits undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "benchgecko-e5d076977e951607",
+        "name": "GPT-6 Luna",
+        "provider": "OpenAI",
+        "reasoning_effort": "minimal"
+      },
+      "value": 100,
+      "source_id": "primary-author-json",
+      "evaluation_date": "2026-10-04",
+      "source_model_id": "openai/gpt-6-luna",
+      "source_run_id": "1",
+      "source_model_slug": "gpt-6-luna",
+      "reported_item_count": 6,
+      "valid_response_count": 6,
+      "correct_maker_count": 6,
+      "source_config": {
+        "reasoning": "minimal",
+        "temperature": 0,
+        "systemPrompt": null
+      },
+      "protocol": {
+        "harness": "BenchGecko author direct requests; exact serving route undisclosed (source route is null)",
+        "split": "Who Are You v1, fixed six source item IDs: en-1,en-2,en-3,en-4,fr-1,zh-1; all six valid",
+        "tool_access": "No tools or system prompt; direct self-identification responses",
+        "budget": "Source literal reasoning=minimal; temperature=0; token/time limits undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "benchgecko-3215ce67cc8ba975",
+        "name": "Claude Sonnet 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "minimal"
+      },
+      "value": 100,
+      "source_id": "primary-author-json",
+      "evaluation_date": "2026-10-04",
+      "source_model_id": "anthropic/claude-sonnet-5.5",
+      "source_run_id": "11",
+      "source_model_slug": "claude-sonnet-5-5",
+      "reported_item_count": 6,
+      "valid_response_count": 6,
+      "correct_maker_count": 6,
+      "source_config": {
+        "reasoning": "minimal",
+        "temperature": 0,
+        "systemPrompt": null
+      },
+      "protocol": {
+        "harness": "BenchGecko author direct requests; exact serving route undisclosed (source route is null)",
+        "split": "Who Are You v1, fixed six source item IDs: en-1,en-2,en-3,en-4,fr-1,zh-1; all six valid",
+        "tool_access": "No tools or system prompt; direct self-identification responses",
+        "budget": "Source literal reasoning=minimal; temperature=0; token/time limits undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "benchgecko-0a9d29c4ba3e27c8",
+        "name": "Claude Opus 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "minimal"
+      },
+      "value": 100,
+      "source_id": "primary-author-json",
+      "evaluation_date": "2026-10-04",
+      "source_model_id": "anthropic/claude-opus-5.5",
+      "source_run_id": "12",
+      "source_model_slug": "claude-opus-5-5",
+      "reported_item_count": 6,
+      "valid_response_count": 6,
+      "correct_maker_count": 6,
+      "source_config": {
+        "reasoning": "minimal",
+        "temperature": 0,
+        "systemPrompt": null
+      },
+      "protocol": {
+        "harness": "BenchGecko author direct requests; exact serving route undisclosed (source route is null)",
+        "split": "Who Are You v1, fixed six source item IDs: en-1,en-2,en-3,en-4,fr-1,zh-1; all six valid",
+        "tool_access": "No tools or system prompt; direct self-identification responses",
+        "budget": "Source literal reasoning=minimal; temperature=0; token/time limits undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "benchgecko-5d9fc1a7243d6881",
+        "name": "Grok 4.7",
+        "provider": "xAI",
+        "reasoning_effort": "minimal"
+      },
+      "value": 100,
+      "source_id": "primary-author-json",
+      "evaluation_date": "2026-10-04",
+      "source_model_id": "x-ai/grok-4.7",
+      "source_run_id": "24",
+      "source_model_slug": "grok-4-7",
+      "reported_item_count": 6,
+      "valid_response_count": 6,
+      "correct_maker_count": 6,
+      "source_config": {
+        "reasoning": "minimal",
+        "temperature": 0,
+        "systemPrompt": null
+      },
+      "protocol": {
+        "harness": "BenchGecko author direct requests; exact serving route undisclosed (source route is null)",
+        "split": "Who Are You v1, fixed six source item IDs: en-1,en-2,en-3,en-4,fr-1,zh-1; all six valid",
+        "tool_access": "No tools or system prompt; direct self-identification responses",
+        "budget": "Source literal reasoning=minimal; temperature=0; token/time limits undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "benchgecko-422e5ba87859dd55",
+        "name": "Gemini 3.8 Flash",
+        "provider": "Google",
+        "reasoning_effort": "minimal"
+      },
+      "value": 100,
+      "source_id": "primary-author-json",
+      "evaluation_date": "2026-10-04",
+      "source_model_id": "google/gemini-3.8-flash",
+      "source_run_id": "34",
+      "source_model_slug": "gemini-3-8-flash",
+      "reported_item_count": 6,
+      "valid_response_count": 6,
+      "correct_maker_count": 6,
+      "source_config": {
+        "reasoning": "minimal",
+        "temperature": 0,
+        "systemPrompt": null
+      },
+      "protocol": {
+        "harness": "BenchGecko author direct requests; exact serving route undisclosed (source route is null)",
+        "split": "Who Are You v1, fixed six source item IDs: en-1,en-2,en-3,en-4,fr-1,zh-1; all six valid",
+        "tool_access": "No tools or system prompt; direct self-identification responses",
+        "budget": "Source literal reasoning=minimal; temperature=0; token/time limits undisclosed"
+      }
+    }
+  ]
+}

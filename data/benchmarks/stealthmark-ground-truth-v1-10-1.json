@@ -1,0 +1,578 @@
+{
+  "schema_version": 1,
+  "id": "stealthmark-ground-truth-v1-10-1",
+  "family_id": "stealthmark",
+  "name": "StealthMark Ground Truth fixed task",
+  "version": "1.10.1; December 18, 2026 source snapshot",
+  "description": "One source-authored fixed text-to-SVG physical reconstruction task from StealthMark. All reported rows use the same instruction hash and ground-truth-dual-v7 rubric. Scores are source-published blind judged task scores, not the composite StealthMark index. This is a small single-task evaluation; its sample size limits generalization. All StealthMark tasks count as one family. Effort and generation budget are undisclosed.",
+  "category": "Visual coding and physical reasoning",
+  "homepage": "https://stealthmodels.com/benchmarks",
+  "status": "collected",
+  "metric": {
+    "name": "Ground Truth blind judged score",
+    "unit": "points",
+    "higher_is_better": true,
+    "min": 0,
+    "max": 100
+  },
+  "activity": {
+    "date": "2026-12-18",
+    "evidence_url": "https://stealthmark.ai/how-it-works",
+    "kind": "Primary methodology dateModified and current leaderboard update; exact DeepSeek1214 task score reviewed December15"
+  },
+  "sources": [
+    {
+      "id": "primary-score-export",
+      "url": "https://stealthmodels.com/data/v1/benchmarks-page.json",
+      "retrieved_at": "2026-12-19T07:36:13.268011+00:00",
+      "license": "unknown",
+      "source_sha256": "793e2fa426a91e05f6d7b50552b6e593f3da8aaf77d50fd70e7fe36f89efb7b7",
+      "snapshot_kind": "Aggregate numeric scores and identity/protocol metadata only; generated SVG, task text, media and judge commentary omitted",
+      "retrieved_bytes": 40706,
+      "attribution": "Source: stealthmodels.com"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "stealthmark-422e5ba87859",
+        "name": "Gemini 3.8 Flash",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 42.3,
+      "source_id": "primary-score-export",
+      "evaluation_date": "2026-10-06",
+      "source_model_id": "google/gemini-3.8-flash",
+      "source_route": "google/gemini-3.8-flash",
+      "source_result_id": "google-gemini-3-8-flash-svg-ground-truth-7c88674d15db6222",
+      "score_reviewed_at": "2026-10-08",
+      "protocol": {
+        "harness": "StealthMark source-native text-to-SVG physical reconstruction; blind judging against a rendered reference",
+        "split": "One fixed Ground Truth task; prompt hash 7c88674d15db6222",
+        "tool_access": "Generation-time tool policy undisclosed for this SVG task",
+        "budget": "Effort and generation budget undisclosed"
+      },
+      "source_rubric_id": "ground-truth-dual-v7",
+      "assigned_task_count": 1,
+      "reported_task_count": 1
+    },
+    {
+      "model": {
+        "id": "stealthmark-5d9fc1a7243d",
+        "name": "Grok 4.7",
+        "provider": "xAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 33.8,
+      "source_id": "primary-score-export",
+      "evaluation_date": "2026-10-06",
+      "source_model_id": "x-ai/grok-4.7",
+      "source_route": "x-ai/grok-4.7",
+      "source_result_id": "x-ai-grok-4-7-svg-ground-truth-7c88674d15db6222",
+      "score_reviewed_at": "2026-10-08",
+      "protocol": {
+        "harness": "StealthMark source-native text-to-SVG physical reconstruction; blind judging against a rendered reference",
+        "split": "One fixed Ground Truth task; prompt hash 7c88674d15db6222",
+        "tool_access": "Generation-time tool policy undisclosed for this SVG task",
+        "budget": "Effort and generation budget undisclosed"
+      },
+      "source_rubric_id": "ground-truth-dual-v7",
+      "assigned_task_count": 1,
+      "reported_task_count": 1
+    },
+    {
+      "model": {
+        "id": "stealthmark-0a9d29c4ba3e",
+        "name": "Claude Opus 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 80.6,
+      "source_id": "primary-score-export",
+      "evaluation_date": "2026-10-06",
+      "source_model_id": "anthropic/claude-opus-5.5",
+      "source_route": "anthropic/claude-opus-5.5",
+      "source_result_id": "anthropic-claude-opus-5-5-svg-ground-truth-7c88674d15db6222",
+      "score_reviewed_at": "2026-10-08",
+      "protocol": {
+        "harness": "StealthMark source-native text-to-SVG physical reconstruction; blind judging against a rendered reference",
+        "split": "One fixed Ground Truth task; prompt hash 7c88674d15db6222",
+        "tool_access": "Generation-time tool policy undisclosed for this SVG task",
+        "budget": "Effort and generation budget undisclosed"
+      },
+      "source_rubric_id": "ground-truth-dual-v7",
+      "assigned_task_count": 1,
+      "reported_task_count": 1
+    },
+    {
+      "model": {
+        "id": "stealthmark-e5d076977e95",
+        "name": "GPT-6 Luna",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 30.3,
+      "source_id": "primary-score-export",
+      "evaluation_date": "2026-10-06",
+      "source_model_id": "openai/gpt-6-luna",
+      "source_route": "openai/gpt-6-luna",
+      "source_result_id": "openai-gpt-6-luna-svg-ground-truth-7c88674d15db6222",
+      "score_reviewed_at": "2026-10-08",
+      "protocol": {
+        "harness": "StealthMark source-native text-to-SVG physical reconstruction; blind judging against a rendered reference",
+        "split": "One fixed Ground Truth task; prompt hash 7c88674d15db6222",
+        "tool_access": "Generation-time tool policy undisclosed for this SVG task",
+        "budget": "Effort and generation budget undisclosed"
+      },
+      "source_rubric_id": "ground-truth-dual-v7",
+      "assigned_task_count": 1,
+      "reported_task_count": 1
+    },
+    {
+      "model": {
+        "id": "stealthmark-37c22cc50fe0",
+        "name": "Mistral Large 4",
+        "provider": "Mistral AI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 38.1,
+      "source_id": "primary-score-export",
+      "evaluation_date": "2026-10-06",
+      "source_model_id": "mistralai/mistral-large-4-0",
+      "source_route": "mistralai/mistral-large-4-0",
+      "source_result_id": "mistralai-mistral-large-4-0-svg-ground-truth-7c88674d15db6222",
+      "score_reviewed_at": "2026-10-07",
+      "protocol": {
+        "harness": "StealthMark source-native text-to-SVG physical reconstruction; blind judging against a rendered reference",
+        "split": "One fixed Ground Truth task; prompt hash 7c88674d15db6222",
+        "tool_access": "Generation-time tool policy undisclosed for this SVG task",
+        "budget": "Effort and generation budget undisclosed"
+      },
+      "source_rubric_id": "ground-truth-dual-v7",
+      "assigned_task_count": 1,
+      "reported_task_count": 1
+    },
+    {
+      "model": {
+        "id": "stealthmark-3215ce67cc8b",
+        "name": "Claude Sonnet 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 79.5,
+      "source_id": "primary-score-export",
+      "evaluation_date": "2026-10-06",
+      "source_model_id": "anthropic/claude-sonnet-5.5",
+      "source_route": "anthropic/claude-sonnet-5.5",
+      "source_result_id": "anthropic-claude-sonnet-5-5-svg-ground-truth-7c88674d15db6222",
+      "score_reviewed_at": "2026-10-08",
+      "protocol": {
+        "harness": "StealthMark source-native text-to-SVG physical reconstruction; blind judging against a rendered reference",
+        "split": "One fixed Ground Truth task; prompt hash 7c88674d15db6222",
+        "tool_access": "Generation-time tool policy undisclosed for this SVG task",
+        "budget": "Effort and generation budget undisclosed"
+      },
+      "source_rubric_id": "ground-truth-dual-v7",
+      "assigned_task_count": 1,
+      "reported_task_count": 1
+    },
+    {
+      "model": {
+        "id": "stealthmark-a3fa969e9aa1",
+        "name": "Claude Haiku 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 49.2,
+      "source_id": "primary-score-export",
+      "evaluation_date": "2026-10-08",
+      "source_model_id": "anthropic/claude-haiku-5.5",
+      "source_route": "anthropic/claude-haiku-5.5",
+      "source_result_id": "anthropic-claude-haiku-5-5-svg-ground-truth-7c88674d15db6222",
+      "score_reviewed_at": "2026-10-08",
+      "protocol": {
+        "harness": "StealthMark source-native text-to-SVG physical reconstruction; blind judging against a rendered reference",
+        "split": "One fixed Ground Truth task; prompt hash 7c88674d15db6222",
+        "tool_access": "Generation-time tool policy undisclosed for this SVG task",
+        "budget": "Effort and generation budget undisclosed"
+      },
+      "source_rubric_id": "ground-truth-dual-v7",
+      "assigned_task_count": 1,
+      "reported_task_count": 1
+    },
+    {
+      "model": {
+        "id": "stealthmark-422c1041f722",
+        "name": "Muse Wonder",
+        "provider": "Meta",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 59.9,
+      "source_id": "primary-score-export",
+      "evaluation_date": "2026-10-12",
+      "source_model_id": "meta/muse-wonder",
+      "source_route": "meta/muse-wonder",
+      "source_result_id": "meta-muse-wonder-svg-ground-truth-7c88674d15db6222",
+      "score_reviewed_at": "2026-10-18",
+      "protocol": {
+        "harness": "StealthMark source-native text-to-SVG physical reconstruction; blind judging against a rendered reference",
+        "split": "One fixed Ground Truth task; prompt hash 7c88674d15db6222",
+        "tool_access": "Generation-time tool policy undisclosed for this SVG task",
+        "budget": "Effort and generation budget undisclosed"
+      },
+      "source_rubric_id": "ground-truth-dual-v7",
+      "assigned_task_count": 1,
+      "reported_task_count": 1
+    },
+    {
+      "model": {
+        "id": "stealthmark-7ff6a9f995dc",
+        "name": "Gemini 4 Argon",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 68.4,
+      "source_id": "primary-score-export",
+      "evaluation_date": "2026-10-13",
+      "source_model_id": "google/gemini-4-argon",
+      "source_route": "google/gemini-4-argon",
+      "source_result_id": "google-gemini-4-argon-svg-ground-truth-7c88674d15db6222",
+      "score_reviewed_at": "2026-10-13",
+      "protocol": {
+        "harness": "StealthMark source-native text-to-SVG physical reconstruction; blind judging against a rendered reference",
+        "split": "One fixed Ground Truth task; prompt hash 7c88674d15db6222",
+        "tool_access": "Generation-time tool policy undisclosed for this SVG task",
+        "budget": "Effort and generation budget undisclosed"
+      },
+      "source_rubric_id": "ground-truth-dual-v7",
+      "assigned_task_count": 1,
+      "reported_task_count": 1
+    },
+    {
+      "model": {
+        "id": "stealthmark-dabee5e3d87d",
+        "name": "MiMo-V2.6-Pro",
+        "provider": "Xiaomi",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 43.6,
+      "source_id": "primary-score-export",
+      "evaluation_date": "2026-10-22",
+      "source_model_id": "xiaomi/mimo-v2.6-pro",
+      "source_route": "xiaomi/mimo-v2.6-pro",
+      "source_result_id": "xiaomi-mimo-v2-6-pro-svg-ground-truth-7c88674d15db6222",
+      "score_reviewed_at": "2026-10-22",
+      "protocol": {
+        "harness": "StealthMark source-native text-to-SVG physical reconstruction; blind judging against a rendered reference",
+        "split": "One fixed Ground Truth task; prompt hash 7c88674d15db6222",
+        "tool_access": "Generation-time tool policy undisclosed for this SVG task",
+        "budget": "Effort and generation budget undisclosed"
+      },
+      "source_rubric_id": "ground-truth-dual-v7",
+      "assigned_task_count": 1,
+      "reported_task_count": 1
+    },
+    {
+      "model": {
+        "id": "stealthmark-66c1aae520b7",
+        "name": "Kimi K3.1 Pro",
+        "provider": "Moonshot AI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 45.3,
+      "source_id": "primary-score-export",
+      "evaluation_date": "2026-10-23",
+      "source_model_id": "moonshotai/kimi-k3.1-pro",
+      "source_route": "moonshotai/kimi-k3.1-pro",
+      "source_result_id": "moonshotai-kimi-k3-1-pro-svg-ground-truth-7c88674d15db6222",
+      "score_reviewed_at": "2026-10-23",
+      "protocol": {
+        "harness": "StealthMark source-native text-to-SVG physical reconstruction; blind judging against a rendered reference",
+        "split": "One fixed Ground Truth task; prompt hash 7c88674d15db6222",
+        "tool_access": "Generation-time tool policy undisclosed for this SVG task",
+        "budget": "Effort and generation budget undisclosed"
+      },
+      "source_rubric_id": "ground-truth-dual-v7",
+      "assigned_task_count": 1,
+      "reported_task_count": 1
+    },
+    {
+      "model": {
+        "id": "stealthmark-1dcd13c2fce7",
+        "name": "GPT-6.1 Terra",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 58.2,
+      "source_id": "primary-score-export",
+      "evaluation_date": "2026-10-27",
+      "source_model_id": "openai/gpt-6.1-terra",
+      "source_route": "openai/gpt-6.1-terra",
+      "source_result_id": "openai-gpt-6-1-terra-svg-ground-truth-7c88674d15db6222",
+      "score_reviewed_at": "2026-10-27",
+      "protocol": {
+        "harness": "StealthMark source-native text-to-SVG physical reconstruction; blind judging against a rendered reference",
+        "split": "One fixed Ground Truth task; prompt hash 7c88674d15db6222",
+        "tool_access": "Generation-time tool policy undisclosed for this SVG task",
+        "budget": "Effort and generation budget undisclosed"
+      },
+      "source_rubric_id": "ground-truth-dual-v7",
+      "assigned_task_count": 1,
+      "reported_task_count": 1
+    },
+    {
+      "model": {
+        "id": "stealthmark-7e96f061ceaa",
+        "name": "Claude Fable 5.2",
+        "provider": "Anthropic",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 83.4,
+      "source_id": "primary-score-export",
+      "evaluation_date": "2026-11-10",
+      "source_model_id": "anthropic/claude-fable-5.2",
+      "source_route": "anthropic/claude-fable-5.2",
+      "source_result_id": "anthropic-claude-fable-5-2-svg-ground-truth-7c88674d15db6222",
+      "score_reviewed_at": "2026-11-10",
+      "protocol": {
+        "harness": "StealthMark source-native text-to-SVG physical reconstruction; blind judging against a rendered reference",
+        "split": "One fixed Ground Truth task; prompt hash 7c88674d15db6222",
+        "tool_access": "Generation-time tool policy undisclosed for this SVG task",
+        "budget": "Effort and generation budget undisclosed"
+      },
+      "source_rubric_id": "ground-truth-dual-v7",
+      "assigned_task_count": 1,
+      "reported_task_count": 1
+    },
+    {
+      "model": {
+        "id": "stealthmark-f2e3531dc115",
+        "name": "GPT-6.2 Sol",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 63.2,
+      "source_id": "primary-score-export",
+      "evaluation_date": "2026-11-19",
+      "source_model_id": "openai/gpt-6.2-sol",
+      "source_route": "openai/gpt-6.2-sol",
+      "source_result_id": "openai-gpt-6-2-sol-svg-ground-truth-7c88674d15db6222",
+      "score_reviewed_at": "2026-12-02",
+      "protocol": {
+        "harness": "StealthMark source-native text-to-SVG physical reconstruction; blind judging against a rendered reference",
+        "split": "One fixed Ground Truth task; prompt hash 7c88674d15db6222",
+        "tool_access": "Generation-time tool policy undisclosed for this SVG task",
+        "budget": "Effort and generation budget undisclosed"
+      },
+      "source_rubric_id": "ground-truth-dual-v7",
+      "assigned_task_count": 1,
+      "reported_task_count": 1
+    },
+    {
+      "model": {
+        "id": "stealthmark-1900d31333a1",
+        "name": "Qwen4-Max",
+        "provider": "Qwen",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 60.8,
+      "source_id": "primary-score-export",
+      "evaluation_date": "2026-11-19",
+      "source_model_id": "qwen/qwen4-max",
+      "source_route": "qwen/qwen4-max",
+      "source_result_id": "qwen-qwen4-max-svg-ground-truth-7c88674d15db6222",
+      "score_reviewed_at": "2026-11-23",
+      "protocol": {
+        "harness": "StealthMark source-native text-to-SVG physical reconstruction; blind judging against a rendered reference",
+        "split": "One fixed Ground Truth task; prompt hash 7c88674d15db6222",
+        "tool_access": "Generation-time tool policy undisclosed for this SVG task",
+        "budget": "Effort and generation budget undisclosed"
+      },
+      "source_rubric_id": "ground-truth-dual-v7",
+      "assigned_task_count": 1,
+      "reported_task_count": 1
+    },
+    {
+      "model": {
+        "id": "stealthmark-71caba4b31a3",
+        "name": "GPT-6.2 Astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 70.8,
+      "source_id": "primary-score-export",
+      "evaluation_date": "2026-11-19",
+      "source_model_id": "openai/gpt-6.2-astra",
+      "source_route": "openai/gpt-6.2-astra",
+      "source_result_id": "openai-gpt-6-2-astra-svg-ground-truth-7c88674d15db6222",
+      "score_reviewed_at": "2026-11-20",
+      "protocol": {
+        "harness": "StealthMark source-native text-to-SVG physical reconstruction; blind judging against a rendered reference",
+        "split": "One fixed Ground Truth task; prompt hash 7c88674d15db6222",
+        "tool_access": "Generation-time tool policy undisclosed for this SVG task",
+        "budget": "Effort and generation budget undisclosed"
+      },
+      "source_rubric_id": "ground-truth-dual-v7",
+      "assigned_task_count": 1,
+      "reported_task_count": 1
+    },
+    {
+      "model": {
+        "id": "stealthmark-afa7eed5b22e",
+        "name": "Gemini 4 Neon",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 58,
+      "source_id": "primary-score-export",
+      "evaluation_date": "2026-11-20",
+      "source_model_id": "google/gemini-4-neon",
+      "source_route": "google/gemini-4-neon",
+      "source_result_id": "google-gemini-4-neon-svg-ground-truth-7c88674d15db6222",
+      "score_reviewed_at": "2026-11-20",
+      "protocol": {
+        "harness": "StealthMark source-native text-to-SVG physical reconstruction; blind judging against a rendered reference",
+        "split": "One fixed Ground Truth task; prompt hash 7c88674d15db6222",
+        "tool_access": "Generation-time tool policy undisclosed for this SVG task",
+        "budget": "Effort and generation budget undisclosed"
+      },
+      "source_rubric_id": "ground-truth-dual-v7",
+      "assigned_task_count": 1,
+      "reported_task_count": 1
+    },
+    {
+      "model": {
+        "id": "stealthmark-e1cd38a6be2f",
+        "name": "Gemini 4 Carbon",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 61.4,
+      "source_id": "primary-score-export",
+      "evaluation_date": "2026-11-20",
+      "source_model_id": "google/gemini-4-carbon",
+      "source_route": "google/gemini-4-carbon",
+      "source_result_id": "google-gemini-4-carbon-svg-ground-truth-7c88674d15db6222",
+      "score_reviewed_at": "2026-11-20",
+      "protocol": {
+        "harness": "StealthMark source-native text-to-SVG physical reconstruction; blind judging against a rendered reference",
+        "split": "One fixed Ground Truth task; prompt hash 7c88674d15db6222",
+        "tool_access": "Generation-time tool policy undisclosed for this SVG task",
+        "budget": "Effort and generation budget undisclosed"
+      },
+      "source_rubric_id": "ground-truth-dual-v7",
+      "assigned_task_count": 1,
+      "reported_task_count": 1
+    },
+    {
+      "model": {
+        "id": "stealthmark-ee7475507a08",
+        "name": "Qwen4-35B-A3B",
+        "provider": "Qwen",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 41.3,
+      "source_id": "primary-score-export",
+      "evaluation_date": "2026-12-04",
+      "source_model_id": "qwen/qwen4-35b-a3b",
+      "source_route": "qwen/qwen4-35b-a3b",
+      "source_result_id": "qwen-qwen4-35b-a3b-svg-ground-truth-7c88674d15db6222",
+      "score_reviewed_at": "2026-12-04",
+      "protocol": {
+        "harness": "StealthMark source-native text-to-SVG physical reconstruction; blind judging against a rendered reference",
+        "split": "One fixed Ground Truth task; prompt hash 7c88674d15db6222",
+        "tool_access": "Generation-time tool policy undisclosed for this SVG task",
+        "budget": "Effort and generation budget undisclosed"
+      },
+      "source_rubric_id": "ground-truth-dual-v7",
+      "assigned_task_count": 1,
+      "reported_task_count": 1
+    },
+    {
+      "model": {
+        "id": "stealthmark-210a0caa8956",
+        "name": "GLM-5.4",
+        "provider": "Z.AI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 43.9,
+      "source_id": "primary-score-export",
+      "evaluation_date": "2026-12-04",
+      "source_model_id": "z-ai/glm-5.4",
+      "source_route": "z-ai/glm-5.4",
+      "source_result_id": "z-ai-glm-5-4-svg-ground-truth-7c88674d15db6222",
+      "score_reviewed_at": "2026-12-06",
+      "protocol": {
+        "harness": "StealthMark source-native text-to-SVG physical reconstruction; blind judging against a rendered reference",
+        "split": "One fixed Ground Truth task; prompt hash 7c88674d15db6222",
+        "tool_access": "Generation-time tool policy undisclosed for this SVG task",
+        "budget": "Effort and generation budget undisclosed"
+      },
+      "source_rubric_id": "ground-truth-dual-v7",
+      "assigned_task_count": 1,
+      "reported_task_count": 1
+    },
+    {
+      "model": {
+        "id": "stealthmark-be08f0ee0acc",
+        "name": "GPT-6.3 Astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 83.7,
+      "source_id": "primary-score-export",
+      "evaluation_date": "2026-12-11",
+      "source_model_id": "openai/gpt-6.3-astra",
+      "source_route": "openai/gpt-6.3-astra",
+      "source_result_id": "openai-gpt-6-3-astra-svg-ground-truth-7c88674d15db6222",
+      "score_reviewed_at": "2026-12-12",
+      "protocol": {
+        "harness": "StealthMark source-native text-to-SVG physical reconstruction; blind judging against a rendered reference",
+        "split": "One fixed Ground Truth task; prompt hash 7c88674d15db6222",
+        "tool_access": "Generation-time tool policy undisclosed for this SVG task",
+        "budget": "Effort and generation budget undisclosed"
+      },
+      "source_rubric_id": "ground-truth-dual-v7",
+      "assigned_task_count": 1,
+      "reported_task_count": 1
+    },
+    {
+      "model": {
+        "id": "stealthmark-17fcd91e6aa3",
+        "name": "DeepSeek-V4.1-Flash-1214",
+        "provider": "DeepSeek",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 62.4,
+      "source_id": "primary-score-export",
+      "evaluation_date": "2026-12-15",
+      "source_model_id": "deepseek/deepseek-v4.1-flash-1214",
+      "source_route": "deepseek/deepseek-v4.1-flash-1214",
+      "source_result_id": "deepseek-deepseek-v4-1-flash-1214-svg-ground-truth-7c88674d15db6222",
+      "score_reviewed_at": "2026-12-15",
+      "protocol": {
+        "harness": "StealthMark source-native text-to-SVG physical reconstruction; blind judging against a rendered reference",
+        "split": "One fixed Ground Truth task; prompt hash 7c88674d15db6222",
+        "tool_access": "Generation-time tool policy undisclosed for this SVG task",
+        "budget": "Effort and generation budget undisclosed"
+      },
+      "source_rubric_id": "ground-truth-dual-v7",
+      "assigned_task_count": 1,
+      "reported_task_count": 1
+    }
+  ],
+  "sample_size_caveat": "One fixed task per source model, not a broad independently sampled dataset. No repeated-trial uncertainty reported.",
+  "uniform_protocol_evidence": {
+    "source_prompt_hashes": [
+      "7c88674d15db6222"
+    ],
+    "source_rubric_ids": [
+      "ground-truth-dual-v7"
+    ],
+    "task_instruction_variant_counts": [
+      1
+    ]
+  },
+  "family_deduplication": "One stealthmark family across all source tasks, game levels, ability indices and source mirrors. No composite index imported."
+}

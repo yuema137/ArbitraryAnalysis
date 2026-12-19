@@ -1,0 +1,229 @@
+{
+  "schema_version": 1,
+  "id": "plcc-grammar-current",
+  "family_id": "plcc",
+  "name": "PLCC — Polish Grammar (published subset)",
+  "version": "Official current published table, retrieved 2026-12-19",
+  "description": "Polish Linguistic and Cultural Competency benchmark: the official grammar task accuracy, one of six published task columns. This card is explicitly a subset; all PLCC tasks remain a single family.",
+  "category": "Language / knowledge",
+  "homepage": "https://huggingface.co/spaces/sdadas/plcc",
+  "status": "collected",
+  "metric": {
+    "name": "Grammar accuracy",
+    "unit": "percent",
+    "min": 0,
+    "max": 100,
+    "higher_is_better": true
+  },
+  "activity": {
+    "date": "2026-12-17",
+    "evidence_url": "https://huggingface.co/spaces/sdadas/plcc",
+    "kind": "official_table_update_or_generation"
+  },
+  "sources": [
+    {
+      "id": "plcc-native-current",
+      "url": "https://huggingface.co/spaces/sdadas/plcc/raw/main/data.json",
+      "retrieved_at": "2026-12-19T07:00:33.555587+00:00",
+      "license": "unknown",
+      "source_sha256": "dab03f6ba8f2a8ac593c2622d1b805561c72f9a1907aff89d94caa78ada54952",
+      "retrieved_bytes": 145451,
+      "attribution": "Source: huggingface.co/spaces/sdadas/plcc"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "plcc-native-claude-opus-5-5",
+        "name": "Claude-Opus-5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 94.0,
+      "source_id": "plcc-native-current",
+      "evaluation_date": "2026-09-23",
+      "protocol": {
+        "harness": "Official PLCC evaluator",
+        "split": "grammar task only",
+        "reasoning_setting": "undisclosed"
+      },
+      "source_configuration": {
+        "source_model_id": "claude-opus-5.5",
+        "source_name": "Claude-Opus-5.5",
+        "source_timestamp": "23/09/2026,08:54:11",
+        "source_tags": [],
+        "source_model_url": null
+      },
+      "source_caveat": "Grammar subset only; no unpublished overall aggregate is calculated. Source reasoning effort is undisclosed."
+    },
+    {
+      "model": {
+        "id": "plcc-native-kimi-k3-1-pro",
+        "name": "Kimi-K3.1-Pro",
+        "provider": "Moonshot.AI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 87.0,
+      "source_id": "plcc-native-current",
+      "evaluation_date": "2026-10-29",
+      "protocol": {
+        "harness": "Official PLCC evaluator",
+        "split": "grammar task only",
+        "reasoning_setting": "undisclosed"
+      },
+      "source_configuration": {
+        "source_model_id": "kimi-k3.1-pro",
+        "source_name": "Kimi-K3.1-Pro",
+        "source_timestamp": "29/10/2026,08:25:52",
+        "source_tags": [],
+        "source_model_url": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro"
+      },
+      "source_caveat": "Grammar subset only; no unpublished overall aggregate is calculated. Source reasoning effort is undisclosed."
+    },
+    {
+      "model": {
+        "id": "plcc-native-claude-fable-5-2",
+        "name": "Claude-Fable-5.2",
+        "provider": "Anthropic",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 97.0,
+      "source_id": "plcc-native-current",
+      "evaluation_date": "2026-11-10",
+      "protocol": {
+        "harness": "Official PLCC evaluator",
+        "split": "grammar task only",
+        "reasoning_setting": "undisclosed"
+      },
+      "source_configuration": {
+        "source_model_id": "claude-fable-5.2",
+        "source_name": "Claude-Fable-5.2",
+        "source_timestamp": "10/11/2026,06:59:48",
+        "source_tags": [],
+        "source_model_url": null
+      },
+      "source_caveat": "Grammar subset only; no unpublished overall aggregate is calculated. Source reasoning effort is undisclosed."
+    },
+    {
+      "model": {
+        "id": "plcc-native-gemini-4-carbon",
+        "name": "Gemini-4-Carbon",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 97.0,
+      "source_id": "plcc-native-current",
+      "evaluation_date": "2026-11-10",
+      "protocol": {
+        "harness": "Official PLCC evaluator",
+        "split": "grammar task only",
+        "reasoning_setting": "undisclosed"
+      },
+      "source_configuration": {
+        "source_model_id": "gemini-4-carbon",
+        "source_name": "Gemini-4-Carbon",
+        "source_timestamp": "10/11/2026,20:31:18",
+        "source_tags": [],
+        "source_model_url": null
+      },
+      "source_caveat": "Grammar subset only; no unpublished overall aggregate is calculated. Source reasoning effort is undisclosed."
+    },
+    {
+      "model": {
+        "id": "plcc-native-gpt-6-2-sol",
+        "name": "GPT-6.2-Sol",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 95.0,
+      "source_id": "plcc-native-current",
+      "evaluation_date": "2026-11-18",
+      "protocol": {
+        "harness": "Official PLCC evaluator",
+        "split": "grammar task only",
+        "reasoning_setting": "undisclosed"
+      },
+      "source_configuration": {
+        "source_model_id": "gpt-6.2-sol",
+        "source_name": "GPT-6.2-Sol",
+        "source_timestamp": "18/11/2026,11:02:08",
+        "source_tags": [],
+        "source_model_url": null
+      },
+      "source_caveat": "Grammar subset only; no unpublished overall aggregate is calculated. Source reasoning effort is undisclosed."
+    },
+    {
+      "model": {
+        "id": "plcc-native-gemini-4-neon",
+        "name": "Gemini-4-Neon",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 99.0,
+      "source_id": "plcc-native-current",
+      "evaluation_date": "2026-11-19",
+      "protocol": {
+        "harness": "Official PLCC evaluator",
+        "split": "grammar task only",
+        "reasoning_setting": "undisclosed"
+      },
+      "source_configuration": {
+        "source_model_id": "gemini-4-neon",
+        "source_name": "Gemini-4-Neon",
+        "source_timestamp": "19/11/2026,20:57:27",
+        "source_tags": [],
+        "source_model_url": null
+      },
+      "source_caveat": "Grammar subset only; no unpublished overall aggregate is calculated. Source reasoning effort is undisclosed."
+    },
+    {
+      "model": {
+        "id": "plcc-native-gpt-6-3-astra",
+        "name": "GPT-6.3-Astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 97.0,
+      "source_id": "plcc-native-current",
+      "evaluation_date": "2026-12-13",
+      "protocol": {
+        "harness": "Official PLCC evaluator",
+        "split": "grammar task only",
+        "reasoning_setting": "undisclosed"
+      },
+      "source_configuration": {
+        "source_model_id": "gpt-6.3-astra",
+        "source_name": "GPT-6.3-Astra",
+        "source_timestamp": "13/12/2026,15:32:32",
+        "source_tags": [],
+        "source_model_url": null
+      },
+      "source_caveat": "Grammar subset only; no unpublished overall aggregate is calculated. Source reasoning effort is undisclosed."
+    },
+    {
+      "model": {
+        "id": "plcc-native-deepseek-v4-1-flash-1214",
+        "name": "DeepSeek-V4.1-Flash-1214",
+        "provider": "DeepSeek",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 93.0,
+      "source_id": "plcc-native-current",
+      "evaluation_date": "2026-12-17",
+      "protocol": {
+        "harness": "Official PLCC evaluator",
+        "split": "grammar task only",
+        "reasoning_setting": "undisclosed"
+      },
+      "source_configuration": {
+        "source_model_id": "deepseek-v4.1-flash-1214",
+        "source_name": "DeepSeek-V4.1-Flash-1214",
+        "source_timestamp": "17/12/2026,21:19:26",
+        "source_tags": [],
+        "source_model_url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+      },
+      "source_caveat": "Grammar subset only; no unpublished overall aggregate is calculated. Source reasoning effort is undisclosed."
+    }
+  ],
+  "collection_notes": "Primary paper https://arxiv.org/abs/2503.00995. Official dashboard has six task columns and average=false; grammar accuracy retained directly, not an invented suite aggregate. Other PLCC task cards must use the same family_id and do not create new families."
+}

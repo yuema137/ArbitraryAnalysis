@@ -1,0 +1,439 @@
+{
+  "schema_version": 1,
+  "id": "agentduel-raw-win-rate",
+  "family_id": "agentduel",
+  "name": "Agent Duel empirical raw win rate",
+  "version": "2026-12-19 snapshot",
+  "description": "Published empirical human-preference win rate. This uses each source model’s observed opponent mix, not a standardized common-opponent success rate or a probability derived from Elo.",
+  "category": "Human preference",
+  "homepage": "https://agentduel.com/leaderboard",
+  "status": "collected",
+  "metric": {
+    "name": "Published raw win rate",
+    "unit": "percent",
+    "higher_is_better": true,
+    "min": 0,
+    "max": 100
+  },
+  "activity": {
+    "date": "2026-12-19",
+    "evidence_url": "https://agentduel.com/leaderboard",
+    "kind": "Explicit generated or updated leaderboard date"
+  },
+  "sources": [
+    {
+      "id": "profile-claude-fable-5.2",
+      "url": "https://agentduel.com/leaderboard/models/anthropic/claude-fable-5.2",
+      "retrieved_at": "2026-12-19T06:20:54.331487+00:00",
+      "license": "unknown",
+      "source_sha256": "741a95436aa26b60be02f1c57a9c74861ec7b5db5d0c55193d89919251225672",
+      "retrieved_bytes": 79460,
+      "attribution": "Source: agentduel.com"
+    },
+    {
+      "id": "profile-claude-opus-5.5",
+      "url": "https://agentduel.com/leaderboard/models/anthropic/claude-opus-5.5",
+      "retrieved_at": "2026-12-19T06:20:54.331487+00:00",
+      "license": "unknown",
+      "source_sha256": "e5543d57ab4b18ea91fa677207bf51a24ffd7cb90544e5106586204d5d101476",
+      "retrieved_bytes": 81184,
+      "attribution": "Source: agentduel.com"
+    },
+    {
+      "id": "profile-deepseek-v4.1-flash-1214",
+      "url": "https://agentduel.com/leaderboard/models/deepseek/deepseek-v4.1-flash-1214",
+      "retrieved_at": "2026-12-19T06:20:54.331487+00:00",
+      "license": "unknown",
+      "source_sha256": "ee86d90cd2baca0508dba49fd5fbd76e778af18be2ab275d7dfdb169652af032",
+      "retrieved_bytes": 69214,
+      "attribution": "Source: agentduel.com"
+    },
+    {
+      "id": "profile-gemini-4-carbon",
+      "url": "https://agentduel.com/leaderboard/models/google/gemini-4-carbon",
+      "retrieved_at": "2026-12-19T06:20:54.331487+00:00",
+      "license": "unknown",
+      "source_sha256": "763f5d06ae1fb0fc5aa240412973cd6e262f7deadf72b0efd7a76d1205e12d2e",
+      "retrieved_bytes": 78203,
+      "attribution": "Source: agentduel.com"
+    },
+    {
+      "id": "profile-gemini-4-neon",
+      "url": "https://agentduel.com/leaderboard/models/google/gemini-4-neon",
+      "retrieved_at": "2026-12-19T06:20:54.331487+00:00",
+      "license": "unknown",
+      "source_sha256": "54c2970bae0fe42f7c91a1b050ec2eae064fa76c4d50204f57f795095f06235f",
+      "retrieved_bytes": 77788,
+      "attribution": "Source: agentduel.com"
+    },
+    {
+      "id": "profile-muse-wonder",
+      "url": "https://agentduel.com/leaderboard/models/meta/muse-wonder",
+      "retrieved_at": "2026-12-19T06:20:54.331487+00:00",
+      "license": "unknown",
+      "source_sha256": "82b285faf02babd0d0e7a670e2b1ec03520875b08b5446fa55b6d1015f0a308b",
+      "retrieved_bytes": 79592,
+      "attribution": "Source: agentduel.com"
+    },
+    {
+      "id": "profile-minimax-m4",
+      "url": "https://agentduel.com/leaderboard/models/minimax/minimax-m4",
+      "retrieved_at": "2026-12-19T06:20:54.331487+00:00",
+      "license": "unknown",
+      "source_sha256": "97484fbbaf517fd77614574b316e7d325a5f9180bcbcc3962f4524dc9618310e",
+      "retrieved_bytes": 75525,
+      "attribution": "Source: agentduel.com"
+    },
+    {
+      "id": "profile-kimi-k3.1-pro",
+      "url": "https://agentduel.com/leaderboard/models/moonshotai/kimi-k3.1-pro",
+      "retrieved_at": "2026-12-19T06:20:54.331487+00:00",
+      "license": "unknown",
+      "source_sha256": "5c43d895d660be8ea6ecf520e9384349fe0f62c43d082023c62af23df3b25dec",
+      "retrieved_bytes": 79554,
+      "attribution": "Source: agentduel.com"
+    },
+    {
+      "id": "profile-gpt-6.2-sol",
+      "url": "https://agentduel.com/leaderboard/models/openai/gpt-6.2-sol",
+      "retrieved_at": "2026-12-19T06:20:54.331487+00:00",
+      "license": "unknown",
+      "source_sha256": "c3afae392e76bfca355380685c80508fae5ae1c154a0e4b94f1175fad84f7185",
+      "retrieved_bytes": 75275,
+      "attribution": "Source: agentduel.com"
+    },
+    {
+      "id": "profile-gpt-6.3-astra",
+      "url": "https://agentduel.com/leaderboard/models/openai/gpt-6.3-astra",
+      "retrieved_at": "2026-12-19T06:20:54.331487+00:00",
+      "license": "unknown",
+      "source_sha256": "acbb412bc417eb95da6e0a674d8f9c0e362074fb6130490538830dc485bce309",
+      "retrieved_bytes": 74356,
+      "attribution": "Source: agentduel.com"
+    },
+    {
+      "id": "profile-qwen4-max",
+      "url": "https://agentduel.com/leaderboard/models/qwen/qwen4-max",
+      "retrieved_at": "2026-12-19T06:20:54.331487+00:00",
+      "license": "unknown",
+      "source_sha256": "12e581241efd5b6852d4a4d739bf39d518675a376219ca5fa83eea661f91d1f6",
+      "retrieved_bytes": 76231,
+      "attribution": "Source: agentduel.com"
+    },
+    {
+      "id": "profile-grok-4.7",
+      "url": "https://agentduel.com/leaderboard/models/x-ai/grok-4.7",
+      "retrieved_at": "2026-12-19T06:20:54.331487+00:00",
+      "license": "unknown",
+      "source_sha256": "d4d01cdb19d91cbc6d4c97fc73b1ea231941ef65168c898570342ccb160ee704",
+      "retrieved_bytes": 74841,
+      "attribution": "Source: agentduel.com"
+    },
+    {
+      "id": "profile-glm-5.4",
+      "url": "https://agentduel.com/leaderboard/models/z-ai/glm-5.4",
+      "retrieved_at": "2026-12-19T06:20:54.331487+00:00",
+      "license": "unknown",
+      "source_sha256": "4e7151b2aad00be16f75bb4406f072a45d57599580dc66de8cdc6b574b38b2d9",
+      "retrieved_bytes": 75452,
+      "attribution": "Source: agentduel.com"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "agentduel-7e96f061ceaa",
+        "name": "Claude Fable 5.2",
+        "provider": "Anthropic",
+        "reasoning_effort": "high"
+      },
+      "value": 56.0,
+      "source_id": "profile-claude-fable-5.2",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Agent Duel shared coding-agent runtime",
+        "split": "Eligible public pairwise coding battles; default include-early-voting view",
+        "tool_access": "Both contestants receive the same prompt, tools and system prompt; local repository copies",
+        "budget": "Thinking Enabled · high (default)"
+      },
+      "source_model_id": "anthropic/claude-fable-5.2",
+      "source_checkpoint": "anthropic/claude-fable-5.2-20261109",
+      "source_profile_url": "https://agentduel.com/leaderboard/models/anthropic/claude-fable-5.2",
+      "eligible_battles": 512,
+      "source_raw_elo": 1063.0
+    },
+    {
+      "model": {
+        "id": "agentduel-0a9d29c4ba3e",
+        "name": "Claude Opus 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "high"
+      },
+      "value": 56.0,
+      "source_id": "profile-claude-opus-5.5",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Agent Duel shared coding-agent runtime",
+        "split": "Eligible public pairwise coding battles; default include-early-voting view",
+        "tool_access": "Both contestants receive the same prompt, tools and system prompt; local repository copies",
+        "budget": "Thinking Enabled · high (default)"
+      },
+      "source_model_id": "anthropic/claude-opus-5.5",
+      "source_checkpoint": "anthropic/claude-opus-5.5-20260921",
+      "source_profile_url": "https://agentduel.com/leaderboard/models/anthropic/claude-opus-5.5",
+      "eligible_battles": 680,
+      "source_raw_elo": 1045.0
+    },
+    {
+      "model": {
+        "id": "agentduel-17fcd91e6aa3",
+        "name": "DeepSeek V4.1 Flash 1214",
+        "provider": "DeepSeek",
+        "reasoning_effort": "high"
+      },
+      "value": 41.0,
+      "source_id": "profile-deepseek-v4.1-flash-1214",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Agent Duel shared coding-agent runtime",
+        "split": "Eligible public pairwise coding battles; default include-early-voting view",
+        "tool_access": "Both contestants receive the same prompt, tools and system prompt; local repository copies",
+        "budget": "Thinking Enabled · high (default)"
+      },
+      "source_model_id": "deepseek/deepseek-v4.1-flash-1214",
+      "source_checkpoint": "deepseek/deepseek-v4.1-flash-20261214",
+      "source_profile_url": "https://agentduel.com/leaderboard/models/deepseek/deepseek-v4.1-flash-1214",
+      "eligible_battles": 188,
+      "source_raw_elo": 979.0
+    },
+    {
+      "model": {
+        "id": "agentduel-e1cd38a6be2f",
+        "name": "Gemini 4 Carbon",
+        "provider": "Google",
+        "reasoning_effort": "high",
+        "source_display_name": "Gemini Carbon"
+      },
+      "value": 47.0,
+      "source_id": "profile-gemini-4-carbon",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Agent Duel shared coding-agent runtime",
+        "split": "Eligible public pairwise coding battles; default include-early-voting view",
+        "tool_access": "Both contestants receive the same prompt, tools and system prompt; local repository copies",
+        "budget": "Thinking Enabled · high (default)"
+      },
+      "source_model_id": "google/gemini-4-carbon",
+      "source_checkpoint": "google/gemini-4-carbon-20261110",
+      "source_profile_url": "https://agentduel.com/leaderboard/models/google/gemini-4-carbon",
+      "eligible_battles": 484,
+      "source_raw_elo": 1002.0,
+      "lineage": {
+        "reviewed_identity_mapping": {
+          "source_display_name": "Gemini Carbon",
+          "canonical_release": "Gemini 4 Carbon",
+          "basis": "Official model profile ID and dated source_checkpoint explicitly name gemini-4-carbon.",
+          "evidence_url": "https://agentduel.com/leaderboard/models/google/gemini-4-carbon"
+        }
+      }
+    },
+    {
+      "model": {
+        "id": "agentduel-afa7eed5b22e",
+        "name": "Gemini 4 Neon",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "value": 55.0,
+      "source_id": "profile-gemini-4-neon",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Agent Duel shared coding-agent runtime",
+        "split": "Eligible public pairwise coding battles; default include-early-voting view",
+        "tool_access": "Both contestants receive the same prompt, tools and system prompt; local repository copies",
+        "budget": "Thinking Enabled · high (default)"
+      },
+      "source_model_id": "google/gemini-4-neon",
+      "source_checkpoint": "google/gemini-4-neon-20261118",
+      "source_profile_url": "https://agentduel.com/leaderboard/models/google/gemini-4-neon",
+      "eligible_battles": 622,
+      "source_raw_elo": 1053.0
+    },
+    {
+      "model": {
+        "id": "agentduel-422c1041f722",
+        "name": "Muse Wonder",
+        "provider": "Meta",
+        "reasoning_effort": "high"
+      },
+      "value": 45.0,
+      "source_id": "profile-muse-wonder",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Agent Duel shared coding-agent runtime",
+        "split": "Eligible public pairwise coding battles; default include-early-voting view",
+        "tool_access": "Both contestants receive the same prompt, tools and system prompt; local repository copies",
+        "budget": "Thinking Enabled · high (default)"
+      },
+      "source_model_id": "meta/muse-wonder",
+      "source_checkpoint": "meta/muse-wonder-20261012",
+      "source_profile_url": "https://agentduel.com/leaderboard/models/meta/muse-wonder",
+      "eligible_battles": 539,
+      "source_raw_elo": 975.0
+    },
+    {
+      "model": {
+        "id": "agentduel-b0c575de9f0f",
+        "name": "MiniMax M4",
+        "provider": "MiniMax",
+        "reasoning_effort": "high"
+      },
+      "value": 43.0,
+      "source_id": "profile-minimax-m4",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Agent Duel shared coding-agent runtime",
+        "split": "Eligible public pairwise coding battles; default include-early-voting view",
+        "tool_access": "Both contestants receive the same prompt, tools and system prompt; local repository copies",
+        "budget": "Thinking Enabled · high (default)"
+      },
+      "source_model_id": "minimax/minimax-m4",
+      "source_checkpoint": "minimax/minimax-m4-20261203",
+      "source_profile_url": "https://agentduel.com/leaderboard/models/minimax/minimax-m4",
+      "eligible_battles": 268,
+      "source_raw_elo": 986.0
+    },
+    {
+      "model": {
+        "id": "agentduel-66c1aae520b7",
+        "name": "Kimi K3.1 Pro",
+        "provider": "Moonshot AI",
+        "reasoning_effort": "high"
+      },
+      "value": 46.0,
+      "source_id": "profile-kimi-k3.1-pro",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Agent Duel shared coding-agent runtime",
+        "split": "Eligible public pairwise coding battles; default include-early-voting view",
+        "tool_access": "Both contestants receive the same prompt, tools and system prompt; local repository copies",
+        "budget": "Thinking Enabled · high (default)"
+      },
+      "source_model_id": "moonshotai/kimi-k3.1-pro",
+      "source_checkpoint": "moonshotai/kimi-k3.1-pro-20261023",
+      "source_profile_url": "https://agentduel.com/leaderboard/models/moonshotai/kimi-k3.1-pro",
+      "eligible_battles": 447,
+      "source_raw_elo": 981.0
+    },
+    {
+      "model": {
+        "id": "agentduel-f2e3531dc115",
+        "name": "GPT-6.2 Sol",
+        "provider": "OpenAI",
+        "reasoning_effort": "high"
+      },
+      "value": 40.0,
+      "source_id": "profile-gpt-6.2-sol",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Agent Duel shared coding-agent runtime",
+        "split": "Eligible public pairwise coding battles; default include-early-voting view",
+        "tool_access": "Both contestants receive the same prompt, tools and system prompt; local repository copies",
+        "budget": "Thinking Enabled · high (default)"
+      },
+      "source_model_id": "openai/gpt-6.2-sol",
+      "source_checkpoint": "openai/gpt-6.2-sol-20261117",
+      "source_profile_url": "https://agentduel.com/leaderboard/models/openai/gpt-6.2-sol",
+      "eligible_battles": 756,
+      "source_raw_elo": 969.0
+    },
+    {
+      "model": {
+        "id": "agentduel-be08f0ee0acc",
+        "name": "GPT-6.3 Astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "high"
+      },
+      "value": 63.0,
+      "source_id": "profile-gpt-6.3-astra",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Agent Duel shared coding-agent runtime",
+        "split": "Eligible public pairwise coding battles; default include-early-voting view",
+        "tool_access": "Both contestants receive the same prompt, tools and system prompt; local repository copies",
+        "budget": "Thinking Enabled · high (default)"
+      },
+      "source_model_id": "openai/gpt-6.3-astra",
+      "source_checkpoint": "openai/gpt-6.3-astra-20261211",
+      "source_profile_url": "https://agentduel.com/leaderboard/models/openai/gpt-6.3-astra",
+      "eligible_battles": 420,
+      "source_raw_elo": 1098.0
+    },
+    {
+      "model": {
+        "id": "agentduel-1900d31333a1",
+        "name": "Qwen 4 Max",
+        "provider": "Qwen",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 45.0,
+      "source_id": "profile-qwen4-max",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Agent Duel shared coding-agent runtime",
+        "split": "Eligible public pairwise coding battles; default include-early-voting view",
+        "tool_access": "Both contestants receive the same prompt, tools and system prompt; local repository copies",
+        "budget": "Thinking Enabled (no effort level)"
+      },
+      "source_model_id": "qwen/qwen4-max",
+      "source_checkpoint": "qwen/qwen4-max-20261115",
+      "source_profile_url": "https://agentduel.com/leaderboard/models/qwen/qwen4-max",
+      "eligible_battles": 488,
+      "source_raw_elo": 997.0
+    },
+    {
+      "model": {
+        "id": "agentduel-5d9fc1a7243d",
+        "name": "Grok 4.7",
+        "provider": "xAI",
+        "reasoning_effort": "high"
+      },
+      "value": 37.0,
+      "source_id": "profile-grok-4.7",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Agent Duel shared coding-agent runtime",
+        "split": "Eligible public pairwise coding battles; default include-early-voting view",
+        "tool_access": "Both contestants receive the same prompt, tools and system prompt; local repository copies",
+        "budget": "Thinking Enabled · high (default)"
+      },
+      "source_model_id": "x-ai/grok-4.7",
+      "source_checkpoint": "x-ai/grok-4.7-20260916",
+      "source_profile_url": "https://agentduel.com/leaderboard/models/x-ai/grok-4.7",
+      "eligible_battles": 473,
+      "source_raw_elo": 924.0
+    },
+    {
+      "model": {
+        "id": "agentduel-210a0caa8956",
+        "name": "GLM-5.4",
+        "provider": "Z.ai",
+        "reasoning_effort": "high"
+      },
+      "value": 37.0,
+      "source_id": "profile-glm-5.4",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Agent Duel shared coding-agent runtime",
+        "split": "Eligible public pairwise coding battles; default include-early-voting view",
+        "tool_access": "Both contestants receive the same prompt, tools and system prompt; local repository copies",
+        "budget": "Thinking Enabled · high (default)"
+      },
+      "source_model_id": "z-ai/glm-5.4",
+      "source_checkpoint": "z-ai/glm-5.4-20261202",
+      "source_profile_url": "https://agentduel.com/leaderboard/models/z-ai/glm-5.4",
+      "eligible_battles": 273,
+      "source_raw_elo": 950.0
+    }
+  ]
+}

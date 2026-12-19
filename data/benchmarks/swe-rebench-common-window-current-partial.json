@@ -1,0 +1,190 @@
+{
+  "schema_version": 1,
+  "id": "swe-rebench-common-window-current-partial",
+  "family_id": "swe-rebench",
+  "name": "SWE-Rebench — Common task window",
+  "version": "Publisher December board; task window 1782864000000:1793491200000",
+  "description": "Source-resolvedRate for all languages on one identical publisher-selected task-date window, July1–November1,2026. All six current-checkpoint records have the same taskRangeTimestamp and source agentVersion tools. Historical windows, language subsets and pass@5 are not mixed into the headline rate. Source release timestamps describe model releases and are not evaluation dates. Carbon and DS1214 remain absent. All other exact requested28-cohort releases measured in the same source version are retained.",
+  "category": "Coding and software engineering",
+  "homepage": "https://swe-rebench.com/leaderboard",
+  "status": "collected",
+  "metric": {
+    "name": "Published all-language resolved rate",
+    "unit": "percentage_points",
+    "higher_is_better": true,
+    "min": 0,
+    "max": 100
+  },
+  "activity": {
+    "date": null,
+    "evidence_url": "https://swe-rebench.com/leaderboard",
+    "kind": "undated_current_score_table"
+  },
+  "sources": [
+    {
+      "id": "swe-rebench-common-window-current",
+      "url": "https://swe-rebench.com/leaderboard",
+      "retrieved_at": "2026-12-19T07:09:04.906436+00:00",
+      "license": "unknown; published score metadata",
+      "source_sha256": "6ab41fd11b6fde2a4028a261df54b15a07ae698509411cf951e5468a33bb31d5",
+      "retrieved_bytes": 4398,
+      "attribution": "Source: swe-rebench.com"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "full100-code-5eb6173f9dddef9ed72c",
+        "name": "Gemini 4 Neon",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "value": 82.66666666666667,
+      "source_id": "swe-rebench-common-window-current",
+      "evaluation_date": null,
+      "source_reasoning_mode": "source-declared reasoning effort",
+      "protocol": {
+        "harness": "SWE-Rebench tools agent; source agentVersion=tools",
+        "split": "All languages; task window 1782864000000:1793491200000",
+        "tool_access": "Published benchmark protocol",
+        "budget": "undisclosed unless reported in row"
+      },
+      "source_model_id": "Gemini 4 Neon [high]__tools",
+      "source_range_key": "1782864000000:1793491200000",
+      "source_standard_error": 0.3333333333333336,
+      "source_pass_at_n": 87
+    },
+    {
+      "model": {
+        "id": "full100-code-7c7bf0feef7e0e84c0aa",
+        "name": "GPT-6.3 Astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "high"
+      },
+      "value": 79.33333333333333,
+      "source_id": "swe-rebench-common-window-current",
+      "evaluation_date": null,
+      "source_reasoning_mode": "source-declared reasoning effort",
+      "protocol": {
+        "harness": "SWE-Rebench tools agent; source agentVersion=tools",
+        "split": "All languages; task window 1782864000000:1793491200000",
+        "tool_access": "Published benchmark protocol",
+        "budget": "undisclosed unless reported in row"
+      },
+      "source_model_id": "GPT-6.3 Astra [high]__tools",
+      "source_range_key": "1782864000000:1793491200000",
+      "source_standard_error": 0.8819171036881978,
+      "source_pass_at_n": 83
+    },
+    {
+      "model": {
+        "id": "full100-code-31947306428c94be8a7b",
+        "name": "Fable 5.2",
+        "provider": "Anthropic",
+        "reasoning_effort": "high"
+      },
+      "value": 77.99999999999999,
+      "source_id": "swe-rebench-common-window-current",
+      "evaluation_date": null,
+      "source_reasoning_mode": "source-declared reasoning effort",
+      "protocol": {
+        "harness": "SWE-Rebench tools agent; source agentVersion=tools",
+        "split": "All languages; task window 1782864000000:1793491200000",
+        "tool_access": "Published benchmark protocol",
+        "budget": "undisclosed unless reported in row"
+      },
+      "source_model_id": "Fable 5.2 [high]__tools",
+      "source_range_key": "1782864000000:1793491200000",
+      "source_standard_error": 0.5773502691896263,
+      "source_pass_at_n": 84
+    },
+    {
+      "model": {
+        "id": "full100-code-b69aab2d67320cd95d44",
+        "name": "GPT-6.2 Sol",
+        "provider": "OpenAI",
+        "reasoning_effort": "high"
+      },
+      "value": 72.66666666666666,
+      "source_id": "swe-rebench-common-window-current",
+      "evaluation_date": null,
+      "source_reasoning_mode": "source-declared reasoning effort",
+      "protocol": {
+        "harness": "SWE-Rebench tools agent; source agentVersion=tools",
+        "split": "All languages; task window 1782864000000:1793491200000",
+        "tool_access": "Published benchmark protocol",
+        "budget": "undisclosed unless reported in row"
+      },
+      "source_model_id": "GPT-6.2 Sol [high]__tools",
+      "source_range_key": "1782864000000:1793491200000",
+      "source_standard_error": 1.2018504251546642,
+      "source_pass_at_n": 81
+    },
+    {
+      "model": {
+        "id": "full100-code-22121205ac886a5ee4b3",
+        "name": "Opus 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "high"
+      },
+      "value": 68.33333333333333,
+      "source_id": "swe-rebench-common-window-current",
+      "evaluation_date": null,
+      "source_reasoning_mode": "source-declared reasoning effort",
+      "protocol": {
+        "harness": "SWE-Rebench tools agent; source agentVersion=tools",
+        "split": "All languages; task window 1782864000000:1793491200000",
+        "tool_access": "Published benchmark protocol",
+        "budget": "undisclosed unless reported in row"
+      },
+      "source_model_id": "Opus 5.5 [high]__tools",
+      "source_range_key": "1782864000000:1793491200000",
+      "source_standard_error": 0.6666666666666636,
+      "source_pass_at_n": 82
+    },
+    {
+      "model": {
+        "id": "full100-code-1459cbdf973a133d5972",
+        "name": "Kimi K3.1 Pro",
+        "provider": "Moonshot AI",
+        "reasoning_effort": "max"
+      },
+      "value": 43.81144781144781,
+      "source_id": "swe-rebench-common-window-current",
+      "evaluation_date": null,
+      "source_reasoning_mode": "source-declared reasoning effort",
+      "protocol": {
+        "harness": "SWE-Rebench tools agent; source agentVersion=tools",
+        "split": "All languages; task window 1782864000000:1793491200000",
+        "tool_access": "Published benchmark protocol",
+        "budget": "undisclosed unless reported in row"
+      },
+      "source_model_id": "Kimi K3.1 Pro [max]__tools",
+      "source_range_key": "1782864000000:1793491200000",
+      "source_standard_error": 1.1699937013254198,
+      "source_pass_at_n": 64
+    },
+    {
+      "model": {
+        "id": "full100-code-81573406bd12265950cf",
+        "name": "Qwen4-35B-A3B",
+        "provider": "Alibaba",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 29.666666666666668,
+      "source_id": "swe-rebench-common-window-current",
+      "evaluation_date": null,
+      "source_reasoning_mode": "source-declared reasoning effort",
+      "protocol": {
+        "harness": "SWE-Rebench tools agent; source agentVersion=tools",
+        "split": "All languages; task window 1782864000000:1793491200000",
+        "tool_access": "Published benchmark protocol",
+        "budget": "undisclosed unless reported in row"
+      },
+      "source_model_id": "Qwen4-35B-A3B [xhigh]__tools",
+      "source_range_key": "1782864000000:1793491200000",
+      "source_standard_error": 2.4037008503093267,
+      "source_pass_at_n": 49
+    }
+  ]
+}

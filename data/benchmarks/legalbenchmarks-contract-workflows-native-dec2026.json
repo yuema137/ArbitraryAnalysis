@@ -1,0 +1,411 @@
+{
+  "schema_version": 1,
+  "id": "legalbenchmarks-contract-workflows-native-dec2026",
+  "family_id": "legalbenchmarks-contract-workflows",
+  "name": "Legal Benchmarks — Contract Workflows — Task pass",
+  "version": "December 2026 native model leaderboard",
+  "description": "Source-native lawyer-authored task set. The task pass rate requires every applicable criterion to pass in both independent model attempts; criterion pass rate and form are separate diagnostics and are not substituted. The formally separate Contract Workflows and Data Extraction tasks are not merely different metrics of one shared task set. Native reasoning efforts are undisclosed. Neither Kimi K3.1 Pro nor DeepSeek 1214 is present; older named releases remain distinct.",
+  "category": "Legal / professional workflows",
+  "homepage": "https://www.legalbenchmarks.ai/leaderboard/models",
+  "status": "collected",
+  "metric": {
+    "name": "Task pass in both independent attempts",
+    "unit": "percent",
+    "higher_is_better": true,
+    "min": 0,
+    "max": 100
+  },
+  "activity": {
+    "date": null,
+    "evidence_url": "https://www.legalbenchmarks.ai/leaderboard/models",
+    "kind": "Publisher labels December 2026 update; exact day undisclosed"
+  },
+  "sources": [
+    {
+      "id": "publisher",
+      "url": "https://www.legalbenchmarks.ai/leaderboard/models",
+      "retrieved_at": "2026-12-19T07:28:19.571243+00:00",
+      "license": "unknown",
+      "source_sha256": "e72d87c821de8572b9e87e16c94d659fad77a97f4f83f1ff0d653fc1076ff65c",
+      "extraction": "Published aggregate results only; original full document hash retained in snapshot.",
+      "retrieved_bytes": 8559,
+      "attribution": "Source: legalbenchmarks.ai"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "six-pro-0f22d838354bb71c7f",
+        "name": "Claude Opus 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 48.4,
+      "source_id": "publisher",
+      "evaluation_date": null,
+      "source_model_name": "Claude Opus 5.5",
+      "protocol": {
+        "harness": "LegalBenchmarks native model evaluation",
+        "split": "Full 31-task Legal Benchmarks — Contract Workflows source set; every applicable task criterion in both independent attempts",
+        "tool_access": "Publisher source protocol; aggregate collection only, no model or benchmark execution",
+        "budget": "Two independent attempts per task; reasoning effort undisclosed"
+      },
+      "source_criteria_pass_rate": 91.7,
+      "source_form_score": 93.9,
+      "source_cost_per_task": 1.472,
+      "source_latency_seconds": 182.6
+    },
+    {
+      "model": {
+        "id": "six-pro-664d116d9c9a842156",
+        "name": "Gemini 4 Neon",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 46.4,
+      "source_id": "publisher",
+      "evaluation_date": null,
+      "source_model_name": "Gemini 4 Neon",
+      "protocol": {
+        "harness": "LegalBenchmarks native model evaluation",
+        "split": "Full 31-task Legal Benchmarks — Contract Workflows source set; every applicable task criterion in both independent attempts",
+        "tool_access": "Publisher source protocol; aggregate collection only, no model or benchmark execution",
+        "budget": "Two independent attempts per task; reasoning effort undisclosed"
+      },
+      "source_criteria_pass_rate": 91.8,
+      "source_form_score": 90.2,
+      "source_cost_per_task": 0.271,
+      "source_latency_seconds": 230.7
+    },
+    {
+      "model": {
+        "id": "six-pro-81f5387ac33291113b",
+        "name": "Gemini 4 Hydrogen",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 37.9,
+      "source_id": "publisher",
+      "evaluation_date": null,
+      "source_model_name": "Gemini 4 Hydrogen",
+      "protocol": {
+        "harness": "LegalBenchmarks native model evaluation",
+        "split": "Full 31-task Legal Benchmarks — Contract Workflows source set; every applicable task criterion in both independent attempts",
+        "tool_access": "Publisher source protocol; aggregate collection only, no model or benchmark execution",
+        "budget": "Two independent attempts per task; reasoning effort undisclosed"
+      },
+      "source_criteria_pass_rate": 83.8,
+      "source_form_score": 85.5,
+      "source_cost_per_task": 0.106,
+      "source_latency_seconds": 131.3
+    },
+    {
+      "model": {
+        "id": "six-pro-abe72d5164b3599152",
+        "name": "Gemini 4 Carbon",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 36.7,
+      "source_id": "publisher",
+      "evaluation_date": null,
+      "source_model_name": "Gemini 4 Carbon",
+      "protocol": {
+        "harness": "LegalBenchmarks native model evaluation",
+        "split": "Full 31-task Legal Benchmarks — Contract Workflows source set; every applicable task criterion in both independent attempts",
+        "tool_access": "Publisher source protocol; aggregate collection only, no model or benchmark execution",
+        "budget": "Two independent attempts per task; reasoning effort undisclosed"
+      },
+      "source_criteria_pass_rate": 51.4,
+      "source_form_score": 73.6,
+      "source_cost_per_task": 0.221,
+      "source_latency_seconds": 433.3
+    },
+    {
+      "model": {
+        "id": "six-pro-ee5eeaf4f88ec5d50f",
+        "name": "GPT-6.3 Astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 35.5,
+      "source_id": "publisher",
+      "evaluation_date": null,
+      "source_model_name": "GPT-6.3 Astra",
+      "protocol": {
+        "harness": "LegalBenchmarks native model evaluation",
+        "split": "Full 31-task Legal Benchmarks — Contract Workflows source set; every applicable task criterion in both independent attempts",
+        "tool_access": "Publisher source protocol; aggregate collection only, no model or benchmark execution",
+        "budget": "Two independent attempts per task; reasoning effort undisclosed"
+      },
+      "source_criteria_pass_rate": 90.9,
+      "source_form_score": 95.6,
+      "source_cost_per_task": 0.664,
+      "source_latency_seconds": 141.7
+    },
+    {
+      "model": {
+        "id": "six-pro-e607e523fe9d8cafa4",
+        "name": "GLM-5.4",
+        "provider": "Z.ai",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 35.5,
+      "source_id": "publisher",
+      "evaluation_date": null,
+      "source_model_name": "GLM-5.4",
+      "protocol": {
+        "harness": "LegalBenchmarks native model evaluation",
+        "split": "Full 31-task Legal Benchmarks — Contract Workflows source set; every applicable task criterion in both independent attempts",
+        "tool_access": "Publisher source protocol; aggregate collection only, no model or benchmark execution",
+        "budget": "Two independent attempts per task; reasoning effort undisclosed"
+      },
+      "source_criteria_pass_rate": 85.8,
+      "source_form_score": 88.6,
+      "source_cost_per_task": 0.235,
+      "source_latency_seconds": 158.7
+    },
+    {
+      "model": {
+        "id": "six-pro-134077d6b10ec316cd",
+        "name": "Claude Haiku 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 35.5,
+      "source_id": "publisher",
+      "evaluation_date": null,
+      "source_model_name": "Claude Haiku 5.5",
+      "protocol": {
+        "harness": "LegalBenchmarks native model evaluation",
+        "split": "Full 31-task Legal Benchmarks — Contract Workflows source set; every applicable task criterion in both independent attempts",
+        "tool_access": "Publisher source protocol; aggregate collection only, no model or benchmark execution",
+        "budget": "Two independent attempts per task; reasoning effort undisclosed"
+      },
+      "source_criteria_pass_rate": 76.9,
+      "source_form_score": 83.1,
+      "source_cost_per_task": 0.156,
+      "source_latency_seconds": 100.8
+    },
+    {
+      "model": {
+        "id": "six-pro-b0513aa1bb9618a51d",
+        "name": "Claude Fable 5.2",
+        "provider": "Anthropic",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 32.3,
+      "source_id": "publisher",
+      "evaluation_date": null,
+      "source_model_name": "Claude Fable 5.2",
+      "protocol": {
+        "harness": "LegalBenchmarks native model evaluation",
+        "split": "Full 31-task Legal Benchmarks — Contract Workflows source set; every applicable task criterion in both independent attempts",
+        "tool_access": "Publisher source protocol; aggregate collection only, no model or benchmark execution",
+        "budget": "Two independent attempts per task; reasoning effort undisclosed"
+      },
+      "source_criteria_pass_rate": 88.7,
+      "source_form_score": 90.9,
+      "source_cost_per_task": 2.976,
+      "source_latency_seconds": 186.7
+    },
+    {
+      "model": {
+        "id": "six-pro-6fb3dc0b2e8dfa6e98",
+        "name": "GPT-6.2 Astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 32.3,
+      "source_id": "publisher",
+      "evaluation_date": null,
+      "source_model_name": "GPT-6.2 Astra",
+      "protocol": {
+        "harness": "LegalBenchmarks native model evaluation",
+        "split": "Full 31-task Legal Benchmarks — Contract Workflows source set; every applicable task criterion in both independent attempts",
+        "tool_access": "Publisher source protocol; aggregate collection only, no model or benchmark execution",
+        "budget": "Two independent attempts per task; reasoning effort undisclosed"
+      },
+      "source_criteria_pass_rate": 88.4,
+      "source_form_score": 90.1,
+      "source_cost_per_task": 0.494,
+      "source_latency_seconds": 138.8
+    },
+    {
+      "model": {
+        "id": "six-pro-a88a027961c589df0c",
+        "name": "Claude Sonnet 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 29,
+      "source_id": "publisher",
+      "evaluation_date": null,
+      "source_model_name": "Claude Sonnet 5.5",
+      "protocol": {
+        "harness": "LegalBenchmarks native model evaluation",
+        "split": "Full 31-task Legal Benchmarks — Contract Workflows source set; every applicable task criterion in both independent attempts",
+        "tool_access": "Publisher source protocol; aggregate collection only, no model or benchmark execution",
+        "budget": "Two independent attempts per task; reasoning effort undisclosed"
+      },
+      "source_criteria_pass_rate": 85.3,
+      "source_form_score": 91.1,
+      "source_cost_per_task": 0.982,
+      "source_latency_seconds": 114.3
+    },
+    {
+      "model": {
+        "id": "six-pro-fd48c7c57d259b7030",
+        "name": "Qwen 4 35B A3B",
+        "provider": "Qwen",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 29,
+      "source_id": "publisher",
+      "evaluation_date": null,
+      "source_model_name": "Qwen 4 35B A3B",
+      "protocol": {
+        "harness": "LegalBenchmarks native model evaluation",
+        "split": "Full 31-task Legal Benchmarks — Contract Workflows source set; every applicable task criterion in both independent attempts",
+        "tool_access": "Publisher source protocol; aggregate collection only, no model or benchmark execution",
+        "budget": "Two independent attempts per task; reasoning effort undisclosed"
+      },
+      "source_criteria_pass_rate": 66.3,
+      "source_form_score": 78.3,
+      "source_cost_per_task": 0.011,
+      "source_latency_seconds": 108.3
+    },
+    {
+      "model": {
+        "id": "six-pro-60bd8987424a71298a",
+        "name": "Gemini 3.8 Flash",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 25.8,
+      "source_id": "publisher",
+      "evaluation_date": null,
+      "source_model_name": "Gemini 3.8 Flash",
+      "protocol": {
+        "harness": "LegalBenchmarks native model evaluation",
+        "split": "Full 31-task Legal Benchmarks — Contract Workflows source set; every applicable task criterion in both independent attempts",
+        "tool_access": "Publisher source protocol; aggregate collection only, no model or benchmark execution",
+        "budget": "Two independent attempts per task; reasoning effort undisclosed"
+      },
+      "source_criteria_pass_rate": 65.9,
+      "source_form_score": 76.4,
+      "source_cost_per_task": 0.222,
+      "source_latency_seconds": 371.1
+    },
+    {
+      "model": {
+        "id": "six-pro-49fec452a53e71212e",
+        "name": "Mistral Large 4",
+        "provider": "Mistral",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 25.8,
+      "source_id": "publisher",
+      "evaluation_date": null,
+      "source_model_name": "Mistral Large 4",
+      "protocol": {
+        "harness": "LegalBenchmarks native model evaluation",
+        "split": "Full 31-task Legal Benchmarks — Contract Workflows source set; every applicable task criterion in both independent attempts",
+        "tool_access": "Publisher source protocol; aggregate collection only, no model or benchmark execution",
+        "budget": "Two independent attempts per task; reasoning effort undisclosed"
+      },
+      "source_criteria_pass_rate": 30.6,
+      "source_form_score": 63.4,
+      "source_cost_per_task": 0.088,
+      "source_latency_seconds": 310.9
+    },
+    {
+      "model": {
+        "id": "six-pro-78f59e07a5a845a685",
+        "name": "Gemini 4 Argon",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 25.8,
+      "source_id": "publisher",
+      "evaluation_date": null,
+      "source_model_name": "Gemini 4 Argon",
+      "protocol": {
+        "harness": "LegalBenchmarks native model evaluation",
+        "split": "Full 31-task Legal Benchmarks — Contract Workflows source set; every applicable task criterion in both independent attempts",
+        "tool_access": "Publisher source protocol; aggregate collection only, no model or benchmark execution",
+        "budget": "Two independent attempts per task; reasoning effort undisclosed"
+      },
+      "source_criteria_pass_rate": 30.5,
+      "source_form_score": 60.3,
+      "source_cost_per_task": 0.256,
+      "source_latency_seconds": 272.5
+    },
+    {
+      "model": {
+        "id": "six-pro-4c90ebe761aa65d685",
+        "name": "GPT-6.2 Sol",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 22.6,
+      "source_id": "publisher",
+      "evaluation_date": null,
+      "source_model_name": "GPT-6.2 Sol",
+      "protocol": {
+        "harness": "LegalBenchmarks native model evaluation",
+        "split": "Full 31-task Legal Benchmarks — Contract Workflows source set; every applicable task criterion in both independent attempts",
+        "tool_access": "Publisher source protocol; aggregate collection only, no model or benchmark execution",
+        "budget": "Two independent attempts per task; reasoning effort undisclosed"
+      },
+      "source_criteria_pass_rate": 85.3,
+      "source_form_score": 85.7,
+      "source_cost_per_task": 0.204,
+      "source_latency_seconds": 179.3
+    },
+    {
+      "model": {
+        "id": "six-pro-02bb43c5aa418fc0a1",
+        "name": "Amazon Ergo",
+        "provider": "Amazon",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 22.6,
+      "source_id": "publisher",
+      "evaluation_date": null,
+      "source_model_name": "Amazon Ergo",
+      "protocol": {
+        "harness": "LegalBenchmarks native model evaluation",
+        "split": "Full 31-task Legal Benchmarks — Contract Workflows source set; every applicable task criterion in both independent attempts",
+        "tool_access": "Publisher source protocol; aggregate collection only, no model or benchmark execution",
+        "budget": "Two independent attempts per task; reasoning effort undisclosed"
+      },
+      "source_criteria_pass_rate": 82.1,
+      "source_form_score": 82.6,
+      "source_cost_per_task": 0.072,
+      "source_latency_seconds": 149
+    },
+    {
+      "model": {
+        "id": "six-pro-3e1ac7d167001705d1",
+        "name": "GPT-6.1 Terra",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 12.9,
+      "source_id": "publisher",
+      "evaluation_date": null,
+      "source_model_name": "GPT-6.1 Terra",
+      "protocol": {
+        "harness": "LegalBenchmarks native model evaluation",
+        "split": "Full 31-task Legal Benchmarks — Contract Workflows source set; every applicable task criterion in both independent attempts",
+        "tool_access": "Publisher source protocol; aggregate collection only, no model or benchmark execution",
+        "budget": "Two independent attempts per task; reasoning effort undisclosed"
+      },
+      "source_criteria_pass_rate": 82.9,
+      "source_form_score": 80.1,
+      "source_cost_per_task": 0.066,
+      "source_latency_seconds": 70.4
+    }
+  ]
+}

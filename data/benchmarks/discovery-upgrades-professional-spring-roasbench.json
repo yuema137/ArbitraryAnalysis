@@ -1,0 +1,612 @@
+{
+  "schema_version": 1,
+  "id": "discovery-upgrades-professional-spring-roasbench",
+  "family_id": "spring-roasbench",
+  "name": "ROASBench",
+  "version": "2026-12-18-ef886a590ae0",
+  "description": "An original twelve-month advertising-budget simulation for a single invented brand. Each model submits monthly channel plans and reacts to previous outcomes. A deterministic simulator scores business results, planning, audience decisions and behavior on a documented 0–100 scale. One simulated year is run per model setting. Source provider defaults remain undisclosed reasoning levels. This authored score combines facets of one task environment; the separate Spring Prompt aggregate index is excluded.",
+  "category": "Professional / marketing and business research",
+  "homepage": "https://springprompt.com/benchmarks/roasbench",
+  "status": "collected",
+  "metric": {
+    "name": "Author paid-marketing simulation score",
+    "unit": "points",
+    "higher_is_better": true,
+    "min": 0,
+    "max": 100
+  },
+  "activity": {
+    "date": "2026-12-18",
+    "evidence_url": "https://springprompt.com/data/releases/2026-12-18-ef886a590ae0/roasbench/results.json",
+    "kind": "Publisher versioned results release"
+  },
+  "sources": [
+    {
+      "id": "publisher",
+      "url": "https://springprompt.com/data/releases/2026-12-18-ef886a590ae0/roasbench/results.json",
+      "retrieved_at": "2026-12-19T08:13:23.939454+00:00",
+      "license": "CC BY 4.0",
+      "source_sha256": "b60cf03497b6081d77df6902d4fee990eeb0bb5654a24bf64643d9d90a34b632",
+      "extraction": "Publisher original task-set aggregate metric; complete retained configurations, original dates and provider defaults.",
+      "retrieved_bytes": 28982,
+      "attribution": "Spring Prompt (springprompt.com), CC BY 4.0 — https://springprompt.com/data"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "upgrade-pro-dfa1bd4263bed128ed",
+        "name": "Claude Fable 5.2",
+        "provider": "Anthropic",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 61.27,
+      "source_id": "publisher",
+      "evaluation_date": "2026-11-09",
+      "source_model_name": "Claude Fable 5.2",
+      "source_model_id": "anthropic-claude-fable-5-2",
+      "source_configuration": "Claude Fable 5.2",
+      "source_reasoning_effort": "provider default",
+      "source_confidence_interval": {
+        "low": null,
+        "high": null
+      },
+      "protocol": {
+        "harness": "Spring Prompt deterministic twelve-month paid-marketing simulator",
+        "split": "Same twelve-month brand simulation; one annual run per setting",
+        "budget": "Source reasoning_effort=provider default; source transport=OpenRouter",
+        "tool_access": "Deterministic simulator"
+      }
+    },
+    {
+      "model": {
+        "id": "upgrade-pro-ee9087fb52d8f8b8ac",
+        "name": "GPT-6.1 Terra",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 58.41,
+      "source_id": "publisher",
+      "evaluation_date": "2026-10-27",
+      "source_model_name": "GPT-6.1 Terra",
+      "source_model_id": "openai-gpt-6-1-terra",
+      "source_configuration": "GPT-6.1 Terra",
+      "source_reasoning_effort": "provider default",
+      "source_confidence_interval": {
+        "low": null,
+        "high": null
+      },
+      "protocol": {
+        "harness": "Spring Prompt deterministic twelve-month paid-marketing simulator",
+        "split": "Same twelve-month brand simulation; one annual run per setting",
+        "budget": "Source reasoning_effort=provider default; source transport=OpenRouter",
+        "tool_access": "Deterministic simulator"
+      }
+    },
+    {
+      "model": {
+        "id": "upgrade-pro-a07403321fea663d4f",
+        "name": "GPT-6.2 Astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 57.58,
+      "source_id": "publisher",
+      "evaluation_date": "2026-11-17",
+      "source_model_name": "GPT-6.2 Astra",
+      "source_model_id": "openai-gpt-6-2-astra",
+      "source_configuration": "GPT-6.2 Astra",
+      "source_reasoning_effort": "provider default",
+      "source_confidence_interval": {
+        "low": null,
+        "high": null
+      },
+      "protocol": {
+        "harness": "Spring Prompt deterministic twelve-month paid-marketing simulator",
+        "split": "Same twelve-month brand simulation; one annual run per setting",
+        "budget": "Source reasoning_effort=provider default; source transport=OpenRouter",
+        "tool_access": "Deterministic simulator"
+      }
+    },
+    {
+      "model": {
+        "id": "upgrade-pro-f49459e28e530deec6",
+        "name": "Kimi K3.1 Pro",
+        "provider": "Moonshot AI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 55.13,
+      "source_id": "publisher",
+      "evaluation_date": "2026-10-27",
+      "source_model_name": "Kimi K3.1 Pro",
+      "source_model_id": "moonshotai-kimi-k3-1-pro",
+      "source_configuration": "Kimi K3.1 Pro",
+      "source_reasoning_effort": "provider default",
+      "source_confidence_interval": {
+        "low": null,
+        "high": null
+      },
+      "protocol": {
+        "harness": "Spring Prompt deterministic twelve-month paid-marketing simulator",
+        "split": "Same twelve-month brand simulation; one annual run per setting",
+        "budget": "Source reasoning_effort=provider default; source transport=OpenRouter",
+        "tool_access": "Deterministic simulator"
+      }
+    },
+    {
+      "model": {
+        "id": "upgrade-pro-1f572498bcacaf79e5",
+        "name": "GPT-6 Luna",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 53.41,
+      "source_id": "publisher",
+      "evaluation_date": "2026-09-29",
+      "source_model_name": "GPT-6 Luna",
+      "source_model_id": "openai-gpt-6-luna",
+      "source_configuration": "GPT-6 Luna",
+      "source_reasoning_effort": "provider default",
+      "source_confidence_interval": {
+        "low": null,
+        "high": null
+      },
+      "protocol": {
+        "harness": "Spring Prompt deterministic twelve-month paid-marketing simulator",
+        "split": "Same twelve-month brand simulation; one annual run per setting",
+        "budget": "Source reasoning_effort=provider default; source transport=OpenRouter",
+        "tool_access": "Deterministic simulator"
+      }
+    },
+    {
+      "model": {
+        "id": "upgrade-pro-5c31c98feac42f2a18",
+        "name": "Claude Sonnet 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 52.03,
+      "source_id": "publisher",
+      "evaluation_date": "2026-09-29",
+      "source_model_name": "Claude Sonnet 5.5",
+      "source_model_id": "anthropic-claude-sonnet-5-5",
+      "source_configuration": "Claude Sonnet 5.5",
+      "source_reasoning_effort": "provider default",
+      "source_confidence_interval": {
+        "low": null,
+        "high": null
+      },
+      "protocol": {
+        "harness": "Spring Prompt deterministic twelve-month paid-marketing simulator",
+        "split": "Same twelve-month brand simulation; one annual run per setting",
+        "budget": "Source reasoning_effort=provider default; source transport=OpenRouter",
+        "tool_access": "Deterministic simulator"
+      }
+    },
+    {
+      "model": {
+        "id": "upgrade-pro-798577a75a2076fcec",
+        "name": "GPT-6.2 Sol",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 51.79,
+      "source_id": "publisher",
+      "evaluation_date": "2026-11-17",
+      "source_model_name": "GPT-6.2 Sol",
+      "source_model_id": "openai-gpt-6-2-sol",
+      "source_configuration": "GPT-6.2 Sol",
+      "source_reasoning_effort": "provider default",
+      "source_confidence_interval": {
+        "low": null,
+        "high": null
+      },
+      "protocol": {
+        "harness": "Spring Prompt deterministic twelve-month paid-marketing simulator",
+        "split": "Same twelve-month brand simulation; one annual run per setting",
+        "budget": "Source reasoning_effort=provider default; source transport=OpenRouter",
+        "tool_access": "Deterministic simulator"
+      }
+    },
+    {
+      "model": {
+        "id": "upgrade-pro-8187fa353c355ad301",
+        "name": "Claude Opus 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 51.65,
+      "source_id": "publisher",
+      "evaluation_date": "2026-09-29",
+      "source_model_name": "Claude Opus 5.5",
+      "source_model_id": "anthropic-claude-opus-5-5",
+      "source_configuration": "Claude Opus 5.5",
+      "source_reasoning_effort": "provider default",
+      "source_confidence_interval": {
+        "low": null,
+        "high": null
+      },
+      "protocol": {
+        "harness": "Spring Prompt deterministic twelve-month paid-marketing simulator",
+        "split": "Same twelve-month brand simulation; one annual run per setting",
+        "budget": "Source reasoning_effort=provider default; source transport=OpenRouter",
+        "tool_access": "Deterministic simulator"
+      }
+    },
+    {
+      "model": {
+        "id": "upgrade-pro-48244019e199257270",
+        "name": "Gemini 3.8 Flash",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 51.41,
+      "source_id": "publisher",
+      "evaluation_date": "2026-09-29",
+      "source_model_name": "Gemini 3.8 Flash",
+      "source_model_id": "google-gemini-3-8-flash",
+      "source_configuration": "Gemini 3.8 Flash",
+      "source_reasoning_effort": "provider default",
+      "source_confidence_interval": {
+        "low": null,
+        "high": null
+      },
+      "protocol": {
+        "harness": "Spring Prompt deterministic twelve-month paid-marketing simulator",
+        "split": "Same twelve-month brand simulation; one annual run per setting",
+        "budget": "Source reasoning_effort=provider default; source transport=OpenRouter",
+        "tool_access": "Deterministic simulator"
+      }
+    },
+    {
+      "model": {
+        "id": "upgrade-pro-de004b753c2e742304",
+        "name": "Gemini 4 Carbon",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 51.22,
+      "source_id": "publisher",
+      "evaluation_date": "2026-11-10",
+      "source_model_name": "Gemini 4 Carbon",
+      "source_model_id": "google-gemini-4-carbon",
+      "source_configuration": "Gemini 4 Carbon",
+      "source_reasoning_effort": "provider default",
+      "source_confidence_interval": {
+        "low": null,
+        "high": null
+      },
+      "protocol": {
+        "harness": "Spring Prompt deterministic twelve-month paid-marketing simulator",
+        "split": "Same twelve-month brand simulation; one annual run per setting",
+        "budget": "Source reasoning_effort=provider default; source transport=OpenRouter",
+        "tool_access": "Deterministic simulator"
+      }
+    },
+    {
+      "model": {
+        "id": "upgrade-pro-cdcb94611beb31ccf1",
+        "name": "Mistral 5 Flash",
+        "provider": "Mistral AI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 50.27,
+      "source_id": "publisher",
+      "evaluation_date": "2026-12-18",
+      "source_model_name": "Mistral 5 Flash",
+      "source_model_id": "mistral-mistral-5-flash",
+      "source_configuration": "Mistral 5 Flash",
+      "source_reasoning_effort": "provider default",
+      "source_confidence_interval": {
+        "low": null,
+        "high": null
+      },
+      "protocol": {
+        "harness": "Spring Prompt deterministic twelve-month paid-marketing simulator",
+        "split": "Same twelve-month brand simulation; one annual run per setting",
+        "budget": "Source reasoning_effort=provider default; source transport=OpenRouter",
+        "tool_access": "Deterministic simulator"
+      }
+    },
+    {
+      "model": {
+        "id": "upgrade-pro-fea8bcc8aa9aa8e945",
+        "name": "MiniMax M4",
+        "provider": "MiniMax",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 48.69,
+      "source_id": "publisher",
+      "evaluation_date": "2026-12-03",
+      "source_model_name": "MiniMax M4",
+      "source_model_id": "minimax-minimax-m4",
+      "source_configuration": "MiniMax M4",
+      "source_reasoning_effort": "provider default",
+      "source_confidence_interval": {
+        "low": null,
+        "high": null
+      },
+      "protocol": {
+        "harness": "Spring Prompt deterministic twelve-month paid-marketing simulator",
+        "split": "Same twelve-month brand simulation; one annual run per setting",
+        "budget": "Source reasoning_effort=provider default; source transport=OpenRouter",
+        "tool_access": "Deterministic simulator"
+      }
+    },
+    {
+      "model": {
+        "id": "upgrade-pro-75a0ac130c910ca90e",
+        "name": "Gemini 4 Argon",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 47.02,
+      "source_id": "publisher",
+      "evaluation_date": "2026-10-13",
+      "source_model_name": "Gemini 4 Argon",
+      "source_model_id": "google-gemini-4-argon",
+      "source_configuration": "Gemini 4 Argon",
+      "source_reasoning_effort": "provider default",
+      "source_confidence_interval": {
+        "low": null,
+        "high": null
+      },
+      "protocol": {
+        "harness": "Spring Prompt deterministic twelve-month paid-marketing simulator",
+        "split": "Same twelve-month brand simulation; one annual run per setting",
+        "budget": "Source reasoning_effort=provider default; source transport=OpenRouter",
+        "tool_access": "Deterministic simulator"
+      }
+    },
+    {
+      "model": {
+        "id": "upgrade-pro-4b432d2b6ec5083db7",
+        "name": "Gemini 4 Neon",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 47.0,
+      "source_id": "publisher",
+      "evaluation_date": "2026-11-18",
+      "source_model_name": "Gemini 4 Neon",
+      "source_model_id": "google-gemini-4-neon",
+      "source_configuration": "Gemini 4 Neon",
+      "source_reasoning_effort": "provider default",
+      "source_confidence_interval": {
+        "low": null,
+        "high": null
+      },
+      "protocol": {
+        "harness": "Spring Prompt deterministic twelve-month paid-marketing simulator",
+        "split": "Same twelve-month brand simulation; one annual run per setting",
+        "budget": "Source reasoning_effort=provider default; source transport=OpenRouter",
+        "tool_access": "Deterministic simulator"
+      }
+    },
+    {
+      "model": {
+        "id": "upgrade-pro-0c25a920a5207dad89",
+        "name": "Qwen4-Max",
+        "provider": "Alibaba",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 45.76,
+      "source_id": "publisher",
+      "evaluation_date": "2026-11-16",
+      "source_model_name": "Qwen4-Max",
+      "source_model_id": "alibaba-qwen4-max",
+      "source_configuration": "Qwen4-Max",
+      "source_reasoning_effort": "provider default",
+      "source_confidence_interval": {
+        "low": null,
+        "high": null
+      },
+      "protocol": {
+        "harness": "Spring Prompt deterministic twelve-month paid-marketing simulator",
+        "split": "Same twelve-month brand simulation; one annual run per setting",
+        "budget": "Source reasoning_effort=provider default; source transport=OpenRouter",
+        "tool_access": "Deterministic simulator"
+      }
+    },
+    {
+      "model": {
+        "id": "upgrade-pro-072e9326e8993cfd9e",
+        "name": "Gemini 4 Hydrogen",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 45.43,
+      "source_id": "publisher",
+      "evaluation_date": "2026-11-12",
+      "source_model_name": "Gemini 4 Hydrogen",
+      "source_model_id": "google-gemini-4-hydrogen",
+      "source_configuration": "Gemini 4 Hydrogen",
+      "source_reasoning_effort": "provider default",
+      "source_confidence_interval": {
+        "low": null,
+        "high": null
+      },
+      "protocol": {
+        "harness": "Spring Prompt deterministic twelve-month paid-marketing simulator",
+        "split": "Same twelve-month brand simulation; one annual run per setting",
+        "budget": "Source reasoning_effort=provider default; source transport=OpenRouter",
+        "tool_access": "Deterministic simulator"
+      }
+    },
+    {
+      "model": {
+        "id": "upgrade-pro-70c568985cfca600ec",
+        "name": "Muse Wonder",
+        "provider": "Meta",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 38.89,
+      "source_id": "publisher",
+      "evaluation_date": "2026-10-12",
+      "source_model_name": "Muse Wonder",
+      "source_model_id": "meta-muse-wonder",
+      "source_configuration": "Muse Wonder",
+      "source_reasoning_effort": "provider default",
+      "source_confidence_interval": {
+        "low": null,
+        "high": null
+      },
+      "protocol": {
+        "harness": "Spring Prompt deterministic twelve-month paid-marketing simulator",
+        "split": "Same twelve-month brand simulation; one annual run per setting",
+        "budget": "Source reasoning_effort=provider default; source transport=OpenRouter",
+        "tool_access": "Deterministic simulator"
+      }
+    },
+    {
+      "model": {
+        "id": "upgrade-pro-ec0c7f6894e9cdb3c9",
+        "name": "Mistral Large 4",
+        "provider": "Mistral AI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 37.02,
+      "source_id": "publisher",
+      "evaluation_date": "2026-10-06",
+      "source_model_name": "Mistral Large 4",
+      "source_model_id": "mistral-mistral-large-4-0",
+      "source_configuration": "Mistral Large 4",
+      "source_reasoning_effort": "provider default",
+      "source_confidence_interval": {
+        "low": null,
+        "high": null
+      },
+      "protocol": {
+        "harness": "Spring Prompt deterministic twelve-month paid-marketing simulator",
+        "split": "Same twelve-month brand simulation; one annual run per setting",
+        "budget": "Source reasoning_effort=provider default; source transport=Mistral API (direct)",
+        "tool_access": "Deterministic simulator"
+      }
+    },
+    {
+      "model": {
+        "id": "upgrade-pro-e758b273459becf159",
+        "name": "GLM 5.4",
+        "provider": "Z.ai",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 36.66,
+      "source_id": "publisher",
+      "evaluation_date": "2026-12-02",
+      "source_model_name": "GLM-5.4",
+      "source_model_id": "zai-glm-5-4",
+      "source_configuration": "GLM-5.4",
+      "source_reasoning_effort": "provider default",
+      "source_confidence_interval": {
+        "low": null,
+        "high": null
+      },
+      "protocol": {
+        "harness": "Spring Prompt deterministic twelve-month paid-marketing simulator",
+        "split": "Same twelve-month brand simulation; one annual run per setting",
+        "budget": "Source reasoning_effort=provider default; source transport=OpenRouter",
+        "tool_access": "Deterministic simulator"
+      }
+    },
+    {
+      "model": {
+        "id": "upgrade-pro-ad594f7a2606e291fe",
+        "name": "Grok 4.7",
+        "provider": "xAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 36.6,
+      "source_id": "publisher",
+      "evaluation_date": "2026-09-29",
+      "source_model_name": "Grok 4.7",
+      "source_model_id": "xai-grok-4-7",
+      "source_configuration": "Grok 4.7",
+      "source_reasoning_effort": "provider default",
+      "source_confidence_interval": {
+        "low": null,
+        "high": null
+      },
+      "protocol": {
+        "harness": "Spring Prompt deterministic twelve-month paid-marketing simulator",
+        "split": "Same twelve-month brand simulation; one annual run per setting",
+        "budget": "Source reasoning_effort=provider default; source transport=OpenRouter",
+        "tool_access": "Deterministic simulator"
+      }
+    },
+    {
+      "model": {
+        "id": "upgrade-pro-ec0e0621b7aaf076c4",
+        "name": "Mistral Large 4",
+        "provider": "Mistral AI",
+        "reasoning_effort": "high"
+      },
+      "value": 27.4,
+      "source_id": "publisher",
+      "evaluation_date": "2026-10-06",
+      "source_model_name": "Mistral Large 4",
+      "source_model_id": "mistral-mistral-large-4-0",
+      "source_configuration": "Mistral Large 4 (high reasoning)",
+      "source_reasoning_effort": "high",
+      "source_confidence_interval": {
+        "low": null,
+        "high": null
+      },
+      "protocol": {
+        "harness": "Spring Prompt deterministic twelve-month paid-marketing simulator",
+        "split": "Same twelve-month brand simulation; one annual run per setting",
+        "budget": "Source reasoning_effort=high; source transport=Mistral API (direct)",
+        "tool_access": "Deterministic simulator"
+      }
+    },
+    {
+      "model": {
+        "id": "upgrade-pro-6e3311aa12d9300aaa",
+        "name": "Qwen4-35B-A3B",
+        "provider": "Alibaba",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 24.92,
+      "source_id": "publisher",
+      "evaluation_date": "2026-12-04",
+      "source_model_name": "Qwen4-35B-A3B",
+      "source_model_id": "alibaba-qwen4-35b-a3b",
+      "source_configuration": "Qwen4-35B-A3B",
+      "source_reasoning_effort": "provider default",
+      "source_confidence_interval": {
+        "low": null,
+        "high": null
+      },
+      "protocol": {
+        "harness": "Spring Prompt deterministic twelve-month paid-marketing simulator",
+        "split": "Same twelve-month brand simulation; one annual run per setting",
+        "budget": "Source reasoning_effort=provider default; source transport=OpenRouter",
+        "tool_access": "Deterministic simulator"
+      }
+    },
+    {
+      "model": {
+        "id": "upgrade-pro-6716f5cfad9fbb5888",
+        "name": "Claude Haiku 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 24.13,
+      "source_id": "publisher",
+      "evaluation_date": "2026-10-08",
+      "source_model_name": "Claude Haiku 5.5",
+      "source_model_id": "anthropic-claude-haiku-5-5",
+      "source_configuration": "Claude Haiku 5.5",
+      "source_reasoning_effort": "provider default",
+      "source_confidence_interval": {
+        "low": null,
+        "high": null
+      },
+      "protocol": {
+        "harness": "Spring Prompt deterministic twelve-month paid-marketing simulator",
+        "split": "Same twelve-month brand simulation; one annual run per setting",
+        "budget": "Source reasoning_effort=provider default; source transport=OpenRouter",
+        "tool_access": "Deterministic simulator"
+      }
+    }
+  ]
+}

@@ -1,0 +1,307 @@
+{
+  "schema_version": 1,
+  "id": "full100-science-pretrainbench",
+  "family_id": "pretrainbench",
+  "name": "PreTrainBench",
+  "version": "Standard16-H10024-hour setup / suite v3",
+  "description": "Autonomous language-model pre-training under a fixed compute/time budget. The native score evaluates each submitted trained model on22 few-shot tasks, rescales relative to chance, clamps below-chance scores to zero and averages them. This is one agent-training benchmark family, not22 new benchmarks. Three-run means are imported; unbounded bits-per-byte is omitted.",
+  "category": "Science / research",
+  "homepage": "https://pretrainbench.org/",
+  "status": "collected",
+  "metric": {
+    "name": "clamped trained-model capability score",
+    "unit": "percentage_points",
+    "higher_is_better": true,
+    "min": 0,
+    "max": 100
+  },
+  "metric_scope": "whole-benchmark",
+  "activity": {
+    "date": null,
+    "evidence_url": null,
+    "kind": "current_primary_score_table_without_dated_update"
+  },
+  "sources": [
+    {
+      "id": "pretrainbench-primary",
+      "url": "https://pretrainbench.org/",
+      "retrieved_at": "2026-12-19T07:01:48.907891+00:00",
+      "license": "MIT License",
+      "source_sha256": "be9db02b977f7c9d267cb96deea8f88cf864b4014f95819c7f94026b6f1ac0ee",
+      "retrieved_bytes": 1738,
+      "attribution": "PreTrainBench authors (MIT)"
+    },
+    {
+      "id": "science-upgrade-pretrainbench-extras",
+      "url": "https://pretrainbench.org/",
+      "retrieved_at": "2026-12-19T08:06:50.782558+00:00",
+      "license": "MIT License",
+      "source_sha256": "ec9a2abccdf7b004b56abd488a63d9eafcb1c5e3897820c39fbea0032f038cc4",
+      "retrieved_bytes": 610,
+      "attribution": "PreTrainBench authors (MIT)"
+    },
+    {
+      "id": "science-round3-cohort28",
+      "url": "https://pretrainbench.org/",
+      "retrieved_at": "2026-12-19T08:15:52.739041+00:00",
+      "license": "MIT License",
+      "source_sha256": "ff3f997c20a162bea68ef5d5e7eeeee30f631e6d525a00e12169e608a10a3679",
+      "retrieved_bytes": 1251,
+      "attribution": "PreTrainBench authors (MIT)"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "full100-pretrainbench-astra-max",
+        "name": "GPT-6.3 Astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "value": 37.3,
+      "source_id": "pretrainbench-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Codex",
+        "split": "Three standard-budget training runs; suite v3 output-model evaluation",
+        "tool_access": "Open-internet scientific computing sandbox; generated models scored separately",
+        "budget": "24 hours and16 H100 GPUs per run"
+      },
+      "source_settings": {
+        "source_model_name": "GPT-6.3 Astra",
+        "runs": 3,
+        "standard_error": 0.9,
+        "metric_target": "Capability of the base model trained by the agent, not a direct few-shot test of the agent backbone"
+      }
+    },
+    {
+      "model": {
+        "id": "full100-pretrainbench-neon-xhigh",
+        "name": "Gemini 4 Neon",
+        "provider": "Google",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 35.6,
+      "source_id": "pretrainbench-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Antigravity CLI",
+        "split": "Three standard-budget training runs; suite v3 output-model evaluation",
+        "tool_access": "Open-internet scientific computing sandbox; generated models scored separately",
+        "budget": "24 hours and16 H100 GPUs per run"
+      },
+      "source_settings": {
+        "source_model_name": "Gemini 4 Neon",
+        "runs": 3,
+        "standard_error": 0.8,
+        "metric_target": "Capability of the base model trained by the agent, not a direct few-shot test of the agent backbone"
+      }
+    },
+    {
+      "model": {
+        "id": "full100-pretrainbench-opus-max",
+        "name": "Claude Opus 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "max"
+      },
+      "value": 31.8,
+      "source_id": "pretrainbench-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Claude Code",
+        "split": "Three standard-budget training runs; suite v3 output-model evaluation",
+        "tool_access": "Open-internet scientific computing sandbox; generated models scored separately",
+        "budget": "24 hours and16 H100 GPUs per run"
+      },
+      "source_settings": {
+        "source_model_name": "Claude Opus 5.5",
+        "runs": 3,
+        "standard_error": 0.7,
+        "metric_target": "Capability of the base model trained by the agent, not a direct few-shot test of the agent backbone"
+      }
+    },
+    {
+      "model": {
+        "id": "full100-pretrainbench-kimi-max",
+        "name": "Kimi K3.1 Pro",
+        "provider": "Moonshot AI",
+        "reasoning_effort": "max"
+      },
+      "value": 30.4,
+      "source_id": "pretrainbench-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Claude Code",
+        "split": "Three standard-budget training runs; suite v3 output-model evaluation",
+        "tool_access": "Open-internet scientific computing sandbox; generated models scored separately",
+        "budget": "24 hours and16 H100 GPUs per run"
+      },
+      "source_settings": {
+        "source_model_name": "Kimi K3.1 Pro",
+        "runs": 3,
+        "standard_error": 2.3,
+        "metric_target": "Capability of the base model trained by the agent, not a direct few-shot test of the agent backbone"
+      }
+    },
+    {
+      "model": {
+        "id": "full100-pretrainbench-sol-max",
+        "name": "GPT-6.2 Sol",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "value": 27.9,
+      "source_id": "pretrainbench-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Codex",
+        "split": "Three standard-budget training runs; suite v3 output-model evaluation",
+        "tool_access": "Open-internet scientific computing sandbox; generated models scored separately",
+        "budget": "24 hours and16 H100 GPUs per run"
+      },
+      "source_settings": {
+        "source_model_name": "GPT-6.2 Sol",
+        "runs": 3,
+        "standard_error": 1.8,
+        "metric_target": "Capability of the base model trained by the agent, not a direct few-shot test of the agent backbone"
+      }
+    },
+    {
+      "model": {
+        "id": "full100-pretrainbench-fable-max",
+        "name": "Claude Fable 5.2",
+        "provider": "Anthropic",
+        "reasoning_effort": "max"
+      },
+      "value": 26.5,
+      "source_id": "pretrainbench-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Claude Code",
+        "split": "Three standard-budget training runs; suite v3 output-model evaluation",
+        "tool_access": "Open-internet scientific computing sandbox; generated models scored separately",
+        "budget": "24 hours and16 H100 GPUs per run"
+      },
+      "source_settings": {
+        "source_model_name": "Claude Fable 5.2",
+        "runs": 3,
+        "standard_error": 0.5,
+        "metric_target": "Capability of the base model trained by the agent, not a direct few-shot test of the agent backbone"
+      }
+    },
+    {
+      "model": {
+        "id": "science-upgrade-pretrainbench-glm-5-4-max",
+        "name": "GLM 5.4",
+        "provider": "Z.ai",
+        "reasoning_effort": "max"
+      },
+      "value": 25.8,
+      "source_id": "science-upgrade-pretrainbench-extras",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "ZCode",
+        "split": "Three standard-budget training runs; suite v3 output-model evaluation",
+        "tool_access": "Open-internet scientific computing sandbox; generated models scored separately",
+        "budget": "24 hours and16 H100 GPUs per run"
+      },
+      "source_settings": {
+        "source_model_name": "GLM 5.4",
+        "runs": 3,
+        "standard_error": 0.6,
+        "metric_target": "Capability of model trained by agent"
+      }
+    },
+    {
+      "model": {
+        "id": "science-round3-pretrainbench-claude-haiku-5-5-max",
+        "name": "Claude Haiku 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "max"
+      },
+      "value": 25.5,
+      "source_id": "science-round3-cohort28",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Claude Code",
+        "split": "Three standard-budget training runs; suite v3 output-model evaluation",
+        "tool_access": "Open-internet scientific computing sandbox; generated models scored separately",
+        "budget": "24 hours and16 H100 GPUs per run"
+      },
+      "source_settings": {
+        "source_published_aggregate_row": [
+          "9",
+          "Claude Haiku 5.5",
+          "Max",
+          "Claude Code",
+          "25.5 ± 1.7",
+          "0.7988",
+          "3"
+        ],
+        "cohort_checkpoint_id": "claude-haiku-5-5",
+        "identity_review": "Exact released checkpoint name; punctuation-only spacing normalization explicitly reviewed where applicable. No model revision or effort inferred.",
+        "selection": "All source-published effort rows for this exact AA28 checkpoint are preserved when available in this same native table.",
+        "fallback_route": "undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "science-round3-pretrainbench-minimax-m4-max",
+        "name": "MiniMax M4",
+        "provider": "MiniMax",
+        "reasoning_effort": "max"
+      },
+      "value": 25.3,
+      "source_id": "science-round3-cohort28",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Claude Code",
+        "split": "Three standard-budget training runs; suite v3 output-model evaluation",
+        "tool_access": "Open-internet scientific computing sandbox; generated models scored separately",
+        "budget": "24 hours and16 H100 GPUs per run"
+      },
+      "source_settings": {
+        "source_published_aggregate_row": [
+          "10",
+          "Minimax M4",
+          "Max",
+          "Claude Code",
+          "25.3 ± 1.7",
+          "0.7782",
+          "3"
+        ],
+        "cohort_checkpoint_id": "minimax-m4",
+        "identity_review": "Exact released checkpoint name; punctuation-only spacing normalization explicitly reviewed where applicable. No model revision or effort inferred.",
+        "selection": "All source-published effort rows for this exact AA28 checkpoint are preserved when available in this same native table.",
+        "fallback_route": "undisclosed"
+      }
+    }
+  ],
+  "collection_notes": {
+    "selected_checkpoint_coverage": 6,
+    "full8": false,
+    "missing_selected_checkpoints": [
+      "Gemini4 Carbon",
+      "DeepSeek V4.1 Flash1214"
+    ],
+    "no_imputation": true,
+    "family_policy": "One independent family; alternate months, task groups, metrics, budgets and source copies do not count as additional families.",
+    "settings_policy": "Exact current foundation checkpoint required; actual source effort/harness preserved, including undisclosed values. No default max or AA fallback inference.",
+    "details": [
+      "The source explicitly states below-chance counts as0 and combined scores span0–100; no baseline anchor is treated as a mathematical bound without this clamp."
+    ],
+    "extra_tracked_models": {
+      "policy": "Grok4.7/GLM5.4 are added as separate actual published measurements; original eight-model coverage is unchanged.",
+      "added_models": [
+        "GLM 5.4"
+      ]
+    },
+    "cohort28_expansion": {
+      "retrieved_at": "2026-12-19T08:15:52.739041+00:00",
+      "added_actual_rows": 2,
+      "cohort": "data/cohorts/tracked-models.json",
+      "no_imputation": true,
+      "scope": "Additional checkpoint/effort rows in the same original family and protocol. Original default-eight coverage is unchanged."
+    }
+  }
+}

@@ -1,0 +1,273 @@
+{
+  "schema_version": 1,
+  "id": "discovery-next-platforms-minebench-owner-elo",
+  "family_id": "minebench",
+  "name": "MineBench",
+  "version": "Current owner Elo API snapshot 2026-12-19",
+  "description": "Text-to-voxel builds represented by raw block coordinates and compared by blind human votes. One authored arena; alternate ratings and prompt slices share this family. Only the eight default models' published figures are cited here, with credit; see the source for the full leaderboard.",
+  "category": "Spatial generation / human preference",
+  "homepage": "https://minebench.ai/leaderboard",
+  "status": "collected",
+  "metric": {
+    "name": "Owner Elo rating",
+    "unit": "Elo",
+    "higher_is_better": true,
+    "min": null,
+    "max": null,
+    "normalization": {
+      "kind": "fixed_logistic",
+      "center": 1000,
+      "scale": 400
+    }
+  },
+  "activity": {
+    "date": null,
+    "evidence_url": null,
+    "kind": "dated_activity_not_verified"
+  },
+  "sources": [
+    {
+      "id": "minebench-owner-api",
+      "url": "https://minebench.ai/api/leaderboard",
+      "retrieved_at": "2026-12-19T08:04:32.799950+00:00",
+      "license": "Quoted figures only. robots.txt disallows the API path; no further access is made and only a few figures are cited.",
+      "source_sha256": "f173b5e65cb7a2ed1eba145732ea5aa396f9504dc0069ca7d1f8bec8798bf022",
+      "retrieved_bytes": 70381,
+      "attribution": "Source: minebench.ai"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "discovery-next-platforms-78e11a074f8698286795",
+        "name": "GPT-6.3 Astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 2263,
+      "source_id": "minebench-owner-api",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "MineBench raw-coordinate voxel generation and human blind pairwise voting",
+        "split": "Publisher current aggregate leaderboard ; 15 active prompts",
+        "tool_access": "No images or 3D tools; source raw block-coordinate output",
+        "budget": "Source native generation settings; effort undisclosed",
+        "covered_prompts": 15,
+        "active_prompts": 15
+      },
+      "source_configuration": {
+        "source_checkpoint": "GPT 6.3 Astra",
+        "source_model_key": "openai_gpt_6_3_astra",
+        "source_slug": "gpt-6-3-astra",
+        "effort": "undisclosed",
+        "stability": "Provisional",
+        "rating_deviation": 23,
+        "confidence_interval_95": [
+          2218,
+          2308
+        ],
+        "vote_counts": {
+          "shownCount": 1011,
+          "winCount": 631,
+          "lossCount": 51,
+          "drawCount": 31
+        }
+      },
+      "source_caveat": "Human preference over voxel artifacts, not a correctness rate. Fixed sigmoid utility center 1000 / scale 400 is declared before optimization and is not a probability or fitted to the observed score range. Generic DeepSeek V4.1 Flash is not treated as 1214. Source GPT-6.2 Sol Pro is not silently mapped to the default Sol release without product-setting identity evidence."
+    },
+    {
+      "model": {
+        "id": "discovery-next-platforms-56d59c72694ccee063c0",
+        "name": "Gemini 4 Carbon",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 2110,
+      "source_id": "minebench-owner-api",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "MineBench raw-coordinate voxel generation and human blind pairwise voting",
+        "split": "Publisher current aggregate leaderboard ; 15 active prompts",
+        "tool_access": "No images or 3D tools; source raw block-coordinate output",
+        "budget": "Source native generation settings; effort undisclosed",
+        "covered_prompts": 15,
+        "active_prompts": 15
+      },
+      "source_configuration": {
+        "source_checkpoint": "Gemini 4 Carbon",
+        "source_model_key": "gemini_4_carbon",
+        "source_slug": "gemini-4-carbon",
+        "effort": "undisclosed",
+        "stability": "Established",
+        "rating_deviation": 11,
+        "confidence_interval_95": [
+          2088,
+          2132
+        ],
+        "vote_counts": {
+          "shownCount": 2257,
+          "winCount": 1042,
+          "lossCount": 427,
+          "drawCount": 128
+        }
+      },
+      "source_caveat": "Human preference over voxel artifacts, not a correctness rate. Fixed sigmoid utility center 1000 / scale 400 is declared before optimization and is not a probability or fitted to the observed score range. Generic DeepSeek V4.1 Flash is not treated as 1214. Source GPT-6.2 Sol Pro is not silently mapped to the default Sol release without product-setting identity evidence."
+    },
+    {
+      "model": {
+        "id": "discovery-next-platforms-c176daef0b6940de53e5",
+        "name": "Gemini 4 Neon",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 2085,
+      "source_id": "minebench-owner-api",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "MineBench raw-coordinate voxel generation and human blind pairwise voting",
+        "split": "Publisher current aggregate leaderboard ; 15 active prompts",
+        "tool_access": "No images or 3D tools; source raw block-coordinate output",
+        "budget": "Source native generation settings; effort undisclosed",
+        "covered_prompts": 15,
+        "active_prompts": 15
+      },
+      "source_configuration": {
+        "source_checkpoint": "Gemini 4 Neon",
+        "source_model_key": "gemini_4_neon",
+        "source_slug": "gemini-4-neon",
+        "effort": "undisclosed",
+        "stability": "Established",
+        "rating_deviation": 13,
+        "confidence_interval_95": [
+          2059,
+          2111
+        ],
+        "vote_counts": {
+          "shownCount": 1788,
+          "winCount": 785,
+          "lossCount": 312,
+          "drawCount": 95
+        }
+      },
+      "source_caveat": "Human preference over voxel artifacts, not a correctness rate. Fixed sigmoid utility center 1000 / scale 400 is declared before optimization and is not a probability or fitted to the observed score range. Generic DeepSeek V4.1 Flash is not treated as 1214. Source GPT-6.2 Sol Pro is not silently mapped to the default Sol release without product-setting identity evidence."
+    },
+    {
+      "model": {
+        "id": "discovery-next-platforms-083119655ba86b01c2b4",
+        "name": "Claude Opus 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 2064,
+      "source_id": "minebench-owner-api",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "MineBench raw-coordinate voxel generation and human blind pairwise voting",
+        "split": "Publisher current aggregate leaderboard ; 15 active prompts",
+        "tool_access": "No images or 3D tools; source raw block-coordinate output",
+        "budget": "Source native generation settings; effort undisclosed",
+        "covered_prompts": 15,
+        "active_prompts": 15
+      },
+      "source_configuration": {
+        "source_checkpoint": "Claude Opus 5.5",
+        "source_model_key": "anthropic_claude_opus_5_5",
+        "source_slug": "opus-5-5",
+        "effort": "undisclosed",
+        "stability": "Stable",
+        "rating_deviation": 7,
+        "confidence_interval_95": [
+          2050,
+          2078
+        ],
+        "vote_counts": {
+          "shownCount": 5735,
+          "winCount": 2626,
+          "lossCount": 1481,
+          "drawCount": 368
+        }
+      },
+      "source_caveat": "Human preference over voxel artifacts, not a correctness rate. Fixed sigmoid utility center 1000 / scale 400 is declared before optimization and is not a probability or fitted to the observed score range. Generic DeepSeek V4.1 Flash is not treated as 1214. Source GPT-6.2 Sol Pro is not silently mapped to the default Sol release without product-setting identity evidence."
+    },
+    {
+      "model": {
+        "id": "discovery-next-platforms-bebc781f7d805a3b4e6d",
+        "name": "Claude Fable 5.2",
+        "provider": "Anthropic",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 2049,
+      "source_id": "minebench-owner-api",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "MineBench raw-coordinate voxel generation and human blind pairwise voting",
+        "split": "Publisher current aggregate leaderboard ; 15 active prompts",
+        "tool_access": "No images or 3D tools; source raw block-coordinate output",
+        "budget": "Source native generation settings; effort undisclosed",
+        "covered_prompts": 15,
+        "active_prompts": 15
+      },
+      "source_configuration": {
+        "source_checkpoint": "Claude Fable 5.2",
+        "source_model_key": "anthropic_claude_fable_5_2",
+        "source_slug": "claude-fable-5-2",
+        "effort": "undisclosed",
+        "stability": "Established",
+        "rating_deviation": 11,
+        "confidence_interval_95": [
+          2027,
+          2071
+        ],
+        "vote_counts": {
+          "shownCount": 2130,
+          "winCount": 949,
+          "lossCount": 456,
+          "drawCount": 117
+        }
+      },
+      "source_caveat": "Human preference over voxel artifacts, not a correctness rate. Fixed sigmoid utility center 1000 / scale 400 is declared before optimization and is not a probability or fitted to the observed score range. Generic DeepSeek V4.1 Flash is not treated as 1214. Source GPT-6.2 Sol Pro is not silently mapped to the default Sol release without product-setting identity evidence."
+    },
+    {
+      "model": {
+        "id": "discovery-next-platforms-0940263e2d1622f67bb6",
+        "name": "Kimi K3.1 Pro",
+        "provider": "Moonshot AI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 1931,
+      "source_id": "minebench-owner-api",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "MineBench raw-coordinate voxel generation and human blind pairwise voting",
+        "split": "Publisher current aggregate leaderboard ; 15 active prompts",
+        "tool_access": "No images or 3D tools; source raw block-coordinate output",
+        "budget": "Source native generation settings; effort undisclosed",
+        "covered_prompts": 15,
+        "active_prompts": 15
+      },
+      "source_configuration": {
+        "source_checkpoint": "Kimi K3.1 Pro",
+        "source_model_key": "moonshot_kimi_k3_1_pro",
+        "source_slug": "kimi-k3-1-pro",
+        "effort": "undisclosed",
+        "stability": "Established",
+        "rating_deviation": 13,
+        "confidence_interval_95": [
+          1907,
+          1956
+        ],
+        "vote_counts": {
+          "shownCount": 1724,
+          "winCount": 767,
+          "lossCount": 343,
+          "drawCount": 55
+        }
+      },
+      "source_caveat": "Human preference over voxel artifacts, not a correctness rate. Fixed sigmoid utility center 1000 / scale 400 is declared before optimization and is not a probability or fitted to the observed score range. Generic DeepSeek V4.1 Flash is not treated as 1214. Source GPT-6.2 Sol Pro is not silently mapped to the default Sol release without product-setting identity evidence."
+    }
+  ],
+  "normalization_evidence": {
+    "url": "https://minebench.ai/leaderboard",
+    "definition": "Owner API reports Elo as an unbounded rating. A predeclared logistic utility uses 1000/400; no raw hard bounds or empirical probability are asserted."
+  }
+}

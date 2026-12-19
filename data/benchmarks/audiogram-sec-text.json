@@ -1,0 +1,326 @@
+{
+  "schema_version": 1,
+  "id": "audiogram-sec-text",
+  "family_id": "audiogram",
+  "name": "AudioGram sound event classification",
+  "version": "2026-12-19 published score snapshot",
+  "description": "One directly reported AudioGram component metric fromTable2: class-average soundeventclassification recall through text-encoded spectrograms. This is not an invented aggregate across12tasks; all AudioGram components share onefamily. UnspecifiedDeepSeek checkpoint is not1214.",
+  "category": "Multimodal and general reasoning",
+  "homepage": "https://arxiv.org/html/2612.22854v1",
+  "status": "collected",
+  "metric": {
+    "name": "Sound event classification recall",
+    "unit": "percent",
+    "higher_is_better": true,
+    "min": 0,
+    "max": 100
+  },
+  "activity": {
+    "date": "2026-12-14",
+    "evidence_url": "https://arxiv.org/html/2612.22854v1",
+    "kind": "Explicit dated primary score/paper record"
+  },
+  "sources": [
+    {
+      "id": "primary",
+      "url": "https://arxiv.org/html/2612.22854v1",
+      "retrieved_at": "2026-12-19T07:00:47.344915+00:00",
+      "license": "CC BY-NC-SA4.0 (paper)",
+      "source_sha256": "3074c5d247e330f8b6e9001aee304cc24ed70451679cf847cd683cd82645b90f",
+      "snapshot_kind": "Metadata-only Table2 extraction; original paper hash retained.",
+      "retrieved_bytes": 2119,
+      "attribution": "arxiv.org, licensed CC BY-NC-SA 4.0"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "audiogram-20f965fd7130",
+        "name": "GPT 6.3 Astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 94.0,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "AudioGram text-only numerical spectrogram protocol",
+        "split": "SEC subset;Table2; published class-average recall",
+        "tool_access": "Published source-native tools",
+        "budget": "Globalhigh effort where supported; maximum65536tokens; per-model applicability undisclosed"
+      },
+      "source_model_id": "GPT 6.3 Astra"
+    },
+    {
+      "model": {
+        "id": "audiogram-c892d01fa89e",
+        "name": "GPT 6.2 Astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 88.0,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "AudioGram text-only numerical spectrogram protocol",
+        "split": "SEC subset;Table2; published class-average recall",
+        "tool_access": "Published source-native tools",
+        "budget": "Globalhigh effort where supported; maximum65536tokens; per-model applicability undisclosed"
+      },
+      "source_model_id": "GPT 6.2 Astra"
+    },
+    {
+      "model": {
+        "id": "audiogram-a001abe073a4",
+        "name": "GPT 6.2 Sol",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 75.0,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "AudioGram text-only numerical spectrogram protocol",
+        "split": "SEC subset;Table2; published class-average recall",
+        "tool_access": "Published source-native tools",
+        "budget": "Globalhigh effort where supported; maximum65536tokens; per-model applicability undisclosed"
+      },
+      "source_model_id": "GPT 6.2 Sol"
+    },
+    {
+      "model": {
+        "id": "audiogram-ca27afea9fae",
+        "name": "GPT 6.1 Terra",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 66.83,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "AudioGram text-only numerical spectrogram protocol",
+        "split": "SEC subset;Table2; published class-average recall",
+        "tool_access": "Published source-native tools",
+        "budget": "Globalhigh effort where supported; maximum65536tokens; per-model applicability undisclosed"
+      },
+      "source_model_id": "GPT 6.1 Terra"
+    },
+    {
+      "model": {
+        "id": "audiogram-8853812637fd",
+        "name": "GPT 6 Luna",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 33.67,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "AudioGram text-only numerical spectrogram protocol",
+        "split": "SEC subset;Table2; published class-average recall",
+        "tool_access": "Published source-native tools",
+        "budget": "Globalhigh effort where supported; maximum65536tokens; per-model applicability undisclosed"
+      },
+      "source_model_id": "GPT 6 Luna"
+    },
+    {
+      "model": {
+        "id": "audiogram-9243bbfe2cfe",
+        "name": "Claude Opus 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 67.83,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "AudioGram text-only numerical spectrogram protocol",
+        "split": "SEC subset;Table2; published class-average recall",
+        "tool_access": "Published source-native tools",
+        "budget": "Globalhigh effort where supported; maximum65536tokens; per-model applicability undisclosed"
+      },
+      "source_model_id": "Claude Opus 5.5"
+    },
+    {
+      "model": {
+        "id": "audiogram-21d97601528d",
+        "name": "Claude Sonnet 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 11.67,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "AudioGram text-only numerical spectrogram protocol",
+        "split": "SEC subset;Table2; published class-average recall",
+        "tool_access": "Published source-native tools",
+        "budget": "Globalhigh effort where supported; maximum65536tokens; per-model applicability undisclosed"
+      },
+      "source_model_id": "Claude Sonnet 5.5"
+    },
+    {
+      "model": {
+        "id": "audiogram-011da203aeec",
+        "name": "Claude Haiku 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 34.33,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "AudioGram text-only numerical spectrogram protocol",
+        "split": "SEC subset;Table2; published class-average recall",
+        "tool_access": "Published source-native tools",
+        "budget": "Globalhigh effort where supported; maximum65536tokens; per-model applicability undisclosed"
+      },
+      "source_model_id": "Claude Haiku 5.5"
+    },
+    {
+      "model": {
+        "id": "audiogram-95fb049b4f5c",
+        "name": "Gemini 4 Neon",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 89.0,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "AudioGram text-only numerical spectrogram protocol",
+        "split": "SEC subset;Table2; published class-average recall",
+        "tool_access": "Published source-native tools",
+        "budget": "Globalhigh effort where supported; maximum65536tokens; per-model applicability undisclosed"
+      },
+      "source_model_id": "Gemini 4 Neon"
+    },
+    {
+      "model": {
+        "id": "audiogram-426e221eec2b",
+        "name": "Gemini 4 Carbon",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 84.33,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "AudioGram text-only numerical spectrogram protocol",
+        "split": "SEC subset;Table2; published class-average recall",
+        "tool_access": "Published source-native tools",
+        "budget": "Globalhigh effort where supported; maximum65536tokens; per-model applicability undisclosed"
+      },
+      "source_model_id": "Gemini 4 Carbon"
+    },
+    {
+      "model": {
+        "id": "audiogram-f41a0e3c0ada",
+        "name": "Gemini 4 Hydrogen",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 80.83,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "AudioGram text-only numerical spectrogram protocol",
+        "split": "SEC subset;Table2; published class-average recall",
+        "tool_access": "Published source-native tools",
+        "budget": "Globalhigh effort where supported; maximum65536tokens; per-model applicability undisclosed"
+      },
+      "source_model_id": "Gemini 4 Hydrogen"
+    },
+    {
+      "model": {
+        "id": "audiogram-4ce5ae171975",
+        "name": "Gemini 4 Argon",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 86.83,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "AudioGram text-only numerical spectrogram protocol",
+        "split": "SEC subset;Table2; published class-average recall",
+        "tool_access": "Published source-native tools",
+        "budget": "Globalhigh effort where supported; maximum65536tokens; per-model applicability undisclosed"
+      },
+      "source_model_id": "Gemini 4 Argon"
+    },
+    {
+      "model": {
+        "id": "audiogram-0848fce822d5",
+        "name": "Grok 4.7",
+        "provider": "xAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 55.83,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "AudioGram text-only numerical spectrogram protocol",
+        "split": "SEC subset;Table2; published class-average recall",
+        "tool_access": "Published source-native tools",
+        "budget": "Globalhigh effort where supported; maximum65536tokens; per-model applicability undisclosed"
+      },
+      "source_model_id": "Grok 4.7"
+    },
+    {
+      "model": {
+        "id": "audiogram-88e66f18a737",
+        "name": "GLM 5.4",
+        "provider": "Z.ai",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 43.33,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "AudioGram text-only numerical spectrogram protocol",
+        "split": "SEC subset;Table2; published class-average recall",
+        "tool_access": "Published source-native tools",
+        "budget": "Globalhigh effort where supported; maximum65536tokens; per-model applicability undisclosed"
+      },
+      "source_model_id": "GLM 5.4"
+    },
+    {
+      "model": {
+        "id": "audiogram-d8001f6b5d10",
+        "name": "Qwen4 Max",
+        "provider": "Alibaba",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 67.0,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "AudioGram text-only numerical spectrogram protocol",
+        "split": "SEC subset;Table2; published class-average recall",
+        "tool_access": "Published source-native tools",
+        "budget": "Globalhigh effort where supported; maximum65536tokens; per-model applicability undisclosed"
+      },
+      "source_model_id": "Qwen4 Max"
+    },
+    {
+      "model": {
+        "id": "audiogram-a94250b15485",
+        "name": "Kimi K3.1 Pro",
+        "provider": "Moonshot AI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 52.17,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "AudioGram text-only numerical spectrogram protocol",
+        "split": "SEC subset;Table2; published class-average recall",
+        "tool_access": "Published source-native tools",
+        "budget": "Globalhigh effort where supported; maximum65536tokens; per-model applicability undisclosed"
+      },
+      "source_model_id": "Kimi K3.1 Pro"
+    }
+  ],
+  "excluded_ambiguous_source_names": []
+}

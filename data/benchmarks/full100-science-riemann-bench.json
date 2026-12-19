@@ -1,0 +1,343 @@
+{
+  "schema_version": 1,
+  "id": "full100-science-riemann-bench",
+  "family_id": "riemann-bench",
+  "name": "Riemann-bench",
+  "version": "Current primary leaderboard / retrievedDecember2026",
+  "description": "Advanced research-level mathematics, sourced from expert mathematicians. This imports the current published percentage score with actual model reasoning settings. Only the first main benchmark graph is used. The same page embeds many unrelated benchmark tables; those rows are excluded. Explicit DeepSeek1214 is required; older1017 is never substituted.",
+  "category": "Mathematics",
+  "homepage": "https://surgehq.ai/benchmarks/riemann-bench",
+  "status": "collected",
+  "metric": {
+    "name": "published research-mathematics score",
+    "unit": "percentage_points",
+    "higher_is_better": true,
+    "min": 0,
+    "max": 100
+  },
+  "metric_scope": "whole-benchmark",
+  "activity": {
+    "date": null,
+    "evidence_url": null,
+    "kind": "current_primary_score_table_without_dated_update"
+  },
+  "sources": [
+    {
+      "id": "riemann-bench-primary",
+      "url": "https://surgehq.ai/benchmarks/riemann-bench",
+      "retrieved_at": "2026-12-19T07:04:59.962535+00:00",
+      "license": "unknown; published aggregate scores, Surge AI attribution retained; no task content",
+      "source_sha256": "720b6632c07275e18abf0d4b4df8b1e346d0423b17ed77c74b363507467296d8",
+      "retrieved_bytes": 1785,
+      "attribution": "Source: surgehq.ai"
+    },
+    {
+      "id": "science-upgrade-riemann-bench-extras",
+      "url": "https://surgehq.ai/benchmarks/riemann-bench",
+      "retrieved_at": "2026-12-19T08:06:50.782558+00:00",
+      "license": "unknown; published aggregate scores, Surge AI attribution retained; no task content",
+      "source_sha256": "568903c23f27227d7005e9d7d14239bc14fa28b5c997d05b4f14d796fc2a8bf9",
+      "retrieved_bytes": 585,
+      "attribution": "Source: surgehq.ai"
+    },
+    {
+      "id": "science-round3-cohort28",
+      "url": "https://surgehq.ai/benchmarks/riemann-bench",
+      "retrieved_at": "2026-12-19T08:15:52.739041+00:00",
+      "license": "unknown; published aggregate scores, Surge AI attribution retained; no task content",
+      "source_sha256": "472387f88857607b7ce67cef5be8c087c496254795e335b80836a8d0fad51255",
+      "retrieved_bytes": 1522,
+      "attribution": "Source: surgehq.ai"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "full100-riemann-bench-neon-high",
+        "name": "Gemini 4 Neon",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "value": 87.2,
+      "source_id": "riemann-bench-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Surge AI agent evaluation; specific harness undisclosed in aggregate board",
+        "split": "Full current advanced research-mathematics evaluation; task count undisclosed in aggregate board",
+        "tool_access": "Source-native protocol; benchmark task files and traces not collected",
+        "budget": "undisclosed"
+      },
+      "source_settings": {
+        "source_model_name": "Gemini 4 Neon",
+        "source_display_effort": "High reasoning",
+        "thinking_mode": "undisclosed",
+        "source_graph_row": "Gemini 4 Neon (High reasoning) 87.2 %",
+        "fallback_route": "undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "full100-riemann-bench-sol-max",
+        "name": "GPT-6.2 Sol",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "value": 84.0,
+      "source_id": "riemann-bench-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Surge AI agent evaluation; specific harness undisclosed in aggregate board",
+        "split": "Full current advanced research-mathematics evaluation; task count undisclosed in aggregate board",
+        "tool_access": "Source-native protocol; benchmark task files and traces not collected",
+        "budget": "undisclosed"
+      },
+      "source_settings": {
+        "source_model_name": "GPT 6.2 Sol",
+        "source_display_effort": "Max reasoning",
+        "thinking_mode": "undisclosed",
+        "source_graph_row": "GPT 6.2 Sol (Max reasoning) 84 %",
+        "fallback_route": "undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "full100-riemann-bench-fable-max",
+        "name": "Claude Fable 5.2",
+        "provider": "Anthropic",
+        "reasoning_effort": "max"
+      },
+      "value": 83.2,
+      "source_id": "riemann-bench-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Surge AI agent evaluation; specific harness undisclosed in aggregate board",
+        "split": "Full current advanced research-mathematics evaluation; task count undisclosed in aggregate board",
+        "tool_access": "Source-native protocol; benchmark task files and traces not collected",
+        "budget": "undisclosed"
+      },
+      "source_settings": {
+        "source_model_name": "Claude Fable 5.2",
+        "source_display_effort": "Adaptive/Max",
+        "thinking_mode": "adaptive",
+        "source_graph_row": "Claude Fable 5.2 (Adaptive/Max) 83.2 %",
+        "fallback_route": "undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "full100-riemann-bench-astra-max",
+        "name": "GPT-6.3 Astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "value": 80.0,
+      "source_id": "riemann-bench-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Surge AI agent evaluation; specific harness undisclosed in aggregate board",
+        "split": "Full current advanced research-mathematics evaluation; task count undisclosed in aggregate board",
+        "tool_access": "Source-native protocol; benchmark task files and traces not collected",
+        "budget": "undisclosed"
+      },
+      "source_settings": {
+        "source_model_name": "GPT 6.3 Astra",
+        "source_display_effort": "Max reasoning",
+        "thinking_mode": "undisclosed",
+        "source_graph_row": "GPT 6.3 Astra (Max reasoning) 80 %",
+        "fallback_route": "undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "full100-riemann-bench-carbon-high",
+        "name": "Gemini 4 Carbon",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "value": 80.0,
+      "source_id": "riemann-bench-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Surge AI agent evaluation; specific harness undisclosed in aggregate board",
+        "split": "Full current advanced research-mathematics evaluation; task count undisclosed in aggregate board",
+        "tool_access": "Source-native protocol; benchmark task files and traces not collected",
+        "budget": "undisclosed"
+      },
+      "source_settings": {
+        "source_model_name": "Gemini 4 Carbon",
+        "source_display_effort": "High reasoning",
+        "thinking_mode": "undisclosed",
+        "source_graph_row": "Gemini 4 Carbon (High reasoning) 80 %",
+        "fallback_route": "undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "full100-riemann-bench-opus-max",
+        "name": "Claude Opus 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "max"
+      },
+      "value": 80.0,
+      "source_id": "riemann-bench-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Surge AI agent evaluation; specific harness undisclosed in aggregate board",
+        "split": "Full current advanced research-mathematics evaluation; task count undisclosed in aggregate board",
+        "tool_access": "Source-native protocol; benchmark task files and traces not collected",
+        "budget": "undisclosed"
+      },
+      "source_settings": {
+        "source_model_name": "Claude Opus 5.5",
+        "source_display_effort": "Adaptive/Max",
+        "thinking_mode": "adaptive",
+        "source_graph_row": "Claude Opus 5.5 (Adaptive/Max) 80 %",
+        "fallback_route": "undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "full100-riemann-bench-kimi-max",
+        "name": "Kimi K3.1 Pro",
+        "provider": "Moonshot AI",
+        "reasoning_effort": "max"
+      },
+      "value": 60.8,
+      "source_id": "riemann-bench-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Surge AI agent evaluation; specific harness undisclosed in aggregate board",
+        "split": "Full current advanced research-mathematics evaluation; task count undisclosed in aggregate board",
+        "tool_access": "Source-native protocol; benchmark task files and traces not collected",
+        "budget": "undisclosed"
+      },
+      "source_settings": {
+        "source_model_name": "Kimi K3.1 Pro",
+        "source_display_effort": "Max reasoning",
+        "thinking_mode": "undisclosed",
+        "source_graph_row": "Kimi K3.1 Pro (Max reasoning) 60.8 %",
+        "fallback_route": "undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "science-upgrade-riemann-bench-grok-4-7-xhigh",
+        "name": "Grok 4.7",
+        "provider": "xAI",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 57.6,
+      "source_id": "science-upgrade-riemann-bench-extras",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Surge AI agent evaluation; specific harness undisclosed in aggregate board",
+        "split": "Full current advanced research-mathematics evaluation; task count undisclosed in aggregate board",
+        "tool_access": "Source-native protocol; benchmark task files and traces not collected",
+        "budget": "undisclosed"
+      },
+      "source_settings": {
+        "source_graph_row": "Grok 4.7 (xHigh reasoning) 57.6 %",
+        "source_display_effort": "xHigh reasoning",
+        "fallback_route": "undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "science-upgrade-riemann-bench-glm-5-4-max",
+        "name": "GLM 5.4",
+        "provider": "Z.ai",
+        "reasoning_effort": "max"
+      },
+      "value": 21.6,
+      "source_id": "science-upgrade-riemann-bench-extras",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Surge AI agent evaluation; specific harness undisclosed in aggregate board",
+        "split": "Full current advanced research-mathematics evaluation; task count undisclosed in aggregate board",
+        "tool_access": "Source-native protocol; benchmark task files and traces not collected",
+        "budget": "undisclosed"
+      },
+      "source_settings": {
+        "source_graph_row": "GLM 5.4 (Max reasoning) 21.6 %",
+        "source_display_effort": "Max reasoning",
+        "fallback_route": "undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "science-round3-riemann-bench-claude-sonnet-5-5-max",
+        "name": "Claude Sonnet 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "max"
+      },
+      "value": 76.8,
+      "source_id": "science-round3-cohort28",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Surge AI agent evaluation; specific harness undisclosed in aggregate board",
+        "split": "Full current advanced research-mathematics evaluation; task count undisclosed in aggregate board",
+        "tool_access": "Source-native protocol; benchmark task files and traces not collected",
+        "budget": "undisclosed"
+      },
+      "source_settings": {
+        "source_published_aggregate_row": "Claude Sonnet 5.5 (Adaptive/Max) 76.8 %",
+        "cohort_checkpoint_id": "claude-sonnet-5-5",
+        "identity_review": "Exact released checkpoint name; punctuation-only spacing normalization explicitly reviewed where applicable. No model revision or effort inferred.",
+        "selection": "All source-published effort rows for this exact AA28 checkpoint are preserved when available in this same native table.",
+        "fallback_route": "undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "science-round3-riemann-bench-gemini-4-hydrogen-xhigh",
+        "name": "Gemini 4 Hydrogen",
+        "provider": "Google",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 76.0,
+      "source_id": "science-round3-cohort28",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Surge AI agent evaluation; specific harness undisclosed in aggregate board",
+        "split": "Full current advanced research-mathematics evaluation; task count undisclosed in aggregate board",
+        "tool_access": "Source-native protocol; benchmark task files and traces not collected",
+        "budget": "undisclosed"
+      },
+      "source_settings": {
+        "source_published_aggregate_row": "Gemini 4 Hydrogen (xHigh reasoning) 76 %",
+        "cohort_checkpoint_id": "gemini-4-hydrogen",
+        "identity_review": "Exact released checkpoint name; punctuation-only spacing normalization explicitly reviewed where applicable. No model revision or effort inferred.",
+        "selection": "All source-published effort rows for this exact AA28 checkpoint are preserved when available in this same native table.",
+        "fallback_route": "undisclosed"
+      }
+    }
+  ],
+  "collection_notes": {
+    "selected_checkpoint_coverage": 7,
+    "full8": false,
+    "missing_selected_checkpoints": [
+      "DeepSeek V4.1 Flash1214"
+    ],
+    "no_imputation": true,
+    "family_policy": "One independent family; alternate months, task groups, metrics, budgets and source copies do not count as additional families.",
+    "settings_policy": "Exact current foundation checkpoint required; actual source effort/harness preserved, including undisclosed values. No default max or AA fallback inference.",
+    "details": [
+      "Primary full-document hash retained in aggregate-only raw snapshot.",
+      "Source effort Adaptive/Max is represented asmax plus explicit adaptive thinking mode, not an AA fallback route."
+    ],
+    "extra_tracked_models": {
+      "policy": "Grok4.7/GLM5.4 are added as separate actual published measurements; original eight-model coverage is unchanged.",
+      "added_models": [
+        "Grok 4.7",
+        "GLM 5.4"
+      ]
+    },
+    "cohort28_expansion": {
+      "retrieved_at": "2026-12-19T08:15:52.739041+00:00",
+      "added_actual_rows": 4,
+      "cohort": "data/cohorts/tracked-models.json",
+      "no_imputation": true,
+      "scope": "Additional checkpoint/effort rows in the same original family and protocol. Original default-eight coverage is unchanged."
+    }
+  }
+}

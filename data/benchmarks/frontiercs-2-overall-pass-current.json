@@ -1,0 +1,468 @@
+{
+  "schema_version": 1,
+  "id": "frontiercs-2-overall-pass-current",
+  "family_id": "frontiercs",
+  "name": "FrontierCS2",
+  "version": "Live official board updated2026-12-16",
+  "description": "Overall share of research-code tasks beating the reference on every required metric and hidden workload.",
+  "category": "Coding / agents",
+  "homepage": "https://frontier-cs.org/assets/js/fcs2-data.js?v=1797411728",
+  "status": "collected",
+  "metric": {
+    "name": "task_pass_rate",
+    "unit": "percent",
+    "higher_is_better": true,
+    "min": 0,
+    "max": 100
+  },
+  "activity": {
+    "date": "2026-12-16",
+    "evidence_url": "https://frontier-cs.org/assets/js/fcs2-data.js?v=1797411728",
+    "kind": "official_publication_or_update"
+  },
+  "sources": [
+    {
+      "id": "frontiercs-2-overall-pass-current-primary",
+      "url": "https://frontier-cs.org/assets/js/fcs2-data.js?v=1797411728",
+      "retrieved_at": "2026-12-19T05:57:17.580300+00:00",
+      "license": "MIT License (site); CC BY 4.0 (FrontierCS-2 repository)",
+      "source_sha256": "71f2d4b2b1f1d5ceb4671a66f973e1cc6a0f999ab1a681b53313a41552afa588",
+      "retrieved_bytes": 422616,
+      "attribution": "FrontierCS (MIT License)"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "native-gpt-6-1-terra-undisclosed-codex-cli",
+        "name": "GPT-6.1 Terra",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 39.6,
+      "source_id": "frontiercs-2-overall-pass-current-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Codex CLI",
+        "split": "Official whole benchmark",
+        "tool_access": "Source native tools",
+        "budget": "48tasks;one published run per agent/task",
+        "source_reasoning_setting": "undisclosed",
+        "fallback_policy": "Source native; not asserted to equal AA Default Fallback",
+        "published_success_count": 19,
+        "published_task_count": 48
+      },
+      "source_configuration": {
+        "checkpoint": "GPT-6.1 Terra",
+        "reasoning_setting": "undisclosed",
+        "serving_origin": "Native benchmark publisher",
+        "fallback_disclosed": false
+      }
+    },
+    {
+      "model": {
+        "id": "native-kimi-k3-1-pro-undisclosed-kimi-code",
+        "name": "Kimi K3.1 Pro",
+        "provider": "Kimi",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 20.8,
+      "source_id": "frontiercs-2-overall-pass-current-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Kimi Code",
+        "split": "Official whole benchmark",
+        "tool_access": "Source native tools",
+        "budget": "48tasks;one published run per agent/task",
+        "source_reasoning_setting": "undisclosed",
+        "fallback_policy": "Source native; not asserted to equal AA Default Fallback",
+        "published_success_count": 10,
+        "published_task_count": 48
+      },
+      "source_configuration": {
+        "checkpoint": "Kimi K3.1 Pro",
+        "reasoning_setting": "undisclosed",
+        "serving_origin": "Native benchmark publisher",
+        "fallback_disclosed": false
+      }
+    },
+    {
+      "model": {
+        "id": "native-claude-opus-5-5-undisclosed-claude-code",
+        "name": "Claude Opus 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 58.3,
+      "source_id": "frontiercs-2-overall-pass-current-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Claude Code",
+        "split": "Official whole benchmark",
+        "tool_access": "Source native tools",
+        "budget": "48tasks;one published run per agent/task",
+        "source_reasoning_setting": "undisclosed",
+        "fallback_policy": "Source native; not asserted to equal AA Default Fallback",
+        "published_success_count": 28,
+        "published_task_count": 48
+      },
+      "source_configuration": {
+        "checkpoint": "Claude Opus 5.5",
+        "reasoning_setting": "undisclosed",
+        "serving_origin": "Native benchmark publisher",
+        "fallback_disclosed": false
+      }
+    },
+    {
+      "model": {
+        "id": "native-gemini-4-argon-undisclosed-antigravity",
+        "name": "Gemini 4 Argon",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 54.2,
+      "source_id": "frontiercs-2-overall-pass-current-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Antigravity",
+        "split": "Official whole benchmark",
+        "tool_access": "Source native tools",
+        "budget": "48tasks;one published run per agent/task",
+        "source_reasoning_setting": "undisclosed",
+        "fallback_policy": "Source native; not asserted to equal AA Default Fallback",
+        "published_success_count": 26,
+        "published_task_count": 48
+      },
+      "source_configuration": {
+        "checkpoint": "Gemini 4 Argon",
+        "reasoning_setting": "undisclosed",
+        "serving_origin": "Native benchmark publisher",
+        "fallback_disclosed": false
+      }
+    },
+    {
+      "model": {
+        "id": "native-gemini-4-carbon-undisclosed-antigravity",
+        "name": "Gemini 4 Carbon",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 54.2,
+      "source_id": "frontiercs-2-overall-pass-current-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Antigravity",
+        "split": "Official whole benchmark",
+        "tool_access": "Source native tools",
+        "budget": "48tasks;one published run per agent/task",
+        "source_reasoning_setting": "undisclosed",
+        "fallback_policy": "Source native; not asserted to equal AA Default Fallback",
+        "published_success_count": 26,
+        "published_task_count": 48
+      },
+      "source_configuration": {
+        "checkpoint": "Gemini 4 Carbon",
+        "reasoning_setting": "undisclosed",
+        "serving_origin": "Native benchmark publisher",
+        "fallback_disclosed": false
+      }
+    },
+    {
+      "model": {
+        "id": "native-gemini-4-hydrogen-undisclosed-antigravity",
+        "name": "Gemini 4 Hydrogen",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 37.5,
+      "source_id": "frontiercs-2-overall-pass-current-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Antigravity",
+        "split": "Official whole benchmark",
+        "tool_access": "Source native tools",
+        "budget": "48tasks;one published run per agent/task",
+        "source_reasoning_setting": "undisclosed",
+        "fallback_policy": "Source native; not asserted to equal AA Default Fallback",
+        "published_success_count": 18,
+        "published_task_count": 48
+      },
+      "source_configuration": {
+        "checkpoint": "Gemini 4 Hydrogen",
+        "reasoning_setting": "undisclosed",
+        "serving_origin": "Native benchmark publisher",
+        "fallback_disclosed": false
+      }
+    },
+    {
+      "model": {
+        "id": "native-gemini-4-neon-undisclosed-antigravity",
+        "name": "Gemini 4 Neon",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 56.2,
+      "source_id": "frontiercs-2-overall-pass-current-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Antigravity",
+        "split": "Official whole benchmark",
+        "tool_access": "Source native tools",
+        "budget": "48tasks;one published run per agent/task",
+        "source_reasoning_setting": "undisclosed",
+        "fallback_policy": "Source native; not asserted to equal AA Default Fallback",
+        "published_success_count": 27,
+        "published_task_count": 48
+      },
+      "source_configuration": {
+        "checkpoint": "Gemini 4 Neon",
+        "reasoning_setting": "undisclosed",
+        "serving_origin": "Native benchmark publisher",
+        "fallback_disclosed": false
+      }
+    },
+    {
+      "model": {
+        "id": "native-qwen4-max-undisclosed-claude-code",
+        "name": "Qwen4-max",
+        "provider": "Alibaba",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 45.8,
+      "source_id": "frontiercs-2-overall-pass-current-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Claude Code",
+        "split": "Official whole benchmark",
+        "tool_access": "Source native tools",
+        "budget": "48tasks;one published run per agent/task",
+        "source_reasoning_setting": "undisclosed",
+        "fallback_policy": "Source native; not asserted to equal AA Default Fallback",
+        "published_success_count": 22,
+        "published_task_count": 48
+      },
+      "source_configuration": {
+        "checkpoint": "Qwen4-max",
+        "reasoning_setting": "undisclosed",
+        "serving_origin": "Native benchmark publisher",
+        "fallback_disclosed": false
+      }
+    },
+    {
+      "model": {
+        "id": "native-gpt-6-2-sol-undisclosed-codex-cli",
+        "name": "GPT-6.2 Sol",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 54.2,
+      "source_id": "frontiercs-2-overall-pass-current-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Codex CLI",
+        "split": "Official whole benchmark",
+        "tool_access": "Source native tools",
+        "budget": "48tasks;one published run per agent/task",
+        "source_reasoning_setting": "undisclosed",
+        "fallback_policy": "Source native; not asserted to equal AA Default Fallback",
+        "published_success_count": 26,
+        "published_task_count": 48
+      },
+      "source_configuration": {
+        "checkpoint": "GPT-6.2 Sol",
+        "reasoning_setting": "undisclosed",
+        "serving_origin": "Native benchmark publisher",
+        "fallback_disclosed": false
+      }
+    },
+    {
+      "model": {
+        "id": "native-gpt-6-2-astra-undisclosed-codex-cli",
+        "name": "GPT-6.2 Astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 66.7,
+      "source_id": "frontiercs-2-overall-pass-current-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Codex CLI",
+        "split": "Official whole benchmark",
+        "tool_access": "Source native tools",
+        "budget": "48tasks;one published run per agent/task",
+        "source_reasoning_setting": "undisclosed",
+        "fallback_policy": "Source native; not asserted to equal AA Default Fallback",
+        "published_success_count": 32,
+        "published_task_count": 48
+      },
+      "source_configuration": {
+        "checkpoint": "GPT-6.2 Astra",
+        "reasoning_setting": "undisclosed",
+        "serving_origin": "Native benchmark publisher",
+        "fallback_disclosed": false
+      }
+    },
+    {
+      "model": {
+        "id": "native-gpt-6-3-astra-undisclosed-codex-cli",
+        "name": "GPT-6.3 Astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 70.8,
+      "source_id": "frontiercs-2-overall-pass-current-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Codex CLI",
+        "split": "Official whole benchmark",
+        "tool_access": "Source native tools",
+        "budget": "48tasks;one published run per agent/task",
+        "source_reasoning_setting": "undisclosed",
+        "fallback_policy": "Source native; not asserted to equal AA Default Fallback",
+        "published_success_count": 34,
+        "published_task_count": 48
+      },
+      "source_configuration": {
+        "checkpoint": "GPT-6.3 Astra",
+        "reasoning_setting": "undisclosed",
+        "serving_origin": "Native benchmark publisher",
+        "fallback_disclosed": false
+      }
+    },
+    {
+      "model": {
+        "id": "native-deepseek-v4-1-flash-1214-undisclosed-deepseek-harness",
+        "name": "DeepSeek V4.1 Flash 1214",
+        "provider": "DeepSeek",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 41.7,
+      "source_id": "frontiercs-2-overall-pass-current-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "DeepSeek Harness",
+        "split": "Official whole benchmark",
+        "tool_access": "Source native tools",
+        "budget": "48tasks;one published run per agent/task",
+        "source_reasoning_setting": "undisclosed",
+        "fallback_policy": "Source native; not asserted to equal AA Default Fallback",
+        "published_success_count": 20,
+        "published_task_count": 48
+      },
+      "source_configuration": {
+        "checkpoint": "DeepSeek V4.1 Flash 1214",
+        "reasoning_setting": "undisclosed",
+        "serving_origin": "Native benchmark publisher",
+        "fallback_disclosed": false
+      }
+    },
+    {
+      "model": {
+        "id": "native-claude-sonnet-5-5-undisclosed-claude-code",
+        "name": "Claude Sonnet 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 50,
+      "source_id": "frontiercs-2-overall-pass-current-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Claude Code",
+        "split": "Official whole benchmark",
+        "tool_access": "Source native tools",
+        "budget": "48tasks;one published run per agent/task",
+        "source_reasoning_setting": "undisclosed",
+        "fallback_policy": "Source native; not asserted to equal AA Default Fallback",
+        "published_success_count": 24,
+        "published_task_count": 48
+      },
+      "source_configuration": {
+        "checkpoint": "Claude Sonnet 5.5",
+        "reasoning_setting": "undisclosed",
+        "serving_origin": "Native benchmark publisher",
+        "fallback_disclosed": false
+      }
+    },
+    {
+      "model": {
+        "id": "native-inkling-2-small-undisclosed-pi",
+        "name": "Inkling 2 Small",
+        "provider": "Thinking Machines",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 8.3,
+      "source_id": "frontiercs-2-overall-pass-current-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Pi",
+        "split": "Official whole benchmark",
+        "tool_access": "Source native tools",
+        "budget": "48tasks;one published run per agent/task",
+        "source_reasoning_setting": "undisclosed",
+        "fallback_policy": "Source native; not asserted to equal AA Default Fallback",
+        "published_success_count": 4,
+        "published_task_count": 48
+      },
+      "source_configuration": {
+        "checkpoint": "Inkling 2 Small",
+        "reasoning_setting": "undisclosed",
+        "serving_origin": "Native benchmark publisher",
+        "fallback_disclosed": false
+      }
+    },
+    {
+      "model": {
+        "id": "native-minimax-m4-undisclosed-claude-code",
+        "name": "MiniMax M4",
+        "provider": "MiniMax",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 50,
+      "source_id": "frontiercs-2-overall-pass-current-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Claude Code",
+        "split": "Official whole benchmark",
+        "tool_access": "Source native tools",
+        "budget": "48tasks;one published run per agent/task",
+        "source_reasoning_setting": "undisclosed",
+        "fallback_policy": "Source native; not asserted to equal AA Default Fallback",
+        "published_success_count": 24,
+        "published_task_count": 48
+      },
+      "source_configuration": {
+        "checkpoint": "MiniMax M4",
+        "reasoning_setting": "undisclosed",
+        "serving_origin": "Native benchmark publisher",
+        "fallback_disclosed": false
+      }
+    }
+  ],
+  "normalization_evidence": {
+    "url": "https://frontier-cs.org/assets/js/fcs2-data.js?v=1797411728",
+    "definition": "A success percentage or bounded correctness-gated reward averaged over the full benchmark. Fixed bounds 0 to 100; no sample-min/max rescaling."
+  },
+  "coverage_audit": {
+    "exact_current_checkpoint_count": 7,
+    "strict_default_effort_and_variant_count": 0,
+    "covered": [
+      "Astra6.3",
+      "Opus5.5 native",
+      "Neon4",
+      "Carbon4",
+      "Sol6.2",
+      "KimiK3.1Pro",
+      "DS1214"
+    ],
+    "missing": [
+      "Fable5.2:sourceonly5.1"
+    ]
+  },
+  "collection_notes": [
+    "Source-published settings retained, including varying effort and harness. Unknown effort is never guessed.",
+    "Older or ambiguous checkpoints remain distinct from current exact checkpoints.",
+    "One overall metric per real benchmark family; no composite index or domain-subtask duplication.",
+    "Uses only published overall PASS metadata. FCI/ECI composite ratings and individual task scores are excluded.",
+    "Display model metadata does not disclose effort, so every row remains undisclosed."
+  ]
+}

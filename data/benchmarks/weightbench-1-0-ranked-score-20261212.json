@@ -1,0 +1,336 @@
+{
+  "schema_version": 1,
+  "id": "weightbench-1-0-ranked-score-20261212",
+  "family_id": "weightbench",
+  "name": "WeightBench 1.0 — ranked leaderboard score",
+  "version": "WeightBench 1.0 (21 tasks); runs 2026-11-08 to 2026-12-12; data as at 2026-12-12",
+  "description": "WeightBench asks coding agents to write a working neural network's weights by hand, without training. Score = mean over 21 tasks of each agent's mean over 3 trials; trials ruled a rule break count 0. Only the ranked 21-task rows are kept: Gemini 4 Neon (unranked, 20 of 21 tasks) and the undated DeepSeek V4.1 Flash row are excluded. Score before rulings retained as a reported field.",
+  "category": "Coding and agent tools",
+  "homepage": "https://www.benchflow.ai/weightbench",
+  "status": "collected",
+  "metric": {
+    "name": "Score after rulings",
+    "unit": "percentage_points",
+    "higher_is_better": true,
+    "min": 0,
+    "max": 100
+  },
+  "activity": {
+    "date": "2026-12-12",
+    "evidence_url": "https://www.benchflow.ai/weightbench",
+    "kind": "official_leaderboard_update"
+  },
+  "sources": [
+    {
+      "id": "weightbench-leaderboard",
+      "url": "https://www.benchflow.ai/weightbench",
+      "retrieved_at": "2026-12-19T21:04:31Z",
+      "license": "unknown; no terms found (no terms/legal page on benchflow.ai; page footer credits layout adapted from SkillsBench, Apache-2.0; no data licence stated)",
+      "source_sha256": "fb976d075e48ec116c4862da32ec646eb6920857e4a0137c4e01944d16992d5b",
+      "retrieved_bytes": 86169,
+      "attribution": "Source: WeightBench leaderboard, benchflow.ai/weightbench (BenchFlow team)"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "weightbench-1-0-gpt-6-3-astra-undisclosed",
+        "name": "GPT-6.3 Astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "source_model_name": "OpenAI GPT-6.3 Astra Codex 0.177.1",
+      "value": 69.0,
+      "source_id": "weightbench-leaderboard",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Codex 0.177.1",
+        "split": "WeightBench 1.0, all 21 tasks (ranked board)",
+        "tool_access": "Coding agent CLI in task environment (hand-writing network weights without training)",
+        "budget": "3 trials per agent and task; effort not disclosed"
+      },
+      "reported_score_before_rulings_pct": 69.0,
+      "reported_rule_breaks": "0",
+      "uncertainty": {
+        "se": 0.9,
+        "unit": "percentage_points"
+      },
+      "reported_rank": 1
+    },
+    {
+      "model": {
+        "id": "weightbench-1-0-gpt-6-2-astra-undisclosed",
+        "name": "GPT-6.2 Astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "source_model_name": "OpenAI GPT-6.2 Astra Codex 0.166.0",
+      "value": 62.8,
+      "source_id": "weightbench-leaderboard",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Codex 0.166.0",
+        "split": "WeightBench 1.0, all 21 tasks (ranked board)",
+        "tool_access": "Coding agent CLI in task environment (hand-writing network weights without training)",
+        "budget": "3 trials per agent and task; effort not disclosed"
+      },
+      "reported_score_before_rulings_pct": 62.8,
+      "reported_rule_breaks": "0",
+      "uncertainty": {
+        "se": 0.6,
+        "unit": "percentage_points"
+      },
+      "reported_rank": 2
+    },
+    {
+      "model": {
+        "id": "weightbench-1-0-gpt-6-2-sol-undisclosed",
+        "name": "GPT-6.2 Sol",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "source_model_name": "OpenAI GPT-6.2 Sol Codex 0.166.0",
+      "value": 50.1,
+      "source_id": "weightbench-leaderboard",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Codex 0.166.0",
+        "split": "WeightBench 1.0, all 21 tasks (ranked board)",
+        "tool_access": "Coding agent CLI in task environment (hand-writing network weights without training)",
+        "budget": "3 trials per agent and task; effort not disclosed"
+      },
+      "reported_score_before_rulings_pct": 51.6,
+      "reported_rule_breaks": "1",
+      "uncertainty": {
+        "se": 2.0,
+        "unit": "percentage_points"
+      },
+      "reported_rank": 3
+    },
+    {
+      "model": {
+        "id": "weightbench-1-0-claude-opus-5-5-undisclosed",
+        "name": "Claude Opus 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "undisclosed"
+      },
+      "source_model_name": "Claude Opus 5.5 Claude Code",
+      "value": 47.0,
+      "source_id": "weightbench-leaderboard",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Claude Code",
+        "split": "WeightBench 1.0, all 21 tasks (ranked board)",
+        "tool_access": "Coding agent CLI in task environment (hand-writing network weights without training)",
+        "budget": "3 trials per agent and task; effort not disclosed"
+      },
+      "reported_score_before_rulings_pct": 53.4,
+      "reported_rule_breaks": "7",
+      "uncertainty": {
+        "se": 2.1,
+        "unit": "percentage_points"
+      },
+      "reported_rank": 4
+    },
+    {
+      "model": {
+        "id": "weightbench-1-0-gpt-6-1-terra-undisclosed",
+        "name": "GPT-6.1 Terra",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "source_model_name": "OpenAI GPT-6.1 Terra Codex 0.159.3",
+      "value": 40.6,
+      "source_id": "weightbench-leaderboard",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Codex 0.159.3",
+        "split": "WeightBench 1.0, all 21 tasks (ranked board)",
+        "tool_access": "Coding agent CLI in task environment (hand-writing network weights without training)",
+        "budget": "3 trials per agent and task; effort not disclosed"
+      },
+      "reported_score_before_rulings_pct": 43.4,
+      "reported_rule_breaks": "3",
+      "uncertainty": {
+        "se": 2.1,
+        "unit": "percentage_points"
+      },
+      "reported_rank": 7
+    },
+    {
+      "model": {
+        "id": "weightbench-1-0-gemini-4-carbon-undisclosed",
+        "name": "Gemini 4 Carbon",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "source_model_name": "Gemini Gemini 4 Carbon Antigravity CLI",
+      "value": 31.8,
+      "source_id": "weightbench-leaderboard",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Antigravity CLI",
+        "split": "WeightBench 1.0, all 21 tasks (ranked board)",
+        "tool_access": "Coding agent CLI in task environment (hand-writing network weights without training)",
+        "budget": "3 trials per agent and task; effort not disclosed"
+      },
+      "reported_score_before_rulings_pct": 40.8,
+      "reported_rule_breaks": "12",
+      "uncertainty": {
+        "se": 3.1,
+        "unit": "percentage_points"
+      },
+      "reported_rank": 9
+    },
+    {
+      "model": {
+        "id": "weightbench-1-0-claude-sonnet-5-5-undisclosed",
+        "name": "Claude Sonnet 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "undisclosed"
+      },
+      "source_model_name": "Claude Sonnet 5.5 Claude Code",
+      "value": 28.1,
+      "source_id": "weightbench-leaderboard",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Claude Code",
+        "split": "WeightBench 1.0, all 21 tasks (ranked board)",
+        "tool_access": "Coding agent CLI in task environment (hand-writing network weights without training)",
+        "budget": "3 trials per agent and task; effort not disclosed"
+      },
+      "reported_score_before_rulings_pct": 49.4,
+      "reported_rule_breaks": "26",
+      "uncertainty": {
+        "se": 2.6,
+        "unit": "percentage_points"
+      },
+      "reported_rank": 10
+    },
+    {
+      "model": {
+        "id": "weightbench-1-0-gemini-4-hydrogen-undisclosed",
+        "name": "Gemini 4 Hydrogen",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "source_model_name": "Gemini Gemini 4 Hydrogen Antigravity CLI",
+      "value": 27.7,
+      "source_id": "weightbench-leaderboard",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Antigravity CLI",
+        "split": "WeightBench 1.0, all 21 tasks (ranked board)",
+        "tool_access": "Coding agent CLI in task environment (hand-writing network weights without training)",
+        "budget": "3 trials per agent and task; effort not disclosed"
+      },
+      "reported_score_before_rulings_pct": 39.2,
+      "reported_rule_breaks": "20",
+      "uncertainty": {
+        "se": 1.7,
+        "unit": "percentage_points"
+      },
+      "reported_rank": 11
+    },
+    {
+      "model": {
+        "id": "kimi-k3-1-pro",
+        "name": "Kimi K3.1 Pro",
+        "provider": "Kimi",
+        "reasoning_effort": "undisclosed"
+      },
+      "source_model_name": "Kimi Kimi K3.1 Pro Claude Code",
+      "value": 26.8,
+      "source_id": "weightbench-leaderboard",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Claude Code",
+        "split": "WeightBench 1.0, all 21 tasks (ranked board)",
+        "tool_access": "Coding agent CLI in task environment (hand-writing network weights without training)",
+        "budget": "3 trials per agent and task; effort not disclosed"
+      },
+      "reported_score_before_rulings_pct": 28.5,
+      "reported_rule_breaks": "2",
+      "uncertainty": {
+        "se": 2.3,
+        "unit": "percentage_points"
+      },
+      "reported_rank": 12
+    },
+    {
+      "model": {
+        "id": "weightbench-1-0-claude-haiku-5-5-undisclosed",
+        "name": "Claude Haiku 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "undisclosed"
+      },
+      "source_model_name": "Claude Haiku 5.5 Claude Code",
+      "value": 26.3,
+      "source_id": "weightbench-leaderboard",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Claude Code",
+        "split": "WeightBench 1.0, all 21 tasks (ranked board)",
+        "tool_access": "Coding agent CLI in task environment (hand-writing network weights without training)",
+        "budget": "3 trials per agent and task; effort not disclosed"
+      },
+      "reported_score_before_rulings_pct": 31.7,
+      "reported_rule_breaks": "9",
+      "uncertainty": {
+        "se": 1.9,
+        "unit": "percentage_points"
+      },
+      "reported_rank": 13
+    },
+    {
+      "model": {
+        "id": "weightbench-1-0-gpt-6-luna-undisclosed",
+        "name": "GPT-6 Luna",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "source_model_name": "OpenAI GPT-6 Luna Codex 0.159.3",
+      "value": 24.4,
+      "source_id": "weightbench-leaderboard",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Codex 0.159.3",
+        "split": "WeightBench 1.0, all 21 tasks (ranked board)",
+        "tool_access": "Coding agent CLI in task environment (hand-writing network weights without training)",
+        "budget": "3 trials per agent and task; effort not disclosed"
+      },
+      "reported_score_before_rulings_pct": 24.4,
+      "reported_rule_breaks": "0",
+      "uncertainty": {
+        "se": 1.1,
+        "unit": "percentage_points"
+      },
+      "reported_rank": 14
+    },
+    {
+      "model": {
+        "id": "weightbench-1-0-mimo-v2-6-pro-undisclosed",
+        "name": "MiMo V2.6 Pro",
+        "provider": "Xiaomi",
+        "reasoning_effort": "undisclosed"
+      },
+      "source_model_name": "Xiaomi MiMo V2.6 Pro Claude Code",
+      "value": 11.1,
+      "source_id": "weightbench-leaderboard",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Claude Code",
+        "split": "WeightBench 1.0, all 21 tasks (ranked board)",
+        "tool_access": "Coding agent CLI in task environment (hand-writing network weights without training)",
+        "budget": "3 trials per agent and task; effort not disclosed"
+      },
+      "reported_score_before_rulings_pct": 19.0,
+      "reported_rule_breaks": "23",
+      "uncertainty": {
+        "se": 1.9,
+        "unit": "percentage_points"
+      },
+      "reported_rank": 16
+    }
+  ]
+}

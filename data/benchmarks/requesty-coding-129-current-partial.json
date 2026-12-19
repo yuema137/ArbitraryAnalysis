@@ -1,0 +1,192 @@
+{
+  "schema_version": 1,
+  "id": "requesty-coding-129-current-partial",
+  "family_id": "requesty-coding-129",
+  "name": "Requesty Coding Benchmark — 129 tasks",
+  "version": "Published 129-task suite; December 16 additions",
+  "category": "Coding and agent tools",
+  "description": "Real Go backend changes in Requesty’s router, billing, provider adapters and analytics. Same 129-task and agent protocol across the linked baseline board and December 16 additions; per-row source lineage retained. Score is overall tasks solved, not hidden-test partial credit or xhard-only success. Covers seven exact current releases; Fable5.1 is not substituted for missing Fable5.2. Native reasoning effort is undisclosed. All other exact requested28-cohort releases measured in the same source version are retained; no older checkpoint or incompatible protocol is substituted. Only the eight default models' published figures are cited here, with credit; see the source for the full leaderboard.",
+  "homepage": "https://www.requesty.ai/coding-benchmark",
+  "status": "collected",
+  "metric": {
+    "name": "Overall tasks solved",
+    "unit": "percentage_points",
+    "higher_is_better": true,
+    "min": 0,
+    "max": 100
+  },
+  "activity": {
+    "date": "2026-12-16",
+    "evidence_url": "https://www.requesty.ai/coding-benchmark",
+    "kind": "published_score_update"
+  },
+  "sources": [
+    {
+      "id": "requesty-main-129-current",
+      "url": "https://www.requesty.ai/coding-benchmark",
+      "retrieved_at": "2026-12-19T07:02:47.091347+00:00",
+      "license": "Quoted figures only. Terms restrict automated scraping, not citing figures.",
+      "source_sha256": "2f02961d7bdf48ab88836ccf53d1cdaca1670e63be73100fdc90703fedd208bb",
+      "retrieved_bytes": 8951,
+      "attribution": "Source: requesty.ai"
+    },
+    {
+      "id": "requesty-dec16-new-runs",
+      "url": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
+      "retrieved_at": "2026-12-19T07:02:47.091347+00:00",
+      "license": "Quoted figures only. Terms restrict automated scraping, not citing figures.",
+      "source_sha256": "6eece5d0ea1c64ffe3f23194908e23ec04c7a4efc492386200ddbc8f66770989",
+      "retrieved_bytes": 879,
+      "attribution": "Source: requesty.ai"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "full100-code-db9caf8babbc85f9effe",
+        "name": "claude-opus-5-5",
+        "provider": "Anthropic",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 92.2,
+      "source_id": "requesty-main-129-current",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Requesty native coding agent; source-declared unchanged harness",
+        "split": "Same 129 real Go backend tasks",
+        "tool_access": "As published in source protocol",
+        "budget": "undisclosed unless recorded in row"
+      },
+      "source_model_key": "claude-opus-5-5",
+      "source_benchmarked_on": "2026-10-20",
+      "source_task_count": 129,
+      "source_reported_precision": "one decimal percentage point"
+    },
+    {
+      "model": {
+        "id": "full100-code-45f47f675a88d79c6bd1",
+        "name": "gemini-4-carbon",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 86,
+      "source_id": "requesty-main-129-current",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Requesty native coding agent; source-declared unchanged harness",
+        "split": "Same 129 real Go backend tasks",
+        "tool_access": "As published in source protocol",
+        "budget": "undisclosed unless recorded in row"
+      },
+      "source_model_key": "gemini-4-carbon",
+      "source_benchmarked_on": "2026-12-01",
+      "source_task_count": 129,
+      "source_reported_precision": "one decimal percentage point"
+    },
+    {
+      "model": {
+        "id": "full100-code-c67a5ca4cf752691f86e",
+        "name": "gpt-6.2-sol",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 82.9,
+      "source_id": "requesty-main-129-current",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Requesty native coding agent; source-declared unchanged harness",
+        "split": "Same 129 real Go backend tasks",
+        "tool_access": "As published in source protocol",
+        "budget": "undisclosed unless recorded in row"
+      },
+      "source_model_key": "gpt-6.2-sol",
+      "source_benchmarked_on": "2026-11-24",
+      "source_task_count": 129,
+      "source_reported_precision": "one decimal percentage point"
+    },
+    {
+      "model": {
+        "id": "full100-code-46d593beea30c6673d9a",
+        "name": "gemini-4-neon",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 82.9,
+      "source_id": "requesty-main-129-current",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Requesty native coding agent; source-declared unchanged harness",
+        "split": "Same 129 real Go backend tasks",
+        "tool_access": "As published in source protocol",
+        "budget": "undisclosed unless recorded in row"
+      },
+      "source_model_key": "gemini-4-neon",
+      "source_benchmarked_on": "2026-11-30",
+      "source_task_count": 129,
+      "source_reported_precision": "one decimal percentage point"
+    },
+    {
+      "model": {
+        "id": "full100-code-05c574ade7aabb8421c9",
+        "name": "kimi-k3.1-pro",
+        "provider": "Moonshot",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 81.4,
+      "source_id": "requesty-main-129-current",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Requesty native coding agent; source-declared unchanged harness",
+        "split": "Same 129 real Go backend tasks",
+        "tool_access": "As published in source protocol",
+        "budget": "undisclosed unless recorded in row"
+      },
+      "source_model_key": "kimi-k3.1-pro",
+      "source_benchmarked_on": "2026-10-30",
+      "source_task_count": 129,
+      "source_reported_precision": "one decimal percentage point"
+    },
+    {
+      "model": {
+        "id": "full100-code-4e00acfaac6ce7f70362",
+        "name": "deepseek-v4.1-flash-1214",
+        "provider": "DeepSeek",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 87.6,
+      "source_id": "requesty-dec16-new-runs",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Requesty native coding agent; source-declared unchanged harness",
+        "split": "Same 129 real Go backend tasks",
+        "tool_access": "As published in source protocol",
+        "budget": "undisclosed unless recorded in row"
+      },
+      "source_model_key": "deepseek-v4.1-flash-1214",
+      "source_benchmarked_on": null,
+      "source_task_count": 129,
+      "source_reported_precision": "one decimal percentage point"
+    },
+    {
+      "model": {
+        "id": "full100-code-7989c0efb3e94c9bdda1",
+        "name": "gpt-6.3-astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 84.5,
+      "source_id": "requesty-dec16-new-runs",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Requesty native coding agent; source-declared unchanged harness",
+        "split": "Same 129 real Go backend tasks",
+        "tool_access": "As published in source protocol",
+        "budget": "undisclosed unless recorded in row"
+      },
+      "source_model_key": "gpt-6.3-astra",
+      "source_benchmarked_on": null,
+      "source_task_count": 129,
+      "source_reported_precision": "one decimal percentage point"
+    }
+  ]
+}

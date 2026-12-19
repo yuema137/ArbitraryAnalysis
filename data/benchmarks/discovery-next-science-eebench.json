@@ -1,0 +1,558 @@
+{
+  "schema_version": 1,
+  "id": "discovery-next-science-eebench",
+  "family_id": "eebench",
+  "name": "EEBench",
+  "version": "V1 / eebench-v1-core / December 14, 2026",
+  "description": "Original electrical-engineering agent evaluation from atopile. The published EEBench percentage blends technical engineering result at 65% with bill-of-materials cost efficiency at 35%, with cost credit requiring a working design. All selected configurations complete the same 13 held-out original tasks and 39 attempts. Layout and fabricated-board validation are outside V1 scope. Preserve source efforts, including xhigh for Fable and Opus, rather than replacing them with max.",
+  "category": "Engineering / science",
+  "homepage": "https://eebench.org/src/leaderboard-data.js?v=argon-high-20261014",
+  "status": "collected",
+  "metric": {
+    "name": "native engineering and BOM-efficiency score",
+    "unit": "percentage_points",
+    "higher_is_better": true,
+    "min": 0,
+    "max": 100
+  },
+  "metric_scope": "whole-benchmark",
+  "activity": {
+    "date": "2026-12-14",
+    "evidence_url": "https://eebench.org/src/leaderboard-data.js?v=argon-high-20261014",
+    "kind": "published_score_update"
+  },
+  "sources": [
+    {
+      "id": "eebench-primary",
+      "url": "https://eebench.org/src/leaderboard-data.js?v=argon-high-20261014",
+      "retrieved_at": "2026-12-19T08:03:38.287178+00:00",
+      "license": "No explicit open-data license identified; minimal public aggregate facts, attribution atopile.",
+      "source_sha256": "91230f99dfac4ddee04de340e1c69c6b12c54c2c168b9fd119c2bc85488a923e",
+      "retrieved_bytes": 2433,
+      "attribution": "Source: eebench.org"
+    },
+    {
+      "id": "science-upgrade-eebench-extras",
+      "url": "https://eebench.org/src/leaderboard-data.js?v=argon-high-20261014",
+      "retrieved_at": "2026-12-19T08:06:50.782558+00:00",
+      "license": "No explicit open-data license identified; minimal public aggregate facts, attribution atopile.",
+      "source_sha256": "5cbb71d3951c3eccb10245e6d52c2f9bceeff0d9ad5e858c77dd040f9d2b4d97",
+      "retrieved_bytes": 581,
+      "attribution": "Source: eebench.org"
+    },
+    {
+      "id": "science-round3-cohort28",
+      "url": "https://eebench.org/src/leaderboard-data.js?v=argon-high-20261014",
+      "retrieved_at": "2026-12-19T08:15:52.739041+00:00",
+      "license": "No explicit open-data license identified; minimal public aggregate facts, attribution atopile.",
+      "source_sha256": "26af3e8e9eaa1969736f90fcfcbeb4f7b246b42bf8a8aa3dcf5c4d30580674bc",
+      "retrieved_bytes": 5763,
+      "attribution": "Source: eebench.org"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "discovery-next-science-eebench-gemini-4-carbon-high",
+        "name": "Gemini 4 Carbon",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "value": 83.9,
+      "source_id": "eebench-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Gemini CLI",
+        "split": "V1 core corpus; all 13 private original circuit-design questions",
+        "tool_access": "atopile circuit-code design environment; deterministic build, simulation and BOM verification",
+        "budget": "Three attempts per task; 39 total attempts. Time/token limits undisclosed in aggregate."
+      },
+      "source_settings": {
+        "source_model_name": "Gemini 4 Carbon",
+        "source_reasoning_effort": "high",
+        "questions_scored": 13,
+        "questions_total": 13,
+        "attempts": 39,
+        "standard_error_percentage_points": 6.1,
+        "selection": "For duplicate exact checkpoints, choose highest published effort before inspecting score (Opus xhigh instead of high)."
+      }
+    },
+    {
+      "model": {
+        "id": "discovery-next-science-eebench-gemini-4-neon-high",
+        "name": "Gemini 4 Neon",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "value": 79.2,
+      "source_id": "eebench-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Antigravity CLI",
+        "split": "V1 core corpus; all 13 private original circuit-design questions",
+        "tool_access": "atopile circuit-code design environment; deterministic build, simulation and BOM verification",
+        "budget": "Three attempts per task; 39 total attempts. Time/token limits undisclosed in aggregate."
+      },
+      "source_settings": {
+        "source_model_name": "Gemini 4 Neon",
+        "source_reasoning_effort": "high",
+        "questions_scored": 13,
+        "questions_total": 13,
+        "attempts": 39,
+        "standard_error_percentage_points": 10.2,
+        "selection": "For duplicate exact checkpoints, choose highest published effort before inspecting score (Opus xhigh instead of high)."
+      }
+    },
+    {
+      "model": {
+        "id": "discovery-next-science-eebench-claude-fable-5-2-xhigh",
+        "name": "Claude Fable 5.2",
+        "provider": "Anthropic",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 77.3,
+      "source_id": "eebench-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Claude Code",
+        "split": "V1 core corpus; all 13 private original circuit-design questions",
+        "tool_access": "atopile circuit-code design environment; deterministic build, simulation and BOM verification",
+        "budget": "Three attempts per task; 39 total attempts. Time/token limits undisclosed in aggregate."
+      },
+      "source_settings": {
+        "source_model_name": "Claude Fable 5.2",
+        "source_reasoning_effort": "xhigh",
+        "questions_scored": 13,
+        "questions_total": 13,
+        "attempts": 39,
+        "standard_error_percentage_points": 7.5,
+        "selection": "For duplicate exact checkpoints, choose highest published effort before inspecting score (Opus xhigh instead of high)."
+      }
+    },
+    {
+      "model": {
+        "id": "discovery-next-science-eebench-claude-opus-5-5-xhigh",
+        "name": "Claude Opus 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 75.0,
+      "source_id": "eebench-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Claude Code",
+        "split": "V1 core corpus; all 13 private original circuit-design questions",
+        "tool_access": "atopile circuit-code design environment; deterministic build, simulation and BOM verification",
+        "budget": "Three attempts per task; 39 total attempts. Time/token limits undisclosed in aggregate."
+      },
+      "source_settings": {
+        "source_model_name": "Claude Opus 5.5",
+        "source_reasoning_effort": "xhigh",
+        "questions_scored": 13,
+        "questions_total": 13,
+        "attempts": 39,
+        "standard_error_percentage_points": 8.3,
+        "selection": "For duplicate exact checkpoints, choose highest published effort before inspecting score (Opus xhigh instead of high)."
+      }
+    },
+    {
+      "model": {
+        "id": "discovery-next-science-eebench-gpt-6-3-astra-high",
+        "name": "GPT-6.3 Astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "high"
+      },
+      "value": 73.4,
+      "source_id": "eebench-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Codex CLI",
+        "split": "V1 core corpus; all 13 private original circuit-design questions",
+        "tool_access": "atopile circuit-code design environment; deterministic build, simulation and BOM verification",
+        "budget": "Three attempts per task; 39 total attempts. Time/token limits undisclosed in aggregate."
+      },
+      "source_settings": {
+        "source_model_name": "GPT-6.3 Astra",
+        "source_reasoning_effort": "high",
+        "questions_scored": 13,
+        "questions_total": 13,
+        "attempts": 39,
+        "standard_error_percentage_points": 10.6,
+        "selection": "For duplicate exact checkpoints, choose highest published effort before inspecting score (Opus xhigh instead of high)."
+      }
+    },
+    {
+      "model": {
+        "id": "discovery-next-science-eebench-gpt-6-2-sol-xhigh",
+        "name": "GPT-6.2 Sol",
+        "provider": "OpenAI",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 64.2,
+      "source_id": "eebench-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Codex CLI",
+        "split": "V1 core corpus; all 13 private original circuit-design questions",
+        "tool_access": "atopile circuit-code design environment; deterministic build, simulation and BOM verification",
+        "budget": "Three attempts per task; 39 total attempts. Time/token limits undisclosed in aggregate."
+      },
+      "source_settings": {
+        "source_model_name": "GPT-6.2 Sol",
+        "source_reasoning_effort": "xhigh",
+        "questions_scored": 13,
+        "questions_total": 13,
+        "attempts": 39,
+        "standard_error_percentage_points": 11.3,
+        "selection": "For duplicate exact checkpoints, choose highest published effort before inspecting score (Opus xhigh instead of high)."
+      }
+    },
+    {
+      "model": {
+        "id": "science-upgrade-eebench-grok-4-7-undisclosed",
+        "name": "Grok 4.7",
+        "provider": "xAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 64.0,
+      "source_id": "science-upgrade-eebench-extras",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Grok CLI",
+        "split": "V1 core corpus; all 13 private original circuit-design questions",
+        "tool_access": "atopile circuit-code design environment; deterministic build, simulation and BOM verification",
+        "budget": "Three attempts per task; 39 total attempts. Time/token limits undisclosed in aggregate."
+      },
+      "source_settings": {
+        "name": "Grok 4.7",
+        "provider": "xAI",
+        "scaffold": "Grok CLI",
+        "score_pct": 64.0,
+        "stderr_pct": 9.6,
+        "questions_scored": 13,
+        "questions_total": 13,
+        "attempts": 39,
+        "reasoning_effort": "undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "science-round3-eebench-gemini-4-hydrogen-high",
+        "name": "Gemini 4 Hydrogen",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "value": 69.8,
+      "source_id": "science-round3-cohort28",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Gemini CLI",
+        "split": "V1 core corpus; all 13 private original circuit-design questions",
+        "tool_access": "atopile circuit-code design environment; deterministic build, simulation and BOM verification",
+        "budget": "Three attempts per task; 39 total attempts. Time/token limits undisclosed in aggregate."
+      },
+      "source_settings": {
+        "source_published_aggregate_row": {
+          "question_scores_pct": [
+            0.0,
+            0.0,
+            39.0,
+            60.3,
+            66.7,
+            66.7,
+            80.3,
+            94.7,
+            100.0,
+            100.0,
+            100.0,
+            100.0,
+            100.0
+          ],
+          "stderr_pct": 10.2,
+          "name": "Gemini 4 Hydrogen",
+          "provider": "Google",
+          "icon": "google",
+          "scaffold": "Gemini CLI",
+          "reasoning_effort": "high",
+          "score_pct": 69.8,
+          "questions_scored": 13,
+          "questions_total": 13,
+          "attempts": 39,
+          "avg_cost_usd": 1.923,
+          "total_cost_usd": 25.0,
+          "avg_output_tokens": 71280,
+          "avg_steps": 77.7,
+          "avg_duration_s": 575,
+          "cost_attempts": 39,
+          "cost_estimated": false,
+          "output_tokens_estimated": false
+        },
+        "cohort_checkpoint_id": "gemini-4-hydrogen",
+        "identity_review": "Exact released checkpoint name; punctuation-only spacing normalization explicitly reviewed where applicable. No model revision or effort inferred.",
+        "selection": "All source-published effort rows for this exact AA28 checkpoint are preserved when available in this same native table.",
+        "fallback_route": "undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "science-round3-eebench-claude-sonnet-5-5-xhigh",
+        "name": "Claude Sonnet 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 67.2,
+      "source_id": "science-round3-cohort28",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Claude Code",
+        "split": "V1 core corpus; all 13 private original circuit-design questions",
+        "tool_access": "atopile circuit-code design environment; deterministic build, simulation and BOM verification",
+        "budget": "Three attempts per task; 39 total attempts. Time/token limits undisclosed in aggregate."
+      },
+      "source_settings": {
+        "source_published_aggregate_row": {
+          "question_scores_pct": [
+            0.0,
+            0.0,
+            24.7,
+            25.0,
+            66.7,
+            76.7,
+            86.0,
+            95.2,
+            100.0,
+            100.0,
+            100.0,
+            100.0,
+            100.0
+          ],
+          "stderr_pct": 11.1,
+          "name": "Claude Sonnet 5.5",
+          "provider": "Anthropic",
+          "icon": "anthropic",
+          "scaffold": "Claude Code",
+          "reasoning_effort": "xhigh",
+          "score_pct": 67.2,
+          "questions_scored": 13,
+          "questions_total": 13,
+          "attempts": 39,
+          "avg_cost_usd": 0.8326,
+          "total_cost_usd": 10.82,
+          "avg_output_tokens": 44780,
+          "avg_steps": 24.8,
+          "avg_duration_s": 455,
+          "cost_attempts": 39,
+          "cost_estimated": true,
+          "output_tokens_estimated": false
+        },
+        "cohort_checkpoint_id": "claude-sonnet-5-5",
+        "identity_review": "Exact released checkpoint name; punctuation-only spacing normalization explicitly reviewed where applicable. No model revision or effort inferred.",
+        "selection": "All source-published effort rows for this exact AA28 checkpoint are preserved when available in this same native table.",
+        "fallback_route": "undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "science-round3-eebench-claude-haiku-5-5-high",
+        "name": "Claude Haiku 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "high"
+      },
+      "value": 67.1,
+      "source_id": "science-round3-cohort28",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Claude Code",
+        "split": "V1 core corpus; all 13 private original circuit-design questions",
+        "tool_access": "atopile circuit-code design environment; deterministic build, simulation and BOM verification",
+        "budget": "Three attempts per task; 39 total attempts. Time/token limits undisclosed in aggregate."
+      },
+      "source_settings": {
+        "source_published_aggregate_row": {
+          "question_scores_pct": [
+            0.0,
+            25.0,
+            33.3,
+            39.0,
+            58.3,
+            68.3,
+            68.8,
+            88.9,
+            95.2,
+            95.3,
+            100.0,
+            100.0,
+            100.0
+          ],
+          "stderr_pct": 9.3,
+          "name": "Claude Haiku 5.5",
+          "provider": "Anthropic",
+          "icon": "anthropic",
+          "scaffold": "Claude Code",
+          "reasoning_effort": "high",
+          "score_pct": 67.1,
+          "questions_scored": 13,
+          "questions_total": 13,
+          "attempts": 39,
+          "avg_cost_usd": 0.7084,
+          "total_cost_usd": 9.21,
+          "avg_output_tokens": 150156,
+          "avg_steps": 62.4,
+          "avg_duration_s": 917,
+          "cost_attempts": 39,
+          "cost_estimated": false,
+          "output_tokens_estimated": false
+        },
+        "cohort_checkpoint_id": "claude-haiku-5-5",
+        "identity_review": "Exact released checkpoint name; punctuation-only spacing normalization explicitly reviewed where applicable. No model revision or effort inferred.",
+        "selection": "All source-published effort rows for this exact AA28 checkpoint are preserved when available in this same native table.",
+        "fallback_route": "undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "science-round3-eebench-gpt-6-luna-high",
+        "name": "GPT-6 Luna",
+        "provider": "OpenAI",
+        "reasoning_effort": "high"
+      },
+      "value": 31.1,
+      "source_id": "science-round3-cohort28",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Codex CLI",
+        "split": "V1 core corpus; all 13 private original circuit-design questions",
+        "tool_access": "atopile circuit-code design environment; deterministic build, simulation and BOM verification",
+        "budget": "Three attempts per task; 39 total attempts. Time/token limits undisclosed in aggregate."
+      },
+      "source_settings": {
+        "source_published_aggregate_row": {
+          "question_scores_pct": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            18.8,
+            26.7,
+            33.3,
+            33.3,
+            58.3,
+            66.7,
+            66.7,
+            100.0
+          ],
+          "stderr_pct": 9.1,
+          "name": "GPT-6 Luna",
+          "provider": "OpenAI",
+          "icon": "openai",
+          "scaffold": "Codex CLI",
+          "reasoning_effort": "high",
+          "score_pct": 31.1,
+          "questions_scored": 13,
+          "questions_total": 13,
+          "attempts": 39,
+          "avg_cost_usd": 0.0368,
+          "total_cost_usd": 0.48,
+          "avg_output_tokens": 33945,
+          "avg_steps": 81.0,
+          "avg_duration_s": 388,
+          "cost_attempts": 39,
+          "cost_estimated": true,
+          "output_tokens_estimated": false
+        },
+        "cohort_checkpoint_id": "gpt-6-luna",
+        "identity_review": "Exact released checkpoint name; punctuation-only spacing normalization explicitly reviewed where applicable. No model revision or effort inferred.",
+        "selection": "All source-published effort rows for this exact AA28 checkpoint are preserved when available in this same native table.",
+        "fallback_route": "undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "science-round3-eebench-claude-opus-5-5-high",
+        "name": "Claude Opus 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "high"
+      },
+      "value": 68.9,
+      "source_id": "science-round3-cohort28",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Claude Code",
+        "split": "V1 core corpus; all 13 private original circuit-design questions",
+        "tool_access": "atopile circuit-code design environment; deterministic build, simulation and BOM verification",
+        "budget": "Three attempts per task; 39 total attempts. Time/token limits undisclosed in aggregate."
+      },
+      "source_settings": {
+        "source_published_aggregate_row": {
+          "question_scores_pct": [
+            8.3,
+            24.7,
+            25.0,
+            50.0,
+            66.7,
+            66.7,
+            68.8,
+            90.7,
+            94.7,
+            100.0,
+            100.0,
+            100.0,
+            100.0
+          ],
+          "stderr_pct": 9.1,
+          "name": "Claude Opus 5.5",
+          "provider": "Anthropic",
+          "icon": "anthropic",
+          "scaffold": "Claude Code",
+          "reasoning_effort": "high",
+          "score_pct": 68.9,
+          "questions_scored": 13,
+          "questions_total": 13,
+          "attempts": 39,
+          "avg_cost_usd": 0.6498,
+          "total_cost_usd": 8.45,
+          "avg_output_tokens": 20320,
+          "avg_steps": 16.4,
+          "avg_duration_s": 247,
+          "cost_attempts": 39,
+          "cost_estimated": true,
+          "output_tokens_estimated": false
+        },
+        "cohort_checkpoint_id": "claude-opus-5-5",
+        "identity_review": "Exact released checkpoint name; punctuation-only spacing normalization explicitly reviewed where applicable. No model revision or effort inferred.",
+        "selection": "All source-published effort rows for this exact AA28 checkpoint are preserved when available in this same native table.",
+        "fallback_route": "undisclosed"
+      }
+    }
+  ],
+  "collection_notes": {
+    "selected_checkpoint_coverage": 6,
+    "full8": false,
+    "missing_selected_checkpoints": [
+      "Kimi K3.1 Pro",
+      "DeepSeek V4.1 Flash 1214"
+    ],
+    "no_imputation": true,
+    "family_policy": "One distinct benchmark family. Alternate effort settings, harnesses, modalities, question stages and task subtotals do not count as additional families.",
+    "settings_policy": "Exact current released checkpoint; actual source effort and harness preserved. Source-native settings do not imply an AA fallback route.",
+    "details": [
+      "Published native score is a percentage on the author 0–100 task-score axis; this is not an accuracy/pass percentage.",
+      "The author methodology defines the 65/35 blend but does not publish the private scorer implementation. Bounds follow the native percentage presentation, not an independently audited clamp.",
+      "Older README or methodology prose saying high effort does not override explicit per-model effort in generated source data."
+    ],
+    "extra_tracked_models": {
+      "policy": "Grok4.7/GLM5.4 are added as separate actual published measurements; original eight-model coverage is unchanged.",
+      "added_models": [
+        "Grok 4.7"
+      ]
+    },
+    "cohort28_expansion": {
+      "retrieved_at": "2026-12-19T08:15:52.739041+00:00",
+      "added_actual_rows": 5,
+      "cohort": "data/cohorts/tracked-models.json",
+      "no_imputation": true,
+      "scope": "Additional checkpoint/effort rows in the same original family and protocol. Original default-eight coverage is unchanged."
+    }
+  }
+}

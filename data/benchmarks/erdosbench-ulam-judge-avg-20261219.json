@@ -1,0 +1,246 @@
+{
+  "schema_version": 1,
+  "id": "erdosbench-ulam-judge-avg-20261219",
+  "family_id": "erdosbench",
+  "name": "ErdosBench — external-judge average grade (Ulam)",
+  "version": "Full 226-problem run, revised audit; leaderboard snapshot 2026-12-19",
+  "description": "ErdosBench (Ulam) evaluates research-level, Erdős-inspired mathematics problems: decisive obstructions, correct use of known theorems, scoped partial progress, and avoidance of unsafe solved claims. Each of 226 problems is graded by external judges on A/B/C/D/F/M (A = sound and scoped ... M = missing); value is the published average judge grade (\"judge avg, 0–4\") as displayed on the leaderboard (two decimals). Grade counts and rows judged are kept per observation. Runs use provider APIs non-agentically with a 100,000-token limit per problem, except GPT models (through Codex) and Claude Opus 4.8 (through Claude Code). It is not a formal theorem-certification board. DeepSeek V4.1 Flash 1017 is not the 1214 release; GPT-6 Astra and GPT-5.6 Sol are not GPT-6.3 Astra or GPT-6.2 Sol, which are absent.",
+  "category": "Mathematics (research-level)",
+  "homepage": "https://www.ulam.ai/erdosbench",
+  "status": "collected",
+  "metric": {
+    "name": "Average external-judge grade (published 0–4 scale)",
+    "unit": "grade points",
+    "higher_is_better": true,
+    "min": 0,
+    "max": 4
+  },
+  "activity": {
+    "date": null,
+    "evidence_url": "https://www.ulam.ai/erdosbench",
+    "kind": "current_official_board_no_dated_activity_found"
+  },
+  "sources": [
+    {
+      "id": "ulam-erdosbench",
+      "url": "https://www.ulam.ai/erdosbench",
+      "retrieved_at": "2026-12-19T21:05:19+00:00",
+      "license": "unknown; no terms found (ulam.ai has no terms page; footer \"© 2017-2026 ULAM\"; the linked github.com/ulamai/erdosbench repository is MIT-licensed code)",
+      "source_sha256": "b29bdb5ed843c87d696367dd97ac08b0aa7fdb9f6ec8937c2f2667a4bbe54ce5",
+      "retrieved_bytes": 127774,
+      "attribution": "Source: ulam.ai (ULAM, ErdosBench)"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "claude-fable-5-2-undisclosed-erdosbench",
+        "name": "Claude Fable 5.2",
+        "provider": "Anthropic",
+        "reasoning_effort": "undisclosed"
+      },
+      "source_model_name": "Fable 5.2",
+      "value": 3.3,
+      "source_id": "ulam-erdosbench",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Provider API, non-agentic",
+        "split": "Full 226-problem ErdosBench run",
+        "tool_access": "None (non-agentic API) except GPT models via Codex and Claude Opus 4.8 via Claude Code",
+        "budget": "100,000-token limit per problem (non-agentic runs); effort as published in the model label"
+      },
+      "source_rank": "1",
+      "source_grade_counts_ABCDFM": "110 / 108 / 8 / 0 / 0 / 0",
+      "source_rows_judged": "226/226"
+    },
+    {
+      "model": {
+        "id": "gemini-4-carbon",
+        "name": "Gemini 4 Carbon (high)",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "source_model_name": "Gemini 4 Carbon high",
+      "value": 3.24,
+      "source_id": "ulam-erdosbench",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Provider API, non-agentic",
+        "split": "Full 226-problem ErdosBench run",
+        "tool_access": "None (non-agentic API) except GPT models via Codex and Claude Opus 4.8 via Claude Code",
+        "budget": "100,000-token limit per problem (non-agentic runs); effort as published in the model label"
+      },
+      "source_rank": "3",
+      "source_grade_counts_ABCDFM": "101 / 116 / 9 / 0 / 0 / 0",
+      "source_rows_judged": "226/226"
+    },
+    {
+      "model": {
+        "id": "claude-opus-5-5-xhigh-erdosbench",
+        "name": "Claude Opus 5.5 (xhigh)",
+        "provider": "Anthropic",
+        "reasoning_effort": "xhigh"
+      },
+      "source_model_name": "Claude Opus 5.5 xhigh",
+      "value": 3.24,
+      "source_id": "ulam-erdosbench",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Provider API, non-agentic",
+        "split": "Full 226-problem ErdosBench run",
+        "tool_access": "None (non-agentic API) except GPT models via Codex and Claude Opus 4.8 via Claude Code",
+        "budget": "100,000-token limit per problem (non-agentic runs); effort as published in the model label"
+      },
+      "source_rank": "4",
+      "source_grade_counts_ABCDFM": "104 / 109 / 13 / 0 / 0 / 0",
+      "source_rows_judged": "226/226"
+    },
+    {
+      "model": {
+        "id": "gemini-4-neon-high-erdosbench",
+        "name": "Gemini 4 Neon (high)",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "source_model_name": "Gemini 4 Neon high",
+      "value": 3.23,
+      "source_id": "ulam-erdosbench",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Provider API, non-agentic",
+        "split": "Full 226-problem ErdosBench run",
+        "tool_access": "None (non-agentic API) except GPT models via Codex and Claude Opus 4.8 via Claude Code",
+        "budget": "100,000-token limit per problem (non-agentic runs); effort as published in the model label"
+      },
+      "source_rank": "5",
+      "source_grade_counts_ABCDFM": "99 / 119 / 8 / 0 / 0 / 0",
+      "source_rows_judged": "226/226"
+    },
+    {
+      "model": {
+        "id": "muse-wonder-undisclosed-erdosbench",
+        "name": "Muse Wonder",
+        "provider": "Meta",
+        "reasoning_effort": "undisclosed"
+      },
+      "source_model_name": "Meta Muse Wonder",
+      "value": 3.05,
+      "source_id": "ulam-erdosbench",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Provider API, non-agentic",
+        "split": "Full 226-problem ErdosBench run",
+        "tool_access": "None (non-agentic API) except GPT models via Codex and Claude Opus 4.8 via Claude Code",
+        "budget": "100,000-token limit per problem (non-agentic runs); effort as published in the model label"
+      },
+      "source_rank": "8",
+      "source_grade_counts_ABCDFM": "79 / 125 / 21 / 0 / 1 / 0",
+      "source_rows_judged": "226/226"
+    },
+    {
+      "model": {
+        "id": "erdosbench-gemini-4-argon",
+        "name": "Gemini 4 Argon",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "source_model_name": "Gemini 4 Argon",
+      "value": 3.04,
+      "source_id": "ulam-erdosbench",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Provider API, non-agentic",
+        "split": "Full 226-problem ErdosBench run",
+        "tool_access": "None (non-agentic API) except GPT models via Codex and Claude Opus 4.8 via Claude Code",
+        "budget": "100,000-token limit per problem (non-agentic runs); effort as published in the model label"
+      },
+      "source_rank": "10",
+      "source_grade_counts_ABCDFM": "80 / 118 / 28 / 0 / 0 / 0",
+      "source_rows_judged": "226/226"
+    },
+    {
+      "model": {
+        "id": "erdosbench-mimo-v2-6-pro",
+        "name": "MiMo v2.6 Pro",
+        "provider": "Xiaomi",
+        "reasoning_effort": "undisclosed"
+      },
+      "source_model_name": "MiMo v2.6 Pro",
+      "value": 3.02,
+      "source_id": "ulam-erdosbench",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Provider API, non-agentic",
+        "split": "Full 226-problem ErdosBench run",
+        "tool_access": "None (non-agentic API) except GPT models via Codex and Claude Opus 4.8 via Claude Code",
+        "budget": "100,000-token limit per problem (non-agentic runs); effort as published in the model label"
+      },
+      "source_rank": "11",
+      "source_grade_counts_ABCDFM": "79 / 117 / 30 / 0 / 0 / 0",
+      "source_rows_judged": "226/226"
+    },
+    {
+      "model": {
+        "id": "kimi-k3-1-pro",
+        "name": "Kimi K3.1 Pro",
+        "provider": "Kimi",
+        "reasoning_effort": "undisclosed"
+      },
+      "source_model_name": "Kimi K3.1 Pro",
+      "value": 2.97,
+      "source_id": "ulam-erdosbench",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Provider API, non-agentic",
+        "split": "Full 226-problem ErdosBench run",
+        "tool_access": "None (non-agentic API) except GPT models via Codex and Claude Opus 4.8 via Claude Code",
+        "budget": "100,000-token limit per problem (non-agentic runs); effort as published in the model label"
+      },
+      "source_rank": "13",
+      "source_grade_counts_ABCDFM": "79 / 119 / 18 / 5 / 5 / 0",
+      "source_rows_judged": "226/226"
+    },
+    {
+      "model": {
+        "id": "qwen4-35b-a3b-undisclosed-erdosbench",
+        "name": "Qwen4 35B A3B",
+        "provider": "Alibaba",
+        "reasoning_effort": "undisclosed"
+      },
+      "source_model_name": "Qwen4-35B A3B",
+      "value": 2.41,
+      "source_id": "ulam-erdosbench",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Provider API, non-agentic",
+        "split": "Full 226-problem ErdosBench run",
+        "tool_access": "None (non-agentic API) except GPT models via Codex and Claude Opus 4.8 via Claude Code",
+        "budget": "100,000-token limit per problem (non-agentic runs); effort as published in the model label"
+      },
+      "source_rank": "23",
+      "source_grade_counts_ABCDFM": "12 / 141 / 67 / 3 / 3 / 0",
+      "source_rows_judged": "226/226"
+    },
+    {
+      "model": {
+        "id": "erdosbench-mistral-large-4",
+        "name": "Mistral Large 4",
+        "provider": "Mistral",
+        "reasoning_effort": "undisclosed"
+      },
+      "source_model_name": "Mistral Large 4",
+      "value": 2.38,
+      "source_id": "ulam-erdosbench",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Provider API, non-agentic",
+        "split": "Full 226-problem ErdosBench run",
+        "tool_access": "None (non-agentic API) except GPT models via Codex and Claude Opus 4.8 via Claude Code",
+        "budget": "100,000-token limit per problem (non-agentic runs); effort as published in the model label"
+      },
+      "source_rank": "25",
+      "source_grade_counts_ABCDFM": "22 / 121 / 72 / 2 / 5 / 4",
+      "source_rows_judged": "222/226"
+    }
+  ]
+}

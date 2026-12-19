@@ -1,0 +1,271 @@
+{
+  "schema_version": 1,
+  "id": "surge-chartography-v1-1-current",
+  "family_id": "chartography-v1-no-tools",
+  "name": "Chartography v1.1 current Surge leaderboard",
+  "version": "v1.1currentpublisherboard;2026-12-19snapshot",
+  "description": "Current official professional-chart understanding scores, with source-native reasoning modes retained. This is a version/coverage upgrade of the existing Chartography benchmark(arXiv2608.10677), not a newfamily. The legacyfamilyID is retained solely to avoid doublecounting; it is not a claim that currentprotocolmatchesoldno-toolsruns.",
+  "category": "Professional visual reasoning",
+  "homepage": "https://surgehq.ai/benchmarks/chartography",
+  "status": "collected",
+  "metric": {
+    "name": "Published Chartography score",
+    "unit": "percent",
+    "higher_is_better": true,
+    "min": 0,
+    "max": 100
+  },
+  "activity": {
+    "date": null,
+    "evidence_url": null,
+    "kind": "Individualscore publicationdatesundisclosed"
+  },
+  "sources": [
+    {
+      "id": "primary",
+      "url": "https://surgehq.ai/benchmarks/chartography",
+      "retrieved_at": "2026-12-19T07:04:07.454218+00:00",
+      "license": "unknown",
+      "source_sha256": "ec93812f29435c6d7e359f7881aaacb963954fd2d3df5a696f6df364863b65a9",
+      "retrieved_bytes": 4039,
+      "attribution": "Source: surgehq.ai"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "surge-chartography-01d7a93bbf36",
+        "name": "GPT 6.3 Astra (Max reasoning)",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "value": 92.3,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Surge Chartography v1.1 source-native protocol",
+        "split": "Official dedicated Chartography leaderboard;professionalchartquestiontasks",
+        "tool_access": "Source-native configuration;notinferredasoldno-toolsprotocol",
+        "budget": "Literalpublishedmode Max reasoning"
+      },
+      "source_model_id": "GPT 6.3 Astra (Max reasoning)",
+      "source_record": {
+        "name": "GPT 6.3 Astra (Max reasoning)",
+        "score": 92.3
+      },
+      "source_published_mode": "Max reasoning"
+    },
+    {
+      "model": {
+        "id": "surge-chartography-ef4c5e657e4f",
+        "name": "GPT 6.2 Astra (Max reasoning)",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "value": 90.7,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Surge Chartography v1.1 source-native protocol",
+        "split": "Official dedicated Chartography leaderboard;professionalchartquestiontasks",
+        "tool_access": "Source-native configuration;notinferredasoldno-toolsprotocol",
+        "budget": "Literalpublishedmode Max reasoning"
+      },
+      "source_model_id": "GPT 6.2 Astra (Max reasoning)",
+      "source_record": {
+        "name": "GPT 6.2 Astra (Max reasoning)",
+        "score": 90.7
+      },
+      "source_published_mode": "Max reasoning"
+    },
+    {
+      "model": {
+        "id": "surge-chartography-caf0fadb3bd5",
+        "name": "Claude Opus 5.5 (Adaptive/Max)",
+        "provider": "Anthropic",
+        "reasoning_effort": "adaptive/max"
+      },
+      "value": 89.6,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Surge Chartography v1.1 source-native protocol",
+        "split": "Official dedicated Chartography leaderboard;professionalchartquestiontasks",
+        "tool_access": "Source-native configuration;notinferredasoldno-toolsprotocol",
+        "budget": "Literalpublishedmode Adaptive/Max"
+      },
+      "source_model_id": "Claude Opus 5.5 (Adaptive/Max)",
+      "source_record": {
+        "name": "Claude Opus 5.5 (Adaptive/Max)",
+        "score": 89.6
+      },
+      "source_published_mode": "Adaptive/Max"
+    },
+    {
+      "model": {
+        "id": "surge-chartography-2c6d5b24534e",
+        "name": "GPT 6.2 Sol (Max reasoning)",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "value": 87.7,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Surge Chartography v1.1 source-native protocol",
+        "split": "Official dedicated Chartography leaderboard;professionalchartquestiontasks",
+        "tool_access": "Source-native configuration;notinferredasoldno-toolsprotocol",
+        "budget": "Literalpublishedmode Max reasoning"
+      },
+      "source_model_id": "GPT 6.2 Sol (Max reasoning)",
+      "source_record": {
+        "name": "GPT 6.2 Sol (Max reasoning)",
+        "score": 87.7
+      },
+      "source_published_mode": "Max reasoning"
+    },
+    {
+      "model": {
+        "id": "surge-chartography-06412824c3d2",
+        "name": "Gemini 4 Hydrogen (xHigh reasoning)",
+        "provider": "Google",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 87.2,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Surge Chartography v1.1 source-native protocol",
+        "split": "Official dedicated Chartography leaderboard;professionalchartquestiontasks",
+        "tool_access": "Source-native configuration;notinferredasoldno-toolsprotocol",
+        "budget": "Literalpublishedmode xHigh reasoning"
+      },
+      "source_model_id": "Gemini 4 Hydrogen (xHigh reasoning)",
+      "source_record": {
+        "name": "Gemini 4 Hydrogen (xHigh reasoning)",
+        "score": 87.2
+      },
+      "source_published_mode": "xHigh reasoning"
+    },
+    {
+      "model": {
+        "id": "surge-chartography-8e96e61723d9",
+        "name": "Gemini 4 Neon (High reasoning)",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "value": 86.6,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Surge Chartography v1.1 source-native protocol",
+        "split": "Official dedicated Chartography leaderboard;professionalchartquestiontasks",
+        "tool_access": "Source-native configuration;notinferredasoldno-toolsprotocol",
+        "budget": "Literalpublishedmode High reasoning"
+      },
+      "source_model_id": "Gemini 4 Neon (High reasoning)",
+      "source_record": {
+        "name": "Gemini 4 Neon (High reasoning)",
+        "score": 86.6
+      },
+      "source_published_mode": "High reasoning"
+    },
+    {
+      "model": {
+        "id": "surge-chartography-009f2849633d",
+        "name": "Gemini 4 Carbon (High reasoning)",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "value": 85.5,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Surge Chartography v1.1 source-native protocol",
+        "split": "Official dedicated Chartography leaderboard;professionalchartquestiontasks",
+        "tool_access": "Source-native configuration;notinferredasoldno-toolsprotocol",
+        "budget": "Literalpublishedmode High reasoning"
+      },
+      "source_model_id": "Gemini 4 Carbon (High reasoning)",
+      "source_record": {
+        "name": "Gemini 4 Carbon (High reasoning)",
+        "score": 85.5
+      },
+      "source_published_mode": "High reasoning"
+    },
+    {
+      "model": {
+        "id": "surge-chartography-f3bd901b27bd",
+        "name": "Gemini 3.8 Flash (High reasoning)",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "value": 81.7,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Surge Chartography v1.1 source-native protocol",
+        "split": "Official dedicated Chartography leaderboard;professionalchartquestiontasks",
+        "tool_access": "Source-native configuration;notinferredasoldno-toolsprotocol",
+        "budget": "Literalpublishedmode High reasoning"
+      },
+      "source_model_id": "Gemini 3.8 Flash (High reasoning)",
+      "source_record": {
+        "name": "Gemini 3.8 Flash (High reasoning)",
+        "score": 81.7
+      },
+      "source_published_mode": "High reasoning"
+    },
+    {
+      "model": {
+        "id": "surge-chartography-419d80f68555",
+        "name": "Claude Fable 5.2 (Adaptive/Max)",
+        "provider": "Anthropic",
+        "reasoning_effort": "adaptive/max"
+      },
+      "value": 80.8,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Surge Chartography v1.1 source-native protocol",
+        "split": "Official dedicated Chartography leaderboard;professionalchartquestiontasks",
+        "tool_access": "Source-native configuration;notinferredasoldno-toolsprotocol",
+        "budget": "Literalpublishedmode Adaptive/Max"
+      },
+      "source_model_id": "Claude Fable 5.2 (Adaptive/Max)",
+      "source_record": {
+        "name": "Claude Fable 5.2 (Adaptive/Max)",
+        "score": 80.8
+      },
+      "source_published_mode": "Adaptive/Max"
+    },
+    {
+      "model": {
+        "id": "surge-chartography-32548f4a94e3",
+        "name": "GPT 6 Luna (Max reasoning)",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "value": 68.0,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Surge Chartography v1.1 source-native protocol",
+        "split": "Official dedicated Chartography leaderboard;professionalchartquestiontasks",
+        "tool_access": "Source-native configuration;notinferredasoldno-toolsprotocol",
+        "budget": "Literalpublishedmode Max reasoning"
+      },
+      "source_model_id": "GPT 6 Luna (Max reasoning)",
+      "source_record": {
+        "name": "GPT 6 Luna (Max reasoning)",
+        "score": 68.0
+      },
+      "source_published_mode": "Max reasoning"
+    }
+  ],
+  "family_identity_evidence": {
+    "existing_card": "ble-chartography-v1-no-tools",
+    "same_primary_paper": "https://arxiv.org/abs/2608.10677",
+    "recommended_canonical_family_name": "chartography"
+  }
+}

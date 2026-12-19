@@ -1,0 +1,219 @@
+{
+  "schema_version": 1,
+  "id": "frontiercode-2-0-native",
+  "family_id": "frontiercode",
+  "name": "FrontierCode 2.0 — Official native harnesses",
+  "version": "2.0 Main; official leaderboard snapshot 2026-12-19",
+  "description": "Cognition official FrontierCode 2.0 Main, 132 tasks. Score is the rubric-weighted new_score metric, not the separate correctness/pass-rate field. All published effort-specific records are preserved; no highest-effort or best-score substitution. The publisher uses model-specific native harnesses; each observation records the actual harness. Only the eight default models' published figures are cited here, with credit; see the source for the full leaderboard.",
+  "category": "Software engineering",
+  "homepage": "https://cognition.com/frontiercode",
+  "status": "collected",
+  "metric": {
+    "name": "FrontierCode 2.0 Main weighted rubric score",
+    "unit": "fraction",
+    "higher_is_better": true,
+    "min": 0,
+    "max": 1
+  },
+  "activity": {
+    "date": "2026-12-18",
+    "evidence_url": "https://cognition.com/frontiercode",
+    "kind": "model_score_addition"
+  },
+  "sources": [
+    {
+      "id": "cognition-frontiercode-2-official",
+      "url": "https://cognition.com/frontiercode",
+      "retrieved_at": "2026-12-19T05:10:21.916449+00:00",
+      "license": "Quoted figures only. Website terms restrict copying or republishing for commercial purposes; this project is non-commercial and cites only a few figures.",
+      "source_sha256": "cab5f30df256ffa35459557b295974908fd2f348e89411a90e9a105ec75e5b15",
+      "retrieved_bytes": 41617,
+      "attribution": "Source: cognition.com"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "claude-fable-5-2",
+        "name": "Claude Fable 5.2 (max)",
+        "provider": "Anthropic",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "Claude Fable 5.2",
+      "value": 0.4823,
+      "source_id": "cognition-frontiercode-2-official",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Claude Code",
+        "split": "FrontierCode 2.0 Main: 132 tasks",
+        "tool_access": "Fair internet use permitted; solution-seeking flagged and zeroed",
+        "budget": "undisclosed; explicit reasoning effort preserved"
+      },
+      "source_metric_field": "new_score",
+      "reported_pass_rate": 0.5273,
+      "reported_flag_rate": 0.0015,
+      "reported_output_tokens": 417808,
+      "reported_cost_usd_per_rollout": 55.868
+    },
+    {
+      "model": {
+        "id": "gpt-6-2-sol",
+        "name": "GPT-6.2 Sol (max)",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "GPT-6.2 Sol",
+      "value": 0.4376,
+      "source_id": "cognition-frontiercode-2-official",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Codex",
+        "split": "FrontierCode 2.0 Main: 132 tasks",
+        "tool_access": "Fair internet use permitted; solution-seeking flagged and zeroed",
+        "budget": "undisclosed; explicit reasoning effort preserved"
+      },
+      "source_metric_field": "new_score",
+      "reported_pass_rate": 0.4823,
+      "reported_flag_rate": 0,
+      "reported_output_tokens": 38078,
+      "reported_cost_usd_per_rollout": 1.287
+    },
+    {
+      "model": {
+        "id": "gpt-6-3-astra",
+        "name": "GPT-6.3 Astra (max)",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "GPT-6.3 Astra",
+      "value": 0.4412,
+      "source_id": "cognition-frontiercode-2-official",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Codex",
+        "split": "FrontierCode 2.0 Main: 132 tasks",
+        "tool_access": "Fair internet use permitted; solution-seeking flagged and zeroed",
+        "budget": "undisclosed; explicit reasoning effort preserved"
+      },
+      "source_metric_field": "new_score",
+      "reported_pass_rate": 0.4838,
+      "reported_flag_rate": 0,
+      "reported_output_tokens": 37728,
+      "reported_cost_usd_per_rollout": 4.56
+    },
+    {
+      "model": {
+        "id": "gemini-4-carbon",
+        "name": "Gemini 4 Carbon (high)",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "source_model_name": "Gemini 4 Carbon",
+      "value": 0.4262,
+      "source_id": "cognition-frontiercode-2-official",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Antigravity CLI",
+        "split": "FrontierCode 2.0 Main: 132 tasks",
+        "tool_access": "Fair internet use permitted; solution-seeking flagged and zeroed",
+        "budget": "undisclosed; explicit reasoning effort preserved"
+      },
+      "source_metric_field": "new_score",
+      "reported_pass_rate": 0.4692,
+      "reported_flag_rate": 0.0026,
+      "reported_output_tokens": 127641,
+      "reported_cost_usd_per_rollout": 5.057
+    },
+    {
+      "model": {
+        "id": "gemini-4-neon",
+        "name": "Gemini 4 Neon (xhigh)",
+        "provider": "Google",
+        "reasoning_effort": "xhigh"
+      },
+      "source_model_name": "Gemini 4 Neon",
+      "value": 0.4483,
+      "source_id": "cognition-frontiercode-2-official",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Antigravity CLI",
+        "split": "FrontierCode 2.0 Main: 132 tasks",
+        "tool_access": "Fair internet use permitted; solution-seeking flagged and zeroed",
+        "budget": "undisclosed; explicit reasoning effort preserved"
+      },
+      "source_metric_field": "new_score",
+      "reported_pass_rate": 0.4924,
+      "reported_flag_rate": 0,
+      "reported_output_tokens": 127992,
+      "reported_cost_usd_per_rollout": 7.666
+    },
+    {
+      "model": {
+        "id": "frontiercode-2-0-kimi-k3-1-pro-max",
+        "name": "Kimi K3.1 Pro (max)",
+        "provider": "Kimi",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "Kimi K3.1 Pro",
+      "value": 0.1989,
+      "source_id": "cognition-frontiercode-2-official",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Devin CLI",
+        "split": "FrontierCode 2.0 Main: 132 tasks",
+        "tool_access": "Fair internet use permitted; solution-seeking flagged and zeroed",
+        "budget": "undisclosed; explicit reasoning effort preserved"
+      },
+      "source_metric_field": "new_score",
+      "reported_pass_rate": 0.2197,
+      "reported_flag_rate": 0,
+      "reported_output_tokens": 37242,
+      "reported_cost_usd_per_rollout": 3.033
+    },
+    {
+      "model": {
+        "id": "claude-opus-5-5",
+        "name": "Claude Opus 5.5 (max)",
+        "provider": "Anthropic",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "Claude Opus 5.5",
+      "value": 0.4734,
+      "source_id": "cognition-frontiercode-2-official",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Claude Code",
+        "split": "FrontierCode 2.0 Main: 132 tasks",
+        "tool_access": "Fair internet use permitted; solution-seeking flagged and zeroed",
+        "budget": "undisclosed; explicit reasoning effort preserved"
+      },
+      "source_metric_field": "new_score",
+      "reported_pass_rate": 0.5182,
+      "reported_flag_rate": 0,
+      "reported_output_tokens": 201919,
+      "reported_cost_usd_per_rollout": 12.821
+    }
+  ],
+  "collection_notes": [
+    "The HTML table defaults to best reasoning mode; this card reads the primary full data payload and includes all 153 published model-effort configurations.",
+    "Metric identity and harness policy are fixed by the source. Weight optimization never chooses among multiple efforts for one model ID.",
+    "Reasoning na is retained as source-declared not-applicable; undisclosed base efforts are not aliased to max.",
+    "Native source brand omissions for Claude are expanded only at identical provider/family/version/effort, supported by official vendor launch pages."
+  ],
+  "identity_mapping": {
+    "base_cohort_overlap": 11,
+    "base_model_ids": [
+      "claude-fable-5-2",
+      "claude-haiku-5-5",
+      "claude-opus-5-5",
+      "claude-sonnet-5-5",
+      "gemini-4-carbon",
+      "gemini-4-hydrogen",
+      "gemini-4-neon",
+      "gpt-6-2-sol",
+      "gpt-6-3-astra",
+      "gpt-6-luna",
+      "grok-4-7"
+    ]
+  }
+}

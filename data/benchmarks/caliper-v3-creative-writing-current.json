@@ -1,0 +1,305 @@
+{
+  "schema_version": 1,
+  "id": "caliper-v3-creative-writing-current",
+  "family_id": "caliper-bench",
+  "name": "Caliper Bench v3 — Creative Writing",
+  "version": "v3 / Full tier / official board generated2026-12-18 20:36UTC",
+  "description": "Official Full-tier Caliper v3 creative-writing headline grade. The primary model-detail page displays Creative Writing out of 100 and binds it to cw_score_v3. Native model settings and exact checkpoints are preserved. The fixed logistic utility uses the midpoint (50) and quarter-gauge (25) of that documented nominal 100-point gauge. It is an AA utility, not a source-published transform or probability; no finite raw hard bounds are asserted.",
+  "category": "Language / creative writing",
+  "homepage": "https://caliperbench.com/",
+  "status": "collected",
+  "metric": {
+    "name": "Creative writing grade (cw_score_v3)",
+    "unit": "published grade points",
+    "higher_is_better": true,
+    "min": null,
+    "max": null,
+    "normalization": {
+      "kind": "fixed_logistic",
+      "center": 50,
+      "scale": 25
+    }
+  },
+  "metric_scope": "headline-metric",
+  "release_date": "2026-09-21",
+  "maintenance_status": "active",
+  "activity": {
+    "date": "2026-12-18",
+    "evidence_url": "https://caliperbench.com/",
+    "kind": "publisher_generated_board_timestamp"
+  },
+  "sources": [
+    {
+      "id": "caliper-published-board",
+      "url": "https://caliperbench.com/",
+      "retrieved_at": "2026-12-19T06:51:11.303040+00:00",
+      "license": "unknown",
+      "source_sha256": "656aeb8a929200f14e270750868d9900f8c5c5feee427728d955cfd76fcb5feb",
+      "retrieved_bytes": 4734197,
+      "attribution": "Source: caliperbench.com"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "caliper-native-6570ee480eb1a1d71af0",
+        "name": "GPT-6.3 Astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "medium"
+      },
+      "value": 88.1649,
+      "source_id": "caliper-published-board",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Caliper v3 official private judging and scoring protocol",
+        "split": "Creative Writing headline metric; Full evaluation tier",
+        "tool_access": "undisclosed",
+        "budget": "33 creative-writing prompts, two passes; native model reasoning budget where disclosed",
+        "reasoning_mode": "on"
+      },
+      "lineage": {
+        "source_model_slug": "gpt-6-3-astra",
+        "source_model_name": "GPT-6.3 Astra (OpenAI, reasoning medium)",
+        "source_configuration_notes": "OpenAI GPT-6.3 Astra (top tier), successor to gpt-6.2-astra, reasoning_effort=medium. No reasoning-off sibling exists (effort none is rejected).",
+        "source_json_pointer": "/DATA/1/cw_score_v3",
+        "source_field": "cw_score_v3",
+        "source_evaluation_tier": 1.0,
+        "source_standard_error": 0.1498
+      }
+    },
+    {
+      "model": {
+        "id": "caliper-native-6a77b133638c425fe9e0",
+        "name": "GPT-6.2 Sol",
+        "provider": "OpenAI",
+        "reasoning_effort": "medium"
+      },
+      "value": 88.1499,
+      "source_id": "caliper-published-board",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Caliper v3 official private judging and scoring protocol",
+        "split": "Creative Writing headline metric; Full evaluation tier",
+        "tool_access": "undisclosed",
+        "budget": "33 creative-writing prompts, two passes; native model reasoning budget where disclosed",
+        "reasoning_mode": "on"
+      },
+      "lineage": {
+        "source_model_slug": "gpt-6-2-sol-thinking",
+        "source_model_name": "GPT-6.2 Sol (OpenAI, reasoning medium)",
+        "source_configuration_notes": "OpenAI GPT-6.2 Sol (flagship tier), successor to gpt-6.1-sol, reasoning_effort=medium.",
+        "source_json_pointer": "/DATA/2/cw_score_v3",
+        "source_field": "cw_score_v3",
+        "source_evaluation_tier": 1.0,
+        "source_standard_error": 2.1749
+      }
+    },
+    {
+      "model": {
+        "id": "caliper-native-6e7864b13fb74ef9ff2c",
+        "name": "Claude Fable 5.2",
+        "provider": "Anthropic",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 87.6237,
+      "source_id": "caliper-published-board",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Caliper v3 official private judging and scoring protocol",
+        "split": "Creative Writing headline metric; Full evaluation tier",
+        "tool_access": "undisclosed",
+        "budget": "33 creative-writing prompts, two passes; native model reasoning budget where disclosed",
+        "reasoning_mode": "on"
+      },
+      "lineage": {
+        "source_model_slug": "claude-fable-5-2-thinking",
+        "source_model_name": "Claude Fable 5.2 (Anthropic)",
+        "source_configuration_notes": "Anthropic Claude Fable line (creative-writing-oriented frontier). Successor to claude-fable-5 (Fable 5.1 was never swept).",
+        "source_json_pointer": "/DATA/3/cw_score_v3",
+        "source_field": "cw_score_v3",
+        "source_evaluation_tier": 1.0,
+        "source_standard_error": 0.0059
+      }
+    },
+    {
+      "model": {
+        "id": "caliper-native-d6535471d5c0416d41ec",
+        "name": "Kimi K3.1 Pro",
+        "provider": "Moonshot AI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 86.0404,
+      "source_id": "caliper-published-board",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Caliper v3 official private judging and scoring protocol",
+        "split": "Creative Writing headline metric; Full evaluation tier",
+        "tool_access": "undisclosed",
+        "budget": "33 creative-writing prompts, two passes; native model reasoning budget where disclosed",
+        "reasoning_mode": "on"
+      },
+      "lineage": {
+        "source_model_slug": "kimi-k3.1-pro-thinking",
+        "source_model_name": "Kimi K3.1 Pro (Moonshot)",
+        "source_configuration_notes": "Moonshot Kimi K3.1 Pro (successor to Kimi K3)",
+        "source_json_pointer": "/DATA/17/cw_score_v3",
+        "source_field": "cw_score_v3",
+        "source_evaluation_tier": 1.0,
+        "source_standard_error": 0.6549
+      }
+    },
+    {
+      "model": {
+        "id": "caliper-native-d4af5bf007f7a13d9177",
+        "name": "Claude Opus 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 85.9646,
+      "source_id": "caliper-published-board",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Caliper v3 official private judging and scoring protocol",
+        "split": "Creative Writing headline metric; Full evaluation tier",
+        "tool_access": "undisclosed",
+        "budget": "33 creative-writing prompts, two passes; native model reasoning budget where disclosed",
+        "reasoning_mode": "on"
+      },
+      "lineage": {
+        "source_model_slug": "claude-opus-5-5-thinking",
+        "source_model_name": "Claude Opus 5.5 (Anthropic)",
+        "source_configuration_notes": "Anthropic Claude 5.x line (Opus tier) with extended thinking. Successor to claude-opus-5.",
+        "source_json_pointer": "/DATA/18/cw_score_v3",
+        "source_field": "cw_score_v3",
+        "source_evaluation_tier": 1.0,
+        "source_standard_error": 0.1487
+      }
+    },
+    {
+      "model": {
+        "id": "caliper-native-06dfe89ec35c251b2f55",
+        "name": "Gemini 4 Carbon",
+        "provider": "Google",
+        "reasoning_effort": "medium"
+      },
+      "value": 83.1167,
+      "source_id": "caliper-published-board",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Caliper v3 official private judging and scoring protocol",
+        "split": "Creative Writing headline metric; Full evaluation tier",
+        "tool_access": "undisclosed",
+        "budget": "33 creative-writing prompts, two passes; native model reasoning budget where disclosed",
+        "reasoning_mode": "on"
+      },
+      "lineage": {
+        "source_model_slug": "gemini-4-carbon",
+        "source_model_name": "Gemini 4 Carbon",
+        "source_configuration_notes": "Google Gemini 4 Carbon (proprietary API). Reasoning ON at medium effort.",
+        "source_json_pointer": "/DATA/58/cw_score_v3",
+        "source_field": "cw_score_v3",
+        "source_evaluation_tier": 1.0,
+        "source_standard_error": 0.3522
+      }
+    },
+    {
+      "model": {
+        "id": "caliper-native-4e194029696a3611b12d",
+        "name": "Gemini 4 Neon",
+        "provider": "Google",
+        "reasoning_effort": "medium"
+      },
+      "value": 82.2849,
+      "source_id": "caliper-published-board",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Caliper v3 official private judging and scoring protocol",
+        "split": "Creative Writing headline metric; Full evaluation tier",
+        "tool_access": "undisclosed",
+        "budget": "33 creative-writing prompts, two passes; native model reasoning budget where disclosed",
+        "reasoning_mode": "on"
+      },
+      "lineage": {
+        "source_model_slug": "gemini-4-neon",
+        "source_model_name": "Gemini 4 Neon",
+        "source_configuration_notes": "Google Gemini 4 Neon (proprietary API). Reasoning ON at medium effort.",
+        "source_json_pointer": "/DATA/70/cw_score_v3",
+        "source_field": "cw_score_v3",
+        "source_evaluation_tier": 1.0,
+        "source_standard_error": 0.4114
+      }
+    },
+    {
+      "model": {
+        "id": "caliper-native-34511351b0320ab94e5b",
+        "name": "DeepSeek V4.1 Flash 1214 (reasoning off)",
+        "provider": "DeepSeek",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 79.6716,
+      "source_id": "caliper-published-board",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Caliper v3 official private judging and scoring protocol",
+        "split": "Creative Writing headline metric; Full evaluation tier",
+        "tool_access": "undisclosed",
+        "budget": "33 creative-writing prompts, two passes; native model reasoning budget where disclosed",
+        "reasoning_mode": "off"
+      },
+      "lineage": {
+        "source_model_slug": "deepseek-v4.1-flash-1214",
+        "source_model_name": "DeepSeek V4.1 Flash 1214 (DeepSeek)",
+        "source_configuration_notes": "DeepSeek V4.1 Flash 1214 — pinned 2026-12-14 update of V4.1 Flash (552B backbone MoE), reasoning OFF variant",
+        "source_json_pointer": "/DATA/136/cw_score_v3",
+        "source_field": "cw_score_v3",
+        "source_evaluation_tier": 1.0,
+        "source_standard_error": 0.5042
+      }
+    },
+    {
+      "model": {
+        "id": "caliper-native-d1ca48777a1a5c362bd1",
+        "name": "DeepSeek V4.1 Flash 1214 (reasoning on)",
+        "provider": "DeepSeek",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 77.9812,
+      "source_id": "caliper-published-board",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Caliper v3 official private judging and scoring protocol",
+        "split": "Creative Writing headline metric; Full evaluation tier",
+        "tool_access": "undisclosed",
+        "budget": "33 creative-writing prompts, two passes; native model reasoning budget where disclosed",
+        "reasoning_mode": "on"
+      },
+      "lineage": {
+        "source_model_slug": "deepseek-v4.1-flash-1214-thinking",
+        "source_model_name": "DeepSeek V4.1 Flash 1214 reasoning-enabled (DeepSeek)",
+        "source_configuration_notes": "DeepSeek V4.1 Flash 1214 — pinned 2026-12-14 update of V4.1 Flash (552B backbone MoE), reasoning ON variant",
+        "source_json_pointer": "/DATA/184/cw_score_v3",
+        "source_field": "cw_score_v3",
+        "source_evaluation_tier": 1.0,
+        "source_standard_error": 2.3252
+      }
+    }
+  ],
+  "collection_notes": {
+    "exact_current_default8_coverage": true,
+    "native_configurations": 9,
+    "no_best_score_selection": true,
+    "normalization_policy": "Fixed logistic AA utility centered at the midpoint of the primary headline /100 nominal gauge (50), with quarter-gauge scale (25); not fitted to model scores and not probability.",
+    "family_policy": "One Caliper family. Creative writing, roleplay and other source columns must not be counted as independent benchmark families.",
+    "scope": "Benign aggregate creative-writing scores only; no generated scenarios or task solutions collected."
+  },
+  "normalization_evidence": {
+    "primary_source_id": "caliper-headline-gauge",
+    "headline_binding": "The Astra 6.3 model-detail page labels the Creative Writing headline 88.2/100 and exposes cw_score_v3=88.16; both are display roundings of the existing stored 88.1649.",
+    "nominal_gauge": 100,
+    "center_semantics": "50 is the midpoint of the source-labelled nominal 100-point grade gauge.",
+    "scale_semantics": "25 is one quarter of that nominal gauge, declared as AA utility width.",
+    "limits": "The source does not publish the private CW scoring weights or prove finite hard bounds. min/max remain null. Descriptive craft-component ranges are not the basis for this headline mapping.",
+    "original_http_response_digest": null,
+    "projection_note": "Direct retrieval returned HTTP403; evidence is an honest projection of the ordinary public web extraction. Its file hash is not claimed as the original HTTP digest."
+  }
+}

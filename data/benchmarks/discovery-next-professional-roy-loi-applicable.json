@@ -1,0 +1,1298 @@
+{
+  "schema_version": 1,
+  "id": "discovery-next-professional-roy-loi-applicable",
+  "family_id": "roy-loi-applicable",
+  "name": "Roy Applicable Law",
+  "version": "Author 2026-11-19 / 688 cases",
+  "description": "Recover the statutes applied by the French Cour de cassation from masked rulings, using reference lookup. The fixed set has 688 cases from 370 rulings, including full and facts-only presentations, with three draws per case. The author score averages the two presentation success rates and statute-recall credit on a0–100 scale. All 109 complete source effort configurations are retained, avoiding posthoc best-effort selection. This authored score combines measurements of the same task set, rather than unrelated benchmarks.",
+  "category": "Legal / French statute retrieval",
+  "homepage": "https://roy.legal/research/en/benchmarks/loi-applicable",
+  "status": "collected",
+  "metric": {
+    "name": "Author applicable-law task score",
+    "unit": "percent",
+    "higher_is_better": true,
+    "min": 0,
+    "max": 100
+  },
+  "activity": {
+    "date": "2026-11-19",
+    "evidence_url": "https://roy.legal/research/en/benchmarks/loi-applicable",
+    "kind": "Author scoreboard or benchmark publication date"
+  },
+  "sources": [
+    {
+      "id": "publisher",
+      "url": "https://roy.legal/research/en/benchmarks/loi-applicable",
+      "retrieved_at": "2026-12-19T08:03:16.265880+00:00",
+      "license": "unknown",
+      "source_sha256": "2d6099f46936eb4f41a08d2477cd3fa7f505a15c029bbd5318384f764b5874f8",
+      "extraction": "Public aggregate table only; complete original HTML SHA-256 retained in snapshot.",
+      "raw_snapshot_sha256": "53a1d2033dd9841f01de1610b9776324aa407b38db783de22bcae22959b111c4",
+      "retrieved_bytes": 43185,
+      "attribution": "Source: roy.legal"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "discovery-pro-1a17d82c3718e0ca75",
+        "name": "Claude Fable 5.2",
+        "provider": "Anthropic",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 93.6,
+      "source_id": "publisher",
+      "evaluation_date": null,
+      "source_model_name": "Claude Fable 5.2",
+      "protocol": {
+        "harness": "Roy reference-lookup legal evaluation harness; all exchanges in French",
+        "split": "Same 688 cases from 370 Cour de cassation rulings:338 full and 350 facts-only; three independent draws per case",
+        "budget": "At most 3 search_law turns and 5 statutes in final answer; source effort xhigh",
+        "tool_access": "search_law returns official code text only when model supplies its reference; no search-ranking index"
+      },
+      "source_configuration_id": "claude-fable-5-2@xhigh",
+      "source_case_count": 688,
+      "source_confidence_half_width": 2.493923460539042
+    },
+    {
+      "model": {
+        "id": "discovery-pro-5d32b69b36c4c84f94",
+        "name": "Claude Fable 5.2",
+        "provider": "Anthropic",
+        "reasoning_effort": "high"
+      },
+      "value": 93.1,
+      "source_id": "publisher",
+      "evaluation_date": null,
+      "source_model_name": "Claude Fable 5.2",
+      "protocol": {
+        "harness": "Roy reference-lookup legal evaluation harness; all exchanges in French",
+        "split": "Same 688 cases from 370 Cour de cassation rulings:338 full and 350 facts-only; three independent draws per case",
+        "budget": "At most 3 search_law turns and 5 statutes in final answer; source effort high",
+        "tool_access": "search_law returns official code text only when model supplies its reference; no search-ranking index"
+      },
+      "source_configuration_id": "claude-fable-5-2@high",
+      "source_case_count": 688,
+      "source_confidence_half_width": 2.5825848271042706
+    },
+    {
+      "model": {
+        "id": "discovery-pro-14de6516a25bf1d8d7",
+        "name": "Gemini 4 Argon",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "value": 92.4,
+      "source_id": "publisher",
+      "evaluation_date": null,
+      "source_model_name": "Gemini 4 Argon",
+      "protocol": {
+        "harness": "Roy reference-lookup legal evaluation harness; all exchanges in French",
+        "split": "Same 688 cases from 370 Cour de cassation rulings:338 full and 350 facts-only; three independent draws per case",
+        "budget": "At most 3 search_law turns and 5 statutes in final answer; source effort high",
+        "tool_access": "search_law returns official code text only when model supplies its reference; no search-ranking index"
+      },
+      "source_configuration_id": "google__gemini-4-argon@high",
+      "source_case_count": 688,
+      "source_confidence_half_width": 2.70021279641919
+    },
+    {
+      "model": {
+        "id": "discovery-pro-30679bb3a664be96ed",
+        "name": "Gemini 4 Argon",
+        "provider": "Google",
+        "reasoning_effort": "medium"
+      },
+      "value": 92.3,
+      "source_id": "publisher",
+      "evaluation_date": null,
+      "source_model_name": "Gemini 4 Argon",
+      "protocol": {
+        "harness": "Roy reference-lookup legal evaluation harness; all exchanges in French",
+        "split": "Same 688 cases from 370 Cour de cassation rulings:338 full and 350 facts-only; three independent draws per case",
+        "budget": "At most 3 search_law turns and 5 statutes in final answer; source effort medium",
+        "tool_access": "search_law returns official code text only when model supplies its reference; no search-ranking index"
+      },
+      "source_configuration_id": "google__gemini-4-argon@medium",
+      "source_case_count": 688,
+      "source_confidence_half_width": 2.7164481658662
+    },
+    {
+      "model": {
+        "id": "discovery-pro-c2561880ee760c915d",
+        "name": "Gemini 4 Neon",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "value": 91.6,
+      "source_id": "publisher",
+      "evaluation_date": null,
+      "source_model_name": "Gemini 4 Neon",
+      "protocol": {
+        "harness": "Roy reference-lookup legal evaluation harness; all exchanges in French",
+        "split": "Same 688 cases from 370 Cour de cassation rulings:338 full and 350 facts-only; three independent draws per case",
+        "budget": "At most 3 search_law turns and 5 statutes in final answer; source effort high",
+        "tool_access": "search_law returns official code text only when model supplies its reference; no search-ranking index"
+      },
+      "source_configuration_id": "google__gemini-4-neon@high",
+      "source_case_count": 688,
+      "source_confidence_half_width": 2.826458343504743
+    },
+    {
+      "model": {
+        "id": "discovery-pro-4f98975d1ae5e38212",
+        "name": "Gemini 4 Argon",
+        "provider": "Google",
+        "reasoning_effort": "low"
+      },
+      "value": 91.5,
+      "source_id": "publisher",
+      "evaluation_date": null,
+      "source_model_name": "Gemini 4 Argon",
+      "protocol": {
+        "harness": "Roy reference-lookup legal evaluation harness; all exchanges in French",
+        "split": "Same 688 cases from 370 Cour de cassation rulings:338 full and 350 facts-only; three independent draws per case",
+        "budget": "At most 3 search_law turns and 5 statutes in final answer; source effort low",
+        "tool_access": "search_law returns official code text only when model supplies its reference; no search-ranking index"
+      },
+      "source_configuration_id": "google__gemini-4-argon@low",
+      "source_case_count": 688,
+      "source_confidence_half_width": 2.8416803175281737
+    },
+    {
+      "model": {
+        "id": "discovery-pro-47a283b2a9665850c4",
+        "name": "Gemini 4 Neon",
+        "provider": "Google",
+        "reasoning_effort": "medium"
+      },
+      "value": 91.2,
+      "source_id": "publisher",
+      "evaluation_date": null,
+      "source_model_name": "Gemini 4 Neon",
+      "protocol": {
+        "harness": "Roy reference-lookup legal evaluation harness; all exchanges in French",
+        "split": "Same 688 cases from 370 Cour de cassation rulings:338 full and 350 facts-only; three independent draws per case",
+        "budget": "At most 3 search_law turns and 5 statutes in final answer; source effort medium",
+        "tool_access": "search_law returns official code text only when model supplies its reference; no search-ranking index"
+      },
+      "source_configuration_id": "google__gemini-4-neon@medium",
+      "source_case_count": 688,
+      "source_confidence_half_width": 2.8866489015952523
+    },
+    {
+      "model": {
+        "id": "discovery-pro-cd8f89117c883fec75",
+        "name": "Gemini 4 Carbon",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "value": 91.2,
+      "source_id": "publisher",
+      "evaluation_date": null,
+      "source_model_name": "Gemini 4 Carbon",
+      "protocol": {
+        "harness": "Roy reference-lookup legal evaluation harness; all exchanges in French",
+        "split": "Same 688 cases from 370 Cour de cassation rulings:338 full and 350 facts-only; three independent draws per case",
+        "budget": "At most 3 search_law turns and 5 statutes in final answer; source effort high",
+        "tool_access": "search_law returns official code text only when model supplies its reference; no search-ranking index"
+      },
+      "source_configuration_id": "google__gemini-4-carbon@high",
+      "source_case_count": 688,
+      "source_confidence_half_width": 2.8866489015952523
+    },
+    {
+      "model": {
+        "id": "discovery-pro-d56a44f939982ad703",
+        "name": "Claude Fable 5.2",
+        "provider": "Anthropic",
+        "reasoning_effort": "medium"
+      },
+      "value": 91.1,
+      "source_id": "publisher",
+      "evaluation_date": null,
+      "source_model_name": "Claude Fable 5.2",
+      "protocol": {
+        "harness": "Roy reference-lookup legal evaluation harness; all exchanges in French",
+        "split": "Same 688 cases from 370 Cour de cassation rulings:338 full and 350 facts-only; three independent draws per case",
+        "budget": "At most 3 search_law turns and 5 statutes in final answer; source effort medium",
+        "tool_access": "search_law returns official code text only when model supplies its reference; no search-ranking index"
+      },
+      "source_configuration_id": "claude-fable-5-2@medium",
+      "source_case_count": 688,
+      "source_confidence_half_width": 2.9014119880369162
+    },
+    {
+      "model": {
+        "id": "discovery-pro-c58cefa15931ee2b74",
+        "name": "Gemini 4 Carbon",
+        "provider": "Google",
+        "reasoning_effort": "medium"
+      },
+      "value": 91,
+      "source_id": "publisher",
+      "evaluation_date": null,
+      "source_model_name": "Gemini 4 Carbon",
+      "protocol": {
+        "harness": "Roy reference-lookup legal evaluation harness; all exchanges in French",
+        "split": "Same 688 cases from 370 Cour de cassation rulings:338 full and 350 facts-only; three independent draws per case",
+        "budget": "At most 3 search_law turns and 5 statutes in final answer; source effort medium",
+        "tool_access": "search_law returns official code text only when model supplies its reference; no search-ranking index"
+      },
+      "source_configuration_id": "google__gemini-4-carbon@medium",
+      "source_case_count": 688,
+      "source_confidence_half_width": 2.916064730679604
+    },
+    {
+      "model": {
+        "id": "discovery-pro-92e5c52acce7a5a960",
+        "name": "Gemini 4 Carbon",
+        "provider": "Google",
+        "reasoning_effort": "low"
+      },
+      "value": 90.4,
+      "source_id": "publisher",
+      "evaluation_date": null,
+      "source_model_name": "Gemini 4 Carbon",
+      "protocol": {
+        "harness": "Roy reference-lookup legal evaluation harness; all exchanges in French",
+        "split": "Same 688 cases from 370 Cour de cassation rulings:338 full and 350 facts-only; three independent draws per case",
+        "budget": "At most 3 search_law turns and 5 statutes in final answer; source effort low",
+        "tool_access": "search_law returns official code text only when model supplies its reference; no search-ranking index"
+      },
+      "source_configuration_id": "google__gemini-4-carbon@low",
+      "source_case_count": 688,
+      "source_confidence_half_width": 3.0017536063963526
+    },
+    {
+      "model": {
+        "id": "discovery-pro-c573db37d0fe28015e",
+        "name": "Gemini 4 Hydrogen",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "value": 89.6,
+      "source_id": "publisher",
+      "evaluation_date": null,
+      "source_model_name": "Gemini 4 Hydrogen",
+      "protocol": {
+        "harness": "Roy reference-lookup legal evaluation harness; all exchanges in French",
+        "split": "Same 688 cases from 370 Cour de cassation rulings:338 full and 350 facts-only; three independent draws per case",
+        "budget": "At most 3 search_law turns and 5 statutes in final answer; source effort high",
+        "tool_access": "search_law returns official code text only when model supplies its reference; no search-ranking index"
+      },
+      "source_configuration_id": "google__gemini-4-hydrogen@high",
+      "source_case_count": 688,
+      "source_confidence_half_width": 3.110469046058246
+    },
+    {
+      "model": {
+        "id": "discovery-pro-f0a0ffaa9141611554",
+        "name": "Gemini 4 Hydrogen",
+        "provider": "Google",
+        "reasoning_effort": "medium"
+      },
+      "value": 89.4,
+      "source_id": "publisher",
+      "evaluation_date": null,
+      "source_model_name": "Gemini 4 Hydrogen",
+      "protocol": {
+        "harness": "Roy reference-lookup legal evaluation harness; all exchanges in French",
+        "split": "Same 688 cases from 370 Cour de cassation rulings:338 full and 350 facts-only; three independent draws per case",
+        "budget": "At most 3 search_law turns and 5 statutes in final answer; source effort medium",
+        "tool_access": "search_law returns official code text only when model supplies its reference; no search-ranking index"
+      },
+      "source_configuration_id": "google__gemini-4-hydrogen@medium",
+      "source_case_count": 688,
+      "source_confidence_half_width": 3.1367282938101586
+    },
+    {
+      "model": {
+        "id": "discovery-pro-ae5ba5548030fd87d5",
+        "name": "GPT 6.2 Astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 89.3,
+      "source_id": "publisher",
+      "evaluation_date": null,
+      "source_model_name": "GPT 6.2 Astra",
+      "protocol": {
+        "harness": "Roy reference-lookup legal evaluation harness; all exchanges in French",
+        "split": "Same 688 cases from 370 Cour de cassation rulings:338 full and 350 facts-only; three independent draws per case",
+        "budget": "At most 3 search_law turns and 5 statutes in final answer; source effort xhigh",
+        "tool_access": "search_law returns official code text only when model supplies its reference; no search-ranking index"
+      },
+      "source_configuration_id": "gpt-6.2-astra@xhigh",
+      "source_case_count": 688,
+      "source_confidence_half_width": 3.1497263785064655
+    },
+    {
+      "model": {
+        "id": "discovery-pro-139c9a9882f630f0af",
+        "name": "GPT 6.2 Astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "high"
+      },
+      "value": 88.9,
+      "source_id": "publisher",
+      "evaluation_date": null,
+      "source_model_name": "GPT 6.2 Astra",
+      "protocol": {
+        "harness": "Roy reference-lookup legal evaluation harness; all exchanges in French",
+        "split": "Same 688 cases from 370 Cour de cassation rulings:338 full and 350 facts-only; three independent draws per case",
+        "budget": "At most 3 search_law turns and 5 statutes in final answer; source effort high",
+        "tool_access": "search_law returns official code text only when model supplies its reference; no search-ranking index"
+      },
+      "source_configuration_id": "gpt-6.2-astra@high",
+      "source_case_count": 688,
+      "source_confidence_half_width": 3.200866632648102
+    },
+    {
+      "model": {
+        "id": "discovery-pro-e2ef18089209589355",
+        "name": "GPT 6.2 Astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "medium"
+      },
+      "value": 88.5,
+      "source_id": "publisher",
+      "evaluation_date": null,
+      "source_model_name": "GPT 6.2 Astra",
+      "protocol": {
+        "harness": "Roy reference-lookup legal evaluation harness; all exchanges in French",
+        "split": "Same 688 cases from 370 Cour de cassation rulings:338 full and 350 facts-only; three independent draws per case",
+        "budget": "At most 3 search_law turns and 5 statutes in final answer; source effort medium",
+        "tool_access": "search_law returns official code text only when model supplies its reference; no search-ranking index"
+      },
+      "source_configuration_id": "gpt-6.2-astra@medium",
+      "source_case_count": 688,
+      "source_confidence_half_width": 3.250691568832035
+    },
+    {
+      "model": {
+        "id": "discovery-pro-24ce196bbdc27d24f2",
+        "name": "Gemini 4 Neon",
+        "provider": "Google",
+        "reasoning_effort": "low"
+      },
+      "value": 88.4,
+      "source_id": "publisher",
+      "evaluation_date": null,
+      "source_model_name": "Gemini 4 Neon",
+      "protocol": {
+        "harness": "Roy reference-lookup legal evaluation harness; all exchanges in French",
+        "split": "Same 688 cases from 370 Cour de cassation rulings:338 full and 350 facts-only; three independent draws per case",
+        "budget": "At most 3 search_law turns and 5 statutes in final answer; source effort low",
+        "tool_access": "search_law returns official code text only when model supplies its reference; no search-ranking index"
+      },
+      "source_configuration_id": "google__gemini-4-neon@low",
+      "source_case_count": 688,
+      "source_confidence_half_width": 3.2629493804623233
+    },
+    {
+      "model": {
+        "id": "discovery-pro-3582af23dd7addd19c",
+        "name": "GPT 6.2 Astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "low"
+      },
+      "value": 87.8,
+      "source_id": "publisher",
+      "evaluation_date": null,
+      "source_model_name": "GPT 6.2 Astra",
+      "protocol": {
+        "harness": "Roy reference-lookup legal evaluation harness; all exchanges in French",
+        "split": "Same 688 cases from 370 Cour de cassation rulings:338 full and 350 facts-only; three independent draws per case",
+        "budget": "At most 3 search_law turns and 5 statutes in final answer; source effort low",
+        "tool_access": "search_law returns official code text only when model supplies its reference; no search-ranking index"
+      },
+      "source_configuration_id": "gpt-6.2-astra@low",
+      "source_case_count": 688,
+      "source_confidence_half_width": 3.3348966741155603
+    },
+    {
+      "model": {
+        "id": "discovery-pro-854ccd9b9e568b6583",
+        "name": "GPT-6.2 Sol",
+        "provider": "OpenAI",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 87.2,
+      "source_id": "publisher",
+      "evaluation_date": null,
+      "source_model_name": "GPT 6.2 Sol",
+      "protocol": {
+        "harness": "Roy reference-lookup legal evaluation harness; all exchanges in French",
+        "split": "Same 688 cases from 370 Cour de cassation rulings:338 full and 350 facts-only; three independent draws per case",
+        "budget": "At most 3 search_law turns and 5 statutes in final answer; source effort xhigh",
+        "tool_access": "search_law returns official code text only when model supplies its reference; no search-ranking index"
+      },
+      "source_configuration_id": "gpt-6.2-sol@xhigh",
+      "source_case_count": 688,
+      "source_confidence_half_width": 3.4042264097219874
+    },
+    {
+      "model": {
+        "id": "discovery-pro-37f7e2e25125ed9058",
+        "name": "Claude Opus 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 87.1,
+      "source_id": "publisher",
+      "evaluation_date": null,
+      "source_model_name": "Claude Opus 5.5",
+      "protocol": {
+        "harness": "Roy reference-lookup legal evaluation harness; all exchanges in French",
+        "split": "Same 688 cases from 370 Cour de cassation rulings:338 full and 350 facts-only; three independent draws per case",
+        "budget": "At most 3 search_law turns and 5 statutes in final answer; source effort xhigh",
+        "tool_access": "search_law returns official code text only when model supplies its reference; no search-ranking index"
+      },
+      "source_configuration_id": "claude-opus-5-5@xhigh",
+      "source_case_count": 688,
+      "source_confidence_half_width": 3.415538161070628
+    },
+    {
+      "model": {
+        "id": "discovery-pro-e65cab5209e9dc6119",
+        "name": "GPT 6.1 Terra",
+        "provider": "OpenAI",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 86.6,
+      "source_id": "publisher",
+      "evaluation_date": null,
+      "source_model_name": "GPT 6.1 Terra",
+      "protocol": {
+        "harness": "Roy reference-lookup legal evaluation harness; all exchanges in French",
+        "split": "Same 688 cases from 370 Cour de cassation rulings:338 full and 350 facts-only; three independent draws per case",
+        "budget": "At most 3 search_law turns and 5 statutes in final answer; source effort xhigh",
+        "tool_access": "search_law returns official code text only when model supplies its reference; no search-ranking index"
+      },
+      "source_configuration_id": "gpt-6.1-terra@xhigh",
+      "source_case_count": 688,
+      "source_confidence_half_width": 3.4710954357845485
+    },
+    {
+      "model": {
+        "id": "discovery-pro-bc546ac3b5b606d4ee",
+        "name": "Gemini 4 Hydrogen",
+        "provider": "Google",
+        "reasoning_effort": "low"
+      },
+      "value": 86.5,
+      "source_id": "publisher",
+      "evaluation_date": null,
+      "source_model_name": "Gemini 4 Hydrogen",
+      "protocol": {
+        "harness": "Roy reference-lookup legal evaluation harness; all exchanges in French",
+        "split": "Same 688 cases from 370 Cour de cassation rulings:338 full and 350 facts-only; three independent draws per case",
+        "budget": "At most 3 search_law turns and 5 statutes in final answer; source effort low",
+        "tool_access": "search_law returns official code text only when model supplies its reference; no search-ranking index"
+      },
+      "source_configuration_id": "google__gemini-4-hydrogen@low",
+      "source_case_count": 688,
+      "source_confidence_half_width": 3.4820110684891685
+    },
+    {
+      "model": {
+        "id": "discovery-pro-aafb1f885837600bb1",
+        "name": "GPT-6.2 Sol",
+        "provider": "OpenAI",
+        "reasoning_effort": "high"
+      },
+      "value": 86.1,
+      "source_id": "publisher",
+      "evaluation_date": null,
+      "source_model_name": "GPT 6.2 Sol",
+      "protocol": {
+        "harness": "Roy reference-lookup legal evaluation harness; all exchanges in French",
+        "split": "Same 688 cases from 370 Cour de cassation rulings:338 full and 350 facts-only; three independent draws per case",
+        "budget": "At most 3 search_law turns and 5 statutes in final answer; source effort high",
+        "tool_access": "search_law returns official code text only when model supplies its reference; no search-ranking index"
+      },
+      "source_configuration_id": "gpt-6.2-sol@high",
+      "source_case_count": 688,
+      "source_confidence_half_width": 3.5250411015430116
+    },
+    {
+      "model": {
+        "id": "discovery-pro-1e2573cdd85197f686",
+        "name": "GPT 6.1 Terra",
+        "provider": "OpenAI",
+        "reasoning_effort": "high"
+      },
+      "value": 85.6,
+      "source_id": "publisher",
+      "evaluation_date": null,
+      "source_model_name": "GPT 6.1 Terra",
+      "protocol": {
+        "harness": "Roy reference-lookup legal evaluation harness; all exchanges in French",
+        "split": "Same 688 cases from 370 Cour de cassation rulings:338 full and 350 facts-only; three independent draws per case",
+        "budget": "At most 3 search_law turns and 5 statutes in final answer; source effort high",
+        "tool_access": "search_law returns official code text only when model supplies its reference; no search-ranking index"
+      },
+      "source_configuration_id": "gpt-6.1-terra@high",
+      "source_case_count": 688,
+      "source_confidence_half_width": 3.577448065235813
+    },
+    {
+      "model": {
+        "id": "discovery-pro-96c8fcf79ebc39604b",
+        "name": "GPT-6.2 Sol",
+        "provider": "OpenAI",
+        "reasoning_effort": "medium"
+      },
+      "value": 85.5,
+      "source_id": "publisher",
+      "evaluation_date": null,
+      "source_model_name": "GPT 6.2 Sol",
+      "protocol": {
+        "harness": "Roy reference-lookup legal evaluation harness; all exchanges in French",
+        "split": "Same 688 cases from 370 Cour de cassation rulings:338 full and 350 facts-only; three independent draws per case",
+        "budget": "At most 3 search_law turns and 5 statutes in final answer; source effort medium",
+        "tool_access": "search_law returns official code text only when model supplies its reference; no search-ranking index"
+      },
+      "source_configuration_id": "gpt-6.2-sol@medium",
+      "source_case_count": 688,
+      "source_confidence_half_width": 3.5877507822695374
+    },
+    {
+      "model": {
+        "id": "discovery-pro-2e06e332d501fff7d7",
+        "name": "Claude Opus 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "high"
+      },
+      "value": 85.2,
+      "source_id": "publisher",
+      "evaluation_date": null,
+      "source_model_name": "Claude Opus 5.5",
+      "protocol": {
+        "harness": "Roy reference-lookup legal evaluation harness; all exchanges in French",
+        "split": "Same 688 cases from 370 Cour de cassation rulings:338 full and 350 facts-only; three independent draws per case",
+        "budget": "At most 3 search_law turns and 5 statutes in final answer; source effort high",
+        "tool_access": "search_law returns official code text only when model supplies its reference; no search-ranking index"
+      },
+      "source_configuration_id": "claude-opus-5-5@high",
+      "source_case_count": 688,
+      "source_confidence_half_width": 3.6183107660896128
+    },
+    {
+      "model": {
+        "id": "discovery-pro-a50e2c3d52a7f3596a",
+        "name": "GPT 6.1 Terra",
+        "provider": "OpenAI",
+        "reasoning_effort": "medium"
+      },
+      "value": 85.1,
+      "source_id": "publisher",
+      "evaluation_date": null,
+      "source_model_name": "GPT 6.1 Terra",
+      "protocol": {
+        "harness": "Roy reference-lookup legal evaluation harness; all exchanges in French",
+        "split": "Same 688 cases from 370 Cour de cassation rulings:338 full and 350 facts-only; three independent draws per case",
+        "budget": "At most 3 search_law turns and 5 statutes in final answer; source effort medium",
+        "tool_access": "search_law returns official code text only when model supplies its reference; no search-ranking index"
+      },
+      "source_configuration_id": "gpt-6.1-terra@medium",
+      "source_case_count": 688,
+      "source_confidence_half_width": 3.628383000731869
+    },
+    {
+      "model": {
+        "id": "discovery-pro-f60cc37644231be838",
+        "name": "GPT 6.1 Terra",
+        "provider": "OpenAI",
+        "reasoning_effort": "low"
+      },
+      "value": 84.6,
+      "source_id": "publisher",
+      "evaluation_date": null,
+      "source_model_name": "GPT 6.1 Terra",
+      "protocol": {
+        "harness": "Roy reference-lookup legal evaluation harness; all exchanges in French",
+        "split": "Same 688 cases from 370 Cour de cassation rulings:338 full and 350 facts-only; three independent draws per case",
+        "budget": "At most 3 search_law turns and 5 statutes in final answer; source effort low",
+        "tool_access": "search_law returns official code text only when model supplies its reference; no search-ranking index"
+      },
+      "source_configuration_id": "gpt-6.1-terra@low",
+      "source_case_count": 688,
+      "source_confidence_half_width": 3.6779070664155165
+    },
+    {
+      "model": {
+        "id": "discovery-pro-c7b48366eb2dfa5a62",
+        "name": "Gemini 3.8 Flash",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "value": 84.5,
+      "source_id": "publisher",
+      "evaluation_date": null,
+      "source_model_name": "Gemini 3.8 Flash",
+      "protocol": {
+        "harness": "Roy reference-lookup legal evaluation harness; all exchanges in French",
+        "split": "Same 688 cases from 370 Cour de cassation rulings:338 full and 350 facts-only; three independent draws per case",
+        "budget": "At most 3 search_law turns and 5 statutes in final answer; source effort high",
+        "tool_access": "search_law returns official code text only when model supplies its reference; no search-ranking index"
+      },
+      "source_configuration_id": "google__gemini-3.8-flash@high",
+      "source_case_count": 688,
+      "source_confidence_half_width": 3.6876476058410006
+    },
+    {
+      "model": {
+        "id": "discovery-pro-2741a832ceda0dc182",
+        "name": "GPT-6.2 Sol",
+        "provider": "OpenAI",
+        "reasoning_effort": "low"
+      },
+      "value": 84.3,
+      "source_id": "publisher",
+      "evaluation_date": null,
+      "source_model_name": "GPT 6.2 Sol",
+      "protocol": {
+        "harness": "Roy reference-lookup legal evaluation harness; all exchanges in French",
+        "split": "Same 688 cases from 370 Cour de cassation rulings:338 full and 350 facts-only; three independent draws per case",
+        "budget": "At most 3 search_law turns and 5 statutes in final answer; source effort low",
+        "tool_access": "search_law returns official code text only when model supplies its reference; no search-ranking index"
+      },
+      "source_configuration_id": "gpt-6.2-sol@low",
+      "source_case_count": 688,
+      "source_confidence_half_width": 3.7069678787459237
+    },
+    {
+      "model": {
+        "id": "discovery-pro-d11944b86bb76bc8b2",
+        "name": "Gemini 3.8 Flash",
+        "provider": "Google",
+        "reasoning_effort": "medium"
+      },
+      "value": 83.9,
+      "source_id": "publisher",
+      "evaluation_date": null,
+      "source_model_name": "Gemini 3.8 Flash",
+      "protocol": {
+        "harness": "Roy reference-lookup legal evaluation harness; all exchanges in French",
+        "split": "Same 688 cases from 370 Cour de cassation rulings:338 full and 350 facts-only; three independent draws per case",
+        "budget": "At most 3 search_law turns and 5 statutes in final answer; source effort medium",
+        "tool_access": "search_law returns official code text only when model supplies its reference; no search-ranking index"
+      },
+      "source_configuration_id": "google__gemini-3.8-flash@medium",
+      "source_case_count": 688,
+      "source_confidence_half_width": 3.74497676678825
+    },
+    {
+      "model": {
+        "id": "discovery-pro-b562d55a5589812ec9",
+        "name": "Gemini 3.8 Flash",
+        "provider": "Google",
+        "reasoning_effort": "low"
+      },
+      "value": 83.6,
+      "source_id": "publisher",
+      "evaluation_date": null,
+      "source_model_name": "Gemini 3.8 Flash",
+      "protocol": {
+        "harness": "Roy reference-lookup legal evaluation harness; all exchanges in French",
+        "split": "Same 688 cases from 370 Cour de cassation rulings:338 full and 350 facts-only; three independent draws per case",
+        "budget": "At most 3 search_law turns and 5 statutes in final answer; source effort low",
+        "tool_access": "search_law returns official code text only when model supplies its reference; no search-ranking index"
+      },
+      "source_configuration_id": "google__gemini-3.8-flash@low",
+      "source_case_count": 688,
+      "source_confidence_half_width": 3.772943242816345
+    },
+    {
+      "model": {
+        "id": "discovery-pro-92f4d4c6c053e52c19",
+        "name": "Gemini 3.8 Flash",
+        "provider": "Google",
+        "reasoning_effort": "minimal"
+      },
+      "value": 83.1,
+      "source_id": "publisher",
+      "evaluation_date": null,
+      "source_model_name": "Gemini 3.8 Flash",
+      "protocol": {
+        "harness": "Roy reference-lookup legal evaluation harness; all exchanges in French",
+        "split": "Same 688 cases from 370 Cour de cassation rulings:338 full and 350 facts-only; three independent draws per case",
+        "budget": "At most 3 search_law turns and 5 statutes in final answer; source effort minimal",
+        "tool_access": "search_law returns official code text only when model supplies its reference; no search-ranking index"
+      },
+      "source_configuration_id": "google__gemini-3.8-flash@minimal",
+      "source_case_count": 688,
+      "source_confidence_half_width": 3.8185552043474047
+    },
+    {
+      "model": {
+        "id": "discovery-pro-9ba65af2d72d15e1a8",
+        "name": "Claude Opus 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "medium"
+      },
+      "value": 82.8,
+      "source_id": "publisher",
+      "evaluation_date": null,
+      "source_model_name": "Claude Opus 5.5",
+      "protocol": {
+        "harness": "Roy reference-lookup legal evaluation harness; all exchanges in French",
+        "split": "Same 688 cases from 370 Cour de cassation rulings:338 full and 350 facts-only; three independent draws per case",
+        "budget": "At most 3 search_law turns and 5 statutes in final answer; source effort medium",
+        "tool_access": "search_law returns official code text only when model supplies its reference; no search-ranking index"
+      },
+      "source_configuration_id": "claude-opus-5-5@medium",
+      "source_case_count": 688,
+      "source_confidence_half_width": 3.845338721241743
+    },
+    {
+      "model": {
+        "id": "discovery-pro-a33a11f6be80d09e99",
+        "name": "Claude Opus 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "low"
+      },
+      "value": 82.5,
+      "source_id": "publisher",
+      "evaluation_date": null,
+      "source_model_name": "Claude Opus 5.5",
+      "protocol": {
+        "harness": "Roy reference-lookup legal evaluation harness; all exchanges in French",
+        "split": "Same 688 cases from 370 Cour de cassation rulings:338 full and 350 facts-only; three independent draws per case",
+        "budget": "At most 3 search_law turns and 5 statutes in final answer; source effort low",
+        "tool_access": "search_law returns official code text only when model supplies its reference; no search-ranking index"
+      },
+      "source_configuration_id": "claude-opus-5-5@low",
+      "source_case_count": 688,
+      "source_confidence_half_width": 3.87169562685744
+    },
+    {
+      "model": {
+        "id": "discovery-pro-222a1a3d0aae8441bf",
+        "name": "Grok 4.7",
+        "provider": "xAI",
+        "reasoning_effort": "high"
+      },
+      "value": 81.3,
+      "source_id": "publisher",
+      "evaluation_date": null,
+      "source_model_name": "Grok 4.7",
+      "protocol": {
+        "harness": "Roy reference-lookup legal evaluation harness; all exchanges in French",
+        "split": "Same 688 cases from 370 Cour de cassation rulings:338 full and 350 facts-only; three independent draws per case",
+        "budget": "At most 3 search_law turns and 5 statutes in final answer; source effort high",
+        "tool_access": "search_law returns official code text only when model supplies its reference; no search-ranking index"
+      },
+      "source_configuration_id": "grok-4.7@high",
+      "source_case_count": 688,
+      "source_confidence_half_width": 3.9730248861473227
+    },
+    {
+      "model": {
+        "id": "discovery-pro-056aa650a89b0f10e5",
+        "name": "Qwen 4 Max",
+        "provider": "Qwen",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 80.7,
+      "source_id": "publisher",
+      "evaluation_date": null,
+      "source_model_name": "Qwen 4 Max",
+      "protocol": {
+        "harness": "Roy reference-lookup legal evaluation harness; all exchanges in French",
+        "split": "Same 688 cases from 370 Cour de cassation rulings:338 full and 350 facts-only; three independent draws per case",
+        "budget": "At most 3 search_law turns and 5 statutes in final answer; source effort xhigh",
+        "tool_access": "search_law returns official code text only when model supplies its reference; no search-ranking index"
+      },
+      "source_configuration_id": "qwen__qwen4-max@xhigh",
+      "source_case_count": 688,
+      "source_confidence_half_width": 4.021338494392941
+    },
+    {
+      "model": {
+        "id": "discovery-pro-837e723df3912122d4",
+        "name": "Claude Sonnet 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 79.7,
+      "source_id": "publisher",
+      "evaluation_date": null,
+      "source_model_name": "Claude Sonnet 5.5",
+      "protocol": {
+        "harness": "Roy reference-lookup legal evaluation harness; all exchanges in French",
+        "split": "Same 688 cases from 370 Cour de cassation rulings:338 full and 350 facts-only; three independent draws per case",
+        "budget": "At most 3 search_law turns and 5 statutes in final answer; source effort xhigh",
+        "tool_access": "search_law returns official code text only when model supplies its reference; no search-ranking index"
+      },
+      "source_configuration_id": "claude-sonnet-5-5@xhigh",
+      "source_case_count": 688,
+      "source_confidence_half_width": 4.098570303133731
+    },
+    {
+      "model": {
+        "id": "discovery-pro-c0ed5f50cc962cb785",
+        "name": "Grok 4.7",
+        "provider": "xAI",
+        "reasoning_effort": "medium"
+      },
+      "value": 79.1,
+      "source_id": "publisher",
+      "evaluation_date": null,
+      "source_model_name": "Grok 4.7",
+      "protocol": {
+        "harness": "Roy reference-lookup legal evaluation harness; all exchanges in French",
+        "split": "Same 688 cases from 370 Cour de cassation rulings:338 full and 350 facts-only; three independent draws per case",
+        "budget": "At most 3 search_law turns and 5 statutes in final answer; source effort medium",
+        "tool_access": "search_law returns official code text only when model supplies its reference; no search-ranking index"
+      },
+      "source_configuration_id": "grok-4.7@medium",
+      "source_case_count": 688,
+      "source_confidence_half_width": 4.143015843691777
+    },
+    {
+      "model": {
+        "id": "discovery-pro-c93535022a8b80ad9b",
+        "name": "Grok 4.7",
+        "provider": "xAI",
+        "reasoning_effort": "low"
+      },
+      "value": 79,
+      "source_id": "publisher",
+      "evaluation_date": null,
+      "source_model_name": "Grok 4.7",
+      "protocol": {
+        "harness": "Roy reference-lookup legal evaluation harness; all exchanges in French",
+        "split": "Same 688 cases from 370 Cour de cassation rulings:338 full and 350 facts-only; three independent draws per case",
+        "budget": "At most 3 search_law turns and 5 statutes in final answer; source effort low",
+        "tool_access": "search_law returns official code text only when model supplies its reference; no search-ranking index"
+      },
+      "source_configuration_id": "grok-4.7@low",
+      "source_case_count": 688,
+      "source_confidence_half_width": 4.150289602399305
+    },
+    {
+      "model": {
+        "id": "discovery-pro-07839f2ac934d3541e",
+        "name": "Claude Sonnet 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "high"
+      },
+      "value": 77.4,
+      "source_id": "publisher",
+      "evaluation_date": null,
+      "source_model_name": "Claude Sonnet 5.5",
+      "protocol": {
+        "harness": "Roy reference-lookup legal evaluation harness; all exchanges in French",
+        "split": "Same 688 cases from 370 Cour de cassation rulings:338 full and 350 facts-only; three independent draws per case",
+        "budget": "At most 3 search_law turns and 5 statutes in final answer; source effort high",
+        "tool_access": "search_law returns official code text only when model supplies its reference; no search-ranking index"
+      },
+      "source_configuration_id": "claude-sonnet-5-5@high",
+      "source_case_count": 688,
+      "source_confidence_half_width": 4.2616709018500805
+    },
+    {
+      "model": {
+        "id": "discovery-pro-e5cd2dfc7f72857ae0",
+        "name": "Qwen 4 Max",
+        "provider": "Qwen",
+        "reasoning_effort": "high"
+      },
+      "value": 76.4,
+      "source_id": "publisher",
+      "evaluation_date": null,
+      "source_model_name": "Qwen 4 Max",
+      "protocol": {
+        "harness": "Roy reference-lookup legal evaluation harness; all exchanges in French",
+        "split": "Same 688 cases from 370 Cour de cassation rulings:338 full and 350 facts-only; three independent draws per case",
+        "budget": "At most 3 search_law turns and 5 statutes in final answer; source effort high",
+        "tool_access": "search_law returns official code text only when model supplies its reference; no search-ranking index"
+      },
+      "source_configuration_id": "qwen__qwen4-max@high",
+      "source_case_count": 688,
+      "source_confidence_half_width": 4.326711023523651
+    },
+    {
+      "model": {
+        "id": "discovery-pro-64a7b31c7b31ba351c",
+        "name": "Claude Haiku 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "max"
+      },
+      "value": 76.2,
+      "source_id": "publisher",
+      "evaluation_date": null,
+      "source_model_name": "Claude Haiku 5.5",
+      "protocol": {
+        "harness": "Roy reference-lookup legal evaluation harness; all exchanges in French",
+        "split": "Same 688 cases from 370 Cour de cassation rulings:338 full and 350 facts-only; three independent draws per case",
+        "budget": "At most 3 search_law turns and 5 statutes in final answer; source effort max",
+        "tool_access": "search_law returns official code text only when model supplies its reference; no search-ranking index"
+      },
+      "source_configuration_id": "claude-haiku-5-5@max",
+      "source_case_count": 688,
+      "source_confidence_half_width": 4.3393149590129445
+    },
+    {
+      "model": {
+        "id": "discovery-pro-3259de235f39b42bab",
+        "name": "Qwen 4 Max",
+        "provider": "Qwen",
+        "reasoning_effort": "medium"
+      },
+      "value": 76,
+      "source_id": "publisher",
+      "evaluation_date": null,
+      "source_model_name": "Qwen 4 Max",
+      "protocol": {
+        "harness": "Roy reference-lookup legal evaluation harness; all exchanges in French",
+        "split": "Same 688 cases from 370 Cour de cassation rulings:338 full and 350 facts-only; three independent draws per case",
+        "budget": "At most 3 search_law turns and 5 statutes in final answer; source effort medium",
+        "tool_access": "search_law returns official code text only when model supplies its reference; no search-ranking index"
+      },
+      "source_configuration_id": "qwen__qwen4-max@medium",
+      "source_case_count": 688,
+      "source_confidence_half_width": 4.351786958219547
+    },
+    {
+      "model": {
+        "id": "discovery-pro-301fbf4123400d90c4",
+        "name": "GPT 6 Luna",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "value": 72.8,
+      "source_id": "publisher",
+      "evaluation_date": null,
+      "source_model_name": "GPT 6 Luna",
+      "protocol": {
+        "harness": "Roy reference-lookup legal evaluation harness; all exchanges in French",
+        "split": "Same 688 cases from 370 Cour de cassation rulings:338 full and 350 facts-only; three independent draws per case",
+        "budget": "At most 3 search_law turns and 5 statutes in final answer; source effort max",
+        "tool_access": "search_law returns official code text only when model supplies its reference; no search-ranking index"
+      },
+      "source_configuration_id": "gpt-6-luna@max",
+      "source_case_count": 688,
+      "source_confidence_half_width": 4.534248844492744
+    },
+    {
+      "model": {
+        "id": "discovery-pro-445b987708c337710b",
+        "name": "Claude Sonnet 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "medium"
+      },
+      "value": 72.5,
+      "source_id": "publisher",
+      "evaluation_date": null,
+      "source_model_name": "Claude Sonnet 5.5",
+      "protocol": {
+        "harness": "Roy reference-lookup legal evaluation harness; all exchanges in French",
+        "split": "Same 688 cases from 370 Cour de cassation rulings:338 full and 350 facts-only; three independent draws per case",
+        "budget": "At most 3 search_law turns and 5 statutes in final answer; source effort medium",
+        "tool_access": "search_law returns official code text only when model supplies its reference; no search-ranking index"
+      },
+      "source_configuration_id": "claude-sonnet-5-5@medium",
+      "source_case_count": 688,
+      "source_confidence_half_width": 4.549781699544882
+    },
+    {
+      "model": {
+        "id": "discovery-pro-021f46b7e318e8841d",
+        "name": "GPT 6 Luna",
+        "provider": "OpenAI",
+        "reasoning_effort": "high"
+      },
+      "value": 70.9,
+      "source_id": "publisher",
+      "evaluation_date": null,
+      "source_model_name": "GPT 6 Luna",
+      "protocol": {
+        "harness": "Roy reference-lookup legal evaluation harness; all exchanges in French",
+        "split": "Same 688 cases from 370 Cour de cassation rulings:338 full and 350 facts-only; three independent draws per case",
+        "budget": "At most 3 search_law turns and 5 statutes in final answer; source effort high",
+        "tool_access": "search_law returns official code text only when model supplies its reference; no search-ranking index"
+      },
+      "source_configuration_id": "gpt-6-luna@high",
+      "source_case_count": 688,
+      "source_confidence_half_width": 4.628335379938362
+    },
+    {
+      "model": {
+        "id": "discovery-pro-61097a8911985cea98",
+        "name": "GPT 6 Luna",
+        "provider": "OpenAI",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 70.6,
+      "source_id": "publisher",
+      "evaluation_date": null,
+      "source_model_name": "GPT 6 Luna",
+      "protocol": {
+        "harness": "Roy reference-lookup legal evaluation harness; all exchanges in French",
+        "split": "Same 688 cases from 370 Cour de cassation rulings:338 full and 350 facts-only; three independent draws per case",
+        "budget": "At most 3 search_law turns and 5 statutes in final answer; source effort xhigh",
+        "tool_access": "search_law returns official code text only when model supplies its reference; no search-ranking index"
+      },
+      "source_configuration_id": "gpt-6-luna@xhigh",
+      "source_case_count": 688,
+      "source_confidence_half_width": 4.64227886256716
+    },
+    {
+      "model": {
+        "id": "discovery-pro-2dafc0a8f494229285",
+        "name": "GPT 6 Luna",
+        "provider": "OpenAI",
+        "reasoning_effort": "medium"
+      },
+      "value": 70.4,
+      "source_id": "publisher",
+      "evaluation_date": null,
+      "source_model_name": "GPT 6 Luna",
+      "protocol": {
+        "harness": "Roy reference-lookup legal evaluation harness; all exchanges in French",
+        "split": "Same 688 cases from 370 Cour de cassation rulings:338 full and 350 facts-only; three independent draws per case",
+        "budget": "At most 3 search_law turns and 5 statutes in final answer; source effort medium",
+        "tool_access": "search_law returns official code text only when model supplies its reference; no search-ranking index"
+      },
+      "source_configuration_id": "gpt-6-luna@medium",
+      "source_case_count": 688,
+      "source_confidence_half_width": 4.6514396911063995
+    },
+    {
+      "model": {
+        "id": "discovery-pro-810cc15f7c54dee167",
+        "name": "Claude Haiku 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 69.3,
+      "source_id": "publisher",
+      "evaluation_date": null,
+      "source_model_name": "Claude Haiku 5.5",
+      "protocol": {
+        "harness": "Roy reference-lookup legal evaluation harness; all exchanges in French",
+        "split": "Same 688 cases from 370 Cour de cassation rulings:338 full and 350 facts-only; three independent draws per case",
+        "budget": "At most 3 search_law turns and 5 statutes in final answer; source effort xhigh",
+        "tool_access": "search_law returns official code text only when model supplies its reference; no search-ranking index"
+      },
+      "source_configuration_id": "claude-haiku-5-5@xhigh",
+      "source_case_count": 688,
+      "source_confidence_half_width": 4.699925938461906
+    },
+    {
+      "model": {
+        "id": "discovery-pro-27fcb30b55b04f458f",
+        "name": "Claude Sonnet 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "low"
+      },
+      "value": 69.3,
+      "source_id": "publisher",
+      "evaluation_date": null,
+      "source_model_name": "Claude Sonnet 5.5",
+      "protocol": {
+        "harness": "Roy reference-lookup legal evaluation harness; all exchanges in French",
+        "split": "Same 688 cases from 370 Cour de cassation rulings:338 full and 350 facts-only; three independent draws per case",
+        "budget": "At most 3 search_law turns and 5 statutes in final answer; source effort low",
+        "tool_access": "search_law returns official code text only when model supplies its reference; no search-ranking index"
+      },
+      "source_configuration_id": "claude-sonnet-5-5@low",
+      "source_case_count": 688,
+      "source_confidence_half_width": 4.699925938461906
+    },
+    {
+      "model": {
+        "id": "discovery-pro-4d53347cb0fab87b17",
+        "name": "GPT 6 Luna",
+        "provider": "OpenAI",
+        "reasoning_effort": "low"
+      },
+      "value": 69.1,
+      "source_id": "publisher",
+      "evaluation_date": null,
+      "source_model_name": "GPT 6 Luna",
+      "protocol": {
+        "harness": "Roy reference-lookup legal evaluation harness; all exchanges in French",
+        "split": "Same 688 cases from 370 Cour de cassation rulings:338 full and 350 facts-only; three independent draws per case",
+        "budget": "At most 3 search_law turns and 5 statutes in final answer; source effort low",
+        "tool_access": "search_law returns official code text only when model supplies its reference; no search-ranking index"
+      },
+      "source_configuration_id": "gpt-6-luna@low",
+      "source_case_count": 688,
+      "source_confidence_half_width": 4.7084013193210055
+    },
+    {
+      "model": {
+        "id": "discovery-pro-96754ae82053030568",
+        "name": "Claude Haiku 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "high"
+      },
+      "value": 66.1,
+      "source_id": "publisher",
+      "evaluation_date": null,
+      "source_model_name": "Claude Haiku 5.5",
+      "protocol": {
+        "harness": "Roy reference-lookup legal evaluation harness; all exchanges in French",
+        "split": "Same 688 cases from 370 Cour de cassation rulings:338 full and 350 facts-only; three independent draws per case",
+        "budget": "At most 3 search_law turns and 5 statutes in final answer; source effort high",
+        "tool_access": "search_law returns official code text only when model supplies its reference; no search-ranking index"
+      },
+      "source_configuration_id": "claude-haiku-5-5@high",
+      "source_case_count": 688,
+      "source_confidence_half_width": 4.823427867107498
+    },
+    {
+      "model": {
+        "id": "discovery-pro-0d833ea39ac8b59da3",
+        "name": "Mistral Large 4",
+        "provider": "Mistral",
+        "reasoning_effort": "high"
+      },
+      "value": 64.2,
+      "source_id": "publisher",
+      "evaluation_date": null,
+      "source_model_name": "Mistral Large 4",
+      "protocol": {
+        "harness": "Roy reference-lookup legal evaluation harness; all exchanges in French",
+        "split": "Same 688 cases from 370 Cour de cassation rulings:338 full and 350 facts-only; three independent draws per case",
+        "budget": "At most 3 search_law turns and 5 statutes in final answer; source effort high",
+        "tool_access": "search_law returns official code text only when model supplies its reference; no search-ranking index"
+      },
+      "source_configuration_id": "mistral-large-4@high",
+      "source_case_count": 688,
+      "source_confidence_half_width": 4.88499627264789
+    },
+    {
+      "model": {
+        "id": "discovery-pro-c42dd188bf9d6f38be",
+        "name": "Claude Haiku 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "medium"
+      },
+      "value": 62.7,
+      "source_id": "publisher",
+      "evaluation_date": null,
+      "source_model_name": "Claude Haiku 5.5",
+      "protocol": {
+        "harness": "Roy reference-lookup legal evaluation harness; all exchanges in French",
+        "split": "Same 688 cases from 370 Cour de cassation rulings:338 full and 350 facts-only; three independent draws per case",
+        "budget": "At most 3 search_law turns and 5 statutes in final answer; source effort medium",
+        "tool_access": "search_law returns official code text only when model supplies its reference; no search-ranking index"
+      },
+      "source_configuration_id": "claude-haiku-5-5@medium",
+      "source_case_count": 688,
+      "source_confidence_half_width": 4.927690192964431
+    },
+    {
+      "model": {
+        "id": "discovery-pro-ab107a0a0dfee41508",
+        "name": "Claude Haiku 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "low"
+      },
+      "value": 58.7,
+      "source_id": "publisher",
+      "evaluation_date": null,
+      "source_model_name": "Claude Haiku 5.5",
+      "protocol": {
+        "harness": "Roy reference-lookup legal evaluation harness; all exchanges in French",
+        "split": "Same 688 cases from 370 Cour de cassation rulings:338 full and 350 facts-only; three independent draws per case",
+        "budget": "At most 3 search_law turns and 5 statutes in final answer; source effort low",
+        "tool_access": "search_law returns official code text only when model supplies its reference; no search-ranking index"
+      },
+      "source_configuration_id": "claude-haiku-5-5@low",
+      "source_case_count": 688,
+      "source_confidence_half_width": 5.017059894917459
+    },
+    {
+      "model": {
+        "id": "discovery-pro-e741446652b73a7eed",
+        "name": "Kimi K3.1 Pro",
+        "provider": "Moonshot",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 54.4,
+      "source_id": "publisher",
+      "evaluation_date": null,
+      "source_model_name": "Kimi K3.1 Pro",
+      "protocol": {
+        "harness": "Roy reference-lookup legal evaluation harness; all exchanges in French",
+        "split": "Same 688 cases from 370 Cour de cassation rulings:338 full and 350 facts-only; three independent draws per case",
+        "budget": "At most 3 search_law turns and 5 statutes in final answer; source effort xhigh",
+        "tool_access": "search_law returns official code text only when model supplies its reference; no search-ranking index"
+      },
+      "source_configuration_id": "moonshotai__kimi-k3.1-pro@xhigh",
+      "source_case_count": 688,
+      "source_confidence_half_width": 5.075012081998666
+    },
+    {
+      "model": {
+        "id": "discovery-pro-82760ab089d6b989be",
+        "name": "Kimi K3.1 Pro",
+        "provider": "Moonshot",
+        "reasoning_effort": "high"
+      },
+      "value": 53.9,
+      "source_id": "publisher",
+      "evaluation_date": null,
+      "source_model_name": "Kimi K3.1 Pro",
+      "protocol": {
+        "harness": "Roy reference-lookup legal evaluation harness; all exchanges in French",
+        "split": "Same 688 cases from 370 Cour de cassation rulings:338 full and 350 facts-only; three independent draws per case",
+        "budget": "At most 3 search_law turns and 5 statutes in final answer; source effort high",
+        "tool_access": "search_law returns official code text only when model supplies its reference; no search-ranking index"
+      },
+      "source_configuration_id": "moonshotai__kimi-k3.1-pro@high",
+      "source_case_count": 688,
+      "source_confidence_half_width": 5.079255442350646
+    },
+    {
+      "model": {
+        "id": "discovery-pro-14590b47394b0ebd12",
+        "name": "Kimi K3.1 Pro",
+        "provider": "Moonshot",
+        "reasoning_effort": "medium"
+      },
+      "value": 48.1,
+      "source_id": "publisher",
+      "evaluation_date": null,
+      "source_model_name": "Kimi K3.1 Pro",
+      "protocol": {
+        "harness": "Roy reference-lookup legal evaluation harness; all exchanges in French",
+        "split": "Same 688 cases from 370 Cour de cassation rulings:338 full and 350 facts-only; three independent draws per case",
+        "budget": "At most 3 search_law turns and 5 statutes in final answer; source effort medium",
+        "tool_access": "search_law returns official code text only when model supplies its reference; no search-ranking index"
+      },
+      "source_configuration_id": "moonshotai__kimi-k3.1-pro@medium",
+      "source_case_count": 688,
+      "source_confidence_half_width": 5.09109764196288
+    },
+    {
+      "model": {
+        "id": "discovery-pro-3c09fcc48a0542ca8c",
+        "name": "Kimi K3.1 Pro",
+        "provider": "Moonshot",
+        "reasoning_effort": "low"
+      },
+      "value": 47,
+      "source_id": "publisher",
+      "evaluation_date": null,
+      "source_model_name": "Kimi K3.1 Pro",
+      "protocol": {
+        "harness": "Roy reference-lookup legal evaluation harness; all exchanges in French",
+        "split": "Same 688 cases from 370 Cour de cassation rulings:338 full and 350 facts-only; three independent draws per case",
+        "budget": "At most 3 search_law turns and 5 statutes in final answer; source effort low",
+        "tool_access": "search_law returns official code text only when model supplies its reference; no search-ranking index"
+      },
+      "source_configuration_id": "moonshotai__kimi-k3.1-pro@low",
+      "source_case_count": 688,
+      "source_confidence_half_width": 5.085598532368872
+    }
+  ]
+}

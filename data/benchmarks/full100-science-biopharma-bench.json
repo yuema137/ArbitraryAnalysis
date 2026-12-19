@@ -1,0 +1,418 @@
+{
+  "schema_version": 1,
+  "id": "full100-science-biopharma-bench",
+  "family_id": "biopharma-bench",
+  "name": "Biopharma BenchV0.2",
+  "version": "V0.2 /81tasks943criteria",
+  "description": "Mean rubric coverage over pharmaceutical regulatory, CMC and clinical professional workflows. Each selected model covers all81tasks with two runs per task. The mean score weights tasks equally and determines the author leaderboard. Strict full-pass scores are a separate metric and are not mixed. The older71-taskV0.1 is not another independent family. ExactDS1214 is absent; generic1017 cannot fill that cell.",
+  "category": "Science / research",
+  "homepage": "https://eval.raycaster.ai/benchmarks/biopharma-bench/",
+  "status": "collected",
+  "metric": {
+    "name": "mean task rubric coverage",
+    "unit": "percentage_points",
+    "higher_is_better": true,
+    "min": 0,
+    "max": 100
+  },
+  "metric_scope": "whole-benchmark",
+  "activity": {
+    "date": null,
+    "evidence_url": null,
+    "kind": "current_primary_score_table_without_dated_update"
+  },
+  "sources": [
+    {
+      "id": "biopharma-bench-primary",
+      "url": "https://eval.raycaster.ai/benchmarks/biopharma-bench/",
+      "retrieved_at": "2026-12-19T07:04:59.962535+00:00",
+      "license": "unknown; aggregate published scoreboard metadata, Raycaster attribution retained",
+      "source_sha256": "27cc789c1e5f04c37fc65e56990d4908a39979dc2d03875a751f508ea8ed1e0f",
+      "retrieved_bytes": 6022,
+      "attribution": "Source: eval.raycaster.ai"
+    },
+    {
+      "id": "science-upgrade-biopharma-bench-extras",
+      "url": "https://eval.raycaster.ai/benchmarks/biopharma-bench/",
+      "retrieved_at": "2026-12-19T08:06:50.782558+00:00",
+      "license": "unknown; aggregate published scoreboard metadata, Raycaster attribution retained",
+      "source_sha256": "4bc461d90a7e5d495502c0771998db2b4a1e67acf861445e79ba387cc1b54cf4",
+      "retrieved_bytes": 757,
+      "attribution": "Source: eval.raycaster.ai"
+    },
+    {
+      "id": "science-round3-cohort28",
+      "url": "https://eval.raycaster.ai/benchmarks/biopharma-bench/",
+      "retrieved_at": "2026-12-19T08:15:52.739041+00:00",
+      "license": "unknown; aggregate published scoreboard metadata, Raycaster attribution retained",
+      "source_sha256": "d5037c67c2f178e3926d5b6b132580c0e71b144b8cbf12c7e2b0d09bedbcd8d1",
+      "retrieved_bytes": 2421,
+      "attribution": "Source: eval.raycaster.ai"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "full100-biopharma-bench-neon-high",
+        "name": "Gemini 4 Neon",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "value": 71.8,
+      "source_id": "biopharma-bench-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Antigravity",
+        "split": "Biopharma BenchV0.2;81 private tasks across24 company environments",
+        "tool_access": "Source-native professional document/analysis workflow; confidential records and showcases not collected",
+        "budget": "Two runs per task;81tasks162runs per configuration"
+      },
+      "source_settings": {
+        "source_model_name": "Gemini 4 Neon",
+        "completed_tasks": 81,
+        "tasks": 81,
+        "runs": 162,
+        "source_mean_display": "71.8% ± 3.7",
+        "source_full_pass_display": "4.3% ±3.9 7 / 162 runs",
+        "grading": "Multi-judge rubric agreement with code checks for exact numeric values"
+      }
+    },
+    {
+      "model": {
+        "id": "full100-biopharma-bench-carbon-high",
+        "name": "Gemini 4 Carbon",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "value": 69.2,
+      "source_id": "biopharma-bench-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Antigravity",
+        "split": "Biopharma BenchV0.2;81 private tasks across24 company environments",
+        "tool_access": "Source-native professional document/analysis workflow; confidential records and showcases not collected",
+        "budget": "Two runs per task;81tasks162runs per configuration"
+      },
+      "source_settings": {
+        "source_model_name": "Gemini 4 Carbon",
+        "completed_tasks": 81,
+        "tasks": 81,
+        "runs": 162,
+        "source_mean_display": "69.2% ± 4.2",
+        "source_full_pass_display": "6.2% ±4.3 10 / 162 runs",
+        "grading": "Multi-judge rubric agreement with code checks for exact numeric values"
+      }
+    },
+    {
+      "model": {
+        "id": "full100-biopharma-bench-astra-high",
+        "name": "GPT-6.3 Astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "high"
+      },
+      "value": 62.1,
+      "source_id": "biopharma-bench-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Codex",
+        "split": "Biopharma BenchV0.2;81 private tasks across24 company environments",
+        "tool_access": "Source-native professional document/analysis workflow; confidential records and showcases not collected",
+        "budget": "Two runs per task;81tasks162runs per configuration"
+      },
+      "source_settings": {
+        "source_model_name": "GPT-6.3 Astra",
+        "completed_tasks": 81,
+        "tasks": 81,
+        "runs": 162,
+        "source_mean_display": "62.1% ± 3.7",
+        "source_full_pass_display": "2.5% ±3.4 4 / 162 runs",
+        "grading": "Multi-judge rubric agreement with code checks for exact numeric values"
+      }
+    },
+    {
+      "model": {
+        "id": "full100-biopharma-bench-opus-high",
+        "name": "Claude Opus 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "high"
+      },
+      "value": 60.8,
+      "source_id": "biopharma-bench-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Claude Code",
+        "split": "Biopharma BenchV0.2;81 private tasks across24 company environments",
+        "tool_access": "Source-native professional document/analysis workflow; confidential records and showcases not collected",
+        "budget": "Two runs per task;81tasks162runs per configuration"
+      },
+      "source_settings": {
+        "source_model_name": "Claude Opus 5.5",
+        "completed_tasks": 81,
+        "tasks": 81,
+        "runs": 162,
+        "source_mean_display": "60.8% ± 3.9",
+        "source_full_pass_display": "2.5% ±2.4 4 / 162 runs",
+        "grading": "Multi-judge rubric agreement with code checks for exact numeric values"
+      }
+    },
+    {
+      "model": {
+        "id": "full100-biopharma-bench-kimi-high",
+        "name": "Kimi K3.1 Pro",
+        "provider": "Moonshot AI",
+        "reasoning_effort": "high"
+      },
+      "value": 60.7,
+      "source_id": "biopharma-bench-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Pi",
+        "split": "Biopharma BenchV0.2;81 private tasks across24 company environments",
+        "tool_access": "Source-native professional document/analysis workflow; confidential records and showcases not collected",
+        "budget": "Two runs per task;81tasks162runs per configuration"
+      },
+      "source_settings": {
+        "source_model_name": "Kimi K3.1 Pro",
+        "completed_tasks": 81,
+        "tasks": 81,
+        "runs": 162,
+        "source_mean_display": "60.7% ± 3.8",
+        "source_full_pass_display": "1.2% ±1.7 2 / 162 runs",
+        "grading": "Multi-judge rubric agreement with code checks for exact numeric values"
+      }
+    },
+    {
+      "model": {
+        "id": "full100-biopharma-bench-fable-high",
+        "name": "Claude Fable 5.2",
+        "provider": "Anthropic",
+        "reasoning_effort": "high"
+      },
+      "value": 56.7,
+      "source_id": "biopharma-bench-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Claude Code",
+        "split": "Biopharma BenchV0.2;81 private tasks across24 company environments",
+        "tool_access": "Source-native professional document/analysis workflow; confidential records and showcases not collected",
+        "budget": "Two runs per task;81tasks162runs per configuration"
+      },
+      "source_settings": {
+        "source_model_name": "Claude Fable 5.2",
+        "completed_tasks": 81,
+        "tasks": 81,
+        "runs": 162,
+        "source_mean_display": "56.7% ± 4.3",
+        "source_full_pass_display": "1.9% ±2.1 3 / 162 runs",
+        "grading": "Multi-judge rubric agreement with code checks for exact numeric values"
+      }
+    },
+    {
+      "model": {
+        "id": "full100-biopharma-bench-sol-high",
+        "name": "GPT-6.2 Sol",
+        "provider": "OpenAI",
+        "reasoning_effort": "high"
+      },
+      "value": 54.6,
+      "source_id": "biopharma-bench-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Codex",
+        "split": "Biopharma BenchV0.2;81 private tasks across24 company environments",
+        "tool_access": "Source-native professional document/analysis workflow; confidential records and showcases not collected",
+        "budget": "Two runs per task;81tasks162runs per configuration"
+      },
+      "source_settings": {
+        "source_model_name": "GPT-6.2 Sol",
+        "completed_tasks": 81,
+        "tasks": 81,
+        "runs": 162,
+        "source_mean_display": "54.6% ± 4.3",
+        "source_full_pass_display": "2.5% ±2.9 4 / 162 runs",
+        "grading": "Multi-judge rubric agreement with code checks for exact numeric values"
+      }
+    },
+    {
+      "model": {
+        "id": "science-upgrade-biopharma-bench-grok-4-7-high",
+        "name": "Grok 4.7",
+        "provider": "xAI",
+        "reasoning_effort": "high"
+      },
+      "value": 58.1,
+      "source_id": "science-upgrade-biopharma-bench-extras",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Cursor CLI",
+        "split": "Biopharma BenchV0.2;81 private tasks across24 company environments",
+        "tool_access": "Source-native professional document/analysis workflow; confidential records and showcases not collected",
+        "budget": "Two runs per task;81tasks162runs per configuration"
+      },
+      "source_settings": {
+        "source_model_name": "Grok 4.7",
+        "source_config": "Grok 4.7 Cursor CLI · high 81 / 81 tasks · 162 runs",
+        "tasks": 81,
+        "runs": 162,
+        "metric": "mean task rubric coverage",
+        "source_display_score": "58.1% ± 3.8"
+      }
+    },
+    {
+      "model": {
+        "id": "science-round3-biopharma-bench-gemini-4-hydrogen-high",
+        "name": "Gemini 4 Hydrogen",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "value": 62.2,
+      "source_id": "science-round3-cohort28",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Cursor CLI",
+        "split": "Biopharma BenchV0.2;81 private tasks across24 company environments",
+        "tool_access": "Source-native professional document/analysis workflow; confidential records and showcases not collected",
+        "budget": "Two runs per task;81tasks162runs per configuration"
+      },
+      "source_settings": {
+        "source_published_aggregate_row": [
+          "7 95% rank 5–11",
+          "Gemini 4 Hydrogen Cursor CLI · high 81 / 81 tasks · 162 runs",
+          "62.2% ± 3.9",
+          "1.9% ±2.7 3 / 162 runs",
+          "$1.38",
+          "36.1",
+          "62.1",
+          "10.5 min"
+        ],
+        "cohort_checkpoint_id": "gemini-4-hydrogen",
+        "identity_review": "Exact released checkpoint name; punctuation-only spacing normalization explicitly reviewed where applicable. No model revision or effort inferred.",
+        "selection": "All source-published effort rows for this exact AA28 checkpoint are preserved when available in this same native table.",
+        "fallback_route": "undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "science-round3-biopharma-bench-minimax-m4-max",
+        "name": "MiniMax M4",
+        "provider": "MiniMax",
+        "reasoning_effort": "max"
+      },
+      "value": 59.0,
+      "source_id": "science-round3-cohort28",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Claude Code",
+        "split": "Biopharma BenchV0.2;81 private tasks across24 company environments",
+        "tool_access": "Source-native professional document/analysis workflow; confidential records and showcases not collected",
+        "budget": "Two runs per task;81tasks162runs per configuration"
+      },
+      "source_settings": {
+        "source_published_aggregate_row": [
+          "11 95% rank 8–17",
+          "MiniMax M4 Claude Code · max 81 / 81 tasks · 162 runs",
+          "59.0% ± 4.1",
+          "2.5% ±2.4 4 / 162 runs",
+          "$1.29",
+          "108.5",
+          "122.5",
+          "31.3 min"
+        ],
+        "cohort_checkpoint_id": "minimax-m4",
+        "identity_review": "Exact released checkpoint name; punctuation-only spacing normalization explicitly reviewed where applicable. No model revision or effort inferred.",
+        "selection": "All source-published effort rows for this exact AA28 checkpoint are preserved when available in this same native table.",
+        "fallback_route": "undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "science-round3-biopharma-bench-claude-sonnet-5-5-high",
+        "name": "Claude Sonnet 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "high"
+      },
+      "value": 56.0,
+      "source_id": "science-round3-cohort28",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Claude Code",
+        "split": "Biopharma BenchV0.2;81 private tasks across24 company environments",
+        "tool_access": "Source-native professional document/analysis workflow; confidential records and showcases not collected",
+        "budget": "Two runs per task;81tasks162runs per configuration"
+      },
+      "source_settings": {
+        "source_published_aggregate_row": [
+          "16 95% rank 12–19",
+          "Claude Sonnet 5.5 Claude Code · high 81 / 81 tasks · 162 runs",
+          "56.0% ± 3.8",
+          "1.2% ±2.4 2 / 162 runs",
+          "$1.68",
+          "51.2",
+          "54.4",
+          "12.3 min"
+        ],
+        "cohort_checkpoint_id": "claude-sonnet-5-5",
+        "identity_review": "Exact released checkpoint name; punctuation-only spacing normalization explicitly reviewed where applicable. No model revision or effort inferred.",
+        "selection": "All source-published effort rows for this exact AA28 checkpoint are preserved when available in this same native table.",
+        "fallback_route": "undisclosed"
+      }
+    },
+    {
+      "model": {
+        "id": "science-round3-biopharma-bench-gpt-6-1-terra-high",
+        "name": "GPT-6.1 Terra",
+        "provider": "OpenAI",
+        "reasoning_effort": "high"
+      },
+      "value": 44.5,
+      "source_id": "science-round3-cohort28",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Codex",
+        "split": "Biopharma BenchV0.2;81 private tasks across24 company environments",
+        "tool_access": "Source-native professional document/analysis workflow; confidential records and showcases not collected",
+        "budget": "Two runs per task;81tasks162runs per configuration"
+      },
+      "source_settings": {
+        "source_published_aggregate_row": [
+          "21 95% rank 20–22",
+          "GPT-6.1 Terra Codex · high 81 / 81 tasks · 162 runs",
+          "44.5% ± 4.3",
+          "0.6% ±1.2 1 / 162 runs",
+          "$0.15",
+          "22.9",
+          "17.7",
+          "6.1 min"
+        ],
+        "cohort_checkpoint_id": "gpt-6-1-terra",
+        "identity_review": "Exact released checkpoint name; punctuation-only spacing normalization explicitly reviewed where applicable. No model revision or effort inferred.",
+        "selection": "All source-published effort rows for this exact AA28 checkpoint are preserved when available in this same native table.",
+        "fallback_route": "undisclosed"
+      }
+    }
+  ],
+  "collection_notes": {
+    "selected_checkpoint_coverage": 7,
+    "full8": false,
+    "missing_selected_checkpoints": [
+      "DeepSeek V4.1 Flash1214"
+    ],
+    "no_imputation": true,
+    "family_policy": "One independent family; alternate months, task groups, metrics, budgets and source copies do not count as additional families.",
+    "settings_policy": "Exact current foundation checkpoint required; actual source effort/harness preserved, including undisclosed values. No default max or AA fallback inference.",
+    "details": [],
+    "extra_tracked_models": {
+      "policy": "Grok4.7/GLM5.4 are added as separate actual published measurements; original eight-model coverage is unchanged.",
+      "added_models": [
+        "Grok 4.7"
+      ]
+    },
+    "cohort28_expansion": {
+      "retrieved_at": "2026-12-19T08:15:52.739041+00:00",
+      "added_actual_rows": 4,
+      "cohort": "data/cohorts/tracked-models.json",
+      "no_imputation": true,
+      "scope": "Additional checkpoint/effort rows in the same original family and protocol. Original default-eight coverage is unchanged."
+    }
+  }
+}

@@ -1,0 +1,205 @@
+{
+  "schema_version": 1,
+  "id": "discovery-next-agents-browsecomp-kaggle-current",
+  "family_id": "browsecomp",
+  "name": "BrowseComp — Kaggle Accuracy",
+  "homepage": "https://www.kaggle.com/benchmarks/openai/browsecomp",
+  "version": "Current official published score table",
+  "description": "Hard web-browsing research questions with short verifiable answers. Official Kaggle Accuracy task-version2 aggregate; published scalar scores only. Only the eight default models' published figures are cited here, with credit; see the source for the full leaderboard.",
+  "category": "Agents / long-horizon tasks",
+  "status": "collected",
+  "metric": {
+    "name": "Accuracy, Kaggle task-version2",
+    "unit": "percent",
+    "higher_is_better": true,
+    "min": 0,
+    "max": 100
+  },
+  "sources": [
+    {
+      "id": "kaggle-browsecomp-headline",
+      "url": "https://www.kaggle.com/api/v1/benchmarks/openai/browsecomp/leaderboard",
+      "retrieved_at": "2026-12-19T08:16:08.361687+00:00",
+      "license": "Quoted figures only. Terms reportedly restrict crawling and copying a significant portion of content; a few cited figures are not a significant portion.",
+      "source_sha256": "4bf694f5461feb1206cf7a15eb9e77076962c53e1ed3b6ab1bdbdae2f196a4ef",
+      "retrieved_bytes": 15878,
+      "attribution": "Source: kaggle.com"
+    }
+  ],
+  "activity": {
+    "date": "2026-12-16",
+    "evidence_url": "https://www.kaggle.com/benchmarks/openai/browsecomp",
+    "kind": "official_current_score_table"
+  },
+  "scores": [
+    {
+      "model": {
+        "id": "discovery-next-agents-kaggle-browsecomp-gemini-4-carbon",
+        "name": "Gemini 4 Carbon",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 86.96682464454976,
+      "source_id": "kaggle-browsecomp-headline",
+      "evaluation_date": "2026-11-25",
+      "protocol": {
+        "harness": "Official Kaggle benchmark harness; detailed setting undisclosed in aggregate endpoint",
+        "split": "BrowseComp Accuracy task-version2",
+        "tool_access": "BrowseComp browsing evaluation",
+        "reasoning_setting": "Undisclosed"
+      },
+      "source_configuration": {
+        "source_model_version_slug": "gemini-4-carbon",
+        "source_model_version_name": "Gemini 4 Carbon",
+        "source_configuration_name": "",
+        "source_configuration_slug": "",
+        "source_candidate_class": "modelVersion",
+        "source_harness_name": "",
+        "source_evaluation_timestamp": "2026-11-25T21:32:11.8876617Z",
+        "source_task_version": 2
+      },
+      "source_caveat": "Unreported reasoning effort is not relabeled max. No KimiPro orDeepSeek1214 headline result is supplied by this primary endpoint."
+    },
+    {
+      "model": {
+        "id": "discovery-next-agents-kaggle-browsecomp-gpt-6-3-astra",
+        "name": "GPT-6.3 Astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 86.8088467614534,
+      "source_id": "kaggle-browsecomp-headline",
+      "evaluation_date": "2026-12-16",
+      "protocol": {
+        "harness": "Official Kaggle benchmark harness; detailed setting undisclosed in aggregate endpoint",
+        "split": "BrowseComp Accuracy task-version2",
+        "tool_access": "BrowseComp browsing evaluation",
+        "reasoning_setting": "Undisclosed"
+      },
+      "source_configuration": {
+        "source_model_version_slug": "gpt-6.3-astra",
+        "source_model_version_name": "GPT-6.3 Astra",
+        "source_configuration_name": "",
+        "source_configuration_slug": "",
+        "source_candidate_class": "modelVersion",
+        "source_harness_name": "",
+        "source_evaluation_timestamp": "2026-12-16T09:41:52.348008Z",
+        "source_task_version": 2
+      },
+      "source_caveat": "Unreported reasoning effort is not relabeled max. No KimiPro orDeepSeek1214 headline result is supplied by this primary endpoint."
+    },
+    {
+      "model": {
+        "id": "discovery-next-agents-kaggle-browsecomp-gemini-4-neon",
+        "name": "Gemini 4 Neon",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 86.41390205371248,
+      "source_id": "kaggle-browsecomp-headline",
+      "evaluation_date": "2026-11-25",
+      "protocol": {
+        "harness": "Official Kaggle benchmark harness; detailed setting undisclosed in aggregate endpoint",
+        "split": "BrowseComp Accuracy task-version2",
+        "tool_access": "BrowseComp browsing evaluation",
+        "reasoning_setting": "Undisclosed"
+      },
+      "source_configuration": {
+        "source_model_version_slug": "gemini-4-neon",
+        "source_model_version_name": "Gemini 4 Neon",
+        "source_configuration_name": "",
+        "source_configuration_slug": "",
+        "source_candidate_class": "modelVersion",
+        "source_harness_name": "",
+        "source_evaluation_timestamp": "2026-11-25T20:51:07.1917658Z",
+        "source_task_version": 2
+      },
+      "source_caveat": "Unreported reasoning effort is not relabeled max. No KimiPro orDeepSeek1214 headline result is supplied by this primary endpoint."
+    },
+    {
+      "model": {
+        "id": "discovery-next-agents-kaggle-browsecomp-claude-fable-5-2-default",
+        "name": "Claude Fable 5.2",
+        "provider": "Anthropic",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 86.24505928853755,
+      "source_id": "kaggle-browsecomp-headline",
+      "evaluation_date": "2026-11-25",
+      "protocol": {
+        "harness": "Official Kaggle benchmark harness; detailed setting undisclosed in aggregate endpoint",
+        "split": "BrowseComp Accuracy task-version2",
+        "tool_access": "BrowseComp browsing evaluation",
+        "reasoning_setting": "Undisclosed"
+      },
+      "source_configuration": {
+        "source_model_version_slug": "claude-fable-5-2-default",
+        "source_model_version_name": "Claude Fable 5.2",
+        "source_configuration_name": "",
+        "source_configuration_slug": "",
+        "source_candidate_class": "modelVersion",
+        "source_harness_name": "",
+        "source_evaluation_timestamp": "2026-11-25T22:03:38.840547Z",
+        "source_task_version": 2
+      },
+      "source_caveat": "Unreported reasoning effort is not relabeled max. No KimiPro orDeepSeek1214 headline result is supplied by this primary endpoint."
+    },
+    {
+      "model": {
+        "id": "discovery-next-agents-kaggle-browsecomp-gpt-6-2-sol",
+        "name": "GPT-6.2 Sol",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 83.0173775671406,
+      "source_id": "kaggle-browsecomp-headline",
+      "evaluation_date": "2026-11-25",
+      "protocol": {
+        "harness": "Official Kaggle benchmark harness; detailed setting undisclosed in aggregate endpoint",
+        "split": "BrowseComp Accuracy task-version2",
+        "tool_access": "BrowseComp browsing evaluation",
+        "reasoning_setting": "Undisclosed"
+      },
+      "source_configuration": {
+        "source_model_version_slug": "gpt-6.2-sol",
+        "source_model_version_name": "GPT-6.2 Sol",
+        "source_configuration_name": "",
+        "source_configuration_slug": "",
+        "source_candidate_class": "modelVersion",
+        "source_harness_name": "",
+        "source_evaluation_timestamp": "2026-11-25T19:00:21.1733687Z",
+        "source_task_version": 2
+      },
+      "source_caveat": "Unreported reasoning effort is not relabeled max. No KimiPro orDeepSeek1214 headline result is supplied by this primary endpoint."
+    },
+    {
+      "model": {
+        "id": "discovery-next-agents-kaggle-browsecomp-claude-opus-5-5-default",
+        "name": "Claude Opus 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 81.75355450236967,
+      "source_id": "kaggle-browsecomp-headline",
+      "evaluation_date": "2026-11-25",
+      "protocol": {
+        "harness": "Official Kaggle benchmark harness; detailed setting undisclosed in aggregate endpoint",
+        "split": "BrowseComp Accuracy task-version2",
+        "tool_access": "BrowseComp browsing evaluation",
+        "reasoning_setting": "Undisclosed"
+      },
+      "source_configuration": {
+        "source_model_version_slug": "claude-opus-5-5-default",
+        "source_model_version_name": "Claude Opus 5.5",
+        "source_configuration_name": "",
+        "source_configuration_slug": "",
+        "source_candidate_class": "modelVersion",
+        "source_harness_name": "",
+        "source_evaluation_timestamp": "2026-11-25T22:03:07.2999632Z",
+        "source_task_version": 2
+      },
+      "source_caveat": "Unreported reasoning effort is not relabeled max. No KimiPro orDeepSeek1214 headline result is supplied by this primary endpoint."
+    }
+  ],
+  "collection_notes": "One BrowseComp family. Only aggregate published accuracy retained; no evaluation execution, question payload access or solution processing. No vendor-reported incompatible protocol merged into the same card."
+}

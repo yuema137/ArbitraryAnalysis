@@ -1,0 +1,442 @@
+{
+  "schema_version": 1,
+  "id": "full100-six-lech-writing-comparison-win-chance",
+  "family_id": "lech-mazur-creative-writing",
+  "name": "Lech Mazur Creative Writing — Estimated win chance",
+  "version": "Published leaderboard snapshot 2026-12-19",
+  "description": "Native estimated win chance from source comparison ratings over matched constrained stories. It is a model-derived comparison-field average, not observed empirical accuracy. Six exact defaults are present; Neon and Sol6.2 are absent. This current pairwise benchmark is distinct from archived rubric scores, which are not joined. Refusal retries and incomplete story sets are disclosed in the primary snapshot.",
+  "category": "Creative writing",
+  "homepage": "https://github.com/lechmazur/writing",
+  "status": "collected",
+  "metric": {
+    "name": "Author-estimated mean win chance versus comparison field",
+    "unit": "percent",
+    "higher_is_better": true,
+    "min": 0,
+    "max": 100
+  },
+  "activity": {
+    "date": "2026-12-14",
+    "evidence_url": "https://github.com/lechmazur/writing",
+    "kind": "Explicit dated author release or scoreboard update"
+  },
+  "sources": [
+    {
+      "id": "primary",
+      "url": "https://github.com/lechmazur/writing",
+      "retrieved_at": "2026-12-19T07:26:20.092883+00:00",
+      "license": "unknown",
+      "source_sha256": "4ae1cc9b69c2b658dde56d6802d1a1c9150a1b03957f20283697f328a9f0cb18",
+      "retrieved_bytes": 23763,
+      "attribution": "Source: github.com/lechmazur/writing"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "full100-six-pref-1390bf4a25d39caa",
+        "name": "GPT-6.3 Astra (high)",
+        "provider": "OpenAI",
+        "reasoning_effort": "high"
+      },
+      "value": 96.0,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Lech Mazur matched-prompt creative story comparison",
+        "split": "69 writers; 141204 judgments over 21629 story pairs; bootstrap uncertainty retained",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Source-native effort and regeneration/refusal protocols; see primary methodology"
+      },
+      "source_model_id": "GPT-6.3 Astra (high)",
+      "source_record": {
+        "source_row": [
+          "1",
+          "GPT-6.3 Astra (high)",
+          "4.264",
+          "96%",
+          "4.178 to 4.351"
+        ],
+        "comparison_score": 4.264,
+        "metric_interpretation": "Source-estimated mean win chance against the full comparison field; not observed win frequency"
+      }
+    },
+    {
+      "model": {
+        "id": "full100-six-pref-64b3b8da8a0c40bf",
+        "name": "GPT-6.2 Astra (high)",
+        "provider": "OpenAI",
+        "reasoning_effort": "high"
+      },
+      "value": 95.0,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Lech Mazur matched-prompt creative story comparison",
+        "split": "69 writers; 141204 judgments over 21629 story pairs; bootstrap uncertainty retained",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Source-native effort and regeneration/refusal protocols; see primary methodology"
+      },
+      "source_model_id": "GPT-6.2 Astra (high)",
+      "source_record": {
+        "source_row": [
+          "2",
+          "GPT-6.2 Astra (high)",
+          "4.230",
+          "95%",
+          "4.154 to 4.300"
+        ],
+        "comparison_score": 4.23,
+        "metric_interpretation": "Source-estimated mean win chance against the full comparison field; not observed win frequency"
+      }
+    },
+    {
+      "model": {
+        "id": "full100-six-pref-69e2c3330ef1ef77",
+        "name": "Claude Fable 5.2 (high)",
+        "provider": "Anthropic",
+        "reasoning_effort": "high"
+      },
+      "value": 91.0,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Lech Mazur matched-prompt creative story comparison",
+        "split": "69 writers; 141204 judgments over 21629 story pairs; bootstrap uncertainty retained",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Source-native effort and regeneration/refusal protocols; see primary methodology"
+      },
+      "source_model_id": "Claude Fable 5.2 (high)",
+      "source_record": {
+        "source_row": [
+          "3",
+          "Claude Fable 5.2 (high)",
+          "3.488",
+          "91%",
+          "3.414 to 3.563"
+        ],
+        "comparison_score": 3.488,
+        "metric_interpretation": "Source-estimated mean win chance against the full comparison field; not observed win frequency"
+      }
+    },
+    {
+      "model": {
+        "id": "full100-six-pref-8c18f915e47e4988",
+        "name": "Qwen 4 Max (high)",
+        "provider": "Alibaba",
+        "reasoning_effort": "high"
+      },
+      "value": 91.0,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Lech Mazur matched-prompt creative story comparison",
+        "split": "69 writers; 141204 judgments over 21629 story pairs; bootstrap uncertainty retained",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Source-native effort and regeneration/refusal protocols; see primary methodology"
+      },
+      "source_model_id": "Qwen 4 Max (high)",
+      "source_record": {
+        "source_row": [
+          "4",
+          "Qwen 4 Max (high)",
+          "3.459",
+          "91%",
+          "3.390 to 3.529"
+        ],
+        "comparison_score": 3.459,
+        "metric_interpretation": "Source-estimated mean win chance against the full comparison field; not observed win frequency"
+      }
+    },
+    {
+      "model": {
+        "id": "full100-six-pref-1a93860eccbdeba1",
+        "name": "Claude Opus 5.5 (high)",
+        "provider": "Anthropic",
+        "reasoning_effort": "high"
+      },
+      "value": 89.0,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Lech Mazur matched-prompt creative story comparison",
+        "split": "69 writers; 141204 judgments over 21629 story pairs; bootstrap uncertainty retained",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Source-native effort and regeneration/refusal protocols; see primary methodology"
+      },
+      "source_model_id": "Claude Opus 5.5 (high)",
+      "source_record": {
+        "source_row": [
+          "7",
+          "Claude Opus 5.5 (high)",
+          "3.272",
+          "89%",
+          "3.205 to 3.346"
+        ],
+        "comparison_score": 3.272,
+        "metric_interpretation": "Source-estimated mean win chance against the full comparison field; not observed win frequency"
+      }
+    },
+    {
+      "model": {
+        "id": "full100-six-pref-264b0ddf96bfc6a5",
+        "name": "Kimi K3.1 Pro (high)",
+        "provider": "Moonshot",
+        "reasoning_effort": "high"
+      },
+      "value": 80.0,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Lech Mazur matched-prompt creative story comparison",
+        "split": "69 writers; 141204 judgments over 21629 story pairs; bootstrap uncertainty retained",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Source-native effort and regeneration/refusal protocols; see primary methodology"
+      },
+      "source_model_id": "Kimi K3.1 Pro (high)",
+      "source_record": {
+        "source_row": [
+          "12",
+          "Kimi K3.1 Pro (high)",
+          "2.299",
+          "80%",
+          "2.224 to 2.378"
+        ],
+        "comparison_score": 2.299,
+        "metric_interpretation": "Source-estimated mean win chance against the full comparison field; not observed win frequency"
+      }
+    },
+    {
+      "model": {
+        "id": "full100-six-pref-a1a14e01314b16ec",
+        "name": "Tencent Hy4 (high)",
+        "provider": "Tencent",
+        "reasoning_effort": "high"
+      },
+      "value": 77.0,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Lech Mazur matched-prompt creative story comparison",
+        "split": "69 writers; 141204 judgments over 21629 story pairs; bootstrap uncertainty retained",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Source-native effort and regeneration/refusal protocols; see primary methodology"
+      },
+      "source_model_id": "Tencent Hy4 (high)",
+      "source_record": {
+        "source_row": [
+          "16",
+          "Tencent Hy4 (high)",
+          "1.977",
+          "77%",
+          "1.897 to 2.054"
+        ],
+        "comparison_score": 1.977,
+        "metric_interpretation": "Source-estimated mean win chance against the full comparison field; not observed win frequency"
+      }
+    },
+    {
+      "model": {
+        "id": "full100-six-pref-7c0492309c2c249a",
+        "name": "Gemini 4 Carbon (high)",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "value": 72.0,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Lech Mazur matched-prompt creative story comparison",
+        "split": "69 writers; 141204 judgments over 21629 story pairs; bootstrap uncertainty retained",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Source-native effort and regeneration/refusal protocols; see primary methodology"
+      },
+      "source_model_id": "Gemini 4 Carbon (high)",
+      "source_record": {
+        "source_row": [
+          "20",
+          "Gemini 4 Carbon (high)",
+          "1.571",
+          "72%",
+          "1.493 to 1.650"
+        ],
+        "comparison_score": 1.571,
+        "metric_interpretation": "Source-estimated mean win chance against the full comparison field; not observed win frequency"
+      }
+    },
+    {
+      "model": {
+        "id": "full100-six-pref-47d406f35823417e",
+        "name": "Muse Wonder (high)",
+        "provider": "Meta",
+        "reasoning_effort": "high"
+      },
+      "value": 72.0,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Lech Mazur matched-prompt creative story comparison",
+        "split": "69 writers; 141204 judgments over 21629 story pairs; bootstrap uncertainty retained",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Source-native effort and regeneration/refusal protocols; see primary methodology"
+      },
+      "source_model_id": "Muse Wonder (high)",
+      "source_record": {
+        "source_row": [
+          "21",
+          "Muse Wonder (high)",
+          "1.554",
+          "72%",
+          "1.482 to 1.627"
+        ],
+        "comparison_score": 1.554,
+        "metric_interpretation": "Source-estimated mean win chance against the full comparison field; not observed win frequency"
+      }
+    },
+    {
+      "model": {
+        "id": "full100-six-pref-9870d406e559ba25",
+        "name": "Gemini 4 Argon (high)",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "value": 57.0,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Lech Mazur matched-prompt creative story comparison",
+        "split": "69 writers; 141204 judgments over 21629 story pairs; bootstrap uncertainty retained",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Source-native effort and regeneration/refusal protocols; see primary methodology"
+      },
+      "source_model_id": "Gemini 4 Argon (high)",
+      "source_record": {
+        "source_row": [
+          "28",
+          "Gemini 4 Argon (high)",
+          "0.430",
+          "57%",
+          "0.343 to 0.527"
+        ],
+        "comparison_score": 0.43,
+        "metric_interpretation": "Source-estimated mean win chance against the full comparison field; not observed win frequency"
+      }
+    },
+    {
+      "model": {
+        "id": "full100-six-pref-b7b654479d0672ed",
+        "name": "Grok 4.7 (high)",
+        "provider": "xAI",
+        "reasoning_effort": "high"
+      },
+      "value": 51.0,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Lech Mazur matched-prompt creative story comparison",
+        "split": "69 writers; 141204 judgments over 21629 story pairs; bootstrap uncertainty retained",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Source-native effort and regeneration/refusal protocols; see primary methodology"
+      },
+      "source_model_id": "Grok 4.7 (high)",
+      "source_record": {
+        "source_row": [
+          "32",
+          "Grok 4.7 (high)",
+          "0.013",
+          "51%",
+          "-0.145 to 0.177"
+        ],
+        "comparison_score": 0.013,
+        "metric_interpretation": "Source-estimated mean win chance against the full comparison field; not observed win frequency"
+      }
+    },
+    {
+      "model": {
+        "id": "full100-six-pref-8415f86a1a231567",
+        "name": "Gemini 3.8 Flash (high)",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "value": 47.0,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Lech Mazur matched-prompt creative story comparison",
+        "split": "69 writers; 141204 judgments over 21629 story pairs; bootstrap uncertainty retained",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Source-native effort and regeneration/refusal protocols; see primary methodology"
+      },
+      "source_model_id": "Gemini 3.8 Flash (high)",
+      "source_record": {
+        "source_row": [
+          "36",
+          "Gemini 3.8 Flash (high)",
+          "-0.222",
+          "47%",
+          "-0.330 to -0.119"
+        ],
+        "comparison_score": -0.222,
+        "metric_interpretation": "Source-estimated mean win chance against the full comparison field; not observed win frequency"
+      }
+    },
+    {
+      "model": {
+        "id": "full100-six-pref-7ad36206d2ad3c84",
+        "name": "DeepSeek V4.1 Flash 1214 (high)",
+        "provider": "DeepSeek",
+        "reasoning_effort": "high"
+      },
+      "value": 43.0,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Lech Mazur matched-prompt creative story comparison",
+        "split": "69 writers; 141204 judgments over 21629 story pairs; bootstrap uncertainty retained",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Source-native effort and regeneration/refusal protocols; see primary methodology"
+      },
+      "source_model_id": "DeepSeek V4.1 Flash 1214 (high)",
+      "source_record": {
+        "source_row": [
+          "41",
+          "DeepSeek V4.1 Flash 1214 (high)",
+          "-0.507",
+          "43%",
+          "-0.622 to -0.403"
+        ],
+        "comparison_score": -0.507,
+        "metric_interpretation": "Source-estimated mean win chance against the full comparison field; not observed win frequency"
+      }
+    },
+    {
+      "model": {
+        "id": "full100-six-pref-3598e11dcdf8ecd9",
+        "name": "Mistral Large 4 (high)",
+        "provider": "Mistral",
+        "reasoning_effort": "high"
+      },
+      "value": 23.0,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Lech Mazur matched-prompt creative story comparison",
+        "split": "69 writers; 141204 judgments over 21629 story pairs; bootstrap uncertainty retained",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Source-native effort and regeneration/refusal protocols; see primary methodology"
+      },
+      "source_model_id": "Mistral Large 4 (high)",
+      "source_record": {
+        "source_row": [
+          "55",
+          "Mistral Large 4 (high)",
+          "-1.956",
+          "23%",
+          "-2.043 to -1.872"
+        ],
+        "comparison_score": -1.956,
+        "metric_interpretation": "Source-estimated mean win chance against the full comparison field; not observed win frequency"
+      }
+    }
+  ]
+}

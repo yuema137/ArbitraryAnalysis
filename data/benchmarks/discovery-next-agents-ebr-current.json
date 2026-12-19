@@ -1,0 +1,407 @@
+{
+  "schema_version": 1,
+  "id": "discovery-next-agents-ebr-current",
+  "family_id": "ebr-bench",
+  "name": "EBR-bench — Earthborne Rangers",
+  "homepage": "https://epoch.ai/benchmarks/ebr-bench",
+  "version": "Current official published score table",
+  "description": "Long-horizon repeated play in Earthborne Rangers. Native benchmark mean fraction of21 objectives completed, distinct from the before-practice diagnostic. Published successful-run summary only.",
+  "category": "Agents / long-horizon tasks",
+  "status": "collected",
+  "metric": {
+    "name": "Mean objectives-completed fraction",
+    "unit": "fraction",
+    "higher_is_better": true,
+    "min": 0,
+    "max": 1
+  },
+  "sources": [
+    {
+      "id": "epoch-ebr-current",
+      "url": "https://epoch.ai/data/benchmarks.csv",
+      "retrieved_at": "2026-12-19T08:16:08.361687+00:00",
+      "license": "CC BY 4.0",
+      "source_sha256": "bfaf60f1a133ffe262d70bf3e30bc4728fa5c11a353172dd82861dc156b168ed",
+      "retrieved_bytes": 7093,
+      "attribution": "Epoch AI, 'Capabilities & benchmarking'. Published online at epoch.ai. Retrieved from https://epoch.ai/benchmarks/use-this-data (CC BY 4.0)"
+    }
+  ],
+  "activity": {
+    "date": "2026-12-11",
+    "evidence_url": "https://epoch.ai/benchmarks/ebr-bench",
+    "kind": "official_current_score_table"
+  },
+  "scores": [
+    {
+      "model": {
+        "id": "discovery-next-agents-ebr-gpt-6-3-astra-max",
+        "name": "GPT-6.3 Astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "value": 1.0,
+      "source_id": "epoch-ebr-current",
+      "evaluation_date": "2026-12-11",
+      "protocol": {
+        "harness": "Epoch native EBR-bench evaluator",
+        "split": "EBR-bench primary repeated-play task; before-practice task excluded",
+        "tool_access": "Game interface, rulebook, card database and map",
+        "effort_status": "Source model configuration suffix"
+      },
+      "source_configuration": {
+        "source_model_id": "gpt-6.3-astra_max",
+        "source_display_name": "GPT-6.3 Astra (max)",
+        "source_run_id": "hdqPtpHmN8xhsy9xxHyKVy",
+        "source_task": "EBR-bench",
+        "source_task_version": "",
+        "source_started_at": "2026-12-11T23:12:07.000Z",
+        "source_stderr": "0.0",
+        "source_summary_metric": "mean_score"
+      },
+      "source_caveat": "Evaluation date is source run start. Source serving route annotations remain visible; DeepSeek1214 is absent, not replaced by another release."
+    },
+    {
+      "model": {
+        "id": "discovery-next-agents-ebr-gpt-6-2-sol-max",
+        "name": "GPT-6.2 Sol",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "value": 0.6761904761904762,
+      "source_id": "epoch-ebr-current",
+      "evaluation_date": "2026-11-27",
+      "protocol": {
+        "harness": "Epoch native EBR-bench evaluator",
+        "split": "EBR-bench primary repeated-play task; before-practice task excluded",
+        "tool_access": "Game interface, rulebook, card database and map",
+        "effort_status": "Source model configuration suffix"
+      },
+      "source_configuration": {
+        "source_model_id": "gpt-6.2-sol_max",
+        "source_display_name": "GPT-6.2 Sol (max)",
+        "source_run_id": "ji8jgMXrA6Qi5xb3kLBcy9",
+        "source_task": "EBR-bench",
+        "source_task_version": "",
+        "source_started_at": "2026-11-27T21:00:17.000Z",
+        "source_stderr": "0.027766437594501422",
+        "source_summary_metric": "mean_score"
+      },
+      "source_caveat": "Evaluation date is source run start. Source serving route annotations remain visible; DeepSeek1214 is absent, not replaced by another release."
+    },
+    {
+      "model": {
+        "id": "discovery-next-agents-ebr-gemini-4-neon-xhigh",
+        "name": "Gemini 4 Neon",
+        "provider": "Google",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 0.980952380952381,
+      "source_id": "epoch-ebr-current",
+      "evaluation_date": "2026-11-19",
+      "protocol": {
+        "harness": "Epoch native EBR-bench evaluator",
+        "split": "EBR-bench primary repeated-play task; before-practice task excluded",
+        "tool_access": "Game interface, rulebook, card database and map",
+        "effort_status": "Source model configuration suffix"
+      },
+      "source_configuration": {
+        "source_model_id": "gemini-4-neon_xhigh",
+        "source_display_name": "Gemini 4 Neon (xhigh)",
+        "source_run_id": "GZkNcLrqhgysFJgkGAofNw",
+        "source_task": "EBR-bench",
+        "source_task_version": "",
+        "source_started_at": "2026-11-19T22:21:33.000Z",
+        "source_stderr": "0.011664236870396099",
+        "source_summary_metric": "mean_score"
+      },
+      "source_caveat": "Evaluation date is source run start. Source serving route annotations remain visible; DeepSeek1214 is absent, not replaced by another release."
+    },
+    {
+      "model": {
+        "id": "discovery-next-agents-ebr-kimi-k3-1-pro-together-max",
+        "name": "Kimi K3.1 Pro",
+        "provider": "Moonshot AI",
+        "reasoning_effort": "max"
+      },
+      "value": 0.37142857142857144,
+      "source_id": "epoch-ebr-current",
+      "evaluation_date": "2026-11-13",
+      "protocol": {
+        "harness": "Epoch native EBR-bench evaluator",
+        "split": "EBR-bench primary repeated-play task; before-practice task excluded",
+        "tool_access": "Game interface, rulebook, card database and map",
+        "effort_status": "Source model configuration suffix"
+      },
+      "source_configuration": {
+        "source_model_id": "kimi-k3.1-pro-together_max",
+        "source_display_name": "Kimi K3.1 Pro (Together, max)",
+        "source_run_id": "RuhrCzBZPkPERc5woJoUcA",
+        "source_task": "EBR-bench",
+        "source_task_version": "",
+        "source_started_at": "2026-11-13T16:36:27.000Z",
+        "source_stderr": "0.02776643759450143",
+        "source_summary_metric": "mean_score"
+      },
+      "source_caveat": "Evaluation date is source run start. Source serving route annotations remain visible; DeepSeek1214 is absent, not replaced by another release."
+    },
+    {
+      "model": {
+        "id": "discovery-next-agents-ebr-claude-fable-5-2-max",
+        "name": "Claude Fable 5.2",
+        "provider": "Anthropic",
+        "reasoning_effort": "max"
+      },
+      "value": 0.9047619047619048,
+      "source_id": "epoch-ebr-current",
+      "evaluation_date": "2026-11-06",
+      "protocol": {
+        "harness": "Epoch native EBR-bench evaluator",
+        "split": "EBR-bench primary repeated-play task; before-practice task excluded",
+        "tool_access": "Game interface, rulebook, card database and map",
+        "effort_status": "Source model configuration suffix"
+      },
+      "source_configuration": {
+        "source_model_id": "claude-fable-5-2_max",
+        "source_display_name": "Claude Fable 5.2 (max)",
+        "source_run_id": "QFjq6YZeSFeu74ZvTkdCei",
+        "source_task": "EBR-bench",
+        "source_task_version": "",
+        "source_started_at": "2026-11-06T01:40:26.000Z",
+        "source_stderr": "0.015058465048420852",
+        "source_summary_metric": "mean_score"
+      },
+      "source_caveat": "Evaluation date is source run start. Source serving route annotations remain visible; DeepSeek1214 is absent, not replaced by another release."
+    },
+    {
+      "model": {
+        "id": "discovery-next-agents-ebr-gemini-4-carbon-high",
+        "name": "Gemini 4 Carbon",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "value": 0.8761904761904763,
+      "source_id": "epoch-ebr-current",
+      "evaluation_date": "2026-11-05",
+      "protocol": {
+        "harness": "Epoch native EBR-bench evaluator",
+        "split": "EBR-bench primary repeated-play task; before-practice task excluded",
+        "tool_access": "Game interface, rulebook, card database and map",
+        "effort_status": "Source model configuration suffix"
+      },
+      "source_configuration": {
+        "source_model_id": "gemini-4-carbon_high",
+        "source_display_name": "Gemini 4 Carbon (high)",
+        "source_run_id": "gakjGnDNepUzyuCVr3TwZT",
+        "source_task": "EBR-bench",
+        "source_task_version": "",
+        "source_started_at": "2026-11-05T19:14:19.000Z",
+        "source_stderr": "0.06834619092574916",
+        "source_summary_metric": "mean_score"
+      },
+      "source_caveat": "Evaluation date is source run start. Source serving route annotations remain visible; DeepSeek1214 is absent, not replaced by another release."
+    },
+    {
+      "model": {
+        "id": "discovery-next-agents-ebr-claude-opus-5-5-max",
+        "name": "Claude Opus 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "max"
+      },
+      "value": 0.7142857142857142,
+      "source_id": "epoch-ebr-current",
+      "evaluation_date": "2026-09-22",
+      "protocol": {
+        "harness": "Epoch native EBR-bench evaluator",
+        "split": "EBR-bench primary repeated-play task; before-practice task excluded",
+        "tool_access": "Game interface, rulebook, card database and map",
+        "effort_status": "Source model configuration suffix"
+      },
+      "source_configuration": {
+        "source_model_id": "claude-opus-5-5_max",
+        "source_display_name": "Claude Opus 5.5 (max)",
+        "source_run_id": "iKWWUmcuzRjqisoshKVEpL",
+        "source_task": "EBR-bench",
+        "source_task_version": "",
+        "source_started_at": "2026-09-22T21:38:58.000Z",
+        "source_stderr": "0.07063046178186345",
+        "source_summary_metric": "mean_score"
+      },
+      "source_caveat": "Evaluation date is source run start. Source serving route annotations remain visible; DeepSeek1214 is absent, not replaced by another release."
+    },
+    {
+      "model": {
+        "id": "discovery-next-agents-ebr-hy4-fp8-modal-high",
+        "name": "Tencent Hy4",
+        "provider": "Tencent",
+        "reasoning_effort": "high"
+      },
+      "value": 0.42857142857142855,
+      "source_id": "epoch-ebr-current",
+      "evaluation_date": "2026-12-10",
+      "protocol": {
+        "harness": "Epoch native EBR-bench evaluator",
+        "split": "EBR-bench primary repeated-play task; before-practice task excluded",
+        "tool_access": "Game interface, rulebook, card database and map",
+        "effort_status": "Source model configuration suffix"
+      },
+      "source_configuration": {
+        "source_model_id": "hy4-fp8-modal_high",
+        "source_display_name": "Tencent Hy4 (FP8, high)",
+        "source_provider": "Tencent",
+        "source_run_id": "UaY3FEV9kNZNecBvi7pq6n",
+        "source_task": "EBR-bench",
+        "source_task_version": "",
+        "source_started_at": "2026-12-10T05:24:41.000Z",
+        "source_stderr": "0.02608202654786506",
+        "source_summary_metric": "mean_score"
+      },
+      "source_caveat": "Evaluation date is source run start. Source serving route annotations remain visible; DeepSeek1214 is absent, not replaced by another release."
+    },
+    {
+      "model": {
+        "id": "discovery-next-agents-ebr-qwen4-max-xhigh",
+        "name": "Qwen4-Max",
+        "provider": "Alibaba",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 0.39999999999999997,
+      "source_id": "epoch-ebr-current",
+      "evaluation_date": "2026-11-21",
+      "protocol": {
+        "harness": "Epoch native EBR-bench evaluator",
+        "split": "EBR-bench primary repeated-play task; before-practice task excluded",
+        "tool_access": "Game interface, rulebook, card database and map",
+        "effort_status": "Source model configuration suffix"
+      },
+      "source_configuration": {
+        "source_model_id": "qwen4-max_xhigh",
+        "source_display_name": "Qwen4-Max (xhigh)",
+        "source_provider": "Alibaba",
+        "source_run_id": "ABXhrAyb7iy97kejN8U5jr",
+        "source_task": "EBR-bench",
+        "source_task_version": "",
+        "source_started_at": "2026-11-21T20:39:13.000Z",
+        "source_stderr": "0.02857142857142857",
+        "source_summary_metric": "mean_score"
+      },
+      "source_caveat": "Evaluation date is source run start. Source serving route annotations remain visible; DeepSeek1214 is absent, not replaced by another release."
+    },
+    {
+      "model": {
+        "id": "discovery-next-agents-ebr-gemini-4-hydrogen-xhigh",
+        "name": "Gemini 4 Hydrogen",
+        "provider": "Google",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 0.7047619047619047,
+      "source_id": "epoch-ebr-current",
+      "evaluation_date": "2026-11-13",
+      "protocol": {
+        "harness": "Epoch native EBR-bench evaluator",
+        "split": "EBR-bench primary repeated-play task; before-practice task excluded",
+        "tool_access": "Game interface, rulebook, card database and map",
+        "effort_status": "Source model configuration suffix"
+      },
+      "source_configuration": {
+        "source_model_id": "gemini-4-hydrogen_xhigh",
+        "source_display_name": "Gemini 4 Hydrogen (xhigh)",
+        "source_provider": "Google DeepMind",
+        "source_run_id": "Z923wraUNYhNREbtTVUCfZ",
+        "source_task": "EBR-bench",
+        "source_task_version": "",
+        "source_started_at": "2026-11-13T22:32:14.000Z",
+        "source_stderr": "0.0628138378965377",
+        "source_summary_metric": "mean_score"
+      },
+      "source_caveat": "Evaluation date is source run start. Source serving route annotations remain visible; DeepSeek1214 is absent, not replaced by another release."
+    },
+    {
+      "model": {
+        "id": "discovery-next-agents-ebr-gpt-6-1-terra-max",
+        "name": "GPT-6.1 Terra",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "value": 0.780952380952381,
+      "source_id": "epoch-ebr-current",
+      "evaluation_date": "2026-10-26",
+      "protocol": {
+        "harness": "Epoch native EBR-bench evaluator",
+        "split": "EBR-bench primary repeated-play task; before-practice task excluded",
+        "tool_access": "Game interface, rulebook, card database and map",
+        "effort_status": "Source model configuration suffix"
+      },
+      "source_configuration": {
+        "source_model_id": "gpt-6.1-terra_max",
+        "source_display_name": "GPT-6.1 Terra (max)",
+        "source_provider": "OpenAI",
+        "source_run_id": "65SHyNJX5oxVADzzjkssFK",
+        "source_task": "EBR-bench",
+        "source_task_version": "",
+        "source_started_at": "2026-10-26T20:01:15.000Z",
+        "source_stderr": "0.05128728387747146",
+        "source_summary_metric": "mean_score"
+      },
+      "source_caveat": "Evaluation date is source run start. Source serving route annotations remain visible; DeepSeek1214 is absent, not replaced by another release."
+    },
+    {
+      "model": {
+        "id": "discovery-next-agents-ebr-muse-wonder-1-0-max",
+        "name": "Muse Wonder",
+        "provider": "Meta AI",
+        "reasoning_effort": "max"
+      },
+      "value": 0.3142857142857143,
+      "source_id": "epoch-ebr-current",
+      "evaluation_date": "2026-10-12",
+      "protocol": {
+        "harness": "Epoch native EBR-bench evaluator",
+        "split": "EBR-bench primary repeated-play task; before-practice task excluded",
+        "tool_access": "Game interface, rulebook, card database and map",
+        "effort_status": "Source model configuration suffix"
+      },
+      "source_configuration": {
+        "source_model_id": "muse-wonder-1.0_max",
+        "source_display_name": "Muse Wonder (max)",
+        "source_provider": "Meta AI",
+        "source_run_id": "fMDaGtyboCNfTpP9aStwaU",
+        "source_task": "EBR-bench",
+        "source_task_version": "",
+        "source_started_at": "2026-10-12T21:51:35.000Z",
+        "source_stderr": "0.041513323271815936",
+        "source_summary_metric": "mean_score"
+      },
+      "source_caveat": "Evaluation date is source run start. Source serving route annotations remain visible; DeepSeek1214 is absent, not replaced by another release."
+    },
+    {
+      "model": {
+        "id": "discovery-next-agents-ebr-claude-haiku-5-5-max",
+        "name": "Claude Haiku 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "max"
+      },
+      "value": 0.43809523809523804,
+      "source_id": "epoch-ebr-current",
+      "evaluation_date": "2026-10-09",
+      "protocol": {
+        "harness": "Epoch native EBR-bench evaluator",
+        "split": "EBR-bench primary repeated-play task; before-practice task excluded",
+        "tool_access": "Game interface, rulebook, card database and map",
+        "effort_status": "Source model configuration suffix"
+      },
+      "source_configuration": {
+        "source_model_id": "claude-haiku-5-5_max",
+        "source_display_name": "Claude Haiku 5.5 (max)",
+        "source_provider": "Anthropic",
+        "source_run_id": "FMiLkyqzaD56gA4uCCj9Qr",
+        "source_task": "EBR-bench",
+        "source_task_version": "",
+        "source_started_at": "2026-10-09T00:00:53.000Z",
+        "source_stderr": "0.017817416127494958",
+        "source_summary_metric": "mean_score"
+      },
+      "source_caveat": "Evaluation date is source run start. Source serving route annotations remain visible; DeepSeek1214 is absent, not replaced by another release."
+    }
+  ],
+  "collection_notes": "Native fractional mean score preserved without rounding or best-score selection. Bounds follow0..21 objectives normalized by21. One EBR family; before-practice and alternate settings are not new families."
+}

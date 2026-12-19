@@ -1,0 +1,288 @@
+{
+  "schema_version": 1,
+  "id": "full100-six-epoch-spireclimb",
+  "family_id": "epoch-spireclimb",
+  "name": "Epoch SpireClimb — Published performance",
+  "version": "Published leaderboard snapshot 2026-12-19",
+  "description": "Native unadjusted benchmark_runs mean_score; no ECI/chance adjustment or rescaling imported. Author-published aggregate performance, with exact checkpoint and effort identified by the official model-version registry. Seven current defaults are covered; DeepSeek1214 is absent. Kimi K3.1 Pro via Together is explicitly named in the registry and is not KimiK3. Combined two-game win rate is the sole SpireClimb family metric; game variants are not counted separately. The source discloses revised Fable prompts and reruns.",
+  "category": "Games and reasoning",
+  "homepage": "https://epoch.ai/benchmarks/spireclimb",
+  "status": "collected",
+  "metric": {
+    "name": "Native published combined win rate",
+    "unit": "fraction",
+    "higher_is_better": true,
+    "min": 0,
+    "max": 1
+  },
+  "activity": {
+    "date": "2026-12-16",
+    "evidence_url": "https://epoch.ai/data/processed_data_for_eci.csv",
+    "kind": "Explicit dated author release or scoreboard update"
+  },
+  "sources": [
+    {
+      "id": "primary",
+      "url": "https://epoch.ai/data/benchmark_runs/spireclimb.csv",
+      "retrieved_at": "2026-12-19T07:27:26.254310+00:00",
+      "license": "unknown",
+      "source_sha256": "d77ca0236dbba348a133d4ce4ee695fe150a292eb10f1d2839d9d2f6bb0d55bb",
+      "retrieved_bytes": 28944,
+      "attribution": "Source: epoch.ai"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "full100-six-pref-7c57a01f2273b79e",
+        "name": "Claude Fable 5.2 (max)",
+        "provider": "Anthropic",
+        "reasoning_effort": "max"
+      },
+      "value": 0.16999999999999998,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Epoch AI SpireClimb native benchmark harness",
+        "split": "Original benchmark_runs CSV mean_score; native unadjusted published fraction, not ECI chance adjustment",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Literal model version claude-fable-5-2_max; effort and provider source-native"
+      },
+      "source_model_id": "claude-fable-5-2_max"
+    },
+    {
+      "model": {
+        "id": "full100-six-pref-3e488b12d46f5363",
+        "name": "GPT-6.3 Astra (max)",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "value": 0.6616666666666666,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Epoch AI SpireClimb native benchmark harness",
+        "split": "Original benchmark_runs CSV mean_score; native unadjusted published fraction, not ECI chance adjustment",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Literal model version gpt-6.3-astra_max; effort and provider source-native"
+      },
+      "source_model_id": "gpt-6.3-astra_max"
+    },
+    {
+      "model": {
+        "id": "full100-six-pref-ff218f9b32b76dbb",
+        "name": "GPT-6.2 Sol (max)",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "value": 0.19833333333333333,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Epoch AI SpireClimb native benchmark harness",
+        "split": "Original benchmark_runs CSV mean_score; native unadjusted published fraction, not ECI chance adjustment",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Literal model version gpt-6.2-sol_max; effort and provider source-native"
+      },
+      "source_model_id": "gpt-6.2-sol_max"
+    },
+    {
+      "model": {
+        "id": "full100-six-pref-a2fcd30ec6854f7d",
+        "name": "Gemini 4 Neon (xhigh)",
+        "provider": "Google DeepMind",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 0.5116666666666667,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Epoch AI SpireClimb native benchmark harness",
+        "split": "Original benchmark_runs CSV mean_score; native unadjusted published fraction, not ECI chance adjustment",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Literal model version gemini-4-neon_xhigh; effort and provider source-native"
+      },
+      "source_model_id": "gemini-4-neon_xhigh"
+    },
+    {
+      "model": {
+        "id": "full100-six-pref-20de2e1717139700",
+        "name": "Qwen4-Max (xhigh)",
+        "provider": "Alibaba",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 0.0,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Epoch AI SpireClimb native benchmark harness",
+        "split": "Original benchmark_runs CSV mean_score; native unadjusted published fraction, not ECI chance adjustment",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Literal model version qwen4-max_xhigh; effort and provider source-native"
+      },
+      "source_model_id": "qwen4-max_xhigh"
+    },
+    {
+      "model": {
+        "id": "full100-six-pref-5d1537ca60471279",
+        "name": "Gemini 4 Hydrogen (xhigh)",
+        "provider": "Google DeepMind",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 0.135,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Epoch AI SpireClimb native benchmark harness",
+        "split": "Original benchmark_runs CSV mean_score; native unadjusted published fraction, not ECI chance adjustment",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Literal model version gemini-4-hydrogen_xhigh; effort and provider source-native"
+      },
+      "source_model_id": "gemini-4-hydrogen_xhigh"
+    },
+    {
+      "model": {
+        "id": "full100-six-pref-21a4bb70c8aaefb8",
+        "name": "Gemini 4 Argon (high)",
+        "provider": "Google DeepMind",
+        "reasoning_effort": "high"
+      },
+      "value": 0.16666666666666669,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Epoch AI SpireClimb native benchmark harness",
+        "split": "Original benchmark_runs CSV mean_score; native unadjusted published fraction, not ECI chance adjustment",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Literal model version gemini-4-argon_high; effort and provider source-native"
+      },
+      "source_model_id": "gemini-4-argon_high"
+    },
+    {
+      "model": {
+        "id": "full100-six-pref-d772585905ab6b60",
+        "name": "Gemini 4 Carbon (high)",
+        "provider": "Google DeepMind",
+        "reasoning_effort": "high"
+      },
+      "value": 0.31166666666666665,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Epoch AI SpireClimb native benchmark harness",
+        "split": "Original benchmark_runs CSV mean_score; native unadjusted published fraction, not ECI chance adjustment",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Literal model version gemini-4-carbon_high; effort and provider source-native"
+      },
+      "source_model_id": "gemini-4-carbon_high"
+    },
+    {
+      "model": {
+        "id": "full100-six-pref-58a52e8ec86daf51",
+        "name": "Kimi K3.1 Pro (Together, max)",
+        "provider": "Moonshot",
+        "reasoning_effort": "max"
+      },
+      "value": 0.0,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Epoch AI SpireClimb native benchmark harness",
+        "split": "Original benchmark_runs CSV mean_score; native unadjusted published fraction, not ECI chance adjustment",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Literal model version kimi-k3.1-pro-together_max; effort and provider source-native"
+      },
+      "source_model_id": "kimi-k3.1-pro-together_max"
+    },
+    {
+      "model": {
+        "id": "full100-six-pref-4c4e2a909a3de43b",
+        "name": "GPT-6.2 Astra (max)",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "value": 0.41333333333333333,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Epoch AI SpireClimb native benchmark harness",
+        "split": "Original benchmark_runs CSV mean_score; native unadjusted published fraction, not ECI chance adjustment",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Literal model version gpt-6.2-astra_max; effort and provider source-native"
+      },
+      "source_model_id": "gpt-6.2-astra_max"
+    },
+    {
+      "model": {
+        "id": "full100-six-pref-c7dff2838aaa80b9",
+        "name": "Claude Sonnet 5.5 (max)",
+        "provider": "Anthropic",
+        "reasoning_effort": "max"
+      },
+      "value": 0.013333333333333334,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Epoch AI SpireClimb native benchmark harness",
+        "split": "Original benchmark_runs CSV mean_score; native unadjusted published fraction, not ECI chance adjustment",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Literal model version claude-sonnet-5-5_max; effort and provider source-native"
+      },
+      "source_model_id": "claude-sonnet-5-5_max"
+    },
+    {
+      "model": {
+        "id": "full100-six-pref-ba1a5fb9dab17427",
+        "name": "GPT-6 Luna (max)",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "value": 0.0,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Epoch AI SpireClimb native benchmark harness",
+        "split": "Original benchmark_runs CSV mean_score; native unadjusted published fraction, not ECI chance adjustment",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Literal model version gpt-6-luna_max; effort and provider source-native"
+      },
+      "source_model_id": "gpt-6-luna_max"
+    },
+    {
+      "model": {
+        "id": "full100-six-pref-9447d767d3b5f971",
+        "name": "Claude Opus 5.5 (max)",
+        "provider": "Anthropic",
+        "reasoning_effort": "max"
+      },
+      "value": 0.058333333333333334,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Epoch AI SpireClimb native benchmark harness",
+        "split": "Original benchmark_runs CSV mean_score; native unadjusted published fraction, not ECI chance adjustment",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Literal model version claude-opus-5-5_max; effort and provider source-native"
+      },
+      "source_model_id": "claude-opus-5-5_max"
+    },
+    {
+      "model": {
+        "id": "full100-six-pref-27d9a7e8de87dd69",
+        "name": "GPT-6.1 Terra (max)",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "value": 0.22333333333333333,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Epoch AI SpireClimb native benchmark harness",
+        "split": "Original benchmark_runs CSV mean_score; native unadjusted published fraction, not ECI chance adjustment",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Literal model version gpt-6.1-terra_max; effort and provider source-native"
+      },
+      "source_model_id": "gpt-6.1-terra_max"
+    }
+  ]
+}

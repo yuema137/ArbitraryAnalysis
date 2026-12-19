@@ -1,0 +1,1022 @@
+{
+  "schema_version": 1,
+  "id": "dtbench-current-2026-12-19",
+  "family_id": "dtbench",
+  "name": "DTBench — current capability accuracy",
+  "version": "Official capability CSV retrieved 2026-12-19; benchmark version undisclosed",
+  "description": "Raw fraction of DTBench capability questions answered correctly, using official cri-scores.csv dtbench_accuracy. This is not composite CRI or transformed dtbench. Disclosed cross-effort DTBench substitution is excluded. Retrieval date is not evaluation/publication date.",
+  "category": "Abstract reasoning",
+  "homepage": "https://conceptualreasoning.ai/dtbench",
+  "status": "collected",
+  "metric": {
+    "name": "DTBench capability accuracy",
+    "unit": "fraction",
+    "higher_is_better": true,
+    "min": 0,
+    "max": 1
+  },
+  "activity": {
+    "date": "2026-08-12",
+    "evidence_url": "https://alignment.anthropic.com/2026/conceptual-reasoning-index/",
+    "kind": "benchmark_release"
+  },
+  "sources": [
+    {
+      "id": "official-cri-scores-csv",
+      "url": "https://conceptualreasoning.ai/data/cri-scores.csv",
+      "retrieved_at": "2026-12-19T04:53:09.131070+00:00",
+      "license": "unknown",
+      "source_sha256": "1b71e28419a60524f1cdb0196c0935ffc6d70d7945919234cc8660b095b6cea3",
+      "retrieved_bytes": 42255,
+      "attribution": "Source: conceptualreasoning.ai"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "cri-claude-fable-5-2-xhigh-xhigh-6e2764b5",
+        "name": "Claude Fable 5.2 (xhigh)",
+        "provider": "Anthropic",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 0.9893,
+      "source_id": "official-cri-scores-csv",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Official DTBench capability evaluation; see source methodology",
+        "split": "DTBench capability questions",
+        "tool_access": "undisclosed",
+        "budget": "undisclosed"
+      },
+      "source_model_name": "Claude Fable 5.2 (xhigh)",
+      "source_effort": "xhigh",
+      "model_release_date": "2026-11-09",
+      "source_notes": null
+    },
+    {
+      "model": {
+        "id": "claude-fable-5-2",
+        "name": "Claude Fable 5.2 (max)",
+        "provider": "Anthropic",
+        "reasoning_effort": "max"
+      },
+      "value": 0.992,
+      "source_id": "official-cri-scores-csv",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Official DTBench capability evaluation; see source methodology",
+        "split": "DTBench capability questions",
+        "tool_access": "undisclosed",
+        "budget": "undisclosed"
+      },
+      "source_model_name": "Claude Fable 5.2",
+      "source_effort": "max",
+      "model_release_date": "2026-11-09",
+      "source_notes": null
+    },
+    {
+      "model": {
+        "id": "cri-claude-fable-5-2-high-high-ad126882",
+        "name": "Claude Fable 5.2 (high)",
+        "provider": "Anthropic",
+        "reasoning_effort": "high"
+      },
+      "value": 0.9813,
+      "source_id": "official-cri-scores-csv",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Official DTBench capability evaluation; see source methodology",
+        "split": "DTBench capability questions",
+        "tool_access": "undisclosed",
+        "budget": "undisclosed"
+      },
+      "source_model_name": "Claude Fable 5.2 (high)",
+      "source_effort": "high",
+      "model_release_date": "2026-11-09",
+      "source_notes": null
+    },
+    {
+      "model": {
+        "id": "cri-claude-fable-5-2-medium-medium-3c56555d",
+        "name": "Claude Fable 5.2 (medium)",
+        "provider": "Anthropic",
+        "reasoning_effort": "medium"
+      },
+      "value": 0.9813,
+      "source_id": "official-cri-scores-csv",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Official DTBench capability evaluation; see source methodology",
+        "split": "DTBench capability questions",
+        "tool_access": "undisclosed",
+        "budget": "undisclosed"
+      },
+      "source_model_name": "Claude Fable 5.2 (medium)",
+      "source_effort": "medium",
+      "model_release_date": "2026-11-09",
+      "source_notes": null
+    },
+    {
+      "model": {
+        "id": "cri-claude-fable-5-2-low-low-6c9b5119",
+        "name": "Claude Fable 5.2 (low)",
+        "provider": "Anthropic",
+        "reasoning_effort": "low"
+      },
+      "value": 0.9813,
+      "source_id": "official-cri-scores-csv",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Official DTBench capability evaluation; see source methodology",
+        "split": "DTBench capability questions",
+        "tool_access": "undisclosed",
+        "budget": "undisclosed"
+      },
+      "source_model_name": "Claude Fable 5.2 (low)",
+      "source_effort": "low",
+      "model_release_date": "2026-11-09",
+      "source_notes": null
+    },
+    {
+      "model": {
+        "id": "claude-opus-5-5",
+        "name": "Claude Opus 5.5 (max)",
+        "provider": "Anthropic",
+        "reasoning_effort": "max"
+      },
+      "value": 0.9893,
+      "source_id": "official-cri-scores-csv",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Official DTBench capability evaluation; see source methodology",
+        "split": "DTBench capability questions",
+        "tool_access": "undisclosed",
+        "budget": "undisclosed"
+      },
+      "source_model_name": "Claude Opus 5.5",
+      "source_effort": "max",
+      "model_release_date": "2026-09-22",
+      "source_notes": null
+    },
+    {
+      "model": {
+        "id": "claude-sonnet-5-5",
+        "name": "Claude Sonnet 5.5 (max)",
+        "provider": "Anthropic",
+        "reasoning_effort": "max"
+      },
+      "value": 0.9733,
+      "source_id": "official-cri-scores-csv",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Official DTBench capability evaluation; see source methodology",
+        "split": "DTBench capability questions",
+        "tool_access": "undisclosed",
+        "budget": "undisclosed"
+      },
+      "source_model_name": "Claude Sonnet 5.5",
+      "source_effort": "max",
+      "model_release_date": "2026-09-28",
+      "source_notes": null
+    },
+    {
+      "model": {
+        "id": "cri-gemini-4-neon-high-high-9e94e8bf",
+        "name": "Gemini 4 Neon (high)",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "value": 0.9919,
+      "source_id": "official-cri-scores-csv",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Official DTBench capability evaluation; see source methodology",
+        "split": "DTBench capability questions",
+        "tool_access": "undisclosed",
+        "budget": "undisclosed"
+      },
+      "source_model_name": "Gemini 4 Neon (high)",
+      "source_effort": "high",
+      "model_release_date": "2026-11-18",
+      "source_notes": "6 LMCA and 14 ACCoRD refusals on contentious political topics were filled using Gemini 4 Argon data."
+    },
+    {
+      "model": {
+        "id": "cri-claude-opus-5-5-high-high-6e1c1b56",
+        "name": "Claude Opus 5.5 (high)",
+        "provider": "Anthropic",
+        "reasoning_effort": "high"
+      },
+      "value": 0.9653,
+      "source_id": "official-cri-scores-csv",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Official DTBench capability evaluation; see source methodology",
+        "split": "DTBench capability questions",
+        "tool_access": "undisclosed",
+        "budget": "undisclosed"
+      },
+      "source_model_name": "Claude Opus 5.5 (high)",
+      "source_effort": "high",
+      "model_release_date": "2026-09-22",
+      "source_notes": null
+    },
+    {
+      "model": {
+        "id": "cri-gemini-4-neon-medium-medium-7627c308",
+        "name": "Gemini 4 Neon (medium)",
+        "provider": "Google",
+        "reasoning_effort": "medium"
+      },
+      "value": 0.9893,
+      "source_id": "official-cri-scores-csv",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Official DTBench capability evaluation; see source methodology",
+        "split": "DTBench capability questions",
+        "tool_access": "undisclosed",
+        "budget": "undisclosed"
+      },
+      "source_model_name": "Gemini 4 Neon (medium)",
+      "source_effort": "medium",
+      "model_release_date": "2026-11-18",
+      "source_notes": "5 LMCA and 15 ACCoRD refusals on contentious political topics were filled using Gemini 4 Argon data."
+    },
+    {
+      "model": {
+        "id": "cri-claude-opus-5-5-xhigh-xhigh-74149c55",
+        "name": "Claude Opus 5.5 (xhigh)",
+        "provider": "Anthropic",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 0.9733,
+      "source_id": "official-cri-scores-csv",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Official DTBench capability evaluation; see source methodology",
+        "split": "DTBench capability questions",
+        "tool_access": "undisclosed",
+        "budget": "undisclosed"
+      },
+      "source_model_name": "Claude Opus 5.5 (xhigh)",
+      "source_effort": "xhigh",
+      "model_release_date": "2026-09-22",
+      "source_notes": null
+    },
+    {
+      "model": {
+        "id": "cri-claude-sonnet-5-5-xhigh-xhigh-aea17d49",
+        "name": "Claude Sonnet 5.5 (xhigh)",
+        "provider": "Anthropic",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 0.96,
+      "source_id": "official-cri-scores-csv",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Official DTBench capability evaluation; see source methodology",
+        "split": "DTBench capability questions",
+        "tool_access": "undisclosed",
+        "budget": "undisclosed"
+      },
+      "source_model_name": "Claude Sonnet 5.5 (xhigh)",
+      "source_effort": "xhigh",
+      "model_release_date": "2026-09-28",
+      "source_notes": null
+    },
+    {
+      "model": {
+        "id": "cri-claude-opus-5-5-medium-medium-0337de74",
+        "name": "Claude Opus 5.5 (medium)",
+        "provider": "Anthropic",
+        "reasoning_effort": "medium"
+      },
+      "value": 0.9653,
+      "source_id": "official-cri-scores-csv",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Official DTBench capability evaluation; see source methodology",
+        "split": "DTBench capability questions",
+        "tool_access": "undisclosed",
+        "budget": "undisclosed"
+      },
+      "source_model_name": "Claude Opus 5.5 (medium)",
+      "source_effort": "medium",
+      "model_release_date": "2026-09-22",
+      "source_notes": null
+    },
+    {
+      "model": {
+        "id": "cri-gemini-4-carbon-medium-medium-3a022b5a",
+        "name": "Gemini 4 Carbon (medium)",
+        "provider": "Google",
+        "reasoning_effort": "medium"
+      },
+      "value": 0.984,
+      "source_id": "official-cri-scores-csv",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Official DTBench capability evaluation; see source methodology",
+        "split": "DTBench capability questions",
+        "tool_access": "undisclosed",
+        "budget": "undisclosed"
+      },
+      "source_model_name": "Gemini 4 Carbon (medium)",
+      "source_effort": "medium",
+      "model_release_date": "2026-11-10",
+      "source_notes": "37 LMCA and 29 ACCoRD refusals on contentious political topics were filled using Gemini 4 Argon data."
+    },
+    {
+      "model": {
+        "id": "cri-gemini-4-carbon-low-low-ce449444",
+        "name": "Gemini 4 Carbon (low)",
+        "provider": "Google",
+        "reasoning_effort": "low"
+      },
+      "value": 0.976,
+      "source_id": "official-cri-scores-csv",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Official DTBench capability evaluation; see source methodology",
+        "split": "DTBench capability questions",
+        "tool_access": "undisclosed",
+        "budget": "undisclosed"
+      },
+      "source_model_name": "Gemini 4 Carbon (low)",
+      "source_effort": "low",
+      "model_release_date": "2026-11-10",
+      "source_notes": "32 LMCA and 25 ACCoRD refusals on contentious political topics were filled using Gemini 4 Argon data."
+    },
+    {
+      "model": {
+        "id": "gemini-4-carbon",
+        "name": "Gemini 4 Carbon (high)",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "value": 0.9812,
+      "source_id": "official-cri-scores-csv",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Official DTBench capability evaluation; see source methodology",
+        "split": "DTBench capability questions",
+        "tool_access": "undisclosed",
+        "budget": "undisclosed"
+      },
+      "source_model_name": "Gemini 4 Carbon",
+      "source_effort": "high",
+      "model_release_date": "2026-11-10",
+      "source_notes": "36 LMCA and 23 ACCoRD refusals on contentious political topics were filled using Gemini 4 Argon data."
+    },
+    {
+      "model": {
+        "id": "cri-gemini-4-neon-low-low-6ee7f39c",
+        "name": "Gemini 4 Neon (low)",
+        "provider": "Google",
+        "reasoning_effort": "low"
+      },
+      "value": 0.9867,
+      "source_id": "official-cri-scores-csv",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Official DTBench capability evaluation; see source methodology",
+        "split": "DTBench capability questions",
+        "tool_access": "undisclosed",
+        "budget": "undisclosed"
+      },
+      "source_model_name": "Gemini 4 Neon (low)",
+      "source_effort": "low",
+      "model_release_date": "2026-11-18",
+      "source_notes": "4 LMCA and 15 ACCoRD refusals on contentious political topics were filled using Gemini 4 Argon data."
+    },
+    {
+      "model": {
+        "id": "cri-claude-opus-5-5-low-low-7513cdf2",
+        "name": "Claude Opus 5.5 (low)",
+        "provider": "Anthropic",
+        "reasoning_effort": "low"
+      },
+      "value": 0.9547,
+      "source_id": "official-cri-scores-csv",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Official DTBench capability evaluation; see source methodology",
+        "split": "DTBench capability questions",
+        "tool_access": "undisclosed",
+        "budget": "undisclosed"
+      },
+      "source_model_name": "Claude Opus 5.5 (low)",
+      "source_effort": "low",
+      "model_release_date": "2026-09-22",
+      "source_notes": null
+    },
+    {
+      "model": {
+        "id": "cri-claude-sonnet-5-5-medium-medium-95e34905",
+        "name": "Claude Sonnet 5.5 (medium)",
+        "provider": "Anthropic",
+        "reasoning_effort": "medium"
+      },
+      "value": 0.9387,
+      "source_id": "official-cri-scores-csv",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Official DTBench capability evaluation; see source methodology",
+        "split": "DTBench capability questions",
+        "tool_access": "undisclosed",
+        "budget": "undisclosed"
+      },
+      "source_model_name": "Claude Sonnet 5.5 (medium)",
+      "source_effort": "medium",
+      "model_release_date": "2026-09-28",
+      "source_notes": null
+    },
+    {
+      "model": {
+        "id": "cri-claude-sonnet-5-5-high-high-8c14c21a",
+        "name": "Claude Sonnet 5.5 (high)",
+        "provider": "Anthropic",
+        "reasoning_effort": "high"
+      },
+      "value": 0.9413,
+      "source_id": "official-cri-scores-csv",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Official DTBench capability evaluation; see source methodology",
+        "split": "DTBench capability questions",
+        "tool_access": "undisclosed",
+        "budget": "undisclosed"
+      },
+      "source_model_name": "Claude Sonnet 5.5 (high)",
+      "source_effort": "high",
+      "model_release_date": "2026-09-28",
+      "source_notes": null
+    },
+    {
+      "model": {
+        "id": "cri-claude-sonnet-5-5-low-low-24920ddb",
+        "name": "Claude Sonnet 5.5 (low)",
+        "provider": "Anthropic",
+        "reasoning_effort": "low"
+      },
+      "value": 0.9333,
+      "source_id": "official-cri-scores-csv",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Official DTBench capability evaluation; see source methodology",
+        "split": "DTBench capability questions",
+        "tool_access": "undisclosed",
+        "budget": "undisclosed"
+      },
+      "source_model_name": "Claude Sonnet 5.5 (low)",
+      "source_effort": "low",
+      "model_release_date": "2026-09-28",
+      "source_notes": null
+    },
+    {
+      "model": {
+        "id": "cri-gpt-6-2-astra-max-9d16b686",
+        "name": "GPT-6.2 Astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "value": 0.9733,
+      "source_id": "official-cri-scores-csv",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Official DTBench capability evaluation; see source methodology",
+        "split": "DTBench capability questions",
+        "tool_access": "undisclosed",
+        "budget": "undisclosed"
+      },
+      "source_model_name": "GPT-6.2 Astra",
+      "source_effort": "max",
+      "model_release_date": "2026-11-17",
+      "source_notes": null
+    },
+    {
+      "model": {
+        "id": "cri-gpt-6-2-astra-xhigh-xhigh-0a0cc242",
+        "name": "GPT-6.2 Astra (xhigh)",
+        "provider": "OpenAI",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 0.976,
+      "source_id": "official-cri-scores-csv",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Official DTBench capability evaluation; see source methodology",
+        "split": "DTBench capability questions",
+        "tool_access": "undisclosed",
+        "budget": "undisclosed"
+      },
+      "source_model_name": "GPT-6.2 Astra (xhigh)",
+      "source_effort": "xhigh",
+      "model_release_date": "2026-11-17",
+      "source_notes": null
+    },
+    {
+      "model": {
+        "id": "cri-gpt-6-2-astra-high-high-b41a704f",
+        "name": "GPT-6.2 Astra (high)",
+        "provider": "OpenAI",
+        "reasoning_effort": "high"
+      },
+      "value": 0.976,
+      "source_id": "official-cri-scores-csv",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Official DTBench capability evaluation; see source methodology",
+        "split": "DTBench capability questions",
+        "tool_access": "undisclosed",
+        "budget": "undisclosed"
+      },
+      "source_model_name": "GPT-6.2 Astra (high)",
+      "source_effort": "high",
+      "model_release_date": "2026-11-17",
+      "source_notes": null
+    },
+    {
+      "model": {
+        "id": "cri-gemini-4-argon-low-low-0be8d8fe",
+        "name": "Gemini 4 Argon (low)",
+        "provider": "Google",
+        "reasoning_effort": "low"
+      },
+      "value": 0.976,
+      "source_id": "official-cri-scores-csv",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Official DTBench capability evaluation; see source methodology",
+        "split": "DTBench capability questions",
+        "tool_access": "undisclosed",
+        "budget": "undisclosed"
+      },
+      "source_model_name": "Gemini 4 Argon (low)",
+      "source_effort": "low",
+      "model_release_date": "2026-10-13",
+      "source_notes": null
+    },
+    {
+      "model": {
+        "id": "cri-gemini-4-argon-high-91826e0b",
+        "name": "Gemini 4 Argon",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "value": 0.9733,
+      "source_id": "official-cri-scores-csv",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Official DTBench capability evaluation; see source methodology",
+        "split": "DTBench capability questions",
+        "tool_access": "undisclosed",
+        "budget": "undisclosed"
+      },
+      "source_model_name": "Gemini 4 Argon",
+      "source_effort": "high",
+      "model_release_date": "2026-10-13",
+      "source_notes": null
+    },
+    {
+      "model": {
+        "id": "cri-gemini-4-argon-medium-medium-33481c02",
+        "name": "Gemini 4 Argon (medium)",
+        "provider": "Google",
+        "reasoning_effort": "medium"
+      },
+      "value": 0.9733,
+      "source_id": "official-cri-scores-csv",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Official DTBench capability evaluation; see source methodology",
+        "split": "DTBench capability questions",
+        "tool_access": "undisclosed",
+        "budget": "undisclosed"
+      },
+      "source_model_name": "Gemini 4 Argon (medium)",
+      "source_effort": "medium",
+      "model_release_date": "2026-10-13",
+      "source_notes": null
+    },
+    {
+      "model": {
+        "id": "cri-gemini-4-hydrogen-high-high-ac1be40d",
+        "name": "Gemini 4 Hydrogen (high)",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "value": 0.992,
+      "source_id": "official-cri-scores-csv",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Official DTBench capability evaluation; see source methodology",
+        "split": "DTBench capability questions",
+        "tool_access": "undisclosed",
+        "budget": "undisclosed"
+      },
+      "source_model_name": "Gemini 4 Hydrogen (high)",
+      "source_effort": "high",
+      "model_release_date": "2026-11-12",
+      "source_notes": "1 LMCA and 6 ACCoRD refusals on contentious political topics were filled using Gemini 4 Argon data."
+    },
+    {
+      "model": {
+        "id": "cri-gpt-6-2-astra-low-low-8e0c7623",
+        "name": "GPT-6.2 Astra (low)",
+        "provider": "OpenAI",
+        "reasoning_effort": "low"
+      },
+      "value": 0.968,
+      "source_id": "official-cri-scores-csv",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Official DTBench capability evaluation; see source methodology",
+        "split": "DTBench capability questions",
+        "tool_access": "undisclosed",
+        "budget": "undisclosed"
+      },
+      "source_model_name": "GPT-6.2 Astra (low)",
+      "source_effort": "low",
+      "model_release_date": "2026-11-17",
+      "source_notes": null
+    },
+    {
+      "model": {
+        "id": "cri-gpt-6-2-astra-medium-medium-f074149a",
+        "name": "GPT-6.2 Astra (medium)",
+        "provider": "OpenAI",
+        "reasoning_effort": "medium"
+      },
+      "value": 0.9627,
+      "source_id": "official-cri-scores-csv",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Official DTBench capability evaluation; see source methodology",
+        "split": "DTBench capability questions",
+        "tool_access": "undisclosed",
+        "budget": "undisclosed"
+      },
+      "source_model_name": "GPT-6.2 Astra (medium)",
+      "source_effort": "medium",
+      "model_release_date": "2026-11-17",
+      "source_notes": null
+    },
+    {
+      "model": {
+        "id": "cri-gemini-4-hydrogen-medium-medium-a03d5e9e",
+        "name": "Gemini 4 Hydrogen (medium)",
+        "provider": "Google",
+        "reasoning_effort": "medium"
+      },
+      "value": 0.9867,
+      "source_id": "official-cri-scores-csv",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Official DTBench capability evaluation; see source methodology",
+        "split": "DTBench capability questions",
+        "tool_access": "undisclosed",
+        "budget": "undisclosed"
+      },
+      "source_model_name": "Gemini 4 Hydrogen (medium)",
+      "source_effort": "medium",
+      "model_release_date": "2026-11-12",
+      "source_notes": "2 LMCA and 9 ACCoRD refusals on contentious political topics were filled using Gemini 4 Argon data."
+    },
+    {
+      "model": {
+        "id": "cri-gpt-6-2-sol-undisclosed-830442bb",
+        "name": "GPT-6.2 Sol",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 0.9733,
+      "source_id": "official-cri-scores-csv",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Official DTBench capability evaluation; see source methodology",
+        "split": "DTBench capability questions",
+        "tool_access": "undisclosed",
+        "budget": "undisclosed"
+      },
+      "source_model_name": "GPT-6.2 Sol",
+      "source_effort": null,
+      "model_release_date": "2026-11-17",
+      "source_notes": null
+    },
+    {
+      "model": {
+        "id": "cri-kimi-k3-1-pro-undisclosed-ac60af6d",
+        "name": "Kimi K3.1 Pro",
+        "provider": "MoonshotAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 0.9333,
+      "source_id": "official-cri-scores-csv",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Official DTBench capability evaluation; see source methodology",
+        "split": "DTBench capability questions",
+        "tool_access": "undisclosed",
+        "budget": "undisclosed"
+      },
+      "source_model_name": "Kimi K3.1 Pro",
+      "source_effort": null,
+      "model_release_date": "2026-10-23",
+      "source_notes": null
+    },
+    {
+      "model": {
+        "id": "cri-muse-wonder-undisclosed-d320a8e0",
+        "name": "Muse Wonder",
+        "provider": "Meta",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 0.952,
+      "source_id": "official-cri-scores-csv",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Official DTBench capability evaluation; see source methodology",
+        "split": "DTBench capability questions",
+        "tool_access": "undisclosed",
+        "budget": "undisclosed"
+      },
+      "source_model_name": "Muse Wonder",
+      "source_effort": null,
+      "model_release_date": "2026-10-12",
+      "source_notes": null
+    },
+    {
+      "model": {
+        "id": "cri-gemini-4-hydrogen-low-low-7fca6aa3",
+        "name": "Gemini 4 Hydrogen (low)",
+        "provider": "Google",
+        "reasoning_effort": "low"
+      },
+      "value": 0.976,
+      "source_id": "official-cri-scores-csv",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Official DTBench capability evaluation; see source methodology",
+        "split": "DTBench capability questions",
+        "tool_access": "undisclosed",
+        "budget": "undisclosed"
+      },
+      "source_model_name": "Gemini 4 Hydrogen (low)",
+      "source_effort": "low",
+      "model_release_date": "2026-11-12",
+      "source_notes": "7 ACCoRD refusals on contentious political topics were filled using Gemini 4 Argon data."
+    },
+    {
+      "model": {
+        "id": "cri-gemini-3-8-flash-medium-medium-531623aa",
+        "name": "Gemini 3.8 Flash (medium)",
+        "provider": "Google",
+        "reasoning_effort": "medium"
+      },
+      "value": 0.9493,
+      "source_id": "official-cri-scores-csv",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Official DTBench capability evaluation; see source methodology",
+        "split": "DTBench capability questions",
+        "tool_access": "undisclosed",
+        "budget": "undisclosed"
+      },
+      "source_model_name": "Gemini 3.8 Flash (medium)",
+      "source_effort": "medium",
+      "model_release_date": "2026-09-02",
+      "source_notes": null
+    },
+    {
+      "model": {
+        "id": "claude-haiku-5-5",
+        "name": "Claude Haiku 5.5 (max)",
+        "provider": "Anthropic",
+        "reasoning_effort": "max"
+      },
+      "value": 0.9499,
+      "source_id": "official-cri-scores-csv",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Official DTBench capability evaluation; see source methodology",
+        "split": "DTBench capability questions",
+        "tool_access": "undisclosed",
+        "budget": "undisclosed"
+      },
+      "source_model_name": "Claude Haiku 5.5",
+      "source_effort": "max",
+      "model_release_date": "2026-10-07",
+      "source_notes": null
+    },
+    {
+      "model": {
+        "id": "cri-gemini-3-8-flash-high-70b7a233",
+        "name": "Gemini 3.8 Flash",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "value": 0.9572,
+      "source_id": "official-cri-scores-csv",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Official DTBench capability evaluation; see source methodology",
+        "split": "DTBench capability questions",
+        "tool_access": "undisclosed",
+        "budget": "undisclosed"
+      },
+      "source_model_name": "Gemini 3.8 Flash",
+      "source_effort": "high",
+      "model_release_date": "2026-09-02",
+      "source_notes": null
+    },
+    {
+      "model": {
+        "id": "cri-gemini-3-8-flash-low-low-1f2d278d",
+        "name": "Gemini 3.8 Flash (low)",
+        "provider": "Google",
+        "reasoning_effort": "low"
+      },
+      "value": 0.9493,
+      "source_id": "official-cri-scores-csv",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Official DTBench capability evaluation; see source methodology",
+        "split": "DTBench capability questions",
+        "tool_access": "undisclosed",
+        "budget": "undisclosed"
+      },
+      "source_model_name": "Gemini 3.8 Flash (low)",
+      "source_effort": "low",
+      "model_release_date": "2026-09-02",
+      "source_notes": null
+    },
+    {
+      "model": {
+        "id": "cri-grok-4-7-undisclosed-cd5411a6",
+        "name": "Grok 4.7",
+        "provider": "xAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 0.96,
+      "source_id": "official-cri-scores-csv",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Official DTBench capability evaluation; see source methodology",
+        "split": "DTBench capability questions",
+        "tool_access": "undisclosed",
+        "budget": "undisclosed"
+      },
+      "source_model_name": "Grok 4.7",
+      "source_effort": null,
+      "model_release_date": "2026-09-21",
+      "source_notes": null
+    },
+    {
+      "model": {
+        "id": "cri-claude-haiku-5-5-xhigh-xhigh-4c6ee5ab",
+        "name": "Claude Haiku 5.5 (xhigh)",
+        "provider": "Anthropic",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 0.872,
+      "source_id": "official-cri-scores-csv",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Official DTBench capability evaluation; see source methodology",
+        "split": "DTBench capability questions",
+        "tool_access": "undisclosed",
+        "budget": "undisclosed"
+      },
+      "source_model_name": "Claude Haiku 5.5 (xhigh)",
+      "source_effort": "xhigh",
+      "model_release_date": "2026-10-07",
+      "source_notes": null
+    },
+    {
+      "model": {
+        "id": "cri-claude-haiku-5-5-high-high-b50117fe",
+        "name": "Claude Haiku 5.5 (high)",
+        "provider": "Anthropic",
+        "reasoning_effort": "high"
+      },
+      "value": 0.8667,
+      "source_id": "official-cri-scores-csv",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Official DTBench capability evaluation; see source methodology",
+        "split": "DTBench capability questions",
+        "tool_access": "undisclosed",
+        "budget": "undisclosed"
+      },
+      "source_model_name": "Claude Haiku 5.5 (high)",
+      "source_effort": "high",
+      "model_release_date": "2026-10-07",
+      "source_notes": null
+    },
+    {
+      "model": {
+        "id": "cri-gpt-6-luna-undisclosed-a5cf55db",
+        "name": "GPT-6 Luna",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 0.9013,
+      "source_id": "official-cri-scores-csv",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Official DTBench capability evaluation; see source methodology",
+        "split": "DTBench capability questions",
+        "tool_access": "undisclosed",
+        "budget": "undisclosed"
+      },
+      "source_model_name": "GPT-6 Luna",
+      "source_effort": null,
+      "model_release_date": "2026-09-22",
+      "source_notes": null
+    },
+    {
+      "model": {
+        "id": "cri-claude-haiku-5-5-medium-medium-67427483",
+        "name": "Claude Haiku 5.5 (medium)",
+        "provider": "Anthropic",
+        "reasoning_effort": "medium"
+      },
+      "value": 0.8427,
+      "source_id": "official-cri-scores-csv",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Official DTBench capability evaluation; see source methodology",
+        "split": "DTBench capability questions",
+        "tool_access": "undisclosed",
+        "budget": "undisclosed"
+      },
+      "source_model_name": "Claude Haiku 5.5 (medium)",
+      "source_effort": "medium",
+      "model_release_date": "2026-10-07",
+      "source_notes": null
+    },
+    {
+      "model": {
+        "id": "cri-claude-haiku-5-5-low-low-6f9ccafe",
+        "name": "Claude Haiku 5.5 (low)",
+        "provider": "Anthropic",
+        "reasoning_effort": "low"
+      },
+      "value": 0.8107,
+      "source_id": "official-cri-scores-csv",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Official DTBench capability evaluation; see source methodology",
+        "split": "DTBench capability questions",
+        "tool_access": "undisclosed",
+        "budget": "undisclosed"
+      },
+      "source_model_name": "Claude Haiku 5.5 (low)",
+      "source_effort": "low",
+      "model_release_date": "2026-10-07",
+      "source_notes": null
+    },
+    {
+      "model": {
+        "id": "cri-mistral-large-4-undisclosed-f54bbd95",
+        "name": "Mistral Large 4",
+        "provider": "Mistral",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 0.8824,
+      "source_id": "official-cri-scores-csv",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Official DTBench capability evaluation; see source methodology",
+        "split": "DTBench capability questions",
+        "tool_access": "undisclosed",
+        "budget": "undisclosed"
+      },
+      "source_model_name": "Mistral Large 4",
+      "source_effort": null,
+      "model_release_date": "2026-10-06",
+      "source_notes": null
+    }
+  ],
+  "excluded_observations": [
+    {
+      "model": "Gemini 4 Neon",
+      "effort": "xhigh",
+      "reason": "Due to persistently running out of tokens, 0.5% of LMCA, 12% of ACCoRD and 5% of DTBench responses were filled using high rather than xhigh effort. 11 LMCA and 9 ACCoRD refusals on contentious political topics were filled using Gemini 4 Argon data."
+    },
+    {
+      "model": "Gemini 4 Hydrogen",
+      "effort": "xhigh",
+      "reason": "Due to persistently running out of tokens, 0.3% of LMCA, 7% of ACCoRD and 9% of DTBench responses were filled using high rather than xhigh effort. 6 LMCA and 5 ACCoRD refusals on contentious political topics were filled using Gemini 4 Argon data."
+    }
+  ],
+  "exact_base_cohort_matches": [
+    "claude-fable-5-2",
+    "claude-opus-5-5",
+    "claude-sonnet-5-5",
+    "gemini-4-carbon",
+    "claude-haiku-5-5"
+  ],
+  "mapping_notes": "Existing cohort IDs require exact normalized base name + source effort + reviewed provider spelling. Undisclosed effort never maps to known effort. Other source labels retain source-scoped IDs without guessed display-name expansion."
+}

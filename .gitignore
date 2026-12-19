@@ -1,0 +1,17 @@
+node_modules/
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+
+# Build outputs. Regenerate with `python3 scripts/benchmark_cards.py` (data) and
+# `python3 scripts/build_preview.py` (local preview). CI builds them from source cards,
+# so contributions never conflict on derived files.
+/preview/
+/dist/
+/data/catalog.json
+/data/benchmarks.csv
+/data/models.csv
+/data/scores.csv
+# Generated reports (scripts/benchmark_cards.py and scripts/report_*.py write them).
+/data/reports/

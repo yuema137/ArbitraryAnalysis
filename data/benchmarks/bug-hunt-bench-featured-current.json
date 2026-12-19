@@ -1,0 +1,557 @@
+{
+  "schema_version": 1,
+  "id": "bug-hunt-bench-featured-current",
+  "family_id": "bug-hunt-bench",
+  "name": "Bug Hunt Bench",
+  "version": "105-bug suite; author board updated2026-12-14",
+  "description": "Blind-graded planted-bug repairs across two production codebases. Only fully fixed planted bugs count; partial, claimed and unplanted fixes are excluded.",
+  "category": "Coding / debugging",
+  "homepage": "https://bughunt.productcompass.pm/",
+  "status": "collected",
+  "metric": {
+    "name": "strict_planted_bugs_fixed",
+    "unit": "bugs",
+    "higher_is_better": true,
+    "min": 0,
+    "max": 105
+  },
+  "activity": {
+    "date": "2026-12-14",
+    "evidence_url": "https://bughunt.productcompass.pm/data/benchmark.json",
+    "kind": "official_author_result_update"
+  },
+  "sources": [
+    {
+      "id": "bug-hunt-bench-author-json",
+      "url": "https://bughunt.productcompass.pm/data/benchmark.json",
+      "retrieved_at": "2026-12-19T06:18:10.011436+00:00",
+      "license": "MIT License (repository phuryn/bug-hunt-bench)",
+      "source_sha256": "70f4edc03596080b33c58dc024f5521f529be42b39c04972118d2c31a11fa4da",
+      "retrieved_bytes": 1160521,
+      "attribution": "Bug Hunt Bench by Pawel Huryn (MIT)"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "bughunt-config-4c3075dbe619689b857d",
+        "name": "GPT-6.3 Astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "value": 64.7,
+      "source_id": "bug-hunt-bench-author-json",
+      "evaluation_date": "2026-12-11",
+      "protocol": {
+        "harness": "Codex CLI",
+        "harness_version": "codex-cli 0.177.1",
+        "split": "Both production repositories:45+60planted bugs; identical prompt; one round per repository",
+        "tool_access": "Source native coding tools",
+        "budget": "One source-defined round per repository; native clients/settings preserved",
+        "repeats": 3,
+        "aggregation": "Author-published arithmetic mean of repeated identical configurations",
+        "effort_status": "first_party",
+        "serving_fallback": "Native route; no claim of AA Default Fallback"
+      },
+      "source_configuration": {
+        "source_checkpoint": "GPT-6.3 Astra",
+        "source_api_model_id": "gpt-6.3-astra",
+        "provider": "OpenAI",
+        "effort": "max",
+        "harness": "Codex CLI",
+        "harness_version": "codex-cli 0.177.1",
+        "source_arm_id": "GPT-6.3 Astra (max effort) - mean of 3",
+        "checkpoint_label_includes_revision": "GPT-6.3 Astra",
+        "featured_by_author": true
+      },
+      "source_caveat": "Three runs of an identical configuration scoring 64, 66 and 64 of 105 - spread 2. Runs Codex 0.177.1; the GPT-6.2 Astra rows ran 0.166.0, so a gap against them is model plus client. File timestamps flattened, as on the GPT-6.2 rows; most other rows on this board ran with them intact. Max is not this model's top tier (the account also offers ultra and persistent). Cost is a list-rate estimate; no request reached the long-context rates. Walls come from cloud machines, not the laptop most other rows ran on."
+    },
+    {
+      "model": {
+        "id": "bughunt-config-3b833d20c21a30a2ebc5",
+        "name": "GPT-6.3 Astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 63.3,
+      "source_id": "bug-hunt-bench-author-json",
+      "evaluation_date": "2026-12-11",
+      "protocol": {
+        "harness": "Codex CLI",
+        "harness_version": "codex-cli 0.177.1",
+        "split": "Both production repositories:45+60planted bugs; identical prompt; one round per repository",
+        "tool_access": "Source native coding tools",
+        "budget": "One source-defined round per repository; native clients/settings preserved",
+        "repeats": 3,
+        "aggregation": "Author-published arithmetic mean of repeated identical configurations",
+        "effort_status": "first_party",
+        "serving_fallback": "Native route; no claim of AA Default Fallback"
+      },
+      "source_configuration": {
+        "source_checkpoint": "GPT-6.3 Astra",
+        "source_api_model_id": "gpt-6.3-astra",
+        "provider": "OpenAI",
+        "effort": "xhigh",
+        "harness": "Codex CLI",
+        "harness_version": "codex-cli 0.177.1",
+        "source_arm_id": "GPT-6.3 Astra (xhigh effort) - mean of 3",
+        "checkpoint_label_includes_revision": "GPT-6.3 Astra",
+        "featured_by_author": true
+      },
+      "source_caveat": "Three runs of an identical configuration scoring 63, 60 and 67 of 105 - spread 7. Runs Codex 0.177.1; the GPT-6.2 Astra rows ran 0.166.0, so a gap against them is model plus client. File timestamps flattened, as on the GPT-6.2 rows; most other rows on this board ran with them intact. Max is not this model's top tier (the account also offers ultra and persistent). Cost is a list-rate estimate; no request reached the long-context rates. Walls come from cloud machines, not the laptop most other rows ran on."
+    },
+    {
+      "model": {
+        "id": "bughunt-config-337421052cede4779f30",
+        "name": "Gemini 4 Neon",
+        "provider": "Google",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 60.4,
+      "source_id": "bug-hunt-bench-author-json",
+      "evaluation_date": "2026-12-02",
+      "protocol": {
+        "harness": "Antigravity CLI",
+        "harness_version": "Antigravity CLI 1.5.20",
+        "split": "Both production repositories:45+60planted bugs; identical prompt; one round per repository",
+        "tool_access": "Source native coding tools",
+        "budget": "One source-defined round per repository; native clients/settings preserved",
+        "repeats": 5,
+        "aggregation": "Author-published arithmetic mean of repeated identical configurations",
+        "effort_status": "verified_ceiling",
+        "serving_fallback": "Native route; no claim of AA Default Fallback"
+      },
+      "source_configuration": {
+        "source_checkpoint": "Gemini 4 Neon",
+        "source_api_model_id": "gemini-4-neon-xhigh",
+        "provider": "Google",
+        "effort": "xhigh",
+        "harness": "Antigravity CLI",
+        "harness_version": "Antigravity CLI 1.5.20",
+        "source_arm_id": "Gemini 4 Neon (xhigh effort, Antigravity CLI 1.5.20) - mean of 5",
+        "checkpoint_label_includes_revision": "Gemini 4 Neon",
+        "featured_by_author": true
+      },
+      "source_caveat": "Five runs scoring 61, 63, 60, 59 and 59 of 105 - spread 4 - on Antigravity CLI 1.5.20, Google AI Ultra sign-in, Linux cloud machines; walls compare with the 1.5.16 row, not the 1.5.11 row. Run 3 was cancelled early and rerun from scratch. The dial is verified by the runs' thinking tokens. Cost is a list estimate from the CLI's own token counts, sub-agents included."
+    },
+    {
+      "model": {
+        "id": "bughunt-config-4f7bb62c6460df936408",
+        "name": "Claude Fable 5.2",
+        "provider": "Anthropic",
+        "reasoning_effort": "max"
+      },
+      "value": 58,
+      "source_id": "bug-hunt-bench-author-json",
+      "evaluation_date": "2026-11-09",
+      "protocol": {
+        "harness": "Claude Code",
+        "harness_version": "Claude Code 2.1.321",
+        "split": "Both production repositories:45+60planted bugs; identical prompt; one round per repository",
+        "tool_access": "Source native coding tools",
+        "budget": "One source-defined round per repository; native clients/settings preserved",
+        "repeats": 3,
+        "aggregation": "Author-published arithmetic mean of repeated identical configurations",
+        "effort_status": "first_party",
+        "serving_fallback": "Native route; no claim of AA Default Fallback"
+      },
+      "source_configuration": {
+        "source_checkpoint": "Fable 5.2",
+        "source_api_model_id": "claude-fable-5-2",
+        "provider": "Anthropic",
+        "effort": "max",
+        "harness": "Claude Code",
+        "harness_version": "Claude Code 2.1.321",
+        "source_arm_id": "Fable 5.2 (max effort) - mean of 3",
+        "checkpoint_label_includes_revision": "Fable 5.2",
+        "featured_by_author": true
+      },
+      "source_caveat": "Three runs of an identical configuration scoring 56, 53 and 65 of 105 - spread 12. Read the mean with that width. On repo 1 one of the three runs compacted its context and two did not (same threshold, longer run). Ran on Linux cloud machines, so the wall is not comparable to laptop rows. Judged by Grok, not the gpt-5.5 judge of the earlier Anthropic rows. Cost is a list estimate."
+    },
+    {
+      "model": {
+        "id": "bughunt-config-d891c827326fb47b7a48",
+        "name": "Gemini 4 Neon",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "value": 57.6,
+      "source_id": "bug-hunt-bench-author-json",
+      "evaluation_date": "2026-12-02",
+      "protocol": {
+        "harness": "Antigravity CLI",
+        "harness_version": "Antigravity CLI 1.5.20",
+        "split": "Both production repositories:45+60planted bugs; identical prompt; one round per repository",
+        "tool_access": "Source native coding tools",
+        "budget": "One source-defined round per repository; native clients/settings preserved",
+        "repeats": 5,
+        "aggregation": "Author-published arithmetic mean of repeated identical configurations",
+        "effort_status": "verified",
+        "serving_fallback": "Native route; no claim of AA Default Fallback"
+      },
+      "source_configuration": {
+        "source_checkpoint": "Gemini 4 Neon",
+        "source_api_model_id": "gemini-4-neon-high",
+        "provider": "Google",
+        "effort": "high",
+        "harness": "Antigravity CLI",
+        "harness_version": "Antigravity CLI 1.5.20",
+        "source_arm_id": "Gemini 4 Neon (high effort, Antigravity CLI 1.5.20) - mean of 5",
+        "checkpoint_label_includes_revision": "Gemini 4 Neon",
+        "featured_by_author": true
+      },
+      "source_caveat": "Five runs scoring 57, 62, 59, 53 and 57 of 105 - spread 9 - on Antigravity CLI 1.5.20, Google AI Ultra sign-in, Linux cloud machines; walls compare with the 1.5.16 row, not the 1.5.11 row. The dial is verified by the runs' thinking tokens. Cost is a list estimate from the CLI's own token counts, sub-agents included."
+    },
+    {
+      "model": {
+        "id": "bughunt-config-0526eb8717aeaa78bd0e",
+        "name": "Gemini 4 Carbon",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "value": 57.3,
+      "source_id": "bug-hunt-bench-author-json",
+      "evaluation_date": "2026-11-10",
+      "protocol": {
+        "harness": "Antigravity CLI",
+        "harness_version": "agy 1.5.5",
+        "split": "Both production repositories:45+60planted bugs; identical prompt; one round per repository",
+        "tool_access": "Source native coding tools",
+        "budget": "One source-defined round per repository; native clients/settings preserved",
+        "repeats": 3,
+        "aggregation": "Author-published arithmetic mean of repeated identical configurations",
+        "effort_status": "verified_ceiling",
+        "serving_fallback": "Native route; no claim of AA Default Fallback"
+      },
+      "source_configuration": {
+        "source_checkpoint": "Gemini 4 Carbon",
+        "source_api_model_id": "gemini-4-carbon",
+        "provider": "Google",
+        "effort": "high",
+        "harness": "Antigravity CLI",
+        "harness_version": "agy 1.5.5",
+        "source_arm_id": "Gemini 4 Carbon (high effort, Antigravity CLI) - mean of 3",
+        "checkpoint_label_includes_revision": "Gemini 4 Carbon",
+        "featured_by_author": true
+      },
+      "source_caveat": "Three runs of one configuration scoring 58, 62 and 52 of 105 - spread 10. Every leg was cut off by an API billing limit about 25 minutes in and resumed in the same conversation; wall is working time with the breaks removed. Ran on Linux cloud machines. Judged by Grok, not the Codex judge of the Gemini 4 Argon rows. Cost is a list estimate."
+    },
+    {
+      "model": {
+        "id": "bughunt-config-76bf97e3d675f59053b7",
+        "name": "GPT-6.2 Sol",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "value": 54.7,
+      "source_id": "bug-hunt-bench-author-json",
+      "evaluation_date": "2026-11-18",
+      "protocol": {
+        "harness": "Codex CLI",
+        "harness_version": "codex-cli 0.166.0",
+        "split": "Both production repositories:45+60planted bugs; identical prompt; one round per repository",
+        "tool_access": "Source native coding tools",
+        "budget": "One source-defined round per repository; native clients/settings preserved",
+        "repeats": 3,
+        "aggregation": "Author-published arithmetic mean of repeated identical configurations",
+        "effort_status": "first_party",
+        "serving_fallback": "Native route; no claim of AA Default Fallback"
+      },
+      "source_configuration": {
+        "source_checkpoint": "GPT-6.2 Sol",
+        "source_api_model_id": "gpt-6.2-sol",
+        "provider": "OpenAI",
+        "effort": "max",
+        "harness": "Codex CLI",
+        "harness_version": "codex-cli 0.166.0",
+        "source_arm_id": "GPT-6.2 Sol (max effort) - mean of 3",
+        "checkpoint_label_includes_revision": "GPT-6.2 Sol",
+        "featured_by_author": true
+      },
+      "source_caveat": "Three runs of an identical configuration scoring 54, 54 and 56 of 105 - spread 2. Re-run with file timestamps flattened; the other rows on this board, GPT-6.2 Astra's aside, ran with them intact, and whether any other model used them was not checked. Runs Codex 0.166.0 on Linux cloud machines; the GPT-6.1 rows ran an older Codex on the Windows laptop, so a gap against them is model plus client plus machine. Max is not this model's top tier (the account also offers ultra). Cost is priced request by request, including the long-context rate for requests over 272K input. Walls come from cloud machines, not the laptop most other rows ran on."
+    },
+    {
+      "model": {
+        "id": "bughunt-config-ee64db0884998d4b2f80",
+        "name": "Claude Sonnet 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "max"
+      },
+      "value": 51.3,
+      "source_id": "bug-hunt-bench-author-json",
+      "evaluation_date": "2026-09-29",
+      "protocol": {
+        "harness": "Claude Code",
+        "harness_version": "Claude Code 2.1.283",
+        "split": "Both production repositories:45+60planted bugs; identical prompt; one round per repository",
+        "tool_access": "Source native coding tools",
+        "budget": "One source-defined round per repository; native clients/settings preserved",
+        "repeats": 3,
+        "aggregation": "Author-published arithmetic mean of repeated identical configurations",
+        "effort_status": "first_party",
+        "serving_fallback": "Native route; no claim of AA Default Fallback"
+      },
+      "source_configuration": {
+        "source_checkpoint": "Sonnet 5.5",
+        "source_api_model_id": "claude-sonnet-5-5",
+        "provider": "Anthropic",
+        "effort": "max",
+        "harness": "Claude Code",
+        "harness_version": "Claude Code 2.1.283",
+        "source_arm_id": "Sonnet 5.5 (max effort) - mean of 3",
+        "checkpoint_label_includes_revision": "Sonnet 5.5",
+        "featured_by_author": true
+      },
+      "source_caveat": "Three runs of an identical configuration scoring 57, 54 and 43 of 105 - spread 14. Read the mean with that width. Both Sonnet 5 rows here compacted mid-task on older CLI builds, so the gap against them is not a clean version comparison. Cost is a list-rate estimate at Sonnet 5.5's published rates; the harness priced this model on another model's table, so the check is on token counts, not on its dollar figure. The machine was idle for every leg."
+    },
+    {
+      "model": {
+        "id": "bughunt-config-efb1899841cfa5cca330",
+        "name": "DeepSeek V4.1 Flash 1214",
+        "provider": "DeepSeek",
+        "reasoning_effort": "max"
+      },
+      "value": 49,
+      "source_id": "bug-hunt-bench-author-json",
+      "evaluation_date": "2026-12-14",
+      "protocol": {
+        "harness": "DeepSeek Harness / DeepSeek API",
+        "harness_version": "dsh 0.3.0-rc.2",
+        "split": "Both production repositories:45+60planted bugs; identical prompt; one round per repository",
+        "tool_access": "Source native coding tools",
+        "budget": "One source-defined round per repository; native clients/settings preserved",
+        "repeats": 3,
+        "aggregation": "Author-published arithmetic mean of repeated identical configurations",
+        "effort_status": "first_party",
+        "serving_fallback": "Native route; no claim of AA Default Fallback"
+      },
+      "source_configuration": {
+        "source_checkpoint": "DeepSeek V4.1 Flash 1214",
+        "source_api_model_id": "deepseek-flash",
+        "provider": "DeepSeek",
+        "effort": "max",
+        "harness": "DeepSeek Harness / DeepSeek API",
+        "harness_version": "dsh 0.3.0-rc.2",
+        "source_arm_id": "DeepSeek V4.1 Flash 1214 (max effort, DeepSeek Harness) - mean of 3",
+        "checkpoint_label_includes_revision": "DeepSeek V4.1 Flash 1214",
+        "featured_by_author": true
+      },
+      "source_caveat": "Mean of 3 runs (57, 44 and 46 of 105), spread 13, in DeepSeek Harness, DeepSeek's own agent, on a newer build than the 1017 rows. Billed at DeepSeek's off-peak rate. Judged by Grok."
+    },
+    {
+      "model": {
+        "id": "bughunt-config-55900cb3458fc240cfd1",
+        "name": "GPT-6.2 Sol",
+        "provider": "OpenAI",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 49,
+      "source_id": "bug-hunt-bench-author-json",
+      "evaluation_date": "2026-11-18",
+      "protocol": {
+        "harness": "Codex CLI",
+        "harness_version": "codex-cli 0.166.0",
+        "split": "Both production repositories:45+60planted bugs; identical prompt; one round per repository",
+        "tool_access": "Source native coding tools",
+        "budget": "One source-defined round per repository; native clients/settings preserved",
+        "repeats": 3,
+        "aggregation": "Author-published arithmetic mean of repeated identical configurations",
+        "effort_status": "first_party",
+        "serving_fallback": "Native route; no claim of AA Default Fallback"
+      },
+      "source_configuration": {
+        "source_checkpoint": "GPT-6.2 Sol",
+        "source_api_model_id": "gpt-6.2-sol",
+        "provider": "OpenAI",
+        "effort": "xhigh",
+        "harness": "Codex CLI",
+        "harness_version": "codex-cli 0.166.0",
+        "source_arm_id": "GPT-6.2 Sol (xhigh effort) - mean of 3",
+        "checkpoint_label_includes_revision": "GPT-6.2 Sol",
+        "featured_by_author": true
+      },
+      "source_caveat": "Three runs of an identical configuration scoring 46, 49 and 52 of 105 - spread 6. Re-run with file timestamps flattened; the other rows on this board, GPT-6.2 Astra's aside, ran with them intact, and whether any other model used them was not checked. Runs Codex 0.166.0 on Linux cloud machines; the GPT-6.1 rows ran an older Codex on the Windows laptop, so a gap against them is model plus client plus machine. Max is not this model's top tier (the account also offers ultra). Cost is priced request by request, including the long-context rate for requests over 272K input. Walls come from cloud machines, not the laptop most other rows ran on."
+    },
+    {
+      "model": {
+        "id": "bughunt-config-6d97283c4d76d86f8ac2",
+        "name": "Claude Fable 5.2",
+        "provider": "Anthropic",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 49,
+      "source_id": "bug-hunt-bench-author-json",
+      "evaluation_date": "2026-11-10",
+      "protocol": {
+        "harness": "Claude Code",
+        "harness_version": "Claude Code 2.1.321",
+        "split": "Both production repositories:45+60planted bugs; identical prompt; one round per repository",
+        "tool_access": "Source native coding tools",
+        "budget": "One source-defined round per repository; native clients/settings preserved",
+        "repeats": 3,
+        "aggregation": "Author-published arithmetic mean of repeated identical configurations",
+        "effort_status": "first_party",
+        "serving_fallback": "Native route; no claim of AA Default Fallback"
+      },
+      "source_configuration": {
+        "source_checkpoint": "Fable 5.2",
+        "source_api_model_id": "claude-fable-5-2",
+        "provider": "Anthropic",
+        "effort": "xhigh",
+        "harness": "Claude Code",
+        "harness_version": "Claude Code 2.1.321",
+        "source_arm_id": "Fable 5.2 (xhigh effort) - mean of 3",
+        "checkpoint_label_includes_revision": "Fable 5.2",
+        "featured_by_author": true
+      },
+      "source_caveat": "Three runs of an identical configuration scoring 54, 45 and 48 of 105 - spread 9. Read the mean with that width. Ran on Linux cloud machines, so the wall is not comparable to laptop rows. Judged by Grok, not the gpt-5.5 judge of the earlier Anthropic rows. Cost is a list estimate."
+    },
+    {
+      "model": {
+        "id": "bughunt-config-b5b5d96d958c100fbc52",
+        "name": "DeepSeek V4.1 Flash 1214",
+        "provider": "DeepSeek",
+        "reasoning_effort": "high"
+      },
+      "value": 47.3,
+      "source_id": "bug-hunt-bench-author-json",
+      "evaluation_date": "2026-12-14",
+      "protocol": {
+        "harness": "DeepSeek Harness / DeepSeek API",
+        "harness_version": "dsh 0.3.0-rc.2",
+        "split": "Both production repositories:45+60planted bugs; identical prompt; one round per repository",
+        "tool_access": "Source native coding tools",
+        "budget": "One source-defined round per repository; native clients/settings preserved",
+        "repeats": 3,
+        "aggregation": "Author-published arithmetic mean of repeated identical configurations",
+        "effort_status": "first_party",
+        "serving_fallback": "Native route; no claim of AA Default Fallback"
+      },
+      "source_configuration": {
+        "source_checkpoint": "DeepSeek V4.1 Flash 1214",
+        "source_api_model_id": "deepseek-flash",
+        "provider": "DeepSeek",
+        "effort": "high",
+        "harness": "DeepSeek Harness / DeepSeek API",
+        "harness_version": "dsh 0.3.0-rc.2",
+        "source_arm_id": "DeepSeek V4.1 Flash 1214 (high effort, DeepSeek Harness) - mean of 3",
+        "checkpoint_label_includes_revision": "DeepSeek V4.1 Flash 1214",
+        "featured_by_author": true
+      },
+      "source_caveat": "Mean of 3 runs (47, 42 and 53 of 105), spread 11, in DeepSeek Harness, DeepSeek's own agent, on a newer build than the 1017 rows. Billed at DeepSeek's off-peak rate. Judged by Grok."
+    },
+    {
+      "model": {
+        "id": "bughunt-config-64b7e954a7b548c338b4",
+        "name": "Claude Opus 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "max"
+      },
+      "value": 41.7,
+      "source_id": "bug-hunt-bench-author-json",
+      "evaluation_date": "2026-09-23",
+      "protocol": {
+        "harness": "Claude Code",
+        "harness_version": "Claude Code 2.1.280",
+        "split": "Both production repositories:45+60planted bugs; identical prompt; one round per repository",
+        "tool_access": "Source native coding tools",
+        "budget": "One source-defined round per repository; native clients/settings preserved",
+        "repeats": 3,
+        "aggregation": "Author-published arithmetic mean of repeated identical configurations",
+        "effort_status": "first_party",
+        "serving_fallback": "Native route; no claim of AA Default Fallback"
+      },
+      "source_configuration": {
+        "source_checkpoint": "Opus 5.5",
+        "source_api_model_id": "claude-opus-5-5",
+        "provider": "Anthropic",
+        "effort": "max",
+        "harness": "Claude Code",
+        "harness_version": "Claude Code 2.1.280",
+        "source_arm_id": "Opus 5.5 (max effort) - mean of 3",
+        "checkpoint_label_includes_revision": "Opus 5.5",
+        "featured_by_author": true
+      },
+      "source_caveat": "Three runs of an identical configuration scoring 43, 39 and 43 of 105 - spread 4. Read the mean with that width, not as a point. Runs a 1M context window with zero compactions; every Opus 5 row here runs 200K and compacted, so this ladder does not compare cleanly to that one. Cost is a list-rate estimate, not an invoice. Wall figures are contended."
+    },
+    {
+      "model": {
+        "id": "bughunt-config-39c26e9640f9e1d46e26",
+        "name": "Kimi K3.1 Pro",
+        "provider": "Kimi",
+        "reasoning_effort": "max"
+      },
+      "value": 36,
+      "source_id": "bug-hunt-bench-author-json",
+      "evaluation_date": "2026-10-23",
+      "protocol": {
+        "harness": "Claude Code / Moonshot API",
+        "harness_version": "Claude Code 2.1.309",
+        "split": "Both production repositories:45+60planted bugs; identical prompt; one round per repository",
+        "tool_access": "Source native coding tools",
+        "budget": "One source-defined round per repository; native clients/settings preserved",
+        "repeats": 3,
+        "aggregation": "Author-published arithmetic mean of repeated identical configurations",
+        "effort_status": "first_party",
+        "serving_fallback": "Native route; no claim of AA Default Fallback"
+      },
+      "source_configuration": {
+        "source_checkpoint": "Kimi K3.1 Pro",
+        "source_api_model_id": "kimi-k3.1-pro",
+        "provider": "Moonshot AI",
+        "effort": "max",
+        "harness": "Claude Code / Moonshot API",
+        "harness_version": "Claude Code 2.1.309",
+        "source_arm_id": "Kimi K3.1 Pro (max effort, Moonshot API) - mean of 3",
+        "checkpoint_label_includes_revision": "Kimi K3.1 Pro",
+        "featured_by_author": true
+      },
+      "source_caveat": "Mean of 3 runs (36, 42 and 30 of 105), spread 12. One repo-2 attempt collapsed into incoherent output with no report and was re-run; counted as a 0 it would make the mean 32.0. Effort max is Moonshot's documented default and the request; the endpoint does not reject invented tiers. Legs ran in parallel on one laptop, so walls include contention. Judged by Grok."
+    },
+    {
+      "model": {
+        "id": "bughunt-config-c6eeece40021992759d8",
+        "name": "Claude Opus 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 36,
+      "source_id": "bug-hunt-bench-author-json",
+      "evaluation_date": "2026-09-23",
+      "protocol": {
+        "harness": "Claude Code",
+        "harness_version": "Claude Code 2.1.280",
+        "split": "Both production repositories:45+60planted bugs; identical prompt; one round per repository",
+        "tool_access": "Source native coding tools",
+        "budget": "One source-defined round per repository; native clients/settings preserved",
+        "repeats": 3,
+        "aggregation": "Author-published arithmetic mean of repeated identical configurations",
+        "effort_status": "first_party",
+        "serving_fallback": "Native route; no claim of AA Default Fallback"
+      },
+      "source_configuration": {
+        "source_checkpoint": "Opus 5.5",
+        "source_api_model_id": "claude-opus-5-5",
+        "provider": "Anthropic",
+        "effort": "xhigh",
+        "harness": "Claude Code",
+        "harness_version": "Claude Code 2.1.280",
+        "source_arm_id": "Opus 5.5 (xhigh effort) - mean of 3",
+        "checkpoint_label_includes_revision": "Opus 5.5",
+        "featured_by_author": true
+      },
+      "source_caveat": "Three runs of an identical configuration scoring 35, 37 and 36 of 105 - spread 2. Read the mean with that width, not as a point. Runs a 1M context window with zero compactions; every Opus 5 row here runs 200K and compacted, so this ladder does not compare cleanly to that one. Cost is a list-rate estimate, not an invoice. Wall figures are contended."
+    }
+  ],
+  "normalization_evidence": {
+    "url": "https://bughunt.productcompass.pm/data/benchmark.json",
+    "definition": "The fixed hidden answer key contains105planted bugs. A mean count of fully repaired planted bugs has exact bounds0to105. Do not mislabel49bugs as49percent; normalization divides by105."
+  },
+  "collection_notes": [
+    "Uses the19featured configurations selected by the author, all means of multiple identical runs. The unfiltered254-row source is retained for audit.",
+    "One actual benchmark family, not separate cards for each repository, effort, harness, run or data source.",
+    "Current DeepSeek1214 and historical1017 use the same API alias deepseek-flash in the source; their explicit checkpoint names, dates and pinned harnesses keep them separate.",
+    "Native Fable/Opus measurements do not assert the AA Default Fallback variant.",
+    "Whole-arm caveats, declared effort status, harness version and repeat count are retained. Small differences are subject to run variance."
+  ]
+}

@@ -1,0 +1,222 @@
+{
+  "schema_version": 1,
+  "id": "full100-six-epoch-precision-chess",
+  "family_id": "epoch-precision-chess",
+  "name": "Epoch Precision Chess — Mean centipawn loss",
+  "version": "Published leaderboard snapshot 2026-12-19",
+  "description": "New authored open-ended chess task released December18: models play ten moves against Stockfish2800 from complex positions. Native mean centipawn loss is lower-better, unlike puzzle single-best-move accuracy; all21 source rows retained. Six exact defaults are covered; KimiK3.1Pro and DeepSeek1214 are absent. A fixed100-centipawn center and scale use one pawn as the natural domain unit for declared logistic utility, not an empirical probability. No observed ranges or score-dependent bounds are fitted.",
+  "category": "Games and reasoning",
+  "homepage": "https://epoch.ai/benchmarks/precision-chess",
+  "status": "collected",
+  "metric": {
+    "name": "Mean centipawn loss over ten moves",
+    "unit": "centipawns",
+    "higher_is_better": false,
+    "min": null,
+    "max": null,
+    "normalization": {
+      "kind": "fixed_logistic",
+      "center": 100,
+      "scale": 100
+    }
+  },
+  "activity": {
+    "date": "2026-12-19",
+    "evidence_url": "https://epoch.ai/data/benchmark_runs/precision-chess.csv",
+    "kind": "Explicit dated author release or scoreboard update"
+  },
+  "sources": [
+    {
+      "id": "primary",
+      "url": "https://epoch.ai/data/benchmark_runs/precision-chess.csv",
+      "retrieved_at": "2026-12-19T07:27:26.254310+00:00",
+      "license": "unknown",
+      "source_sha256": "f07ee6141af343d75df3fe36e9d9b948090a6032cdbf4692d97187096ad85ea6",
+      "retrieved_bytes": 27545,
+      "attribution": "Source: epoch.ai"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "full100-six-pref-6a41b8a9e676bacb",
+        "name": "Qwen4-Max (xhigh)",
+        "provider": "Alibaba",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 211.2,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Epoch Precision Chess ten-move Stockfish2800 protocol",
+        "split": "Task1.0.0 native mean centipawn loss; all21 published aggregate model rows",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "No analysis tools; native model reasoning settings"
+      },
+      "source_model_id": "qwen4-max_xhigh"
+    },
+    {
+      "model": {
+        "id": "full100-six-pref-f29978fc23b6fbb2",
+        "name": "Grok 4.7 (xhigh)",
+        "provider": "xAI",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 172.8,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Epoch Precision Chess ten-move Stockfish2800 protocol",
+        "split": "Task1.0.0 native mean centipawn loss; all21 published aggregate model rows",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "No analysis tools; native model reasoning settings"
+      },
+      "source_model_id": "grok-4.7_xhigh"
+    },
+    {
+      "model": {
+        "id": "full100-six-pref-5e8bd6eba545380f",
+        "name": "GPT-6.3 Astra (max)",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "value": 61.0,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Epoch Precision Chess ten-move Stockfish2800 protocol",
+        "split": "Task1.0.0 native mean centipawn loss; all21 published aggregate model rows",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "No analysis tools; native model reasoning settings"
+      },
+      "source_model_id": "gpt-6.3-astra_max"
+    },
+    {
+      "model": {
+        "id": "full100-six-pref-2f5f2af2ca74ee00",
+        "name": "Gemini 4 Neon (xhigh)",
+        "provider": "Google DeepMind",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 63.2,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Epoch Precision Chess ten-move Stockfish2800 protocol",
+        "split": "Task1.0.0 native mean centipawn loss; all21 published aggregate model rows",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "No analysis tools; native model reasoning settings"
+      },
+      "source_model_id": "gemini-4-neon_xhigh"
+    },
+    {
+      "model": {
+        "id": "full100-six-pref-3b773c0becc7b7fe",
+        "name": "Claude Fable 5.2 (max)",
+        "provider": "Anthropic",
+        "reasoning_effort": "max"
+      },
+      "value": 81.5,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Epoch Precision Chess ten-move Stockfish2800 protocol",
+        "split": "Task1.0.0 native mean centipawn loss; all21 published aggregate model rows",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "No analysis tools; native model reasoning settings"
+      },
+      "source_model_id": "claude-fable-5-2_max"
+    },
+    {
+      "model": {
+        "id": "full100-six-pref-aa6fbf8ca9ae4e4e",
+        "name": "GPT-6.1 Terra (max)",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "value": 114.1,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Epoch Precision Chess ten-move Stockfish2800 protocol",
+        "split": "Task1.0.0 native mean centipawn loss; all21 published aggregate model rows",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "No analysis tools; native model reasoning settings"
+      },
+      "source_model_id": "gpt-6.1-terra_max"
+    },
+    {
+      "model": {
+        "id": "full100-six-pref-5ea7c9cd08de28e8",
+        "name": "GPT-6.2 Astra (max)",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "value": 70.1,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Epoch Precision Chess ten-move Stockfish2800 protocol",
+        "split": "Task1.0.0 native mean centipawn loss; all21 published aggregate model rows",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "No analysis tools; native model reasoning settings"
+      },
+      "source_model_id": "gpt-6.2-astra_max"
+    },
+    {
+      "model": {
+        "id": "full100-six-pref-c21a9b219d057d9c",
+        "name": "Claude Opus 5.5 (max)",
+        "provider": "Anthropic",
+        "reasoning_effort": "max"
+      },
+      "value": 82.4,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Epoch Precision Chess ten-move Stockfish2800 protocol",
+        "split": "Task1.0.0 native mean centipawn loss; all21 published aggregate model rows",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "No analysis tools; native model reasoning settings"
+      },
+      "source_model_id": "claude-opus-5-5_max"
+    },
+    {
+      "model": {
+        "id": "full100-six-pref-83e9eab71b3085c7",
+        "name": "GPT-6.2 Sol (max)",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "value": 83.5,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Epoch Precision Chess ten-move Stockfish2800 protocol",
+        "split": "Task1.0.0 native mean centipawn loss; all21 published aggregate model rows",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "No analysis tools; native model reasoning settings"
+      },
+      "source_model_id": "gpt-6.2-sol_max"
+    },
+    {
+      "model": {
+        "id": "full100-six-pref-c943634ec0294169",
+        "name": "Gemini 4 Carbon (high)",
+        "provider": "Google DeepMind",
+        "reasoning_effort": "high"
+      },
+      "value": 78.0,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Epoch Precision Chess ten-move Stockfish2800 protocol",
+        "split": "Task1.0.0 native mean centipawn loss; all21 published aggregate model rows",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "No analysis tools; native model reasoning settings"
+      },
+      "source_model_id": "gemini-4-carbon_high"
+    }
+  ],
+  "normalization_evidence": "Declared lower-better logistic utility with fixed center100 and scale100 centipawns (one pawn each). The native mean centipawn losses remain unchanged. No data-derived ceiling, minimum/maximum fitting, probability interpretation, or target-dependent parameter is used."
+}

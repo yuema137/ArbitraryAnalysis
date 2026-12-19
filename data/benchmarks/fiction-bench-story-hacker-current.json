@@ -1,0 +1,320 @@
+{
+  "schema_version": 1,
+  "id": "fiction-bench-story-hacker-current",
+  "family_id": "fiction-bench-story-hacker",
+  "name": "Fiction Bench — Story Hacker",
+  "homepage": "https://bench.storyhacker.ai/",
+  "description": "Complete three-chapter stories in20genres. Publisher overall score combines reader judgments and AI craft judging within the same writing benchmark. Only completed full20-story rows retained.",
+  "version": "Current official published leaderboard",
+  "category": "Writing / style",
+  "status": "collected",
+  "metric": {
+    "name": "Publisher overall writing score",
+    "unit": "published grade points",
+    "min": null,
+    "max": null,
+    "higher_is_better": true,
+    "normalization": {
+      "kind": "fixed_logistic",
+      "center": 50,
+      "scale": 25
+    }
+  },
+  "activity": {
+    "date": "2026-12-19",
+    "evidence_url": "https://bench.storyhacker.ai/",
+    "kind": "official_score_record_update"
+  },
+  "sources": [
+    {
+      "id": "fiction-native-api",
+      "url": "https://bench.storyhacker.ai/api/leaderboard",
+      "retrieved_at": "2026-12-19T07:06:00.196349+00:00",
+      "license": "unknown",
+      "source_sha256": "6a0071be8f19c1f0fdd7ac10734f27f84c80bafcaecd012e853374912b7f2441",
+      "retrieved_bytes": 90708,
+      "attribution": "Source: bench.storyhacker.ai"
+    },
+    {
+      "id": "fiction-extension-current",
+      "url": "https://bench.storyhacker.ai/api/leaderboard",
+      "retrieved_at": "2026-12-19T08:06:23.700290+00:00",
+      "license": "unknown; public aggregate metadata",
+      "source_sha256": "6a0071be8f19c1f0fdd7ac10734f27f84c80bafcaecd012e853374912b7f2441",
+      "retrieved_bytes": 90708,
+      "attribution": "Source: bench.storyhacker.ai"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "fiction-native-gpt-6-3-astra",
+        "name": "GPT-6.3 Astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 73.07851447253712,
+      "source_id": "fiction-native-api",
+      "evaluation_date": "2026-12-14",
+      "protocol": {
+        "harness": "Story Hacker Fiction Bench",
+        "split": "All20genre stories, three chapters each",
+        "tool_access": "Writing workflow, no external tasktools reported",
+        "reasoning_setting": "Undisclosed"
+      },
+      "source_configuration": {
+        "source_model_id": "openai/gpt-6.3-astra",
+        "run_id": "86bfe2bb008388a3",
+        "finished_at": "2026-12-14T17:49:17.852+00:00",
+        "completed_stories": 20,
+        "expected_stories": 20,
+        "partial": false,
+        "overall_provisional": false,
+        "human_rating": {
+          "rating": 1102.4373997691177,
+          "low": 1006.0613225056838,
+          "high": 1198.8134770325516,
+          "votes": 51,
+          "wins": 31,
+          "losses": 16,
+          "ties": 4,
+          "win_rate": 64.70588235294117,
+          "provisional": false
+        }
+      },
+      "source_caveat": "Score is publisher-native overall writing grade; reader votes remain a live snapshot. No unfinished model row or missing story is imputed."
+    },
+    {
+      "model": {
+        "id": "fiction-native-claude-opus-5-5",
+        "name": "Claude Opus 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 66.91737682722994,
+      "source_id": "fiction-native-api",
+      "evaluation_date": "2026-10-15",
+      "protocol": {
+        "harness": "Story Hacker Fiction Bench",
+        "split": "All20genre stories, three chapters each",
+        "tool_access": "Writing workflow, no external tasktools reported",
+        "reasoning_setting": "Undisclosed"
+      },
+      "source_configuration": {
+        "source_model_id": "anthropic/claude-opus-5.5",
+        "run_id": "0e9aa081a724a7e4",
+        "finished_at": "2026-10-15T01:23:42.650+00:00",
+        "completed_stories": 20,
+        "expected_stories": 20,
+        "partial": false,
+        "overall_provisional": false,
+        "human_rating": {
+          "rating": 1034.280084170634,
+          "low": 978.792211135541,
+          "high": 1089.7679572057268,
+          "votes": 146,
+          "wins": 71,
+          "losses": 56,
+          "ties": 19,
+          "win_rate": 55.13698630136986,
+          "provisional": false
+        }
+      },
+      "source_caveat": "Score is publisher-native overall writing grade; reader votes remain a live snapshot. No unfinished model row or missing story is imputed."
+    },
+    {
+      "model": {
+        "id": "fiction-native-gpt-6-2-sol",
+        "name": "GPT-6.2 Sol",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 65.82369308755713,
+      "source_id": "fiction-native-api",
+      "evaluation_date": "2026-11-19",
+      "protocol": {
+        "harness": "Story Hacker Fiction Bench",
+        "split": "All20genre stories, three chapters each",
+        "tool_access": "Writing workflow, no external tasktools reported",
+        "reasoning_setting": "Undisclosed"
+      },
+      "source_configuration": {
+        "source_model_id": "openai/gpt-6.2-sol",
+        "run_id": "8be1ee65c845366b",
+        "finished_at": "2026-11-19T03:08:08.475+00:00",
+        "completed_stories": 20,
+        "expected_stories": 20,
+        "partial": false,
+        "overall_provisional": false,
+        "human_rating": {
+          "rating": 1023.4139347113496,
+          "low": 963.4259354085641,
+          "high": 1083.4019340141351,
+          "votes": 124,
+          "wins": 60,
+          "losses": 51,
+          "ties": 13,
+          "win_rate": 53.62903225806451,
+          "provisional": false
+        }
+      },
+      "source_caveat": "Score is publisher-native overall writing grade; reader votes remain a live snapshot. No unfinished model row or missing story is imputed."
+    },
+    {
+      "model": {
+        "id": "fiction-native-gemini-4-carbon",
+        "name": "Gemini 4 Carbon",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 64.53701885406133,
+      "source_id": "fiction-native-api",
+      "evaluation_date": "2026-11-11",
+      "protocol": {
+        "harness": "Story Hacker Fiction Bench",
+        "split": "All20genre stories, three chapters each",
+        "tool_access": "Writing workflow, no external tasktools reported",
+        "reasoning_setting": "Undisclosed"
+      },
+      "source_configuration": {
+        "source_model_id": "google/gemini-4-carbon",
+        "run_id": "a8a14777081423cc",
+        "finished_at": "2026-11-11T17:26:03.884+00:00",
+        "completed_stories": 20,
+        "expected_stories": 20,
+        "partial": false,
+        "overall_provisional": false,
+        "human_rating": {
+          "rating": 1031.616784137334,
+          "low": 971.790157171385,
+          "high": 1091.443411103283,
+          "votes": 125,
+          "wins": 61,
+          "losses": 49,
+          "ties": 15,
+          "win_rate": 54.800000000000004,
+          "provisional": false
+        }
+      },
+      "source_caveat": "Score is publisher-native overall writing grade; reader votes remain a live snapshot. No unfinished model row or missing story is imputed."
+    },
+    {
+      "model": {
+        "id": "fiction-native-claude-fable-5-2",
+        "name": "Claude Fable 5.2",
+        "provider": "Anthropic",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 63.498548748224636,
+      "source_id": "fiction-native-api",
+      "evaluation_date": "2026-11-09",
+      "protocol": {
+        "harness": "Story Hacker Fiction Bench",
+        "split": "All20genre stories, three chapters each",
+        "tool_access": "Writing workflow, no external tasktools reported",
+        "reasoning_setting": "Undisclosed"
+      },
+      "source_configuration": {
+        "source_model_id": "anthropic/claude-fable-5.2",
+        "run_id": "b5be9c0026a5bc06",
+        "finished_at": "2026-11-09T20:15:50.429+00:00",
+        "completed_stories": 20,
+        "expected_stories": 20,
+        "partial": false,
+        "overall_provisional": false,
+        "human_rating": {
+          "rating": 978.9524128423118,
+          "low": 920.1502644489509,
+          "high": 1037.7545612356728,
+          "votes": 129,
+          "wins": 52,
+          "losses": 60,
+          "ties": 17,
+          "win_rate": 46.89922480620155,
+          "provisional": false
+        }
+      },
+      "source_caveat": "Score is publisher-native overall writing grade; reader votes remain a live snapshot. No unfinished model row or missing story is imputed."
+    },
+    {
+      "model": {
+        "id": "fiction-native-kimi-k3-1-pro",
+        "name": "Kimi K3.1 Pro",
+        "provider": "Moonshot AI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 62.5850830988976,
+      "source_id": "fiction-native-api",
+      "evaluation_date": "2026-10-27",
+      "protocol": {
+        "harness": "Story Hacker Fiction Bench",
+        "split": "All20genre stories, three chapters each",
+        "tool_access": "Writing workflow, no external tasktools reported",
+        "reasoning_setting": "Undisclosed"
+      },
+      "source_configuration": {
+        "source_model_id": "moonshotai/kimi-k3.1-pro",
+        "run_id": "ef8a81e9fb1b6a05",
+        "finished_at": "2026-10-27T13:55:01.173+00:00",
+        "completed_stories": 20,
+        "expected_stories": 20,
+        "partial": false,
+        "overall_provisional": false,
+        "human_rating": {
+          "rating": 995.5112413137997,
+          "low": 940.1004400246183,
+          "high": 1050.922042602981,
+          "votes": 145,
+          "wins": 68,
+          "losses": 69,
+          "ties": 8,
+          "win_rate": 49.6551724137931,
+          "provisional": false
+        }
+      },
+      "source_caveat": "Score is publisher-native overall writing grade; reader votes remain a live snapshot. No unfinished model row or missing story is imputed."
+    },
+    {
+      "model": {
+        "id": "upgrade-reasoning-fiction-bench-story-hacker-current-grok-4-7-undisclosed",
+        "name": "Grok 4.7",
+        "provider": "xAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 53.74298095968288,
+      "source_id": "fiction-extension-current",
+      "evaluation_date": "2026-10-14",
+      "protocol": {
+        "harness": "Story Hacker Fiction Bench",
+        "split": "All20genre stories, three chapters each",
+        "tool_access": "Writing workflow, no external tasktools reported",
+        "reasoning_setting": "Undisclosed"
+      },
+      "source_configuration": {
+        "run_id": "cb0c87bc5e60c881",
+        "finished_at": "2026-10-14T23:44:20.965+00:00",
+        "completed_stories": 20,
+        "expected_stories": 20,
+        "partial": false,
+        "content_check": true,
+        "manual_responses": 0,
+        "overall_provisional": false,
+        "source_model_id": "x-ai/grok-4.7",
+        "human_rating": {
+          "rating": 921.3386037862178,
+          "low": 864.943101474136,
+          "high": 977.7341060982997,
+          "votes": 147,
+          "wins": 49,
+          "losses": 82,
+          "ties": 16,
+          "win_rate": 38.775510204081634,
+          "provisional": false
+        }
+      },
+      "source_caveat": "Complete native20-story run, no manual responses. Source content_check flag is true and retained; overall score is publisher-reported. Human votes are live metadata, not an independent family.",
+      "source_model_name": "x-ai/grok-4.7"
+    }
+  ],
+  "collection_notes": "Gemini4Neon primary row is partial and excluded from full20-story protocol. DeepSeek1214 absent. Source does not explicitly declare finite overall-grade bounds in API; fixed logistic50/25 is a predeclared utility transform, not probability or observed-range fitting. Human rating and uncertainty retained as metadata, not normalized as an independent family."
+}

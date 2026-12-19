@@ -1,0 +1,112 @@
+# Publishes the built site to https://yuema137.github.io/arbitraryanalysis/.
+#
+# The personal site repository hosts a last-known-good copy under arbitraryanalysis/.
+# This workflow builds that copy from source, validates it, and pushes it to the site's
+# auto/arbitraryanalysis-sync branch. A workflow in the site repository then checks the
+# branch only touches arbitraryanalysis/, merges it, and redeploys GitHub Pages.
+#
+# Setup (once): create an SSH deploy key with write access on yuema137/yuema137.github.io
+# and store its private key in this repository as the secret AA_PERSONAL_SITE_DEPLOY_KEY.
+
+name: Publish site
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'data/**'
+      - 'indices/**'
+      - 'community/**'
+      - 'web/**'
+      - 'scripts/**'
+      - '.github/workflows/publish-site.yml'
+  # Like counts are committed by the Community stats workflow with GITHUB_TOKEN, and such
+  # pushes do not trigger other workflows, so redeploy explicitly after it finishes.
+  workflow_run:
+    workflows: ['Community stats']
+    types: [completed]
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: publish-site
+  cancel-in-progress: true
+
+jobs:
+  build-and-publish:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          # Full history: Popular Indices dates each index by the commit that added it.
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Validate data and indices
+        run: |
+          set -euo pipefail
+          python3 scripts/benchmark_cards.py > /dev/null
+          python3 scripts/check_sources.py
+          python3 -m unittest discover -s tests -p 'test_*.py'
+          node scripts/validate_indices.cjs
+          node tests/community_stats.cjs
+
+      - name: Build the static site
+        run: |
+          set -euo pipefail
+          python3 scripts/build_site.py
+          printf '{"source_repository":"%s","source_sha":"%s","built_at":"%s"}\n' \
+            "$GITHUB_REPOSITORY" "$GITHUB_SHA" "$(date -u +%Y-%m-%dT%H:%M:%SZ)" > dist/manifest.json
+
+      - name: Validate the publication boundary
+        run: |
+          set -euo pipefail
+          test -f dist/index.html
+          test -f dist/community/index.html
+          test -f dist/community/data/indices.json
+          test -z "$(find dist -type l -print -quit)"
+          test -z "$(find dist -name '*.md' -print -quit)"
+          # Every URL must be relative: the site is served from /arbitraryanalysis/, not /.
+          if grep -rEl '(href|src)="/[^/]' dist --include='*.html'; then
+            echo "::error::Root-relative URLs break under /arbitraryanalysis/."
+            exit 1
+          fi
+          find dist -name '*.json' -exec python3 -m json.tool {} \; > /dev/null
+          du -sh dist
+
+      - name: Check out the personal site
+        uses: actions/checkout@v4
+        with:
+          repository: yuema137/yuema137.github.io
+          ref: main
+          ssh-key: ${{ secrets.AA_PERSONAL_SITE_DEPLOY_KEY }}
+          path: personal-site
+          fetch-depth: 0
+
+      - name: Push the snapshot to auto/arbitraryanalysis-sync
+        working-directory: personal-site
+        run: |
+          set -euo pipefail
+          git checkout -B auto/arbitraryanalysis-sync origin/main
+          mkdir -p arbitraryanalysis
+          rsync -a --delete "$GITHUB_WORKSPACE/dist/" arbitraryanalysis/
+          if [ -z "$(git status --porcelain -- arbitraryanalysis)" ]; then
+            echo "The published snapshot is already up to date."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add arbitraryanalysis
+          git commit -m "Update Arbitrary Analysis snapshot" -m "Source: ${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/commit/${GITHUB_SHA}"
+          git fetch origin auto/arbitraryanalysis-sync || true
+          git push --force-with-lease origin HEAD:auto/arbitraryanalysis-sync

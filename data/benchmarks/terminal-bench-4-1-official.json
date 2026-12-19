@@ -1,0 +1,654 @@
+{
+  "schema_version": 1,
+  "id": "terminal-bench-4-1-official",
+  "family_id": "terminal-bench",
+  "name": "Terminal-Bench 4.1 — Official published submissions",
+  "version": "4-1-0; leaderboard 947c0b13-1d0f-43e0-bd7b-7e5d8c16187a",
+  "description": "Official Terminal-Bench 4.1 published submission leaderboard. Each observation preserves its explicit model, reasoning effort, agent/harness, submission ID, and task-set metadata. Harnesses vary by submission and provider; no highest-score selection across harnesses or efforts is performed.",
+  "category": "Terminal / OS",
+  "homepage": "https://www.tbench.ai/",
+  "status": "collected",
+  "metric": {
+    "name": "Task resolution accuracy",
+    "unit": "percentage_points",
+    "higher_is_better": true,
+    "min": 0,
+    "max": 100
+  },
+  "activity": {
+    "date": "2026-12-18",
+    "evidence_url": "https://www.tbench.ai/",
+    "kind": "official_leaderboard_update"
+  },
+  "sources": [
+    {
+      "id": "terminal-bench-4-1-official",
+      "url": "https://www.tbench.ai/",
+      "retrieved_at": "2026-12-19T05:10:23.641307+00:00",
+      "license": "unknown",
+      "source_sha256": "febeeb2db376bb9427f78a02a0946b255739d7451e7656bc3b92b3d92c19edcd",
+      "retrieved_bytes": 132031,
+      "attribution": "Source: tbench.ai"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "gpt-6-3-astra",
+        "name": "GPT-6.3 Astra (max)",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "GPT-6.3 Astra",
+      "value": 68.18,
+      "source_id": "terminal-bench-4-1-official",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Codex",
+        "split": "Terminal-Bench 4.1 official leaderboard; dataset version IDs retained in raw snapshot",
+        "tool_access": "Agent-specific terminal tools; see official submission",
+        "budget": "Reasoning effort explicit; per-trial time/token limits not disclosed in leaderboard metadata"
+      },
+      "source_submission_id": "4dea6dbd-2b7a-4805-844d-819d0b86187e",
+      "source_model_url": "https://developers.openai.com/api/docs/models/gpt-6.3-astra",
+      "source_harness_url": "https://openai.com/codex/",
+      "reported_model_release_date": "2026-12-11",
+      "source_record_created_at": "2026-12-12T05:30:27.410125+00:00",
+      "source_record_updated_at": "2026-12-12T05:30:27.410125+00:00",
+      "source_is_router": false,
+      "reported_trials": 330,
+      "reported_accuracy_ci95_half_width": 2.1
+    },
+    {
+      "model": {
+        "id": "claude-opus-5-5",
+        "name": "Claude Opus 5.5 (max)",
+        "provider": "Anthropic",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "Opus 5.5",
+      "value": 65.76,
+      "source_id": "terminal-bench-4-1-official",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Claude Code",
+        "split": "Terminal-Bench 4.1 official leaderboard; dataset version IDs retained in raw snapshot",
+        "tool_access": "Agent-specific terminal tools; see official submission",
+        "budget": "Reasoning effort explicit; per-trial time/token limits not disclosed in leaderboard metadata"
+      },
+      "source_submission_id": "24f711aa-b0cc-4f09-8627-b5f70a27b73b",
+      "source_model_url": "https://www.anthropic.com/claude-opus-5-5",
+      "source_harness_url": "https://claude.com/product/claude-code",
+      "reported_model_release_date": "2026-09-22",
+      "source_record_created_at": "2026-11-03T17:38:16.27766+00:00",
+      "source_record_updated_at": "2026-11-09T08:01:23.6311+00:00",
+      "source_is_router": false,
+      "reported_trials": 330,
+      "reported_accuracy_ci95_half_width": 3.11
+    },
+    {
+      "model": {
+        "id": "claude-fable-5-2",
+        "name": "Claude Fable 5.2 (max)",
+        "provider": "Anthropic",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "Fable 5.2",
+      "value": 65.76,
+      "source_id": "terminal-bench-4-1-official",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Claude Code",
+        "split": "Terminal-Bench 4.1 official leaderboard; dataset version IDs retained in raw snapshot",
+        "tool_access": "Agent-specific terminal tools; see official submission",
+        "budget": "Reasoning effort explicit; per-trial time/token limits not disclosed in leaderboard metadata"
+      },
+      "source_submission_id": "a8c62ada-1715-4553-bd4b-87cbf2527290",
+      "source_model_url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+      "source_harness_url": "https://claude.com/product/claude-code",
+      "reported_model_release_date": "2026-11-09",
+      "source_record_created_at": "2026-11-13T01:22:52.478025+00:00",
+      "source_record_updated_at": "2026-11-13T01:22:52.478025+00:00",
+      "source_is_router": false,
+      "reported_trials": 330,
+      "reported_accuracy_ci95_half_width": 2.85
+    },
+    {
+      "model": {
+        "id": "gemini-4-carbon",
+        "name": "Gemini 4 Carbon (high)",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "source_model_name": "Gemini 4 Carbon",
+      "value": 64.55,
+      "source_id": "terminal-bench-4-1-official",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Antigravity CLI",
+        "split": "Terminal-Bench 4.1 official leaderboard; dataset version IDs retained in raw snapshot",
+        "tool_access": "Agent-specific terminal tools; see official submission",
+        "budget": "Reasoning effort explicit; per-trial time/token limits not disclosed in leaderboard metadata"
+      },
+      "source_submission_id": "11495d14-273c-40d1-a450-d735939f9d17",
+      "source_model_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/",
+      "source_harness_url": "https://antigravity.google/docs/overview?tab=cli",
+      "reported_model_release_date": "2026-10-28",
+      "source_record_created_at": "2026-11-14T06:10:26.015148+00:00",
+      "source_record_updated_at": "2026-11-14T06:10:26.015148+00:00",
+      "source_is_router": false,
+      "reported_trials": 330,
+      "reported_accuracy_ci95_half_width": 3.23
+    },
+    {
+      "model": {
+        "id": "claude-sonnet-5-5",
+        "name": "Claude Sonnet 5.5 (max)",
+        "provider": "Anthropic",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "Sonnet 5.5",
+      "value": 63.94,
+      "source_id": "terminal-bench-4-1-official",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Claude Code",
+        "split": "Terminal-Bench 4.1 official leaderboard; dataset version IDs retained in raw snapshot",
+        "tool_access": "Agent-specific terminal tools; see official submission",
+        "budget": "Reasoning effort explicit; per-trial time/token limits not disclosed in leaderboard metadata"
+      },
+      "source_submission_id": "cf669033-4634-484b-ba50-b6b09963231e",
+      "source_model_url": "https://www.anthropic.com/claude-sonnet-5-5",
+      "source_harness_url": "https://claude.com/product/claude-code",
+      "reported_model_release_date": "2026-09-28",
+      "source_record_created_at": "2026-11-03T17:38:16.27766+00:00",
+      "source_record_updated_at": "2026-11-09T08:05:17.513503+00:00",
+      "source_is_router": false,
+      "reported_trials": 330,
+      "reported_accuracy_ci95_half_width": 3
+    },
+    {
+      "model": {
+        "id": "terminal-bench-4-1-official-gpt-6-2-astra-max",
+        "name": "GPT-6.2 Astra (max)",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "GPT-6.2 Astra",
+      "value": 62.12,
+      "source_id": "terminal-bench-4-1-official",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Codex",
+        "split": "Terminal-Bench 4.1 official leaderboard; dataset version IDs retained in raw snapshot",
+        "tool_access": "Agent-specific terminal tools; see official submission",
+        "budget": "Reasoning effort explicit; per-trial time/token limits not disclosed in leaderboard metadata"
+      },
+      "source_submission_id": "2ee86a5a-01da-47d9-8d54-4e2a6829915a",
+      "source_model_url": "https://developers.openai.com/api/docs/models/gpt-6.2-astra",
+      "source_harness_url": "https://openai.com/codex/",
+      "reported_model_release_date": "2026-11-17",
+      "source_record_created_at": "2026-11-18T02:01:04.392897+00:00",
+      "source_record_updated_at": "2026-11-18T02:01:04.392897+00:00",
+      "source_is_router": false,
+      "reported_trials": 330,
+      "reported_accuracy_ci95_half_width": 2.3
+    },
+    {
+      "model": {
+        "id": "gpt-6-2-sol",
+        "name": "GPT-6.2 Sol (max)",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "GPT-6.2 Sol",
+      "value": 61.52,
+      "source_id": "terminal-bench-4-1-official",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Codex",
+        "split": "Terminal-Bench 4.1 official leaderboard; dataset version IDs retained in raw snapshot",
+        "tool_access": "Agent-specific terminal tools; see official submission",
+        "budget": "Reasoning effort explicit; per-trial time/token limits not disclosed in leaderboard metadata"
+      },
+      "source_submission_id": "ecdbb97b-0d45-46b9-846c-59abf8d902a5",
+      "source_model_url": "https://developers.openai.com/api/docs/models/gpt-6.2-sol",
+      "source_harness_url": "https://openai.com/codex/",
+      "reported_model_release_date": "2026-11-17",
+      "source_record_created_at": "2026-11-18T02:00:46.444836+00:00",
+      "source_record_updated_at": "2026-11-18T02:00:46.444836+00:00",
+      "source_is_router": false,
+      "reported_trials": 330,
+      "reported_accuracy_ci95_half_width": 2.75
+    },
+    {
+      "model": {
+        "id": "gemini-4-neon",
+        "name": "Gemini 4 Neon (xhigh)",
+        "provider": "Google",
+        "reasoning_effort": "xhigh"
+      },
+      "source_model_name": "Gemini 4 Neon",
+      "value": 61.21,
+      "source_id": "terminal-bench-4-1-official",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Antigravity CLI",
+        "split": "Terminal-Bench 4.1 official leaderboard; dataset version IDs retained in raw snapshot",
+        "tool_access": "Agent-specific terminal tools; see official submission",
+        "budget": "Reasoning effort explicit; per-trial time/token limits not disclosed in leaderboard metadata"
+      },
+      "source_submission_id": "aff443fe-fb44-41d0-845b-430be5f7a51e",
+      "source_model_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
+      "source_harness_url": "https://antigravity.google/docs/overview?tab=cli",
+      "reported_model_release_date": "2026-11-18",
+      "source_record_created_at": "2026-11-20T16:07:10.159846+00:00",
+      "source_record_updated_at": "2026-11-20T16:07:10.159846+00:00",
+      "source_is_router": false,
+      "reported_trials": 330,
+      "reported_accuracy_ci95_half_width": 2.85
+    },
+    {
+      "model": {
+        "id": "terminal-bench-4-1-official-kimi-k3-1-pro-max",
+        "name": "Kimi K3.1 Pro (max)",
+        "provider": "Moonshot AI",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "Kimi K3.1 Pro",
+      "value": 59.7,
+      "source_id": "terminal-bench-4-1-official",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Claude Code",
+        "split": "Terminal-Bench 4.1 official leaderboard; dataset version IDs retained in raw snapshot",
+        "tool_access": "Agent-specific terminal tools; see official submission",
+        "budget": "Reasoning effort explicit; per-trial time/token limits not disclosed in leaderboard metadata"
+      },
+      "source_submission_id": "15509703-7b48-4d53-be5d-4974ee61ad14",
+      "source_model_url": "https://www.kimi.ai/blog/kimi-k3-1-pro",
+      "source_harness_url": "https://claude.com/product/claude-code",
+      "reported_model_release_date": "2026-10-24",
+      "source_record_created_at": "2026-11-13T01:26:49.717669+00:00",
+      "source_record_updated_at": "2026-12-17T23:18:25.713534+00:00",
+      "source_is_router": false,
+      "reported_trials": 330,
+      "reported_accuracy_ci95_half_width": 4.18
+    },
+    {
+      "model": {
+        "id": "deepseek-v4-1-flash",
+        "name": "DeepSeek V4.1 Flash 1214 (max)",
+        "provider": "DeepSeek",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "DeepSeek V4.1 Flash 1214",
+      "value": 56.97,
+      "source_id": "terminal-bench-4-1-official",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Claude Code",
+        "split": "Terminal-Bench 4.1 official leaderboard; dataset version IDs retained in raw snapshot",
+        "tool_access": "Agent-specific terminal tools; see official submission",
+        "budget": "Reasoning effort explicit; per-trial time/token limits not disclosed in leaderboard metadata"
+      },
+      "source_submission_id": "fe3fac44-d90e-4dcb-a1dd-9067af9ad5a1",
+      "source_model_url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "source_harness_url": "https://claude.com/product/claude-code",
+      "reported_model_release_date": "2026-12-14",
+      "source_record_created_at": "2026-12-16T20:17:25.271926+00:00",
+      "source_record_updated_at": "2026-12-18T21:36:53.955708+00:00",
+      "source_is_router": false,
+      "reported_trials": 330,
+      "reported_accuracy_ci95_half_width": 3.61
+    },
+    {
+      "model": {
+        "id": "terminal-bench-4-1-official-gemini-4-hydrogen-high",
+        "name": "Gemini 4 Hydrogen (high)",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "source_model_name": "Gemini 4 Hydrogen",
+      "value": 56.36,
+      "source_id": "terminal-bench-4-1-official",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Antigravity CLI",
+        "split": "Terminal-Bench 4.1 official leaderboard; dataset version IDs retained in raw snapshot",
+        "tool_access": "Agent-specific terminal tools; see official submission",
+        "budget": "Reasoning effort explicit; per-trial time/token limits not disclosed in leaderboard metadata"
+      },
+      "source_submission_id": "5492a962-55e8-43fa-925a-2aa93a682547",
+      "source_model_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/",
+      "source_harness_url": "https://antigravity.google/docs/overview?tab=cli",
+      "reported_model_release_date": "2026-11-12",
+      "source_record_created_at": "2026-11-13T20:52:04.742372+00:00",
+      "source_record_updated_at": "2026-11-13T20:52:04.742372+00:00",
+      "source_is_router": false,
+      "reported_trials": 330,
+      "reported_accuracy_ci95_half_width": 2.97
+    },
+    {
+      "model": {
+        "id": "terminal-bench-4-1-official-gemini-4-argon-high",
+        "name": "Gemini 4 Argon (high)",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "source_model_name": "Gemini 4 Argon",
+      "value": 55.45,
+      "source_id": "terminal-bench-4-1-official",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Antigravity CLI",
+        "split": "Terminal-Bench 4.1 official leaderboard; dataset version IDs retained in raw snapshot",
+        "tool_access": "Agent-specific terminal tools; see official submission",
+        "budget": "Reasoning effort explicit; per-trial time/token limits not disclosed in leaderboard metadata"
+      },
+      "source_submission_id": "ef95fa32-7bb5-410e-96ac-e4a2620ce3d2",
+      "source_model_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon/",
+      "source_harness_url": "https://antigravity.google/cli",
+      "reported_model_release_date": "2026-09-30",
+      "source_record_created_at": "2026-11-14T00:18:38.738135+00:00",
+      "source_record_updated_at": "2026-12-17T23:18:45.596372+00:00",
+      "source_is_router": false,
+      "reported_trials": 330,
+      "reported_accuracy_ci95_half_width": 2.85
+    },
+    {
+      "model": {
+        "id": "gpt-6-1-terra",
+        "name": "GPT-6.1 Terra (max)",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "GPT-6.1 Terra",
+      "value": 53.33,
+      "source_id": "terminal-bench-4-1-official",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Codex",
+        "split": "Terminal-Bench 4.1 official leaderboard; dataset version IDs retained in raw snapshot",
+        "tool_access": "Agent-specific terminal tools; see official submission",
+        "budget": "Reasoning effort explicit; per-trial time/token limits not disclosed in leaderboard metadata"
+      },
+      "source_submission_id": "6e108bc6-c946-4ff1-a8ac-edb3f9c68f2e",
+      "source_model_url": "https://developers.openai.com/api/docs/models/gpt-6.1-terra",
+      "source_harness_url": "https://openai.com/codex/",
+      "reported_model_release_date": "2026-10-26",
+      "source_record_created_at": "2026-11-13T01:23:25.185537+00:00",
+      "source_record_updated_at": "2026-12-17T23:18:19.75572+00:00",
+      "source_is_router": false,
+      "reported_trials": 330,
+      "reported_accuracy_ci95_half_width": 3.09
+    },
+    {
+      "model": {
+        "id": "terminal-bench-4-1-official-muse-ember-1-1-xhigh",
+        "name": "Muse Ember 1.1 (xhigh)",
+        "provider": "Meta",
+        "reasoning_effort": "xhigh"
+      },
+      "source_model_name": "Muse Ember 1.1",
+      "value": 47.27,
+      "source_id": "terminal-bench-4-1-official",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Muse Code",
+        "split": "Terminal-Bench 4.1 official leaderboard; dataset version IDs retained in raw snapshot",
+        "tool_access": "Agent-specific terminal tools; see official submission",
+        "budget": "Reasoning effort explicit; per-trial time/token limits not disclosed in leaderboard metadata"
+      },
+      "source_submission_id": "59900b4c-7011-4d43-850f-8f7ca4aaed8d",
+      "source_model_url": "https://dev.meta.ai/models/muse-ember",
+      "source_harness_url": "https://dev.meta.ai/docs/muse-code",
+      "reported_model_release_date": "2026-12-07",
+      "source_record_created_at": "2026-12-09T22:17:54.115543+00:00",
+      "source_record_updated_at": "2026-12-09T22:17:54.115543+00:00",
+      "source_is_router": false,
+      "reported_trials": 330,
+      "reported_accuracy_ci95_half_width": 3.64
+    },
+    {
+      "model": {
+        "id": "terminal-bench-4-1-official-muse-wonder-xhigh",
+        "name": "Muse Wonder (xhigh)",
+        "provider": "Meta",
+        "reasoning_effort": "xhigh"
+      },
+      "source_model_name": "Muse Wonder",
+      "value": 46.97,
+      "source_id": "terminal-bench-4-1-official",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Muse Code",
+        "split": "Terminal-Bench 4.1 official leaderboard; dataset version IDs retained in raw snapshot",
+        "tool_access": "Agent-specific terminal tools; see official submission",
+        "budget": "Reasoning effort explicit; per-trial time/token limits not disclosed in leaderboard metadata"
+      },
+      "source_submission_id": "a3b41a3f-e450-4c47-8625-653808b4ca3a",
+      "source_model_url": "https://dev.meta.ai/models/muse-wonder",
+      "source_harness_url": "https://dev.meta.ai/docs/muse-code",
+      "reported_model_release_date": "2026-10-12",
+      "source_record_created_at": "2026-11-14T01:39:58.160569+00:00",
+      "source_record_updated_at": "2026-11-14T01:39:58.160569+00:00",
+      "source_is_router": false,
+      "reported_trials": 330,
+      "reported_accuracy_ci95_half_width": 3.78
+    },
+    {
+      "model": {
+        "id": "terminal-bench-4-1-official-qwen4-max-xhigh",
+        "name": "Qwen4 Max (xhigh)",
+        "provider": "Alibaba",
+        "reasoning_effort": "xhigh"
+      },
+      "source_model_name": "Qwen4 Max",
+      "value": 45.15,
+      "source_id": "terminal-bench-4-1-official",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "mini-swe-agent",
+        "split": "Terminal-Bench 4.1 official leaderboard; dataset version IDs retained in raw snapshot",
+        "tool_access": "Agent-specific terminal tools; see official submission",
+        "budget": "Reasoning effort explicit; per-trial time/token limits not disclosed in leaderboard metadata"
+      },
+      "source_submission_id": "e65ec2e5-52a8-4cbf-bc91-c5a56ddfa5a2",
+      "source_model_url": "https://docs.qwencloud.com/developer-guides/getting-started/latest-model",
+      "source_harness_url": "https://mini-swe-agent.com/",
+      "reported_model_release_date": "2026-11-16",
+      "source_record_created_at": "2026-12-01T23:53:23.771115+00:00",
+      "source_record_updated_at": "2026-12-01T23:53:23.771115+00:00",
+      "source_is_router": false,
+      "reported_trials": 330,
+      "reported_accuracy_ci95_half_width": 3.54
+    },
+    {
+      "model": {
+        "id": "glm-5-4",
+        "name": "GLM-5.4 (max)",
+        "provider": "Z.ai",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "GLM 5.4",
+      "value": 44.24,
+      "source_id": "terminal-bench-4-1-official",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Claude Code",
+        "split": "Terminal-Bench 4.1 official leaderboard; dataset version IDs retained in raw snapshot",
+        "tool_access": "Agent-specific terminal tools; see official submission",
+        "budget": "Reasoning effort explicit; per-trial time/token limits not disclosed in leaderboard metadata"
+      },
+      "source_submission_id": "c2e034ec-c1c4-4914-a3dc-c3b43bb85048",
+      "source_model_url": "https://openrouter.ai/z-ai/glm-5.4",
+      "source_harness_url": "https://claude.com/product/claude-code",
+      "reported_model_release_date": "2026-12-02",
+      "source_record_created_at": "2026-12-03T22:02:44.054902+00:00",
+      "source_record_updated_at": "2026-12-03T22:02:44.054902+00:00",
+      "source_is_router": false,
+      "reported_trials": 330,
+      "reported_accuracy_ci95_half_width": 3.36
+    },
+    {
+      "model": {
+        "id": "claude-haiku-5-5",
+        "name": "Claude Haiku 5.5 (max)",
+        "provider": "Anthropic",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "Haiku 5.5",
+      "value": 40,
+      "source_id": "terminal-bench-4-1-official",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Claude Code",
+        "split": "Terminal-Bench 4.1 official leaderboard; dataset version IDs retained in raw snapshot",
+        "tool_access": "Agent-specific terminal tools; see official submission",
+        "budget": "Reasoning effort explicit; per-trial time/token limits not disclosed in leaderboard metadata"
+      },
+      "source_submission_id": "968da0aa-608d-4cc2-87f3-d33607641b27",
+      "source_model_url": "https://www.anthropic.com/claude-haiku-5-5",
+      "source_harness_url": "https://claude.com/product/claude-code",
+      "reported_model_release_date": "2026-10-07",
+      "source_record_created_at": "2026-11-13T01:23:45.107919+00:00",
+      "source_record_updated_at": "2026-12-17T23:18:17.192439+00:00",
+      "source_is_router": false,
+      "reported_trials": 330,
+      "reported_accuracy_ci95_half_width": 3.61
+    },
+    {
+      "model": {
+        "id": "grok-4-7",
+        "name": "Grok 4.7 (xhigh)",
+        "provider": "SpaceXAI",
+        "reasoning_effort": "xhigh"
+      },
+      "source_model_name": "Grok 4.7",
+      "value": 38.79,
+      "source_id": "terminal-bench-4-1-official",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Grok Build",
+        "split": "Terminal-Bench 4.1 official leaderboard; dataset version IDs retained in raw snapshot",
+        "tool_access": "Agent-specific terminal tools; see official submission",
+        "budget": "Reasoning effort explicit; per-trial time/token limits not disclosed in leaderboard metadata"
+      },
+      "source_submission_id": "9abda9c8-a980-4850-99d8-3acec5001beb",
+      "source_model_url": "https://docs.x.ai/developers/models/grok-4.7",
+      "source_harness_url": "https://x.ai/build",
+      "reported_model_release_date": "2026-09-21",
+      "source_record_created_at": "2026-11-03T17:38:16.27766+00:00",
+      "source_record_updated_at": "2026-11-09T08:04:25.048033+00:00",
+      "source_is_router": false,
+      "reported_trials": 330,
+      "reported_accuracy_ci95_half_width": 3.59
+    },
+    {
+      "model": {
+        "id": "terminal-bench-4-1-official-mistral-large-4-max",
+        "name": "Mistral Large 4 (max)",
+        "provider": "Mistral AI",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "Mistral Large 4",
+      "value": 27.58,
+      "source_id": "terminal-bench-4-1-official",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Claude Code",
+        "split": "Terminal-Bench 4.1 official leaderboard; dataset version IDs retained in raw snapshot",
+        "tool_access": "Agent-specific terminal tools; see official submission",
+        "budget": "Reasoning effort explicit; per-trial time/token limits not disclosed in leaderboard metadata"
+      },
+      "source_submission_id": "4593e653-2d67-4e7f-8edc-952994781c4f",
+      "source_model_url": "https://openrouter.ai/mistralai/mistral-large-4-0",
+      "source_harness_url": "https://claude.com/product/claude-code",
+      "reported_model_release_date": "2026-10-06",
+      "source_record_created_at": "2026-11-13T01:27:42.293003+00:00",
+      "source_record_updated_at": "2026-12-17T23:18:39.669887+00:00",
+      "source_is_router": false,
+      "reported_trials": 330,
+      "reported_accuracy_ci95_half_width": 3.87
+    },
+    {
+      "model": {
+        "id": "terminal-bench-4-1-official-gemini-3-8-flash-high",
+        "name": "Gemini 3.8 Flash (high)",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "source_model_name": "Gemini 3.8 Flash",
+      "value": 18.18,
+      "source_id": "terminal-bench-4-1-official",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "mini-SWE-agent",
+        "split": "Terminal-Bench 4.1 official leaderboard; dataset version IDs retained in raw snapshot",
+        "tool_access": "Agent-specific terminal tools; see official submission",
+        "budget": "Reasoning effort explicit; per-trial time/token limits not disclosed in leaderboard metadata"
+      },
+      "source_submission_id": "619db320-c510-4efb-aa37-8bea87b5298d",
+      "source_model_url": "https://ai.google.dev/gemini-api/docs/models/gemini-3.8-flash",
+      "source_harness_url": "https://github.com/SWE-agent/mini-swe-agent",
+      "reported_model_release_date": "2026-09-02",
+      "source_record_created_at": "2026-11-03T17:38:16.27766+00:00",
+      "source_record_updated_at": "2026-11-09T08:03:23.709953+00:00",
+      "source_is_router": false,
+      "reported_trials": 330,
+      "reported_accuracy_ci95_half_width": 3.36
+    },
+    {
+      "model": {
+        "id": "gpt-6-luna",
+        "name": "GPT-6 Luna (max)",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "GPT-6 Luna",
+      "value": 15.15,
+      "source_id": "terminal-bench-4-1-official",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Codex",
+        "split": "Terminal-Bench 4.1 official leaderboard; dataset version IDs retained in raw snapshot",
+        "tool_access": "Agent-specific terminal tools; see official submission",
+        "budget": "Reasoning effort explicit; per-trial time/token limits not disclosed in leaderboard metadata"
+      },
+      "source_submission_id": "d717d657-6675-44a3-bda8-13e0bae434d2",
+      "source_model_url": "https://developers.openai.com/api/docs/models/gpt-6-luna",
+      "source_harness_url": "https://openai.com/codex/",
+      "reported_model_release_date": "2026-09-22",
+      "source_record_created_at": "2026-11-03T17:38:16.27766+00:00",
+      "source_record_updated_at": "2026-11-11T02:51:25.977111+00:00",
+      "source_is_router": false,
+      "reported_trials": 330,
+      "reported_accuracy_ci95_half_width": 2.66
+    }
+  ],
+  "collection_notes": [
+    "The official schema declares accuracy in [0,100]; raw percentages are preserved.",
+    "metadata.date is a model release date according to the official column definition, not an evaluation or score-publication date. Per-model evaluation dates remain null.",
+    "All 73 displayed submissions have distinct published model/effort keys in this snapshot. Routers remain explicitly marked; they are not aliased to constituent base models.",
+    "Current Gemini 4 Hydrogen result is high effort; it is not substituted for the base cohort xhigh configuration."
+  ],
+  "identity_mapping": {
+    "base_cohort_overlap": 13,
+    "base_model_ids": [
+      "claude-fable-5-2",
+      "claude-haiku-5-5",
+      "claude-opus-5-5",
+      "claude-sonnet-5-5",
+      "deepseek-v4-1-flash",
+      "gemini-4-carbon",
+      "gemini-4-neon",
+      "glm-5-4",
+      "gpt-6-1-terra",
+      "gpt-6-2-sol",
+      "gpt-6-3-astra",
+      "gpt-6-luna",
+      "grok-4-7"
+    ]
+  }
+}

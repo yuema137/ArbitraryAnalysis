@@ -1,0 +1,229 @@
+{
+  "schema_version": 1,
+  "id": "discovery-next-platforms-kradlebench-kb-1-8-2",
+  "family_id": "kradlebench",
+  "name": "KradleBench",
+  "version": "kb-1.8.2; official results updated 2026-12-17",
+  "description": "Agent performance in live multi-agent Minecraft challenges, measured with one complete five-dimension game battery. Dimension tables are not counted as separate benchmarks. Only the eight default models' published figures are cited here, with credit; see the source for the full leaderboard.",
+  "category": "Games / embodied multi-agent tasks",
+  "homepage": "https://www.kradle.ai/bench/models",
+  "status": "collected",
+  "metric": {
+    "name": "Complete battery overall score",
+    "unit": "points",
+    "higher_is_better": true,
+    "min": 0,
+    "max": 100
+  },
+  "activity": {
+    "date": "2026-12-17",
+    "evidence_url": "https://www.kradle.ai/bench/methodology",
+    "kind": "official_battery_results_update"
+  },
+  "sources": [
+    {
+      "id": "kradle-owner-csv",
+      "url": "https://www.kradle.ai/bench/data/kradle-bench-kb-1.8.2.csv",
+      "retrieved_at": "2026-12-19T08:04:32.799950+00:00",
+      "license": "Quoted figures only. Terms restrict crawlers and data-mining tools, not citing figures.",
+      "source_sha256": "56a116ccfad30190568fde040332e9e770cd7db2f204030ac4012d78ab303c42",
+      "retrieved_bytes": 32668,
+      "attribution": "Source: kradle.ai"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "discovery-next-platforms-a6c6520c7fe483073d8e",
+        "name": "GPT-6.3 Astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "medium"
+      },
+      "value": 80.63,
+      "source_id": "kradle-owner-csv",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Kradle native Minecraft agent harness; identical prompt and skills",
+        "split": "Complete battery kb-1.8.2; all five dimensions",
+        "tool_access": "Source-defined sandboxed game code interface",
+        "budget": "345 source runs per model; games last 2–15 minutes",
+        "source_setting_policy": "Author spot-checks effort levels and publishes its chosen full-battery configuration; unnamed levels are source default",
+        "runs": 345
+      },
+      "source_configuration": {
+        "source_checkpoint": "openai/gpt-6.3-astra",
+        "source_configuration_id": "gpt-6-3-astra-openai-standard-medium",
+        "source_reasoning_effort": "medium",
+        "battery": "kb-1.8.2",
+        "result_id": "kb-1.8.2:gpt-6-3-astra-openai-standard-medium"
+      },
+      "source_caveat": "Overall weights collaboration/economy/conflict at 30% each and logic/creativity at 5% each, all within one authored battery. Scheduled unplayed runs count zero. Source chooses its board configuration after effort spot-checks; this project does not optimize measurement choice. Generic DeepSeek is not 1214."
+    },
+    {
+      "model": {
+        "id": "discovery-next-platforms-998408339e0f6b1ce369",
+        "name": "GPT-6.2 Sol",
+        "provider": "OpenAI",
+        "reasoning_effort": "medium"
+      },
+      "value": 67.93,
+      "source_id": "kradle-owner-csv",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Kradle native Minecraft agent harness; identical prompt and skills",
+        "split": "Complete battery kb-1.8.2; all five dimensions",
+        "tool_access": "Source-defined sandboxed game code interface",
+        "budget": "345 source runs per model; games last 2–15 minutes",
+        "source_setting_policy": "Author spot-checks effort levels and publishes its chosen full-battery configuration; unnamed levels are source default",
+        "runs": 345
+      },
+      "source_configuration": {
+        "source_checkpoint": "openai/gpt-6.2-sol",
+        "source_configuration_id": "gpt-6-2-sol-standard-medium",
+        "source_reasoning_effort": "medium",
+        "battery": "kb-1.8.2",
+        "result_id": "kb-1.8.2:gpt-6-2-sol-standard-medium"
+      },
+      "source_caveat": "Overall weights collaboration/economy/conflict at 30% each and logic/creativity at 5% each, all within one authored battery. Scheduled unplayed runs count zero. Source chooses its board configuration after effort spot-checks; this project does not optimize measurement choice. Generic DeepSeek is not 1214."
+    },
+    {
+      "model": {
+        "id": "discovery-next-platforms-b1dc76b42f80a81e566d",
+        "name": "Gemini 4 Neon",
+        "provider": "Google",
+        "reasoning_effort": "low"
+      },
+      "value": 39.94,
+      "source_id": "kradle-owner-csv",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Kradle native Minecraft agent harness; identical prompt and skills",
+        "split": "Complete battery kb-1.8.2; all five dimensions",
+        "tool_access": "Source-defined sandboxed game code interface",
+        "budget": "345 source runs per model; games last 2–15 minutes",
+        "source_setting_policy": "Author spot-checks effort levels and publishes its chosen full-battery configuration; unnamed levels are source default",
+        "runs": 345
+      },
+      "source_configuration": {
+        "source_checkpoint": "google/gemini-4-neon",
+        "source_configuration_id": "gemini-4-neon-vertex-standard-low",
+        "source_reasoning_effort": "low",
+        "battery": "kb-1.8.2",
+        "result_id": "kb-1.8.2:gemini-4-neon-vertex-standard-low"
+      },
+      "source_caveat": "Overall weights collaboration/economy/conflict at 30% each and logic/creativity at 5% each, all within one authored battery. Scheduled unplayed runs count zero. Source chooses its board configuration after effort spot-checks; this project does not optimize measurement choice. Generic DeepSeek is not 1214."
+    },
+    {
+      "model": {
+        "id": "discovery-next-platforms-665b924aa65760d70def",
+        "name": "Claude Opus 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "default"
+      },
+      "value": 39.12,
+      "source_id": "kradle-owner-csv",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Kradle native Minecraft agent harness; identical prompt and skills",
+        "split": "Complete battery kb-1.8.2; all five dimensions",
+        "tool_access": "Source-defined sandboxed game code interface",
+        "budget": "345 source runs per model; games last 2–15 minutes",
+        "source_setting_policy": "Author spot-checks effort levels and publishes its chosen full-battery configuration; unnamed levels are source default",
+        "runs": 345
+      },
+      "source_configuration": {
+        "source_checkpoint": "anthropic/claude-opus-5.5",
+        "source_configuration_id": "claude-opus-5-5",
+        "source_reasoning_effort": "default",
+        "battery": "kb-1.8.2",
+        "result_id": "kb-1.8.2:claude-opus-5-5"
+      },
+      "source_caveat": "Overall weights collaboration/economy/conflict at 30% each and logic/creativity at 5% each, all within one authored battery. Scheduled unplayed runs count zero. Source chooses its board configuration after effort spot-checks; this project does not optimize measurement choice. Generic DeepSeek is not 1214."
+    },
+    {
+      "model": {
+        "id": "discovery-next-platforms-fd6d44dd8f1a19ff7010",
+        "name": "Claude Fable 5.2",
+        "provider": "Anthropic",
+        "reasoning_effort": "low"
+      },
+      "value": 37.77,
+      "source_id": "kradle-owner-csv",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Kradle native Minecraft agent harness; identical prompt and skills",
+        "split": "Complete battery kb-1.8.2; all five dimensions",
+        "tool_access": "Source-defined sandboxed game code interface",
+        "budget": "345 source runs per model; games last 2–15 minutes",
+        "source_setting_policy": "Author spot-checks effort levels and publishes its chosen full-battery configuration; unnamed levels are source default",
+        "runs": 345
+      },
+      "source_configuration": {
+        "source_checkpoint": "anthropic/claude-fable-5.2",
+        "source_configuration_id": "claude-fable-5-2-low",
+        "source_reasoning_effort": "low",
+        "battery": "kb-1.8.2",
+        "result_id": "kb-1.8.2:claude-fable-5-2-low"
+      },
+      "source_caveat": "Overall weights collaboration/economy/conflict at 30% each and logic/creativity at 5% each, all within one authored battery. Scheduled unplayed runs count zero. Source chooses its board configuration after effort spot-checks; this project does not optimize measurement choice. Generic DeepSeek is not 1214."
+    },
+    {
+      "model": {
+        "id": "discovery-next-platforms-a3f544c323711fac958d",
+        "name": "Gemini 4 Carbon",
+        "provider": "Google",
+        "reasoning_effort": "low"
+      },
+      "value": 21.97,
+      "source_id": "kradle-owner-csv",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Kradle native Minecraft agent harness; identical prompt and skills",
+        "split": "Complete battery kb-1.8.2; all five dimensions",
+        "tool_access": "Source-defined sandboxed game code interface",
+        "budget": "345 source runs per model; games last 2–15 minutes",
+        "source_setting_policy": "Author spot-checks effort levels and publishes its chosen full-battery configuration; unnamed levels are source default",
+        "runs": 345
+      },
+      "source_configuration": {
+        "source_checkpoint": "google/gemini-4-carbon",
+        "source_configuration_id": "gemini-4-carbon-aistudio-low",
+        "source_reasoning_effort": "low",
+        "battery": "kb-1.8.2",
+        "result_id": "kb-1.8.2:gemini-4-carbon-aistudio-low"
+      },
+      "source_caveat": "Overall weights collaboration/economy/conflict at 30% each and logic/creativity at 5% each, all within one authored battery. Scheduled unplayed runs count zero. Source chooses its board configuration after effort spot-checks; this project does not optimize measurement choice. Generic DeepSeek is not 1214."
+    },
+    {
+      "model": {
+        "id": "discovery-next-platforms-a2e29dd9e8651bf2bb91",
+        "name": "Kimi K3.1 Pro",
+        "provider": "Moonshot AI",
+        "reasoning_effort": "default"
+      },
+      "value": 15.49,
+      "source_id": "kradle-owner-csv",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Kradle native Minecraft agent harness; identical prompt and skills",
+        "split": "Complete battery kb-1.8.2; all five dimensions",
+        "tool_access": "Source-defined sandboxed game code interface",
+        "budget": "345 source runs per model; games last 2–15 minutes",
+        "source_setting_policy": "Author spot-checks effort levels and publishes its chosen full-battery configuration; unnamed levels are source default",
+        "runs": 345
+      },
+      "source_configuration": {
+        "source_checkpoint": "moonshotai/kimi-k3.1-pro",
+        "source_configuration_id": "kimi-k3-1-pro",
+        "source_reasoning_effort": "default",
+        "battery": "kb-1.8.2",
+        "result_id": "kb-1.8.2:kimi-k3-1-pro"
+      },
+      "source_caveat": "Overall weights collaboration/economy/conflict at 30% each and logic/creativity at 5% each, all within one authored battery. Scheduled unplayed runs count zero. Source chooses its board configuration after effort spot-checks; this project does not optimize measurement choice. Generic DeepSeek is not 1214."
+    }
+  ],
+  "normalization_evidence": {
+    "url": "https://www.kradle.ai/bench/models",
+    "definition": "Owner explicitly states all scores are out of 100; overall is a fixed weighted average of bounded dimension scores."
+  }
+}

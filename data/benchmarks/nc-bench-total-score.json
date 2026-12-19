@@ -1,0 +1,455 @@
+{
+  "schema_version": 1,
+  "id": "nc-bench-total-score",
+  "family_id": "nc-bench",
+  "name": "NC Bench (Novelcrafter) — Total score",
+  "version": "Models page retrieved 2026-12-19",
+  "description": "NC Bench by Novelcrafter evaluates models as writing assistants: creative writing quality, instruction/rule following, text editing without hallucination, utility (extraction/reformatting), language/translation, reasoning and tooling. Total is the published average of a model's evaluation results across all runs. Models may appear several times with different reasoning settings; each listed configuration is kept separately. Undated 'DeepSeek V4.1 Flash' (listed release Sep 10, 26) is omitted (not 1214).",
+  "category": "Writing / Creative assistance",
+  "homepage": "https://www.nc-bench.com/",
+  "status": "collected",
+  "metric": {
+    "name": "Total score",
+    "unit": "percentage_points",
+    "higher_is_better": true,
+    "min": 0,
+    "max": 100
+  },
+  "activity": {
+    "date": null,
+    "evidence_url": "https://www.nc-bench.com/models",
+    "kind": "unknown"
+  },
+  "sources": [
+    {
+      "id": "ncbench-models-page",
+      "url": "https://www.nc-bench.com/models",
+      "retrieved_at": "2026-12-19T21:16:38+00:00",
+      "license": "unknown; no terms of use or results licence found on nc-bench.com (Novelcrafter)",
+      "source_sha256": "2cbef7acbf4b98cd785a114ec5497961c03498e8216741b92e7dac7f0aaa12ea",
+      "retrieved_bytes": 608961,
+      "attribution": "Source: nc-bench.com (Novelcrafter NC Bench)"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "nc-bench-mistral-5-flash-reasoning-high",
+        "name": "Mistral 5 Flash (high)",
+        "provider": "Mistral",
+        "reasoning_effort": "high"
+      },
+      "source_model_name": "Mistral 5 Flash (Reasoning, High)",
+      "value": 96.5,
+      "source_id": "ncbench-models-page",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "NC Bench (Novelcrafter) scenario suite",
+        "split": "All scenarios; Total = average over evaluation runs across categories (creative writing, language, utility, reasoning, text editing, rule following, hallucination, tooling)",
+        "tool_access": "Tooling category uses programmatic interfaces; otherwise none",
+        "budget": "Reasoning setting as labelled per row"
+      },
+      "source_release_date_label": "Dec 17, 26",
+      "source_settings_label": "Reasoning, High"
+    },
+    {
+      "model": {
+        "id": "nc-bench-claude-opus-5-5-reasoning",
+        "name": "Claude Opus 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "undisclosed"
+      },
+      "source_model_name": "Claude Opus 5.5 (Reasoning)",
+      "value": 96.43,
+      "source_id": "ncbench-models-page",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "NC Bench (Novelcrafter) scenario suite",
+        "split": "All scenarios; Total = average over evaluation runs across categories (creative writing, language, utility, reasoning, text editing, rule following, hallucination, tooling)",
+        "tool_access": "Tooling category uses programmatic interfaces; otherwise none",
+        "budget": "Reasoning setting as labelled per row"
+      },
+      "source_release_date_label": "Sep 21, 26",
+      "source_settings_label": "Reasoning"
+    },
+    {
+      "model": {
+        "id": "nc-bench-gemini-4-neon-reasoning-medium",
+        "name": "Gemini 4 Neon (medium)",
+        "provider": "Google",
+        "reasoning_effort": "medium"
+      },
+      "source_model_name": "Gemini 4 Neon (Reasoning, Medium)",
+      "value": 96.39,
+      "source_id": "ncbench-models-page",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "NC Bench (Novelcrafter) scenario suite",
+        "split": "All scenarios; Total = average over evaluation runs across categories (creative writing, language, utility, reasoning, text editing, rule following, hallucination, tooling)",
+        "tool_access": "Tooling category uses programmatic interfaces; otherwise none",
+        "budget": "Reasoning setting as labelled per row"
+      },
+      "source_release_date_label": "Nov 18, 26",
+      "source_settings_label": "Reasoning, Medium"
+    },
+    {
+      "model": {
+        "id": "nc-bench-kimi-k3-1-pro-reasoning-max",
+        "name": "Kimi K3.1 Pro (max)",
+        "provider": "Kimi",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "Kimi K3.1 Pro (Reasoning, Max)",
+      "value": 96.26,
+      "source_id": "ncbench-models-page",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "NC Bench (Novelcrafter) scenario suite",
+        "split": "All scenarios; Total = average over evaluation runs across categories (creative writing, language, utility, reasoning, text editing, rule following, hallucination, tooling)",
+        "tool_access": "Tooling category uses programmatic interfaces; otherwise none",
+        "budget": "Reasoning setting as labelled per row"
+      },
+      "source_release_date_label": "Oct 23, 26",
+      "source_settings_label": "Reasoning, Max"
+    },
+    {
+      "model": {
+        "id": "nc-bench-gemini-4-carbon-reasoning-medium",
+        "name": "Gemini 4 Carbon (medium)",
+        "provider": "Google",
+        "reasoning_effort": "medium"
+      },
+      "source_model_name": "Gemini 4 Carbon (Reasoning, Medium)",
+      "value": 96.02,
+      "source_id": "ncbench-models-page",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "NC Bench (Novelcrafter) scenario suite",
+        "split": "All scenarios; Total = average over evaluation runs across categories (creative writing, language, utility, reasoning, text editing, rule following, hallucination, tooling)",
+        "tool_access": "Tooling category uses programmatic interfaces; otherwise none",
+        "budget": "Reasoning setting as labelled per row"
+      },
+      "source_release_date_label": "Nov 11, 26",
+      "source_settings_label": "Reasoning, Medium"
+    },
+    {
+      "model": {
+        "id": "nc-bench-gemini-3-8-flash-reasoning-medium",
+        "name": "Gemini 3.8 Flash (medium)",
+        "provider": "Google",
+        "reasoning_effort": "medium"
+      },
+      "source_model_name": "Gemini 3.8 Flash (Reasoning, Medium)",
+      "value": 95.72,
+      "source_id": "ncbench-models-page",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "NC Bench (Novelcrafter) scenario suite",
+        "split": "All scenarios; Total = average over evaluation runs across categories (creative writing, language, utility, reasoning, text editing, rule following, hallucination, tooling)",
+        "tool_access": "Tooling category uses programmatic interfaces; otherwise none",
+        "budget": "Reasoning setting as labelled per row"
+      },
+      "source_release_date_label": "Sep 2, 26",
+      "source_settings_label": "Reasoning, Medium"
+    },
+    {
+      "model": {
+        "id": "nc-bench-gemini-4-neon-reasoning-low",
+        "name": "Gemini 4 Neon (low)",
+        "provider": "Google",
+        "reasoning_effort": "low"
+      },
+      "source_model_name": "Gemini 4 Neon (Reasoning, Low)",
+      "value": 95.58,
+      "source_id": "ncbench-models-page",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "NC Bench (Novelcrafter) scenario suite",
+        "split": "All scenarios; Total = average over evaluation runs across categories (creative writing, language, utility, reasoning, text editing, rule following, hallucination, tooling)",
+        "tool_access": "Tooling category uses programmatic interfaces; otherwise none",
+        "budget": "Reasoning setting as labelled per row"
+      },
+      "source_release_date_label": "Nov 18, 26",
+      "source_settings_label": "Reasoning, Low"
+    },
+    {
+      "model": {
+        "id": "nc-bench-muse-wonder-reasoning-medium",
+        "name": "Muse Wonder (medium)",
+        "provider": "Meta",
+        "reasoning_effort": "medium"
+      },
+      "source_model_name": "Muse Wonder (Reasoning, Medium)",
+      "value": 95.47,
+      "source_id": "ncbench-models-page",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "NC Bench (Novelcrafter) scenario suite",
+        "split": "All scenarios; Total = average over evaluation runs across categories (creative writing, language, utility, reasoning, text editing, rule following, hallucination, tooling)",
+        "tool_access": "Tooling category uses programmatic interfaces; otherwise none",
+        "budget": "Reasoning setting as labelled per row"
+      },
+      "source_release_date_label": "Oct 12, 26",
+      "source_settings_label": "Reasoning, Medium"
+    },
+    {
+      "model": {
+        "id": "nc-bench-gemini-4-hydrogen-reasoning-medium",
+        "name": "Gemini 4 Hydrogen (medium)",
+        "provider": "Google",
+        "reasoning_effort": "medium"
+      },
+      "source_model_name": "Gemini 4 Hydrogen (Reasoning, Medium)",
+      "value": 95.06,
+      "source_id": "ncbench-models-page",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "NC Bench (Novelcrafter) scenario suite",
+        "split": "All scenarios; Total = average over evaluation runs across categories (creative writing, language, utility, reasoning, text editing, rule following, hallucination, tooling)",
+        "tool_access": "Tooling category uses programmatic interfaces; otherwise none",
+        "budget": "Reasoning setting as labelled per row"
+      },
+      "source_release_date_label": "Nov 12, 26",
+      "source_settings_label": "Reasoning, Medium"
+    },
+    {
+      "model": {
+        "id": "nc-bench-gpt-6-1-terra-reasoning-medium",
+        "name": "GPT-6.1 Terra (medium)",
+        "provider": "OpenAI",
+        "reasoning_effort": "medium"
+      },
+      "source_model_name": "GPT-6.1 Terra (Reasoning, Medium)",
+      "value": 95.05,
+      "source_id": "ncbench-models-page",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "NC Bench (Novelcrafter) scenario suite",
+        "split": "All scenarios; Total = average over evaluation runs across categories (creative writing, language, utility, reasoning, text editing, rule following, hallucination, tooling)",
+        "tool_access": "Tooling category uses programmatic interfaces; otherwise none",
+        "budget": "Reasoning setting as labelled per row"
+      },
+      "source_release_date_label": "Oct 26, 26",
+      "source_settings_label": "Reasoning, Medium"
+    },
+    {
+      "model": {
+        "id": "nc-bench-gpt-6-luna-reasoning-high",
+        "name": "GPT-6 Luna (high)",
+        "provider": "OpenAI",
+        "reasoning_effort": "high"
+      },
+      "source_model_name": "GPT-6 Luna (Reasoning, High)",
+      "value": 93.95,
+      "source_id": "ncbench-models-page",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "NC Bench (Novelcrafter) scenario suite",
+        "split": "All scenarios; Total = average over evaluation runs across categories (creative writing, language, utility, reasoning, text editing, rule following, hallucination, tooling)",
+        "tool_access": "Tooling category uses programmatic interfaces; otherwise none",
+        "budget": "Reasoning setting as labelled per row"
+      },
+      "source_release_date_label": "Sep 22, 26",
+      "source_settings_label": "Reasoning, High"
+    },
+    {
+      "model": {
+        "id": "nc-bench-gemini-4-hydrogen-reasoning-low",
+        "name": "Gemini 4 Hydrogen (low)",
+        "provider": "Google",
+        "reasoning_effort": "low"
+      },
+      "source_model_name": "Gemini 4 Hydrogen (Reasoning, Low)",
+      "value": 93.87,
+      "source_id": "ncbench-models-page",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "NC Bench (Novelcrafter) scenario suite",
+        "split": "All scenarios; Total = average over evaluation runs across categories (creative writing, language, utility, reasoning, text editing, rule following, hallucination, tooling)",
+        "tool_access": "Tooling category uses programmatic interfaces; otherwise none",
+        "budget": "Reasoning setting as labelled per row"
+      },
+      "source_release_date_label": "Nov 12, 26",
+      "source_settings_label": "Reasoning, Low"
+    },
+    {
+      "model": {
+        "id": "nc-bench-qwen-4-max-reasoning-high",
+        "name": "Qwen 4 Max (high)",
+        "provider": "Alibaba",
+        "reasoning_effort": "high"
+      },
+      "source_model_name": "Qwen 4 Max (Reasoning, High)",
+      "value": 93.86,
+      "source_id": "ncbench-models-page",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "NC Bench (Novelcrafter) scenario suite",
+        "split": "All scenarios; Total = average over evaluation runs across categories (creative writing, language, utility, reasoning, text editing, rule following, hallucination, tooling)",
+        "tool_access": "Tooling category uses programmatic interfaces; otherwise none",
+        "budget": "Reasoning setting as labelled per row"
+      },
+      "source_release_date_label": "Nov 16, 26",
+      "source_settings_label": "Reasoning, High"
+    },
+    {
+      "model": {
+        "id": "nc-bench-gemini-4-argon-reasoning-medium",
+        "name": "Gemini 4 Argon (medium)",
+        "provider": "Google",
+        "reasoning_effort": "medium"
+      },
+      "source_model_name": "Gemini 4 Argon (Reasoning, Medium)",
+      "value": 93.81,
+      "source_id": "ncbench-models-page",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "NC Bench (Novelcrafter) scenario suite",
+        "split": "All scenarios; Total = average over evaluation runs across categories (creative writing, language, utility, reasoning, text editing, rule following, hallucination, tooling)",
+        "tool_access": "Tooling category uses programmatic interfaces; otherwise none",
+        "budget": "Reasoning setting as labelled per row"
+      },
+      "source_release_date_label": "Oct 13, 26",
+      "source_settings_label": "Reasoning, Medium"
+    },
+    {
+      "model": {
+        "id": "nc-bench-claude-sonnet-5-5-reasoning",
+        "name": "Claude Sonnet 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "undisclosed"
+      },
+      "source_model_name": "Claude Sonnet 5.5 (Reasoning)",
+      "value": 92.77,
+      "source_id": "ncbench-models-page",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "NC Bench (Novelcrafter) scenario suite",
+        "split": "All scenarios; Total = average over evaluation runs across categories (creative writing, language, utility, reasoning, text editing, rule following, hallucination, tooling)",
+        "tool_access": "Tooling category uses programmatic interfaces; otherwise none",
+        "budget": "Reasoning setting as labelled per row"
+      },
+      "source_release_date_label": "Sep 28, 26",
+      "source_settings_label": "Reasoning"
+    },
+    {
+      "model": {
+        "id": "nc-bench-grok-4-7-reasoning-high",
+        "name": "Grok 4.7 (high)",
+        "provider": "SpaceXAI",
+        "reasoning_effort": "high"
+      },
+      "source_model_name": "Grok 4.7 (Reasoning, High)",
+      "value": 92.62,
+      "source_id": "ncbench-models-page",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "NC Bench (Novelcrafter) scenario suite",
+        "split": "All scenarios; Total = average over evaluation runs across categories (creative writing, language, utility, reasoning, text editing, rule following, hallucination, tooling)",
+        "tool_access": "Tooling category uses programmatic interfaces; otherwise none",
+        "budget": "Reasoning setting as labelled per row"
+      },
+      "source_release_date_label": "Sep 21, 26",
+      "source_settings_label": "Reasoning, High"
+    },
+    {
+      "model": {
+        "id": "nc-bench-gpt-6-luna-reasoning-medium",
+        "name": "GPT-6 Luna (medium)",
+        "provider": "OpenAI",
+        "reasoning_effort": "medium"
+      },
+      "source_model_name": "GPT-6 Luna (Reasoning, Medium)",
+      "value": 92.4,
+      "source_id": "ncbench-models-page",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "NC Bench (Novelcrafter) scenario suite",
+        "split": "All scenarios; Total = average over evaluation runs across categories (creative writing, language, utility, reasoning, text editing, rule following, hallucination, tooling)",
+        "tool_access": "Tooling category uses programmatic interfaces; otherwise none",
+        "budget": "Reasoning setting as labelled per row"
+      },
+      "source_release_date_label": "Sep 22, 26",
+      "source_settings_label": "Reasoning, Medium"
+    },
+    {
+      "model": {
+        "id": "nc-bench-claude-haiku-5-5-adaptive",
+        "name": "Claude Haiku 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "undisclosed"
+      },
+      "source_model_name": "Claude Haiku 5.5 (Adaptive)",
+      "value": 89.37,
+      "source_id": "ncbench-models-page",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "NC Bench (Novelcrafter) scenario suite",
+        "split": "All scenarios; Total = average over evaluation runs across categories (creative writing, language, utility, reasoning, text editing, rule following, hallucination, tooling)",
+        "tool_access": "Tooling category uses programmatic interfaces; otherwise none",
+        "budget": "Reasoning setting as labelled per row"
+      },
+      "source_release_date_label": "Oct 7, 26",
+      "source_settings_label": "Adaptive"
+    },
+    {
+      "model": {
+        "id": "nc-bench-claude-haiku-5-5-reasoning-low",
+        "name": "Claude Haiku 5.5 (low)",
+        "provider": "Anthropic",
+        "reasoning_effort": "low"
+      },
+      "source_model_name": "Claude Haiku 5.5 (Reasoning, Low)",
+      "value": 84.75,
+      "source_id": "ncbench-models-page",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "NC Bench (Novelcrafter) scenario suite",
+        "split": "All scenarios; Total = average over evaluation runs across categories (creative writing, language, utility, reasoning, text editing, rule following, hallucination, tooling)",
+        "tool_access": "Tooling category uses programmatic interfaces; otherwise none",
+        "budget": "Reasoning setting as labelled per row"
+      },
+      "source_release_date_label": "Oct 7, 26",
+      "source_settings_label": "Reasoning, Low"
+    },
+    {
+      "model": {
+        "id": "nc-bench-claude-haiku-5-5-reasoning-medium",
+        "name": "Claude Haiku 5.5 (medium)",
+        "provider": "Anthropic",
+        "reasoning_effort": "medium"
+      },
+      "source_model_name": "Claude Haiku 5.5 (Reasoning, Medium)",
+      "value": 84.17,
+      "source_id": "ncbench-models-page",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "NC Bench (Novelcrafter) scenario suite",
+        "split": "All scenarios; Total = average over evaluation runs across categories (creative writing, language, utility, reasoning, text editing, rule following, hallucination, tooling)",
+        "tool_access": "Tooling category uses programmatic interfaces; otherwise none",
+        "budget": "Reasoning setting as labelled per row"
+      },
+      "source_release_date_label": "Oct 7, 26",
+      "source_settings_label": "Reasoning, Medium"
+    },
+    {
+      "model": {
+        "id": "nc-bench-gpt-6-luna",
+        "name": "GPT-6 Luna",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "source_model_name": "GPT-6 Luna",
+      "value": 83.73,
+      "source_id": "ncbench-models-page",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "NC Bench (Novelcrafter) scenario suite",
+        "split": "All scenarios; Total = average over evaluation runs across categories (creative writing, language, utility, reasoning, text editing, rule following, hallucination, tooling)",
+        "tool_access": "Tooling category uses programmatic interfaces; otherwise none",
+        "budget": "Reasoning setting as labelled per row"
+      },
+      "source_release_date_label": "Sep 22, 26"
+    }
+  ]
+}

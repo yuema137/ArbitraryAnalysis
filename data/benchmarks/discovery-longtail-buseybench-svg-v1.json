@@ -1,0 +1,665 @@
+{
+  "schema_version": 1,
+  "id": "discovery-longtail-buseybench-svg-v1",
+  "family_id": "buseybench",
+  "name": "BuseyBench — SVG portrait",
+  "version": "svg-v1-no-web; busey-v2 complete nine-sample panel; December 19, 2026 snapshot",
+  "description": "Author-published one-prompt SVG portrait benchmark. All retained runs use the same no-web prompt and busey-v2 rubric with three judges taking three samples each. The native overall score weights likeness 50%, face coherence 20%, aesthetics 15%, and prompt adherence 15%. This measures subjective visual generation quality on one fixed portrait. All 19 available exact AA cohort releases are retained, including seven of the original eight default releases. DeepSeek 1214 is absent; older checkpoints are not substituted. Opus 5.5 and Sonnet 5.5 explicitly use high-effort recovery after maximum-effort attempts exhausted their allowance. Other retained runs do not explicitly disclose an effort tier. The Haiku run identifier contains medium but no explicit effort setting; it remains undisclosed. Source generation budgets and OpenRouter/direct routes are preserved. This remains one family across score dimensions and prompt variants.",
+  "category": "Visual generation and creative coding",
+  "homepage": "https://www.buseybench.com/",
+  "status": "collected",
+  "metric": {
+    "name": "Native overall AI judge score",
+    "unit": "points",
+    "higher_is_better": true,
+    "min": 0,
+    "max": 10
+  },
+  "activity": {
+    "date": "2026-12-11",
+    "kind": "Dated author run for GPT6.3Astra; retrieval date is not activity evidence",
+    "evidence_url": "https://www.buseybench.com/runs/run-gpt-6-3-astra-openrouter-1797028788883-ylkoq"
+  },
+  "sources": [
+    {
+      "id": "buseybench-svg-primary",
+      "url": "https://www.buseybench.com/",
+      "retrieved_at": "2026-12-19T08:20:26.928761+00:00",
+      "license": "unknown; published aggregate score metadata",
+      "source_sha256": "d542fc1e81391fb08ad9cb834189c3b150b657e2d3359a46520cb8c47e7c8160",
+      "methodology_url": "https://www.buseybench.com/methodology",
+      "snapshot_kind": "Minimal factual score/protocol extraction, with original response hashes and native run URLs",
+      "retrieved_bytes": 25051,
+      "attribution": "Source: buseybench.com"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "busey-svg-ef85e2be2cf7f70",
+        "name": "GPT-6.3 Astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 8.1,
+      "source_id": "buseybench-svg-primary",
+      "source_model_name": "GPT-6.3 Astra",
+      "source_model_url": "https://www.buseybench.com/runs/run-gpt-6-3-astra-openrouter-1797028788883-ylkoq",
+      "evaluation_date": "2026-12-11",
+      "protocol": {
+        "harness": "BuseyBench native single-generation portrait via OpenRouter",
+        "split": "One fixed svg-v1-no-web portrait task; same busey-v2 complete 9/9 panel",
+        "tool_access": "No web, external images, scripts, or remote assets allowed",
+        "budget": "Source-specific; effort undisclosed except Opus 5.5 high recovery"
+      },
+      "source_run_id": "run-gpt-6-3-astra-openrouter-1797028788883-ylkoq",
+      "source_response_sha256": "80f3390fbe6e7d4572b67fb7855901779024bd28d990e68bd875d81df4d4bccd",
+      "source_recovery_note": null,
+      "source_aggregate_measures": {
+        "busey_likeness": 7.6,
+        "face_coherence": 8.0,
+        "aesthetics": 8.7,
+        "prompt_adherence": 9.1,
+        "craft_score": 8.6,
+        "judge_agreement_percent": 91.0,
+        "sample_dispersion_sigma": 0.47
+      },
+      "source_cohort_id": "gpt-6-3-astra",
+      "source_model_slug": "gpt-6-3-astra"
+    },
+    {
+      "model": {
+        "id": "busey-svg-d489ef3bd34dd55",
+        "name": "MiniMax-M4",
+        "provider": "MiniMax",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 7.2,
+      "source_id": "buseybench-svg-primary",
+      "source_model_name": "MiniMax-M4",
+      "source_model_url": "https://www.buseybench.com/runs/run-minimax-m4-openrouter-1796329849435-xqm5o",
+      "evaluation_date": "2026-12-03",
+      "protocol": {
+        "harness": "BuseyBench native single-generation portrait via OpenRouter",
+        "split": "One fixed svg-v1-no-web portrait task; busey-v2 complete nine-sample panel",
+        "tool_access": "No web, external images, scripts or remote assets allowed",
+        "budget": "Source-specific; no equalized generation budget. Explicit effort is retained when stated."
+      },
+      "source_run_id": "run-minimax-m4-openrouter-1796329849435-xqm5o",
+      "source_response_sha256": "c72cba05e4558148c73978c42b50a46a0658e44b63c10502f297bb85c27d993b",
+      "source_recovery_note": null,
+      "source_aggregate_measures": {
+        "busey_likeness": 6.4,
+        "face_coherence": 7.3,
+        "aesthetics": 7.9,
+        "prompt_adherence": 9.1,
+        "craft_score": 8.0,
+        "judge_agreement_percent": 89.0,
+        "sample_dispersion_sigma": 0.77
+      },
+      "source_cohort_id": "minimax-m4",
+      "source_model_slug": "minimax-m4"
+    },
+    {
+      "model": {
+        "id": "busey-svg-3d0027795279743",
+        "name": "Amazon Ergo",
+        "provider": "Amazon",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 5.7,
+      "source_id": "buseybench-svg-primary",
+      "source_model_name": "Amazon Ergo",
+      "source_model_url": "https://www.buseybench.com/runs/run-amazon-ergo-openrouter-1796306434198-ptarj",
+      "evaluation_date": "2026-12-03",
+      "protocol": {
+        "harness": "BuseyBench native single-generation portrait via OpenRouter",
+        "split": "One fixed svg-v1-no-web portrait task; busey-v2 complete nine-sample panel",
+        "tool_access": "No web, external images, scripts or remote assets allowed",
+        "budget": "Source-specific; no equalized generation budget. Explicit effort is retained when stated."
+      },
+      "source_run_id": "run-amazon-ergo-openrouter-1796306434198-ptarj",
+      "source_response_sha256": "e7b2bf19111b20be9947e3fc2921d3a52035bece6f1eb1e43a1d847b1ac0e8b7",
+      "source_recovery_note": null,
+      "source_aggregate_measures": {
+        "busey_likeness": 4.2,
+        "face_coherence": 6.5,
+        "aesthetics": 7.4,
+        "prompt_adherence": 7.9,
+        "craft_score": 7.2,
+        "judge_agreement_percent": 91.0,
+        "sample_dispersion_sigma": 0.54
+      },
+      "source_cohort_id": "amazon-ergo",
+      "source_model_slug": "amazon-ergo"
+    },
+    {
+      "model": {
+        "id": "busey-svg-3ee89a953c4a254",
+        "name": "GLM 5.4",
+        "provider": "Z.ai",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 6.3,
+      "source_id": "buseybench-svg-primary",
+      "source_model_name": "GLM 5.4",
+      "source_model_url": "https://www.buseybench.com/runs/run-glm-5-4-openrouter-1796306429878-2o8dg",
+      "evaluation_date": "2026-12-03",
+      "protocol": {
+        "harness": "BuseyBench native single-generation portrait via OpenRouter",
+        "split": "One fixed svg-v1-no-web portrait task; same busey-v2 complete 9/9 panel",
+        "tool_access": "No web, external images, scripts, or remote assets allowed",
+        "budget": "Source-specific; effort undisclosed except Opus 5.5 high recovery"
+      },
+      "source_run_id": "run-glm-5-4-openrouter-1796306429878-2o8dg",
+      "source_response_sha256": "944015b8ddeb33098b90a7e1bed08ad564eacda8f3301af8a3a5ad163f33992e",
+      "source_recovery_note": null,
+      "source_aggregate_measures": {
+        "busey_likeness": 5.2,
+        "face_coherence": 7.0,
+        "aesthetics": 6.8,
+        "prompt_adherence": 8.6,
+        "craft_score": 7.4,
+        "judge_agreement_percent": 89.0,
+        "sample_dispersion_sigma": 0.59
+      },
+      "source_cohort_id": "glm-5-4",
+      "source_model_slug": "glm-5-4"
+    },
+    {
+      "model": {
+        "id": "busey-svg-3aba2934a352e43",
+        "name": "Gemini 4 Neon",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 7.1,
+      "source_id": "buseybench-svg-primary",
+      "source_model_name": "Gemini 4 Neon",
+      "source_model_url": "https://www.buseybench.com/runs/run-gemini-4-neon-openrouter-1795038254326-ulemo",
+      "evaluation_date": "2026-11-18",
+      "protocol": {
+        "harness": "BuseyBench native single-generation portrait via OpenRouter",
+        "split": "One fixed svg-v1-no-web portrait task; same busey-v2 complete 9/9 panel",
+        "tool_access": "No web, external images, scripts, or remote assets allowed",
+        "budget": "Source-specific; effort undisclosed except Opus 5.5 high recovery"
+      },
+      "source_run_id": "run-gemini-4-neon-openrouter-1795038254326-ulemo",
+      "source_response_sha256": "5fc7ebda93d2701ffbf2de91e808d2dc048951d3fa730363e5c8adb045bef434",
+      "source_recovery_note": null,
+      "source_aggregate_measures": {
+        "busey_likeness": 6.3,
+        "face_coherence": 6.6,
+        "aesthetics": 8.1,
+        "prompt_adherence": 9.2,
+        "craft_score": 7.8,
+        "judge_agreement_percent": 85.0,
+        "sample_dispersion_sigma": 0.74
+      },
+      "source_cohort_id": "gemini-4-neon",
+      "source_model_slug": "gemini-4-neon"
+    },
+    {
+      "model": {
+        "id": "busey-svg-2aef6af860ae739",
+        "name": "GPT-6.2 Sol",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 6.9,
+      "source_id": "buseybench-svg-primary",
+      "source_model_name": "GPT-6.2 Sol",
+      "source_model_url": "https://www.buseybench.com/runs/run-gpt-6-2-sol-openrouter-1794944837949-i6npp",
+      "evaluation_date": "2026-11-17",
+      "protocol": {
+        "harness": "BuseyBench native single-generation portrait via OpenRouter",
+        "split": "One fixed svg-v1-no-web portrait task; same busey-v2 complete 9/9 panel",
+        "tool_access": "No web, external images, scripts, or remote assets allowed",
+        "budget": "Source-specific; effort undisclosed except Opus 5.5 high recovery"
+      },
+      "source_run_id": "run-gpt-6-2-sol-openrouter-1794944837949-i6npp",
+      "source_response_sha256": "5dcb62cb860c2a804aa755e3d62214d16e27e94e884be39d5fbdcea119f2a615",
+      "source_recovery_note": null,
+      "source_aggregate_measures": {
+        "busey_likeness": 5.5,
+        "face_coherence": 7.8,
+        "aesthetics": 8.1,
+        "prompt_adherence": 8.9,
+        "craft_score": 8.2,
+        "judge_agreement_percent": 84.0,
+        "sample_dispersion_sigma": 0.79
+      },
+      "source_cohort_id": "gpt-6-2-sol",
+      "source_model_slug": "gpt-6-2-sol"
+    },
+    {
+      "model": {
+        "id": "busey-svg-8bfa1492416f55b",
+        "name": "Qwen4 Max",
+        "provider": "Alibaba",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 6.5,
+      "source_id": "buseybench-svg-primary",
+      "source_model_name": "Qwen4 Max",
+      "source_model_url": "https://www.buseybench.com/runs/run-qwen4-max-openrouter-1794924029837-l116k",
+      "evaluation_date": "2026-11-17",
+      "protocol": {
+        "harness": "BuseyBench native single-generation portrait via OpenRouter",
+        "split": "One fixed svg-v1-no-web portrait task; busey-v2 complete nine-sample panel",
+        "tool_access": "No web, external images, scripts or remote assets allowed",
+        "budget": "Source-specific; no equalized generation budget. Explicit effort is retained when stated."
+      },
+      "source_run_id": "run-qwen4-max-openrouter-1794924029837-l116k",
+      "source_response_sha256": "a1cee921ddd4373e73b6ec94a0eba7bed6dd673a322c26f6b210412363c0458b",
+      "source_recovery_note": null,
+      "source_aggregate_measures": {
+        "busey_likeness": 5.9,
+        "face_coherence": 6.4,
+        "aesthetics": 7.1,
+        "prompt_adherence": 8.4,
+        "craft_score": 7.2,
+        "judge_agreement_percent": 92.0,
+        "sample_dispersion_sigma": 0.53
+      },
+      "source_cohort_id": "qwen4-max",
+      "source_model_slug": "qwen4-max"
+    },
+    {
+      "model": {
+        "id": "busey-svg-42c1e7f514bcf15",
+        "name": "Gemini 4 Hydrogen",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 6.9,
+      "source_id": "buseybench-svg-primary",
+      "source_model_name": "Gemini 4 Hydrogen",
+      "source_model_url": "https://www.buseybench.com/runs/run-gemini-4-hydrogen-openrouter-1794507102629-vfqfz",
+      "evaluation_date": "2026-11-12",
+      "protocol": {
+        "harness": "BuseyBench native single-generation portrait via OpenRouter",
+        "split": "One fixed svg-v1-no-web portrait task; busey-v2 complete nine-sample panel",
+        "tool_access": "No web, external images, scripts or remote assets allowed",
+        "budget": "Source-specific; no equalized generation budget. Explicit effort is retained when stated."
+      },
+      "source_run_id": "run-gemini-4-hydrogen-openrouter-1794507102629-vfqfz",
+      "source_response_sha256": "8b23122c7a75bfdc3282b2febd45b93ec3970182b3619527149ba8a8491102f8",
+      "source_recovery_note": null,
+      "source_aggregate_measures": {
+        "busey_likeness": 6.0,
+        "face_coherence": 7.2,
+        "aesthetics": 7.6,
+        "prompt_adherence": 8.5,
+        "craft_score": 7.7,
+        "judge_agreement_percent": 95.0,
+        "sample_dispersion_sigma": 0.45
+      },
+      "source_cohort_id": "gemini-4-hydrogen",
+      "source_model_slug": "gemini-4-hydrogen"
+    },
+    {
+      "model": {
+        "id": "busey-svg-4c057aac348c4e6",
+        "name": "Claude Fable 5.2",
+        "provider": "Anthropic",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 7.2,
+      "source_id": "buseybench-svg-primary",
+      "source_model_name": "Claude Fable 5.2",
+      "source_model_url": "https://www.buseybench.com/runs/run-claude-fable-5-2-openrouter-1794256206999-rab1t",
+      "evaluation_date": "2026-11-09",
+      "protocol": {
+        "harness": "BuseyBench native single-generation portrait via OpenRouter",
+        "split": "One fixed svg-v1-no-web portrait task; same busey-v2 complete 9/9 panel",
+        "tool_access": "No web, external images, scripts, or remote assets allowed",
+        "budget": "Source-specific; effort undisclosed except Opus 5.5 high recovery"
+      },
+      "source_run_id": "run-claude-fable-5-2-openrouter-1794256206999-rab1t",
+      "source_response_sha256": "52c57492963186f1347ec6d37b905a315c3d912823cddb4a3f6d7ec667232549",
+      "source_recovery_note": null,
+      "source_aggregate_measures": {
+        "busey_likeness": 6.4,
+        "face_coherence": 7.3,
+        "aesthetics": 7.9,
+        "prompt_adherence": 9.0,
+        "craft_score": 8.0,
+        "judge_agreement_percent": 82.0,
+        "sample_dispersion_sigma": 1.09
+      },
+      "source_cohort_id": "claude-fable-5-2",
+      "source_model_slug": "claude-fable-5-2"
+    },
+    {
+      "model": {
+        "id": "busey-svg-01e9181d5216b7e",
+        "name": "Inkling 2 Small",
+        "provider": "Thinking Machines",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 4.9,
+      "source_id": "buseybench-svg-primary",
+      "source_model_name": "Inkling 2 Small",
+      "source_model_url": "https://www.buseybench.com/runs/run-inkling-2-small-openrouter-1794578430208-j3wmd",
+      "evaluation_date": "2026-11-13",
+      "protocol": {
+        "harness": "BuseyBench native single-generation portrait via OpenRouter",
+        "split": "One fixed svg-v1-no-web portrait task; busey-v2 complete nine-sample panel",
+        "tool_access": "No web, external images, scripts or remote assets allowed",
+        "budget": "Source-specific; no equalized generation budget. Explicit effort is retained when stated."
+      },
+      "source_run_id": "run-inkling-2-small-openrouter-1794578430208-j3wmd",
+      "source_response_sha256": "88d9f43193f218f083fa2efb7fe689b20c26e521f7668ab6d091b5014edcf2f3",
+      "source_recovery_note": null,
+      "source_aggregate_measures": {
+        "busey_likeness": 3.3,
+        "face_coherence": 5.6,
+        "aesthetics": 6.6,
+        "prompt_adherence": 7.4,
+        "craft_score": 6.4,
+        "judge_agreement_percent": 90.0,
+        "sample_dispersion_sigma": 0.51
+      },
+      "source_cohort_id": "inkling-2-small",
+      "source_model_slug": "inkling-2-small"
+    },
+    {
+      "model": {
+        "id": "busey-svg-9749277c44be9b7",
+        "name": "Gemini 4 Carbon",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 7.9,
+      "source_id": "buseybench-svg-primary",
+      "source_model_name": "Gemini 4 Carbon",
+      "source_model_url": "https://www.buseybench.com/runs/run-gemini-4-carbon-openrouter-1794405638131-hj18r",
+      "evaluation_date": "2026-11-11",
+      "protocol": {
+        "harness": "BuseyBench native single-generation portrait via OpenRouter",
+        "split": "One fixed svg-v1-no-web portrait task; same busey-v2 complete 9/9 panel",
+        "tool_access": "No web, external images, scripts, or remote assets allowed",
+        "budget": "Source-specific; effort undisclosed except Opus 5.5 high recovery"
+      },
+      "source_run_id": "run-gemini-4-carbon-openrouter-1794405638131-hj18r",
+      "source_response_sha256": "ac1f076a53b8a8bd6b51f04b095f805b4c45ec9b874296b3a5773c8d102849a7",
+      "source_recovery_note": null,
+      "source_aggregate_measures": {
+        "busey_likeness": 7.3,
+        "face_coherence": 7.9,
+        "aesthetics": 8.4,
+        "prompt_adherence": 9.2,
+        "craft_score": 8.4,
+        "judge_agreement_percent": 86.0,
+        "sample_dispersion_sigma": 0.76
+      },
+      "source_cohort_id": "gemini-4-carbon",
+      "source_model_slug": "gemini-4-carbon"
+    },
+    {
+      "model": {
+        "id": "busey-svg-96a1568c9d592c1",
+        "name": "GPT-6.1 Terra",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 7.3,
+      "source_id": "buseybench-svg-primary",
+      "source_model_name": "GPT-6.1 Terra",
+      "source_model_url": "https://www.buseybench.com/runs/run-gpt-6-1-terra-openrouter-1793038756115-rtj9g",
+      "evaluation_date": "2026-10-26",
+      "protocol": {
+        "harness": "BuseyBench native single-generation portrait via OpenRouter",
+        "split": "One fixed svg-v1-no-web portrait task; busey-v2 complete nine-sample panel",
+        "tool_access": "No web, external images, scripts or remote assets allowed",
+        "budget": "Source-specific; no equalized generation budget. Explicit effort is retained when stated."
+      },
+      "source_run_id": "run-gpt-6-1-terra-openrouter-1793038756115-rtj9g",
+      "source_response_sha256": "18ddf38ae964dfb45abb7d21b68bd9733d5d9b245356c96c0c8d2c337fc8d1d7",
+      "source_recovery_note": null,
+      "source_aggregate_measures": {
+        "busey_likeness": 6.4,
+        "face_coherence": 7.4,
+        "aesthetics": 8.3,
+        "prompt_adherence": 9.1,
+        "craft_score": 8.2,
+        "judge_agreement_percent": 87.0,
+        "sample_dispersion_sigma": 0.64
+      },
+      "source_cohort_id": "gpt-6-1-terra",
+      "source_model_slug": "gpt-6-1-terra"
+    },
+    {
+      "model": {
+        "id": "busey-svg-0a398ccea739bc9",
+        "name": "Kimi K3.1 Pro",
+        "provider": "Moonshot AI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 6.9,
+      "source_id": "buseybench-svg-primary",
+      "source_model_name": "Kimi K3.1 Pro",
+      "source_model_url": "https://www.buseybench.com/runs/run-kimi-k3-1-pro-openrouter-1792789742884-pzl07",
+      "evaluation_date": "2026-10-23",
+      "protocol": {
+        "harness": "BuseyBench native single-generation portrait via OpenRouter",
+        "split": "One fixed svg-v1-no-web portrait task; same busey-v2 complete 9/9 panel",
+        "tool_access": "No web, external images, scripts, or remote assets allowed",
+        "budget": "Source-specific; effort undisclosed except Opus 5.5 high recovery"
+      },
+      "source_run_id": "run-kimi-k3-1-pro-openrouter-1792789742884-pzl07",
+      "source_response_sha256": "62ed54a8e400fef32a5f8d38b74ed0bdbbbb0d848c4fafff4e2c8fe0e01e52b7",
+      "source_recovery_note": null,
+      "source_aggregate_measures": {
+        "busey_likeness": 6.0,
+        "face_coherence": 7.2,
+        "aesthetics": 8.0,
+        "prompt_adherence": 8.6,
+        "craft_score": 7.8,
+        "judge_agreement_percent": 98.0,
+        "sample_dispersion_sigma": 0.31
+      },
+      "source_cohort_id": "kimi-k3-1-pro",
+      "source_model_slug": "kimi-k3-1-pro"
+    },
+    {
+      "model": {
+        "id": "busey-svg-a72e86e4f9382b0",
+        "name": "Nemotron 3.5 Super VL",
+        "provider": "NVIDIA",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 4.5,
+      "source_id": "buseybench-svg-primary",
+      "source_model_name": "Nemotron 3.5 Super VL",
+      "source_model_url": "https://www.buseybench.com/runs/run-nvidia-nemotron-3-5-super-vl-direct-1792093808067-ie85t",
+      "evaluation_date": "2026-10-15",
+      "protocol": {
+        "harness": "BuseyBench native single-generation portrait via Direct",
+        "split": "One fixed svg-v1-no-web portrait task; busey-v2 complete nine-sample panel",
+        "tool_access": "No web, external images, scripts or remote assets allowed",
+        "budget": "Source-specific; no equalized generation budget. Explicit effort is retained when stated."
+      },
+      "source_run_id": "run-nvidia-nemotron-3-5-super-vl-direct-1792093808067-ie85t",
+      "source_response_sha256": "5ed303fcb597a7bd53fd7dd4114fc099a6afe354b5c24f7d530a40e2388b619f",
+      "source_recovery_note": null,
+      "source_aggregate_measures": {
+        "busey_likeness": 3.4,
+        "face_coherence": 5.1,
+        "aesthetics": 4.9,
+        "prompt_adherence": 6.8,
+        "craft_score": 5.5,
+        "judge_agreement_percent": 88.0,
+        "sample_dispersion_sigma": 0.64
+      },
+      "source_cohort_id": "nemotron-3-5-super-vl",
+      "source_model_slug": "nvidia-nemotron-3-5-super-vl"
+    },
+    {
+      "model": {
+        "id": "busey-svg-262f7b38f875598",
+        "name": "Muse Wonder",
+        "provider": "Meta",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 6.6,
+      "source_id": "buseybench-svg-primary",
+      "source_model_name": "Muse Wonder",
+      "source_model_url": "https://www.buseybench.com/runs/run-muse-wonder-openrouter-1791829730587-we9z0",
+      "evaluation_date": "2026-10-12",
+      "protocol": {
+        "harness": "BuseyBench native single-generation portrait via OpenRouter",
+        "split": "One fixed svg-v1-no-web portrait task; busey-v2 complete nine-sample panel",
+        "tool_access": "No web, external images, scripts or remote assets allowed",
+        "budget": "Source-specific; no equalized generation budget. Explicit effort is retained when stated."
+      },
+      "source_run_id": "run-muse-wonder-openrouter-1791829730587-we9z0",
+      "source_response_sha256": "7461e8ce6150dade1069b122119ff1c883e546d5e8072da37eeac2b5d68c7b71",
+      "source_recovery_note": null,
+      "source_aggregate_measures": {
+        "busey_likeness": 5.9,
+        "face_coherence": 6.3,
+        "aesthetics": 7.5,
+        "prompt_adherence": 8.6,
+        "craft_score": 7.3,
+        "judge_agreement_percent": 95.0,
+        "sample_dispersion_sigma": 0.29
+      },
+      "source_cohort_id": "muse-wonder",
+      "source_model_slug": "muse-wonder"
+    },
+    {
+      "model": {
+        "id": "busey-svg-f2bbc4baacfe926",
+        "name": "Claude Haiku 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 4.6,
+      "source_id": "buseybench-svg-primary",
+      "source_model_name": "Claude Haiku 5.5",
+      "source_model_url": "https://www.buseybench.com/runs/run-claude-haiku-5-5-openrouter-medium-1791502216247",
+      "evaluation_date": "2026-10-08",
+      "protocol": {
+        "harness": "BuseyBench native single-generation portrait via OpenRouter",
+        "split": "One fixed svg-v1-no-web portrait task; busey-v2 complete nine-sample panel",
+        "tool_access": "No web, external images, scripts or remote assets allowed",
+        "budget": "Source-specific; no equalized generation budget. Explicit effort is retained when stated."
+      },
+      "source_run_id": "run-claude-haiku-5-5-openrouter-medium-1791502216247",
+      "source_response_sha256": "64736db546c0ac3f447392bdf0ea8610582f064a28f9135aefc7fb588cd18753",
+      "source_recovery_note": null,
+      "source_aggregate_measures": {
+        "busey_likeness": 2.8,
+        "face_coherence": 6.2,
+        "aesthetics": 5.6,
+        "prompt_adherence": 7.2,
+        "craft_score": 6.3,
+        "judge_agreement_percent": 87.0,
+        "sample_dispersion_sigma": 0.65
+      },
+      "source_cohort_id": "claude-haiku-5-5",
+      "source_model_slug": "claude-haiku-5-5"
+    },
+    {
+      "model": {
+        "id": "busey-svg-89ac3836751aeee",
+        "name": "Claude Sonnet 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "high"
+      },
+      "value": 6.5,
+      "source_id": "buseybench-svg-primary",
+      "source_model_name": "Claude Sonnet 5.5",
+      "source_model_url": "https://www.buseybench.com/runs/run-claude-sonnet-5-5-high-recovery-20260928",
+      "evaluation_date": "2026-09-28",
+      "protocol": {
+        "harness": "BuseyBench native single-generation portrait via OpenRouter",
+        "split": "One fixed svg-v1-no-web portrait task; busey-v2 complete nine-sample panel",
+        "tool_access": "No web, external images, scripts or remote assets allowed",
+        "budget": "Source-specific; no equalized generation budget. Explicit effort is retained when stated."
+      },
+      "source_run_id": "run-claude-sonnet-5-5-high-recovery-20260928",
+      "source_response_sha256": "62ec33c385128c0ac80d4d91c42fab26a46a3064046763b1aa8522f3feaac259",
+      "source_recovery_note": "Reasoning effort: high. Recovery attempt after two maximum-effort attempts exhausted their token allowance without producing an answer.",
+      "source_aggregate_measures": {
+        "busey_likeness": 5.6,
+        "face_coherence": 6.4,
+        "aesthetics": 7.8,
+        "prompt_adherence": 8.7,
+        "craft_score": 7.5,
+        "judge_agreement_percent": 81.0,
+        "sample_dispersion_sigma": 0.87
+      },
+      "source_cohort_id": "claude-sonnet-5-5",
+      "source_model_slug": "claude-sonnet-5-5"
+    },
+    {
+      "model": {
+        "id": "busey-svg-0956f6938ae4a07",
+        "name": "Claude Opus 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "high"
+      },
+      "value": 6.8,
+      "source_id": "buseybench-svg-primary",
+      "source_model_name": "Claude Opus 5.5",
+      "source_model_url": "https://www.buseybench.com/runs/run-claude-opus-5-5-high-recovery-20260922",
+      "evaluation_date": "2026-09-22",
+      "protocol": {
+        "harness": "BuseyBench native single-generation portrait via OpenRouter",
+        "split": "One fixed svg-v1-no-web portrait task; same busey-v2 complete 9/9 panel",
+        "tool_access": "No web, external images, scripts, or remote assets allowed",
+        "budget": "Source-specific; effort undisclosed except Opus 5.5 high recovery"
+      },
+      "source_run_id": "run-claude-opus-5-5-high-recovery-20260922",
+      "source_response_sha256": "d6a304b747d778980fbf3b042ccfbf13bf437b779f120ef67ca9478b194c2ea5",
+      "source_recovery_note": "Published high-effort recovery after maximum-effort token exhaustion",
+      "source_aggregate_measures": {
+        "busey_likeness": 5.9,
+        "face_coherence": 7.1,
+        "aesthetics": 7.8,
+        "prompt_adherence": 8.6,
+        "craft_score": 7.8,
+        "judge_agreement_percent": 93.0,
+        "sample_dispersion_sigma": 0.38
+      },
+      "source_cohort_id": "claude-opus-5-5",
+      "source_model_slug": "claude-opus-5-5"
+    },
+    {
+      "model": {
+        "id": "busey-svg-fbd77eafa79c2e6",
+        "name": "Grok 4.7",
+        "provider": "xAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 4.6,
+      "source_id": "buseybench-svg-primary",
+      "source_model_name": "Grok 4.7",
+      "source_model_url": "https://www.buseybench.com/runs/run-grok-4-7-openrouter-1790043651409-97al8",
+      "evaluation_date": "2026-09-22",
+      "protocol": {
+        "harness": "BuseyBench native single-generation portrait via OpenRouter",
+        "split": "One fixed svg-v1-no-web portrait task; same busey-v2 complete 9/9 panel",
+        "tool_access": "No web, external images, scripts, or remote assets allowed",
+        "budget": "Source-specific; effort undisclosed except Opus 5.5 high recovery"
+      },
+      "source_run_id": "run-grok-4-7-openrouter-1790043651409-97al8",
+      "source_response_sha256": "02890dcd441dda954187a15c98a46a75bbcecb654722fdda8259b5a0c1e7df0e",
+      "source_recovery_note": null,
+      "source_aggregate_measures": {
+        "busey_likeness": 3.4,
+        "face_coherence": 5.4,
+        "aesthetics": 5.6,
+        "prompt_adherence": 6.3,
+        "craft_score": 5.7,
+        "judge_agreement_percent": 74.0,
+        "sample_dispersion_sigma": 1.28
+      },
+      "source_cohort_id": "grok-4-7",
+      "source_model_slug": "grok-4-7"
+    }
+  ]
+}

@@ -1,0 +1,204 @@
+{
+  "schema_version": 1,
+  "id": "frontiercutbench-v1-0-macro9-full225",
+  "family_id": "frontiercutbench",
+  "name": "FrontierCutBench v1.0 — macro score over 9 task families",
+  "version": "v1.0.0; results/leaderboard_13x225.csv",
+  "description": "FrontierCutBench benchmarks autonomous agents on professional video editing and creation (event extraction, matting, restoration, motion replication, interview fine cut, music-beat editing, multi-cam directing, long-form summary, document-to-video). Value: macro_9, the mean of the nine task-family scores, with refusals/timeouts/missing deliverables scored 0 in the full-225 denominator (the leaderboard rank order). Task-weighted score retained. Harness and effort per system from docs/en/models.md.",
+  "category": "Agents / video editing",
+  "homepage": "https://lab.einsia.ai/frontiercutbench/",
+  "status": "collected",
+  "metric": {
+    "name": "macro_9 (mean of nine task-family scores)",
+    "unit": "points",
+    "higher_is_better": true,
+    "min": 0,
+    "max": 100
+  },
+  "activity": {
+    "date": null,
+    "evidence_url": null,
+    "kind": "unknown"
+  },
+  "sources": [
+    {
+      "id": "frontiercutbench-leaderboard-csv",
+      "url": "https://raw.githubusercontent.com/Einsia/FrontierCutBench/main/results/leaderboard_13x225.csv",
+      "retrieved_at": "2026-12-19T21:06:52Z",
+      "license": "Apache-2.0 (repository Einsia/FrontierCutBench; paper arXiv:2612.29424 is CC BY 4.0)",
+      "source_sha256": "e754ce684899f6db2fd60cd913e921ceb7e38f99bb5bbd15a0297237abfd7a06",
+      "retrieved_bytes": 1978,
+      "attribution": "Source: FrontierCutBench (Einsia Navers Lab; arXiv:2612.29424), github.com/Einsia/FrontierCutBench (Apache-2.0)"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "gpt-6-3-astra",
+        "name": "GPT-6.3 Astra (max)",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "GPT-6.3-astra",
+      "value": 56.79,
+      "source_id": "frontiercutbench-leaderboard-csv",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Codex",
+        "split": "FrontierCutBench v1.0.0, all 225 tasks across 9 video-editing task families (full-225 denominator)",
+        "tool_access": "Harbor Ubuntu 24.04 container (4 vCPU, 16 GB RAM) for CLI agents; native apps for commercial systems",
+        "budget": "Effort max; 4 h timeout per task"
+      },
+      "reported_weighted_225": 57.25,
+      "reported_delivered_ok_tasks": 225,
+      "source_category": "cli_agent"
+    },
+    {
+      "model": {
+        "id": "gemini-4-neon",
+        "name": "Gemini 4 Neon (xhigh)",
+        "provider": "Google",
+        "reasoning_effort": "xhigh"
+      },
+      "source_model_name": "Gemini 4 Neon",
+      "value": 55.87,
+      "source_id": "frontiercutbench-leaderboard-csv",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Antigravity 1.5.27",
+        "split": "FrontierCutBench v1.0.0, all 225 tasks across 9 video-editing task families (full-225 denominator)",
+        "tool_access": "Harbor Ubuntu 24.04 container (4 vCPU, 16 GB RAM) for CLI agents; native apps for commercial systems",
+        "budget": "Effort xhigh; 4 h timeout per task"
+      },
+      "reported_weighted_225": 56.23,
+      "reported_delivered_ok_tasks": 213,
+      "source_category": "cli_agent"
+    },
+    {
+      "model": {
+        "id": "frontiercutbench-v1-gpt-6-2-astra-max",
+        "name": "GPT-6.2 Astra (max)",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "GPT-6.2-astra",
+      "value": 48.41,
+      "source_id": "frontiercutbench-leaderboard-csv",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Codex",
+        "split": "FrontierCutBench v1.0.0, all 225 tasks across 9 video-editing task families (full-225 denominator)",
+        "tool_access": "Harbor Ubuntu 24.04 container (4 vCPU, 16 GB RAM) for CLI agents; native apps for commercial systems",
+        "budget": "Effort max; 4 h timeout per task"
+      },
+      "reported_weighted_225": 47.46,
+      "reported_delivered_ok_tasks": 225,
+      "source_category": "cli_agent"
+    },
+    {
+      "model": {
+        "id": "frontiercutbench-v1-claude-opus-5-5-high",
+        "name": "Claude Opus 5.5 (high)",
+        "provider": "Anthropic",
+        "reasoning_effort": "high"
+      },
+      "source_model_name": "Claude Opus 5.5",
+      "value": 47.14,
+      "source_id": "frontiercutbench-leaderboard-csv",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Claude Code 2.1.346 (1M context, 1h cache)",
+        "split": "FrontierCutBench v1.0.0, all 225 tasks across 9 video-editing task families (full-225 denominator)",
+        "tool_access": "Harbor Ubuntu 24.04 container (4 vCPU, 16 GB RAM) for CLI agents; native apps for commercial systems",
+        "budget": "Effort high; 4 h timeout per task"
+      },
+      "reported_weighted_225": 46.49,
+      "reported_delivered_ok_tasks": 221,
+      "source_category": "cli_agent"
+    },
+    {
+      "model": {
+        "id": "gpt-6-2-sol",
+        "name": "GPT-6.2 Sol (max)",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "GPT-6.2-sol",
+      "value": 46.92,
+      "source_id": "frontiercutbench-leaderboard-csv",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Codex",
+        "split": "FrontierCutBench v1.0.0, all 225 tasks across 9 video-editing task families (full-225 denominator)",
+        "tool_access": "Harbor Ubuntu 24.04 container (4 vCPU, 16 GB RAM) for CLI agents; native apps for commercial systems",
+        "budget": "Effort max; 4 h timeout per task"
+      },
+      "reported_weighted_225": 45.57,
+      "reported_delivered_ok_tasks": 225,
+      "source_category": "cli_agent"
+    },
+    {
+      "model": {
+        "id": "glm-5-4",
+        "name": "GLM-5.4 (max)",
+        "provider": "Z.ai",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "GLM-5.4",
+      "value": 40.49,
+      "source_id": "frontiercutbench-leaderboard-csv",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "ZCode",
+        "split": "FrontierCutBench v1.0.0, all 225 tasks across 9 video-editing task families (full-225 denominator)",
+        "tool_access": "Harbor Ubuntu 24.04 container (4 vCPU, 16 GB RAM) for CLI agents; native apps for commercial systems",
+        "budget": "Effort max; 4 h timeout per task"
+      },
+      "reported_weighted_225": 39.49,
+      "reported_delivered_ok_tasks": 225,
+      "source_category": "cli_agent"
+    },
+    {
+      "model": {
+        "id": "frontiercutbench-v1-kimi-k3-1-pro-max",
+        "name": "Kimi K3.1 Pro (max)",
+        "provider": "Kimi",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "Kimi-K3.1-Pro",
+      "value": 40.45,
+      "source_id": "frontiercutbench-leaderboard-csv",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Kimi CLI",
+        "split": "FrontierCutBench v1.0.0, all 225 tasks across 9 video-editing task families (full-225 denominator)",
+        "tool_access": "Harbor Ubuntu 24.04 container (4 vCPU, 16 GB RAM) for CLI agents; native apps for commercial systems",
+        "budget": "Effort max; 4 h timeout per task"
+      },
+      "reported_weighted_225": 39.24,
+      "reported_delivered_ok_tasks": 225,
+      "source_category": "cli_agent"
+    },
+    {
+      "model": {
+        "id": "frontiercutbench-v1-qwen4-max-max",
+        "name": "Qwen4 Max (max)",
+        "provider": "Alibaba",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "Qwen4-Max",
+      "value": 39.57,
+      "source_id": "frontiercutbench-leaderboard-csv",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Qwen Code",
+        "split": "FrontierCutBench v1.0.0, all 225 tasks across 9 video-editing task families (full-225 denominator)",
+        "tool_access": "Harbor Ubuntu 24.04 container (4 vCPU, 16 GB RAM) for CLI agents; native apps for commercial systems",
+        "budget": "Effort max; 4 h timeout per task"
+      },
+      "reported_weighted_225": 38.61,
+      "reported_delivered_ok_tasks": 225,
+      "source_category": "cli_agent"
+    }
+  ]
+}

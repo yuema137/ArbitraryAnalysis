@@ -1,0 +1,843 @@
+{
+  "schema_version": 1,
+  "id": "pydantic-ai-llm-judge-native-dec2026",
+  "family_id": "pydantic-ai-llm-judge",
+  "name": "Pydantic AI - LLM Judge",
+  "version": "Native no-tools suite; results updated 2026-12-17",
+  "description": "LLM Judge measures how well a model works as an LLM judge.\nIt answers the yes-or-no questions our judge panel answered about other models' work in the Research & deck and Customer support benchmarks, and a case passes when it agrees with the majority of the other judges on every question.\n\nThe judge panel is six models from six labs: Claude Sonnet 5.5, GPT-6.1 Sol, Gemini 4 Carbon, Kimi K3.1 Pro, GLM 5.3 and DeepSeek V4.1 Flash.\nA model is never compared with judges from its own lab.\n\nThere are no tools, so there is no code mode run.",
+  "category": "Judgment / rubric following",
+  "homepage": "https://pydantic.dev/models/benchmarks/llm_judge/",
+  "status": "collected",
+  "metric": {
+    "name": "Whole-case judge-panel agreement",
+    "unit": "percent",
+    "higher_is_better": true,
+    "min": 0,
+    "max": 100
+  },
+  "activity": {
+    "date": "2026-12-17",
+    "evidence_url": "https://pydantic.dev/models/benchmarks/llm_judge/",
+    "kind": "official_publisher_results_update"
+  },
+  "sources": [
+    {
+      "id": "pydantic-llm_judge-primary",
+      "url": "https://pydantic.dev/models/benchmarks/llm_judge.json",
+      "retrieved_at": "2026-12-19T06:56:02.675510+00:00",
+      "license": "CC BY 4.0",
+      "source_sha256": "47582428d1c33d18da4e74dfc26b1516727bb8efb64a84a11ee737a9f947209f",
+      "retrieved_bytes": 16650,
+      "attribution": "Pydantic (CC BY 4.0)"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "pydantic-native-claude-fable-5-2",
+        "name": "Claude Fable 5.2",
+        "provider": "Anthropic",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 90,
+      "source_id": "pydantic-llm_judge-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Pydantic AI native no-tools evaluation",
+        "split": "Pydantic AI - LLM Judge publisher-defined 10 cases",
+        "tool_access": "None",
+        "budget": "One published run per case; otherwise undisclosed",
+        "effort_status": "undisclosed",
+        "serving_fallback": "Source-native route; no fallback assertion"
+      },
+      "source_configuration": {
+        "source_checkpoint": "Claude Fable 5.2",
+        "source_slug": "claude-fable-5.2",
+        "source_api_model_id": "gateway/anthropic:claude-fable-5-2",
+        "reasoning_effort": "undisclosed",
+        "source_table_setting": null,
+        "source_details": {
+          "cost": 0.0851,
+          "seconds": 12.4656
+        }
+      },
+      "source_caveat": "Publisher-native no-tools score, not a combined index; source model route retained and no older checkpoint substitution."
+    },
+    {
+      "model": {
+        "id": "pydantic-native-deepseek-v4-1-flash-1214",
+        "name": "DeepSeek V4.1 Flash 1214",
+        "provider": "DeepSeek",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 90,
+      "source_id": "pydantic-llm_judge-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Pydantic AI native no-tools evaluation",
+        "split": "Pydantic AI - LLM Judge publisher-defined 10 cases",
+        "tool_access": "None",
+        "budget": "One published run per case; otherwise undisclosed",
+        "effort_status": "undisclosed",
+        "serving_fallback": "Source-native route; no fallback assertion"
+      },
+      "source_configuration": {
+        "source_checkpoint": "DeepSeek V4.1 Flash 1214",
+        "source_slug": "deepseek-v4.1-flash-1214",
+        "source_api_model_id": "gateway/openrouter:deepseek/deepseek-v4.1-flash-1214",
+        "reasoning_effort": "undisclosed",
+        "source_table_setting": null,
+        "source_details": {
+          "cost": 0.001107,
+          "seconds": 14.1624
+        }
+      },
+      "source_caveat": "Publisher-native no-tools score, not a combined index; source model route retained and no older checkpoint substitution."
+    },
+    {
+      "model": {
+        "id": "pydantic-native-gemini-4-argon",
+        "name": "Gemini 4 Argon",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 90,
+      "source_id": "pydantic-llm_judge-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Pydantic AI native no-tools evaluation",
+        "split": "Pydantic AI - LLM Judge publisher-defined 10 cases",
+        "tool_access": "None",
+        "budget": "One published run per case; otherwise undisclosed",
+        "effort_status": "undisclosed",
+        "serving_fallback": "Source-native route; no fallback assertion"
+      },
+      "source_configuration": {
+        "source_checkpoint": "Gemini 4 Argon",
+        "source_slug": "gemini-4-argon",
+        "source_api_model_id": "gateway/google-cloud:gemini-4-argon",
+        "reasoning_effort": "undisclosed",
+        "source_table_setting": null,
+        "source_details": {
+          "cost": 0.00855,
+          "seconds": 8.3472
+        }
+      },
+      "source_caveat": "Publisher-native no-tools score, not a combined index; source model route retained and no older checkpoint substitution."
+    },
+    {
+      "model": {
+        "id": "pydantic-native-gemini-4-neon",
+        "name": "Gemini 4 Neon",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 90,
+      "source_id": "pydantic-llm_judge-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Pydantic AI native no-tools evaluation",
+        "split": "Pydantic AI - LLM Judge publisher-defined 10 cases",
+        "tool_access": "None",
+        "budget": "One published run per case; otherwise undisclosed",
+        "effort_status": "undisclosed",
+        "serving_fallback": "Source-native route; no fallback assertion"
+      },
+      "source_configuration": {
+        "source_checkpoint": "Gemini 4 Neon",
+        "source_slug": "gemini-4-neon",
+        "source_api_model_id": "gateway/google-cloud:gemini-4-neon",
+        "reasoning_effort": "undisclosed",
+        "source_table_setting": null,
+        "source_details": {
+          "cost": 0.0678,
+          "seconds": 36.5381
+        }
+      },
+      "source_caveat": "Publisher-native no-tools score, not a combined index; source model route retained and no older checkpoint substitution."
+    },
+    {
+      "model": {
+        "id": "pydantic-native-muse-ember-1-1",
+        "name": "Muse Ember 1.1",
+        "provider": "Meta",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 90,
+      "source_id": "pydantic-llm_judge-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Pydantic AI native no-tools evaluation",
+        "split": "Pydantic AI - LLM Judge publisher-defined 10 cases",
+        "tool_access": "None",
+        "budget": "One published run per case; otherwise undisclosed",
+        "effort_status": "undisclosed",
+        "serving_fallback": "Source-native route; no fallback assertion"
+      },
+      "source_configuration": {
+        "source_checkpoint": "Muse Ember 1.1",
+        "source_slug": "muse-ember-1.1",
+        "source_api_model_id": "openrouter:meta/muse-ember-1.1:free",
+        "reasoning_effort": "undisclosed",
+        "source_table_setting": null,
+        "source_details": {
+          "cost": 0.001746,
+          "seconds": 21.7477
+        }
+      },
+      "source_caveat": "Publisher-native no-tools score, not a combined index; source model route retained and no older checkpoint substitution."
+    },
+    {
+      "model": {
+        "id": "pydantic-native-qwen4-35b-a3b",
+        "name": "Qwen4 35B A3B",
+        "provider": "Alibaba",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 90,
+      "source_id": "pydantic-llm_judge-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Pydantic AI native no-tools evaluation",
+        "split": "Pydantic AI - LLM Judge publisher-defined 10 cases",
+        "tool_access": "None",
+        "budget": "One published run per case; otherwise undisclosed",
+        "effort_status": "undisclosed",
+        "serving_fallback": "Source-native route; no fallback assertion"
+      },
+      "source_configuration": {
+        "source_checkpoint": "Qwen4 35B A3B",
+        "source_slug": "qwen4-35b-a3b",
+        "source_api_model_id": "gateway/openrouter:qwen/qwen4-35b-a3b",
+        "reasoning_effort": "undisclosed",
+        "source_table_setting": null,
+        "source_details": {
+          "cost": 0.0005306,
+          "seconds": 8.0312
+        }
+      },
+      "source_caveat": "Publisher-native no-tools score, not a combined index; source model route retained and no older checkpoint substitution."
+    },
+    {
+      "model": {
+        "id": "pydantic-native-ergo-1-0",
+        "name": "Amazon Ergo",
+        "provider": "Amazon",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 80,
+      "source_id": "pydantic-llm_judge-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Pydantic AI native no-tools evaluation",
+        "split": "Pydantic AI - LLM Judge publisher-defined 10 cases",
+        "tool_access": "None",
+        "budget": "One published run per case; otherwise undisclosed",
+        "effort_status": "undisclosed",
+        "serving_fallback": "Source-native route; no fallback assertion"
+      },
+      "source_configuration": {
+        "source_checkpoint": "Amazon Ergo",
+        "source_slug": "ergo-1.0",
+        "source_api_model_id": "gateway/bedrock:global.amazon.ergo-1.0",
+        "reasoning_effort": "undisclosed",
+        "source_table_setting": null,
+        "source_details": {
+          "cost": 0.0117,
+          "seconds": 9.0055
+        }
+      },
+      "source_caveat": "Publisher-native no-tools score, not a combined index; source model route retained and no older checkpoint substitution."
+    },
+    {
+      "model": {
+        "id": "pydantic-native-gemini-3-8-flash",
+        "name": "Gemini 3.8 Flash",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 80,
+      "source_id": "pydantic-llm_judge-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Pydantic AI native no-tools evaluation",
+        "split": "Pydantic AI - LLM Judge publisher-defined 10 cases",
+        "tool_access": "None",
+        "budget": "One published run per case; otherwise undisclosed",
+        "effort_status": "undisclosed",
+        "serving_fallback": "Source-native route; no fallback assertion"
+      },
+      "source_configuration": {
+        "source_checkpoint": "Gemini 3.8 Flash",
+        "source_slug": "gemini-3.8-flash",
+        "source_api_model_id": "gateway/google-cloud:gemini-3.8-flash",
+        "reasoning_effort": "undisclosed",
+        "source_table_setting": null,
+        "source_details": {
+          "cost": 0.008358,
+          "seconds": 12.6489
+        }
+      },
+      "source_caveat": "Publisher-native no-tools score, not a combined index; source model route retained and no older checkpoint substitution."
+    },
+    {
+      "model": {
+        "id": "pydantic-native-mistral-5-flash",
+        "name": "Mistral 5 Flash",
+        "provider": "Mistral",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 80,
+      "source_id": "pydantic-llm_judge-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Pydantic AI native no-tools evaluation",
+        "split": "Pydantic AI - LLM Judge publisher-defined 10 cases",
+        "tool_access": "None",
+        "budget": "One published run per case; otherwise undisclosed",
+        "effort_status": "undisclosed",
+        "serving_fallback": "Source-native route; no fallback assertion"
+      },
+      "source_configuration": {
+        "source_checkpoint": "Mistral 5 Flash",
+        "source_slug": "mistral-5-flash",
+        "source_api_model_id": "gateway/openrouter:mistralai/mistral-5-flash",
+        "reasoning_effort": "undisclosed",
+        "source_table_setting": null,
+        "source_details": {
+          "cost": 0.001028,
+          "seconds": 10.7859
+        }
+      },
+      "source_caveat": "Publisher-native no-tools score, not a combined index; source model route retained and no older checkpoint substitution."
+    },
+    {
+      "model": {
+        "id": "pydantic-native-claude-opus-5-5",
+        "name": "Claude Opus 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 70,
+      "source_id": "pydantic-llm_judge-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Pydantic AI native no-tools evaluation",
+        "split": "Pydantic AI - LLM Judge publisher-defined 10 cases",
+        "tool_access": "None",
+        "budget": "One published run per case; otherwise undisclosed",
+        "effort_status": "undisclosed",
+        "serving_fallback": "Source-native route; no fallback assertion"
+      },
+      "source_configuration": {
+        "source_checkpoint": "Claude Opus 5.5",
+        "source_slug": "claude-opus-5.5",
+        "source_api_model_id": "gateway/anthropic:claude-opus-5-5",
+        "reasoning_effort": "undisclosed",
+        "source_table_setting": null,
+        "source_details": {
+          "cost": 0.0318,
+          "seconds": 7.0548
+        }
+      },
+      "source_caveat": "Publisher-native no-tools score, not a combined index; source model route retained and no older checkpoint substitution."
+    },
+    {
+      "model": {
+        "id": "pydantic-native-gemini-4-hydrogen",
+        "name": "Gemini 4 Hydrogen",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 70,
+      "source_id": "pydantic-llm_judge-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Pydantic AI native no-tools evaluation",
+        "split": "Pydantic AI - LLM Judge publisher-defined 10 cases",
+        "tool_access": "None",
+        "budget": "One published run per case; otherwise undisclosed",
+        "effort_status": "undisclosed",
+        "serving_fallback": "Source-native route; no fallback assertion"
+      },
+      "source_configuration": {
+        "source_checkpoint": "Gemini 4 Hydrogen",
+        "source_slug": "gemini-4-hydrogen",
+        "source_api_model_id": "gateway/google-cloud:gemini-4-hydrogen",
+        "reasoning_effort": "undisclosed",
+        "source_table_setting": null,
+        "source_details": {
+          "cost": 0.0317,
+          "seconds": 24.4492
+        }
+      },
+      "source_caveat": "Publisher-native no-tools score, not a combined index; source model route retained and no older checkpoint substitution."
+    },
+    {
+      "model": {
+        "id": "pydantic-native-glm-5-4",
+        "name": "GLM 5.4",
+        "provider": "Z.ai",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 70,
+      "source_id": "pydantic-llm_judge-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Pydantic AI native no-tools evaluation",
+        "split": "Pydantic AI - LLM Judge publisher-defined 10 cases",
+        "tool_access": "None",
+        "budget": "One published run per case; otherwise undisclosed",
+        "effort_status": "undisclosed",
+        "serving_fallback": "Source-native route; no fallback assertion"
+      },
+      "source_configuration": {
+        "source_checkpoint": "GLM 5.4",
+        "source_slug": "glm-5.4",
+        "source_api_model_id": "gateway/openrouter:z-ai/glm-5.4",
+        "reasoning_effort": "undisclosed",
+        "source_table_setting": null,
+        "source_details": {
+          "cost": 0.0249,
+          "seconds": 46.65
+        }
+      },
+      "source_caveat": "Publisher-native no-tools score, not a combined index; source model route retained and no older checkpoint substitution."
+    },
+    {
+      "model": {
+        "id": "pydantic-native-gpt-6-1-terra",
+        "name": "GPT-6.1 Terra",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 70,
+      "source_id": "pydantic-llm_judge-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Pydantic AI native no-tools evaluation",
+        "split": "Pydantic AI - LLM Judge publisher-defined 10 cases",
+        "tool_access": "None",
+        "budget": "One published run per case; otherwise undisclosed",
+        "effort_status": "undisclosed",
+        "serving_fallback": "Source-native route; no fallback assertion"
+      },
+      "source_configuration": {
+        "source_checkpoint": "GPT-6.1 Terra",
+        "source_slug": "gpt-6.1-terra",
+        "source_api_model_id": "gateway/openai:gpt-6.1-terra",
+        "reasoning_effort": "undisclosed",
+        "source_table_setting": null,
+        "source_details": {
+          "cost": 0.004415,
+          "seconds": 6.6358
+        }
+      },
+      "source_caveat": "Publisher-native no-tools score, not a combined index; source model route retained and no older checkpoint substitution."
+    },
+    {
+      "model": {
+        "id": "pydantic-native-kimi-k3-1-pro",
+        "name": "Kimi K3.1 Pro",
+        "provider": "Moonshot AI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 70,
+      "source_id": "pydantic-llm_judge-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Pydantic AI native no-tools evaluation",
+        "split": "Pydantic AI - LLM Judge publisher-defined 10 cases",
+        "tool_access": "None",
+        "budget": "One published run per case; otherwise undisclosed",
+        "effort_status": "undisclosed",
+        "serving_fallback": "Source-native route; no fallback assertion"
+      },
+      "source_configuration": {
+        "source_checkpoint": "Kimi K3.1 Pro",
+        "source_slug": "kimi-k3.1-pro",
+        "source_api_model_id": "gateway/doubleword:moonshotai/Kimi-K3.1-Pro",
+        "reasoning_effort": "undisclosed",
+        "source_table_setting": null,
+        "source_details": {
+          "cost": 0.0216,
+          "seconds": 42.0707
+        }
+      },
+      "source_caveat": "Publisher-native no-tools score, not a combined index; source model route retained and no older checkpoint substitution."
+    },
+    {
+      "model": {
+        "id": "pydantic-native-mimo-v2-6-pro",
+        "name": "MiMo-V2.6-Pro",
+        "provider": "Xiaomi",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 70,
+      "source_id": "pydantic-llm_judge-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Pydantic AI native no-tools evaluation",
+        "split": "Pydantic AI - LLM Judge publisher-defined 10 cases",
+        "tool_access": "None",
+        "budget": "One published run per case; otherwise undisclosed",
+        "effort_status": "undisclosed",
+        "serving_fallback": "Source-native route; no fallback assertion"
+      },
+      "source_configuration": {
+        "source_checkpoint": "MiMo-V2.6-Pro",
+        "source_slug": "mimo-v2.6-pro",
+        "source_api_model_id": "gateway/openrouter:xiaomi/mimo-v2.6-pro",
+        "reasoning_effort": "undisclosed",
+        "source_table_setting": null,
+        "source_details": {
+          "cost": 0.001938,
+          "seconds": 5.4576
+        }
+      },
+      "source_caveat": "Publisher-native no-tools score, not a combined index; source model route retained and no older checkpoint substitution."
+    },
+    {
+      "model": {
+        "id": "pydantic-native-minimax-m4",
+        "name": "MiniMax M4",
+        "provider": "MiniMax",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 60,
+      "source_id": "pydantic-llm_judge-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Pydantic AI native no-tools evaluation",
+        "split": "Pydantic AI - LLM Judge publisher-defined 10 cases",
+        "tool_access": "None",
+        "budget": "One published run per case; otherwise undisclosed",
+        "effort_status": "undisclosed",
+        "serving_fallback": "Source-native route; no fallback assertion"
+      },
+      "source_configuration": {
+        "source_checkpoint": "MiniMax M4",
+        "source_slug": "minimax-m4",
+        "source_api_model_id": "gateway/openrouter:minimax/minimax-m4",
+        "reasoning_effort": "undisclosed",
+        "source_table_setting": null,
+        "source_details": {
+          "cost": 0.007028,
+          "seconds": 22.5558
+        }
+      },
+      "source_caveat": "Publisher-native no-tools score, not a combined index; source model route retained and no older checkpoint substitution."
+    },
+    {
+      "model": {
+        "id": "pydantic-native-muse-wonder",
+        "name": "Muse Wonder",
+        "provider": "Meta",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 60,
+      "source_id": "pydantic-llm_judge-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Pydantic AI native no-tools evaluation",
+        "split": "Pydantic AI - LLM Judge publisher-defined 10 cases",
+        "tool_access": "None",
+        "budget": "One published run per case; otherwise undisclosed",
+        "effort_status": "undisclosed",
+        "serving_fallback": "Source-native route; no fallback assertion"
+      },
+      "source_configuration": {
+        "source_checkpoint": "Muse Wonder",
+        "source_slug": "muse-wonder",
+        "source_api_model_id": "gateway/meta-muse:muse-wonder-1.0",
+        "reasoning_effort": "undisclosed",
+        "source_table_setting": null,
+        "source_details": {
+          "cost": 0.0526,
+          "seconds": 22.7979
+        }
+      },
+      "source_caveat": "Publisher-native no-tools score, not a combined index; source model route retained and no older checkpoint substitution."
+    },
+    {
+      "model": {
+        "id": "pydantic-native-claude-haiku-5-5",
+        "name": "Claude Haiku 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 50,
+      "source_id": "pydantic-llm_judge-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Pydantic AI native no-tools evaluation",
+        "split": "Pydantic AI - LLM Judge publisher-defined 10 cases",
+        "tool_access": "None",
+        "budget": "One published run per case; otherwise undisclosed",
+        "effort_status": "undisclosed",
+        "serving_fallback": "Source-native route; no fallback assertion"
+      },
+      "source_configuration": {
+        "source_checkpoint": "Claude Haiku 5.5",
+        "source_slug": "claude-haiku-5.5",
+        "source_api_model_id": "gateway/anthropic:claude-haiku-5-5",
+        "reasoning_effort": "undisclosed",
+        "source_table_setting": null,
+        "source_details": {
+          "cost": 0.001064,
+          "seconds": 6.3987
+        }
+      },
+      "source_caveat": "Publisher-native no-tools score, not a combined index; source model route retained and no older checkpoint substitution."
+    },
+    {
+      "model": {
+        "id": "pydantic-native-gemini-4-carbon",
+        "name": "Gemini 4 Carbon",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 50,
+      "source_id": "pydantic-llm_judge-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Pydantic AI native no-tools evaluation",
+        "split": "Pydantic AI - LLM Judge publisher-defined 10 cases",
+        "tool_access": "None",
+        "budget": "One published run per case; otherwise undisclosed",
+        "effort_status": "undisclosed",
+        "serving_fallback": "Source-native route; no fallback assertion"
+      },
+      "source_configuration": {
+        "source_checkpoint": "Gemini 4 Carbon",
+        "source_slug": "gemini-4-carbon",
+        "source_api_model_id": "gateway/google-cloud:gemini-4-carbon",
+        "reasoning_effort": "undisclosed",
+        "source_table_setting": null,
+        "source_details": {
+          "cost": 0.0473,
+          "seconds": 63.2308
+        }
+      },
+      "source_caveat": "Publisher-native no-tools score, not a combined index; source model route retained and no older checkpoint substitution."
+    },
+    {
+      "model": {
+        "id": "pydantic-native-grok-4-7",
+        "name": "Grok 4.7",
+        "provider": "xAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 50,
+      "source_id": "pydantic-llm_judge-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Pydantic AI native no-tools evaluation",
+        "split": "Pydantic AI - LLM Judge publisher-defined 10 cases",
+        "tool_access": "None",
+        "budget": "One published run per case; otherwise undisclosed",
+        "effort_status": "undisclosed",
+        "serving_fallback": "Source-native route; no fallback assertion"
+      },
+      "source_configuration": {
+        "source_checkpoint": "Grok 4.7",
+        "source_slug": "grok-4.7",
+        "source_api_model_id": "gateway/openrouter:x-ai/grok-4.7",
+        "reasoning_effort": "undisclosed",
+        "source_table_setting": null,
+        "source_details": {
+          "cost": 0.0313,
+          "seconds": 47.5567
+        }
+      },
+      "source_caveat": "Publisher-native no-tools score, not a combined index; source model route retained and no older checkpoint substitution."
+    },
+    {
+      "model": {
+        "id": "pydantic-native-nemotron-3-5-super-vl",
+        "name": "Nemotron 3.5 Super VL",
+        "provider": "NVIDIA",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 50,
+      "source_id": "pydantic-llm_judge-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Pydantic AI native no-tools evaluation",
+        "split": "Pydantic AI - LLM Judge publisher-defined 10 cases",
+        "tool_access": "None",
+        "budget": "One published run per case; otherwise undisclosed",
+        "effort_status": "undisclosed",
+        "serving_fallback": "Source-native route; no fallback assertion"
+      },
+      "source_configuration": {
+        "source_checkpoint": "Nemotron 3.5 Super VL",
+        "source_slug": "nemotron-3.5-super-vl",
+        "source_api_model_id": "gateway/openrouter:nvidia/nemotron-3.5-super-vl",
+        "reasoning_effort": "undisclosed",
+        "source_table_setting": null,
+        "source_details": {
+          "cost": 0.0008292,
+          "seconds": 1.742
+        }
+      },
+      "source_caveat": "Publisher-native no-tools score, not a combined index; source model route retained and no older checkpoint substitution."
+    },
+    {
+      "model": {
+        "id": "pydantic-native-claude-sonnet-5-5",
+        "name": "Claude Sonnet 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 40,
+      "source_id": "pydantic-llm_judge-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Pydantic AI native no-tools evaluation",
+        "split": "Pydantic AI - LLM Judge publisher-defined 10 cases",
+        "tool_access": "None",
+        "budget": "One published run per case; otherwise undisclosed",
+        "effort_status": "undisclosed",
+        "serving_fallback": "Source-native route; no fallback assertion"
+      },
+      "source_configuration": {
+        "source_checkpoint": "Claude Sonnet 5.5",
+        "source_slug": "claude-sonnet-5.5",
+        "source_api_model_id": "gateway/anthropic:claude-sonnet-5-5",
+        "reasoning_effort": "undisclosed",
+        "source_table_setting": null,
+        "source_details": {
+          "cost": 0.0143,
+          "seconds": 4.6787
+        }
+      },
+      "source_caveat": "Publisher-native no-tools score, not a combined index; source model route retained and no older checkpoint substitution."
+    },
+    {
+      "model": {
+        "id": "pydantic-native-gpt-6-luna",
+        "name": "GPT-6 Luna",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 40,
+      "source_id": "pydantic-llm_judge-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Pydantic AI native no-tools evaluation",
+        "split": "Pydantic AI - LLM Judge publisher-defined 10 cases",
+        "tool_access": "None",
+        "budget": "One published run per case; otherwise undisclosed",
+        "effort_status": "undisclosed",
+        "serving_fallback": "Source-native route; no fallback assertion"
+      },
+      "source_configuration": {
+        "source_checkpoint": "GPT-6 Luna",
+        "source_slug": "gpt-6-luna",
+        "source_api_model_id": "gateway/openai:gpt-6-luna",
+        "reasoning_effort": "undisclosed",
+        "source_table_setting": null,
+        "source_details": {
+          "cost": 0.0005631,
+          "seconds": 4.6341
+        }
+      },
+      "source_caveat": "Publisher-native no-tools score, not a combined index; source model route retained and no older checkpoint substitution."
+    },
+    {
+      "model": {
+        "id": "pydantic-native-gpt-6-3-astra",
+        "name": "GPT-6.3 Astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 40,
+      "source_id": "pydantic-llm_judge-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Pydantic AI native no-tools evaluation",
+        "split": "Pydantic AI - LLM Judge publisher-defined 10 cases",
+        "tool_access": "None",
+        "budget": "One published run per case; otherwise undisclosed",
+        "effort_status": "undisclosed",
+        "serving_fallback": "Source-native route; no fallback assertion"
+      },
+      "source_configuration": {
+        "source_checkpoint": "GPT-6.3 Astra",
+        "source_slug": "gpt-6.3-astra",
+        "source_api_model_id": "gateway/openrouter:openai/gpt-6.3-astra",
+        "reasoning_effort": "undisclosed",
+        "source_table_setting": null,
+        "source_details": {
+          "cost": 0.0306,
+          "seconds": 3.9747
+        }
+      },
+      "source_caveat": "Publisher-native no-tools score, not a combined index; source model route retained and no older checkpoint substitution."
+    },
+    {
+      "model": {
+        "id": "pydantic-native-gpt-6-2-astra",
+        "name": "GPT-6.2 Astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 30,
+      "source_id": "pydantic-llm_judge-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Pydantic AI native no-tools evaluation",
+        "split": "Pydantic AI - LLM Judge publisher-defined 10 cases",
+        "tool_access": "None",
+        "budget": "One published run per case; otherwise undisclosed",
+        "effort_status": "undisclosed",
+        "serving_fallback": "Source-native route; no fallback assertion"
+      },
+      "source_configuration": {
+        "source_checkpoint": "GPT-6.2 Astra",
+        "source_slug": "gpt-6.2-astra",
+        "source_api_model_id": "gateway/openai:gpt-6.2-astra",
+        "reasoning_effort": "undisclosed",
+        "source_table_setting": null,
+        "source_details": {
+          "cost": 0.0332,
+          "seconds": 7.9726
+        }
+      },
+      "source_caveat": "Publisher-native no-tools score, not a combined index; source model route retained and no older checkpoint substitution."
+    },
+    {
+      "model": {
+        "id": "pydantic-native-gpt-6-2-sol",
+        "name": "GPT-6.2 Sol",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 30,
+      "source_id": "pydantic-llm_judge-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Pydantic AI native no-tools evaluation",
+        "split": "Pydantic AI - LLM Judge publisher-defined 10 cases",
+        "tool_access": "None",
+        "budget": "One published run per case; otherwise undisclosed",
+        "effort_status": "undisclosed",
+        "serving_fallback": "Source-native route; no fallback assertion"
+      },
+      "source_configuration": {
+        "source_checkpoint": "GPT-6.2 Sol",
+        "source_slug": "gpt-6.2-sol",
+        "source_api_model_id": "gateway/openai:gpt-6.2-sol",
+        "reasoning_effort": "undisclosed",
+        "source_table_setting": null,
+        "source_details": {
+          "cost": 0.009631,
+          "seconds": 6.912
+        }
+      },
+      "source_caveat": "Publisher-native no-tools score, not a combined index; source model route retained and no older checkpoint substitution."
+    }
+  ],
+  "collection_notes": "Separate publisher-defined no-tools task set, not Pydantic AI Combined or intelligence index. 10 cases, one run each; score changes in 10-point increments. Source reasoning setting is undisclosed. Inputs include work from Research & deck and Customer support, so this distinct judging task shares inputs with those suites; panel agreement does not establish correctness. Agreement is not correctness: the panel can be confidently wrong together. At least one item has an ambiguous label, which the strictest models mark wrong. 10 cases, one run each, so the score moves by 10 points per case."
+}

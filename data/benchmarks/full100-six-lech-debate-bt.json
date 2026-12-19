@@ -1,0 +1,447 @@
+{
+  "schema_version": 1,
+  "id": "full100-six-lech-debate-bt",
+  "family_id": "lech-mazur-debate",
+  "name": "Lech Mazur Debate — Bradley–Terry rating",
+  "version": "Published leaderboard snapshot 2026-12-19",
+  "description": "Primary multi-turn debate benchmark using same-motion side-swapped matches and a three-model judge panel. Ratings are relative to the source debate pool, centered near1500, with unequal opponent/topic coverage. Six exact default models are covered; Sol6.2 and DeepSeek1214 are absent. This is a different authored task and harness from creative-story generation.",
+  "category": "Debate and argumentation",
+  "homepage": "https://github.com/lechmazur/debate",
+  "status": "collected",
+  "metric": {
+    "name": "Published judged-debate Bradley–Terry rating",
+    "unit": "BT rating",
+    "higher_is_better": true,
+    "min": null,
+    "max": null,
+    "normalization": {
+      "kind": "fixed_logistic",
+      "center": 1500,
+      "scale": 400
+    }
+  },
+  "activity": {
+    "date": "2026-12-13",
+    "evidence_url": "https://github.com/lechmazur/debate",
+    "kind": "Explicit dated author release or scoreboard update"
+  },
+  "sources": [
+    {
+      "id": "primary",
+      "url": "https://github.com/lechmazur/debate",
+      "retrieved_at": "2026-12-19T07:26:20.092883+00:00",
+      "license": "unknown",
+      "source_sha256": "f18baf0e38784271f7edc27d5300e45e48e02e710fac83175d612f979e986db9",
+      "retrieved_bytes": 39995,
+      "attribution": "Source: github.com/lechmazur/debate"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "full100-six-pref-db4b19bb5371a39e",
+        "name": "GPT-6.3 Astra (high)",
+        "provider": "OpenAI",
+        "reasoning_effort": "high"
+      },
+      "value": 1689.5,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Lech Mazur side-swapped multi-turn debate benchmark",
+        "split": "Complete mirrored side-swapped matchups; native three-judge Bradley–Terry leaderboard",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Source effort labels retained; unequal opponent/topic coverage"
+      },
+      "source_model_id": "GPT-6.3 Astra (high)",
+      "source_record": {
+        "source_row": [
+          "4",
+          "GPT-6.3 Astra (high)",
+          "1689.5",
+          "166"
+        ],
+        "matchups": 166
+      }
+    },
+    {
+      "model": {
+        "id": "full100-six-pref-93b5a67b9ff96753",
+        "name": "Claude Fable 5.2 (high)",
+        "provider": "Anthropic",
+        "reasoning_effort": "high"
+      },
+      "value": 1685.6,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Lech Mazur side-swapped multi-turn debate benchmark",
+        "split": "Complete mirrored side-swapped matchups; native three-judge Bradley–Terry leaderboard",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Source effort labels retained; unequal opponent/topic coverage"
+      },
+      "source_model_id": "Claude Fable 5.2 (high)",
+      "source_record": {
+        "source_row": [
+          "5",
+          "Claude Fable 5.2 (high)",
+          "1685.6",
+          "236"
+        ],
+        "matchups": 236
+      }
+    },
+    {
+      "model": {
+        "id": "full100-six-pref-a77444a27338c752",
+        "name": "Claude Opus 5.5 (high)",
+        "provider": "Anthropic",
+        "reasoning_effort": "high"
+      },
+      "value": 1672.6,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Lech Mazur side-swapped multi-turn debate benchmark",
+        "split": "Complete mirrored side-swapped matchups; native three-judge Bradley–Terry leaderboard",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Source effort labels retained; unequal opponent/topic coverage"
+      },
+      "source_model_id": "Claude Opus 5.5 (high)",
+      "source_record": {
+        "source_row": [
+          "6",
+          "Claude Opus 5.5 (high)",
+          "1672.6",
+          "312"
+        ],
+        "matchups": 312
+      }
+    },
+    {
+      "model": {
+        "id": "full100-six-pref-5041016dac18210a",
+        "name": "Gemini 4 Carbon (high)",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "value": 1666.3,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Lech Mazur side-swapped multi-turn debate benchmark",
+        "split": "Complete mirrored side-swapped matchups; native three-judge Bradley–Terry leaderboard",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Source effort labels retained; unequal opponent/topic coverage"
+      },
+      "source_model_id": "Gemini 4 Carbon (high)",
+      "source_record": {
+        "source_row": [
+          "8",
+          "Gemini 4 Carbon (high)",
+          "1666.3",
+          "215"
+        ],
+        "matchups": 215
+      }
+    },
+    {
+      "model": {
+        "id": "full100-six-pref-3188e3eec1a61e90",
+        "name": "Qwen 4 Max (high)",
+        "provider": "Alibaba",
+        "reasoning_effort": "high"
+      },
+      "value": 1665.7,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Lech Mazur side-swapped multi-turn debate benchmark",
+        "split": "Complete mirrored side-swapped matchups; native three-judge Bradley–Terry leaderboard",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Source effort labels retained; unequal opponent/topic coverage"
+      },
+      "source_model_id": "Qwen 4 Max (high)",
+      "source_record": {
+        "source_row": [
+          "9",
+          "Qwen 4 Max (high)",
+          "1665.7",
+          "201"
+        ],
+        "matchups": 201
+      }
+    },
+    {
+      "model": {
+        "id": "full100-six-pref-cfbc17f0a6e0148d",
+        "name": "GPT-6.2 Astra (high)",
+        "provider": "OpenAI",
+        "reasoning_effort": "high"
+      },
+      "value": 1665.1,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Lech Mazur side-swapped multi-turn debate benchmark",
+        "split": "Complete mirrored side-swapped matchups; native three-judge Bradley–Terry leaderboard",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Source effort labels retained; unequal opponent/topic coverage"
+      },
+      "source_model_id": "GPT-6.2 Astra (high)",
+      "source_record": {
+        "source_row": [
+          "10",
+          "GPT-6.2 Astra (high)",
+          "1665.1",
+          "179"
+        ],
+        "matchups": 179
+      }
+    },
+    {
+      "model": {
+        "id": "full100-six-pref-788765024410f744",
+        "name": "Gemini 4 Argon (high)",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "value": 1640.3,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Lech Mazur side-swapped multi-turn debate benchmark",
+        "split": "Complete mirrored side-swapped matchups; native three-judge Bradley–Terry leaderboard",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Source effort labels retained; unequal opponent/topic coverage"
+      },
+      "source_model_id": "Gemini 4 Argon (high)",
+      "source_record": {
+        "source_row": [
+          "11",
+          "Gemini 4 Argon (high)",
+          "1640.3",
+          "261"
+        ],
+        "matchups": 261
+      }
+    },
+    {
+      "model": {
+        "id": "full100-six-pref-174d3a73b9c3e8bc",
+        "name": "Tencent Hy4 (high)",
+        "provider": "Tencent",
+        "reasoning_effort": "high"
+      },
+      "value": 1636.8,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Lech Mazur side-swapped multi-turn debate benchmark",
+        "split": "Complete mirrored side-swapped matchups; native three-judge Bradley–Terry leaderboard",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Source effort labels retained; unequal opponent/topic coverage"
+      },
+      "source_model_id": "Tencent Hy4 (high)",
+      "source_record": {
+        "source_row": [
+          "12",
+          "Tencent Hy4 (high)",
+          "1636.8",
+          "163"
+        ],
+        "matchups": 163
+      }
+    },
+    {
+      "model": {
+        "id": "full100-six-pref-63aeac3deb26c760",
+        "name": "Gemini 4 Neon (high)",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "value": 1623.3,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Lech Mazur side-swapped multi-turn debate benchmark",
+        "split": "Complete mirrored side-swapped matchups; native three-judge Bradley–Terry leaderboard",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Source effort labels retained; unequal opponent/topic coverage"
+      },
+      "source_model_id": "Gemini 4 Neon (high)",
+      "source_record": {
+        "source_row": [
+          "14",
+          "Gemini 4 Neon (high)",
+          "1623.3",
+          "57"
+        ],
+        "matchups": 57
+      }
+    },
+    {
+      "model": {
+        "id": "full100-six-pref-f8067b7011d2f92b",
+        "name": "Kimi K3.1 Pro (high)",
+        "provider": "Moonshot",
+        "reasoning_effort": "high"
+      },
+      "value": 1595.6,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Lech Mazur side-swapped multi-turn debate benchmark",
+        "split": "Complete mirrored side-swapped matchups; native three-judge Bradley–Terry leaderboard",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Source effort labels retained; unequal opponent/topic coverage"
+      },
+      "source_model_id": "Kimi K3.1 Pro (high)",
+      "source_record": {
+        "source_row": [
+          "22",
+          "Kimi K3.1 Pro (high)",
+          "1595.6",
+          "224"
+        ],
+        "matchups": 224
+      }
+    },
+    {
+      "model": {
+        "id": "full100-six-pref-80837ab6e76b635c",
+        "name": "GLM-5.4 (high)",
+        "provider": "Z.ai",
+        "reasoning_effort": "high"
+      },
+      "value": 1592.5,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Lech Mazur side-swapped multi-turn debate benchmark",
+        "split": "Complete mirrored side-swapped matchups; native three-judge Bradley–Terry leaderboard",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Source effort labels retained; unequal opponent/topic coverage"
+      },
+      "source_model_id": "GLM-5.4 (high)",
+      "source_record": {
+        "source_row": [
+          "23",
+          "GLM-5.4 (high)",
+          "1592.5",
+          "51"
+        ],
+        "matchups": 51
+      }
+    },
+    {
+      "model": {
+        "id": "full100-six-pref-41b842f9897041ac",
+        "name": "Grok 4.7 (high)",
+        "provider": "xAI",
+        "reasoning_effort": "high"
+      },
+      "value": 1588.0,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Lech Mazur side-swapped multi-turn debate benchmark",
+        "split": "Complete mirrored side-swapped matchups; native three-judge Bradley–Terry leaderboard",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Source effort labels retained; unequal opponent/topic coverage"
+      },
+      "source_model_id": "Grok 4.7 (high)",
+      "source_record": {
+        "source_row": [
+          "24",
+          "Grok 4.7 (high)",
+          "1588.0",
+          "181"
+        ],
+        "matchups": 181
+      }
+    },
+    {
+      "model": {
+        "id": "full100-six-pref-c0b2655485d1cfb1",
+        "name": "MiniMax M4 (high)",
+        "provider": "MiniMax",
+        "reasoning_effort": "high"
+      },
+      "value": 1585.3,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Lech Mazur side-swapped multi-turn debate benchmark",
+        "split": "Complete mirrored side-swapped matchups; native three-judge Bradley–Terry leaderboard",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Source effort labels retained; unequal opponent/topic coverage"
+      },
+      "source_model_id": "MiniMax M4 (high)",
+      "source_record": {
+        "source_row": [
+          "25",
+          "MiniMax M4 (high)",
+          "1585.3",
+          "51"
+        ],
+        "matchups": 51
+      }
+    },
+    {
+      "model": {
+        "id": "full100-six-pref-4bca3ea930506304",
+        "name": "Gemini 3.8 Flash (high)",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "value": 1477.9,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Lech Mazur side-swapped multi-turn debate benchmark",
+        "split": "Complete mirrored side-swapped matchups; native three-judge Bradley–Terry leaderboard",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Source effort labels retained; unequal opponent/topic coverage"
+      },
+      "source_model_id": "Gemini 3.8 Flash (high)",
+      "source_record": {
+        "source_row": [
+          "45",
+          "Gemini 3.8 Flash (high)",
+          "1477.9",
+          "204"
+        ],
+        "matchups": 204
+      }
+    },
+    {
+      "model": {
+        "id": "full100-six-pref-54c01686a9963534",
+        "name": "Mistral Large 4 (high)",
+        "provider": "Mistral",
+        "reasoning_effort": "high"
+      },
+      "value": 1433.8,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Lech Mazur side-swapped multi-turn debate benchmark",
+        "split": "Complete mirrored side-swapped matchups; native three-judge Bradley–Terry leaderboard",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Source effort labels retained; unequal opponent/topic coverage"
+      },
+      "source_model_id": "Mistral Large 4 (high)",
+      "source_record": {
+        "source_row": [
+          "53",
+          "Mistral Large 4 (high)",
+          "1433.8",
+          "207"
+        ],
+        "matchups": 207
+      }
+    }
+  ],
+  "normalization_evidence": "A fixed logistic utility transform uses the declared source baseline as center and a fixed scale of 400 rating units. It is not an empirical win probability, is not fit to observed score ranges, and never depends on requested model order. Original native ratings remain unchanged."
+}

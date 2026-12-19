@@ -1,0 +1,988 @@
+{
+  "schema_version": 1,
+  "id": "vals-legal-research-v2-overall",
+  "family_id": "legal-research-bench",
+  "name": "Legal Research Bench v2 (Vals overall)",
+  "version": "2 / published overall snapshot 2026-12-17",
+  "description": "Official Vals Legal Research Bench v2 overall accuracy. Evaluating agents on legal research tasks across diverse areas of US law (v2 dataset) Published update date is not an individual evaluation date; all model effort fields are retained.",
+  "category": "Legal",
+  "homepage": "https://www.vals.ai/benchmarks/legal_research",
+  "status": "collected",
+  "metric": {
+    "name": "official_overall_accuracy",
+    "unit": "percentage_points",
+    "higher_is_better": true,
+    "min": 0,
+    "max": 100
+  },
+  "activity": {
+    "date": "2026-12-17",
+    "evidence_url": "https://www.vals.ai/benchmarks/legal_research",
+    "kind": "published_score_update"
+  },
+  "sources": [
+    {
+      "id": "vals-legal-research-v2-overall-2026-12-17",
+      "url": "https://www.vals.ai/_astro/benchmark_view_legal_research_v2.CqcGW622.js?dpl=dpl_7eTECw6swbe3o56QbgHXtaY4pq3S",
+      "retrieved_at": "2026-12-19T05:10:07.848266+00:00",
+      "license": "unknown; official site reserves rights; redistribution terms require review",
+      "source_sha256": "423112c1b2a2a328f65aa528b1334a373cbefec82fa1cdc324dcc83ea599d3e9",
+      "leaderboard_url": "https://www.vals.ai/benchmarks/legal_research",
+      "retrieved_bytes": 266686,
+      "attribution": "Source: vals.ai"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "gemini-4-carbon",
+        "name": "Gemini 4 Carbon (high)",
+        "provider": "Google",
+        "reasoning_effort": "high",
+        "source_model_key": "google/gemini-4-carbon",
+        "source_effort_field": "reasoning_effort"
+      },
+      "value": 63.942,
+      "source_id": "vals-legal-research-v2-overall-2026-12-17",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "undisclosed",
+        "split": "Official overall leaderboard; source-defined task set",
+        "tool_access": "Source-defined benchmark affordances; see methodology",
+        "budget": "max_output_tokens=1048576; measured tasks=208"
+      },
+      "source_settings": {
+        "temperature": null,
+        "top_p": null,
+        "max_output_tokens": 1048576,
+        "reasoning": null,
+        "reasoning_effort": "high",
+        "verbosity": null,
+        "compute_effort": null,
+        "harness": null
+      },
+      "source_updated_date": "2026-12-17",
+      "uncertainty": {
+        "stderr": 3.337,
+        "unit": "percentage_points"
+      }
+    },
+    {
+      "model": {
+        "id": "gemini-4-neon",
+        "name": "Gemini 4 Neon (xhigh)",
+        "provider": "Google",
+        "reasoning_effort": "xhigh",
+        "source_model_key": "google/gemini-4-neon",
+        "source_effort_field": "reasoning_effort"
+      },
+      "value": 63.462,
+      "source_id": "vals-legal-research-v2-overall-2026-12-17",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "undisclosed",
+        "split": "Official overall leaderboard; source-defined task set",
+        "tool_access": "Source-defined benchmark affordances; see methodology",
+        "budget": "max_output_tokens=1048576; measured tasks=208"
+      },
+      "source_settings": {
+        "temperature": null,
+        "top_p": null,
+        "max_output_tokens": 1048576,
+        "reasoning": null,
+        "reasoning_effort": "xhigh",
+        "verbosity": null,
+        "compute_effort": null,
+        "harness": null
+      },
+      "source_updated_date": "2026-12-17",
+      "uncertainty": {
+        "stderr": 3.347,
+        "unit": "percentage_points"
+      }
+    },
+    {
+      "model": {
+        "id": "vals-google-gemini-4-argon-reasoning-effort-high",
+        "name": "google/gemini-4-argon (reasoning_effort=high)",
+        "provider": "Google",
+        "reasoning_effort": "high",
+        "source_model_key": "google/gemini-4-argon",
+        "source_effort_field": "reasoning_effort"
+      },
+      "value": 62.981,
+      "source_id": "vals-legal-research-v2-overall-2026-12-17",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "undisclosed",
+        "split": "Official overall leaderboard; source-defined task set",
+        "tool_access": "Source-defined benchmark affordances; see methodology",
+        "budget": "max_output_tokens=1048576; measured tasks=208"
+      },
+      "source_settings": {
+        "temperature": null,
+        "top_p": null,
+        "max_output_tokens": 1048576,
+        "reasoning": null,
+        "reasoning_effort": "high",
+        "verbosity": null,
+        "compute_effort": null,
+        "harness": null
+      },
+      "source_updated_date": "2026-12-17",
+      "uncertainty": {
+        "stderr": 3.356,
+        "unit": "percentage_points"
+      }
+    },
+    {
+      "model": {
+        "id": "gemini-4-hydrogen",
+        "name": "Gemini 4 Hydrogen (xhigh)",
+        "provider": "Google",
+        "reasoning_effort": "xhigh",
+        "source_model_key": "google/gemini-4-hydrogen",
+        "source_effort_field": "reasoning_effort"
+      },
+      "value": 61.058,
+      "source_id": "vals-legal-research-v2-overall-2026-12-17",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "undisclosed",
+        "split": "Official overall leaderboard; source-defined task set",
+        "tool_access": "Source-defined benchmark affordances; see methodology",
+        "budget": "max_output_tokens=1048576; measured tasks=208"
+      },
+      "source_settings": {
+        "temperature": null,
+        "top_p": null,
+        "max_output_tokens": 1048576,
+        "reasoning": null,
+        "reasoning_effort": "xhigh",
+        "verbosity": null,
+        "compute_effort": null,
+        "harness": null
+      },
+      "source_updated_date": "2026-12-17",
+      "uncertainty": {
+        "stderr": 3.389,
+        "unit": "percentage_points"
+      }
+    },
+    {
+      "model": {
+        "id": "gpt-6-3-astra",
+        "name": "GPT-6.3 Astra (max)",
+        "provider": "OpenAI",
+        "reasoning_effort": "max",
+        "source_model_key": "openai/gpt-6.3-astra",
+        "source_effort_field": "reasoning_effort"
+      },
+      "value": 58.173,
+      "source_id": "vals-legal-research-v2-overall-2026-12-17",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "undisclosed",
+        "split": "Official overall leaderboard; source-defined task set",
+        "tool_access": "Source-defined benchmark affordances; see methodology",
+        "budget": "max_output_tokens=128000; measured tasks=188"
+      },
+      "source_settings": {
+        "temperature": null,
+        "top_p": null,
+        "max_output_tokens": 128000,
+        "reasoning": null,
+        "reasoning_effort": "max",
+        "verbosity": null,
+        "compute_effort": null,
+        "harness": null
+      },
+      "source_updated_date": "2026-12-17",
+      "uncertainty": {
+        "stderr": 3.428,
+        "unit": "percentage_points"
+      }
+    },
+    {
+      "model": {
+        "id": "claude-opus-5-5",
+        "name": "Claude Opus 5.5 (max)",
+        "provider": "Anthropic",
+        "reasoning_effort": "max",
+        "source_model_key": "anthropic/claude-opus-5-5",
+        "source_effort_field": "compute_effort"
+      },
+      "value": 57.212,
+      "source_id": "vals-legal-research-v2-overall-2026-12-17",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "undisclosed",
+        "split": "Official overall leaderboard; source-defined task set",
+        "tool_access": "Source-defined benchmark affordances; see methodology",
+        "budget": "max_output_tokens=128000; measured tasks=186"
+      },
+      "source_settings": {
+        "temperature": null,
+        "top_p": null,
+        "max_output_tokens": 128000,
+        "reasoning": null,
+        "reasoning_effort": null,
+        "verbosity": null,
+        "compute_effort": "max",
+        "harness": null
+      },
+      "source_updated_date": "2026-12-17",
+      "uncertainty": {
+        "stderr": 3.439,
+        "unit": "percentage_points"
+      }
+    },
+    {
+      "model": {
+        "id": "muse-wonder",
+        "name": "Muse Wonder (max)",
+        "provider": "Meta",
+        "reasoning_effort": "max",
+        "source_model_key": "meta/muse-wonder",
+        "source_effort_field": "reasoning_effort"
+      },
+      "value": 56.25,
+      "source_id": "vals-legal-research-v2-overall-2026-12-17",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "undisclosed",
+        "split": "Official overall leaderboard; source-defined task set",
+        "tool_access": "Source-defined benchmark affordances; see methodology",
+        "budget": "max_output_tokens=131072; measured tasks=207"
+      },
+      "source_settings": {
+        "temperature": 1,
+        "top_p": null,
+        "max_output_tokens": 131072,
+        "reasoning": null,
+        "reasoning_effort": "max",
+        "verbosity": null,
+        "compute_effort": null,
+        "harness": null
+      },
+      "source_updated_date": "2026-12-17",
+      "uncertainty": {
+        "stderr": 3.448,
+        "unit": "percentage_points"
+      }
+    },
+    {
+      "model": {
+        "id": "claude-sonnet-5-5",
+        "name": "Claude Sonnet 5.5 (max)",
+        "provider": "Anthropic",
+        "reasoning_effort": "max",
+        "source_model_key": "anthropic/claude-sonnet-5-5",
+        "source_effort_field": "compute_effort"
+      },
+      "value": 55.288,
+      "source_id": "vals-legal-research-v2-overall-2026-12-17",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "undisclosed",
+        "split": "Official overall leaderboard; source-defined task set",
+        "tool_access": "Source-defined benchmark affordances; see methodology",
+        "budget": "max_output_tokens=128000; measured tasks=203"
+      },
+      "source_settings": {
+        "temperature": null,
+        "top_p": null,
+        "max_output_tokens": 128000,
+        "reasoning": null,
+        "reasoning_effort": null,
+        "verbosity": null,
+        "compute_effort": "max",
+        "harness": null
+      },
+      "source_updated_date": "2026-12-17",
+      "uncertainty": {
+        "stderr": 3.456,
+        "unit": "percentage_points"
+      }
+    },
+    {
+      "model": {
+        "id": "grok-4-7",
+        "name": "Grok 4.7 (xhigh)",
+        "provider": "SpaceXAI",
+        "reasoning_effort": "xhigh",
+        "source_model_key": "grok/grok-4.7",
+        "source_effort_field": "reasoning_effort"
+      },
+      "value": 53.846,
+      "source_id": "vals-legal-research-v2-overall-2026-12-17",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "undisclosed",
+        "split": "Official overall leaderboard; source-defined task set",
+        "tool_access": "Source-defined benchmark affordances; see methodology",
+        "budget": "max_output_tokens=None; measured tasks=208"
+      },
+      "source_settings": {
+        "temperature": 0.7,
+        "top_p": 0.95,
+        "max_output_tokens": null,
+        "reasoning": null,
+        "reasoning_effort": "xhigh",
+        "verbosity": null,
+        "compute_effort": null,
+        "harness": null
+      },
+      "source_updated_date": "2026-12-17",
+      "uncertainty": {
+        "stderr": 3.465,
+        "unit": "percentage_points"
+      }
+    },
+    {
+      "model": {
+        "id": "glm-5-4",
+        "name": "GLM-5.4 (max)",
+        "provider": "Z.ai",
+        "reasoning_effort": "max",
+        "source_model_key": "zai/glm-5.4",
+        "source_effort_field": "reasoning_effort"
+      },
+      "value": 53.365,
+      "source_id": "vals-legal-research-v2-overall-2026-12-17",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "undisclosed",
+        "split": "Official overall leaderboard; source-defined task set",
+        "tool_access": "Source-defined benchmark affordances; see methodology",
+        "budget": "max_output_tokens=128000; measured tasks=208"
+      },
+      "source_settings": {
+        "temperature": 1,
+        "top_p": 0.95,
+        "max_output_tokens": 128000,
+        "reasoning": null,
+        "reasoning_effort": "max",
+        "verbosity": null,
+        "compute_effort": null,
+        "harness": null
+      },
+      "source_updated_date": "2026-12-17",
+      "uncertainty": {
+        "stderr": 3.467,
+        "unit": "percentage_points"
+      }
+    },
+    {
+      "model": {
+        "id": "vals-xiaomi-mimo-v2-6-pro-effort-undisclosed",
+        "name": "xiaomi/mimo-v2.6-pro (effort undisclosed)",
+        "provider": "Xiaomi",
+        "reasoning_effort": "undisclosed",
+        "source_model_key": "xiaomi/mimo-v2.6-pro",
+        "source_effort_field": null
+      },
+      "value": 53.365,
+      "source_id": "vals-legal-research-v2-overall-2026-12-17",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "undisclosed",
+        "split": "Official overall leaderboard; source-defined task set",
+        "tool_access": "Source-defined benchmark affordances; see methodology",
+        "budget": "max_output_tokens=128000; measured tasks=206"
+      },
+      "source_settings": {
+        "temperature": 1,
+        "top_p": 0.95,
+        "max_output_tokens": 128000,
+        "reasoning": null,
+        "reasoning_effort": null,
+        "verbosity": null,
+        "compute_effort": null,
+        "harness": null
+      },
+      "source_updated_date": "2026-12-17",
+      "uncertainty": {
+        "stderr": 3.467,
+        "unit": "percentage_points"
+      }
+    },
+    {
+      "model": {
+        "id": "vals-thinkingmachines-inkling-2-small-reasoning-effort-0-99",
+        "name": "thinkingmachines/inkling-2-small (reasoning_effort=0.99)",
+        "provider": "Thinkingmachines",
+        "reasoning_effort": "0.99",
+        "source_model_key": "thinkingmachines/inkling-2-small",
+        "source_effort_field": "reasoning_effort"
+      },
+      "value": 50.962,
+      "source_id": "vals-legal-research-v2-overall-2026-12-17",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "undisclosed",
+        "split": "Official overall leaderboard; source-defined task set",
+        "tool_access": "Source-defined benchmark affordances; see methodology",
+        "budget": "max_output_tokens=262000; measured tasks=208"
+      },
+      "source_settings": {
+        "temperature": 1,
+        "top_p": 1,
+        "max_output_tokens": 262000,
+        "reasoning": null,
+        "reasoning_effort": "0.99",
+        "verbosity": null,
+        "compute_effort": null,
+        "harness": null
+      },
+      "source_updated_date": "2026-12-17",
+      "uncertainty": {
+        "stderr": 3.475,
+        "unit": "percentage_points"
+      }
+    },
+    {
+      "model": {
+        "id": "vals-anthropic-claude-fable-5-2-compute-effort-high",
+        "name": "anthropic/claude-fable-5-2 (compute_effort=high)",
+        "provider": "Anthropic",
+        "reasoning_effort": "high",
+        "source_model_key": "anthropic/claude-fable-5-2",
+        "source_effort_field": "compute_effort"
+      },
+      "value": 50.481,
+      "source_id": "vals-legal-research-v2-overall-2026-12-17",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "undisclosed",
+        "split": "Official overall leaderboard; source-defined task set",
+        "tool_access": "Source-defined benchmark affordances; see methodology",
+        "budget": "max_output_tokens=128000; measured tasks=208"
+      },
+      "source_settings": {
+        "temperature": null,
+        "top_p": null,
+        "max_output_tokens": 128000,
+        "reasoning": null,
+        "reasoning_effort": null,
+        "verbosity": null,
+        "compute_effort": "high",
+        "harness": null
+      },
+      "source_updated_date": "2026-12-17",
+      "uncertainty": {
+        "stderr": 3.475,
+        "unit": "percentage_points"
+      }
+    },
+    {
+      "model": {
+        "id": "muse-ember-1-1",
+        "name": "Muse Ember 1.1 (max)",
+        "provider": "Meta",
+        "reasoning_effort": "max",
+        "source_model_key": "meta/muse-ember-1-1",
+        "source_effort_field": "reasoning_effort"
+      },
+      "value": 50,
+      "source_id": "vals-legal-research-v2-overall-2026-12-17",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "undisclosed",
+        "split": "Official overall leaderboard; source-defined task set",
+        "tool_access": "Source-defined benchmark affordances; see methodology",
+        "budget": "max_output_tokens=524288; measured tasks=205"
+      },
+      "source_settings": {
+        "temperature": null,
+        "top_p": null,
+        "max_output_tokens": 524288,
+        "reasoning": null,
+        "reasoning_effort": "max",
+        "verbosity": null,
+        "compute_effort": null,
+        "harness": null
+      },
+      "source_updated_date": "2026-12-17",
+      "uncertainty": {
+        "stderr": 3.475,
+        "unit": "percentage_points"
+      }
+    },
+    {
+      "model": {
+        "id": "vals-openai-gpt-6-2-astra-reasoning-effort-max",
+        "name": "openai/gpt-6.2-astra (reasoning_effort=max)",
+        "provider": "OpenAI",
+        "reasoning_effort": "max",
+        "source_model_key": "openai/gpt-6.2-astra",
+        "source_effort_field": "reasoning_effort"
+      },
+      "value": 49.038,
+      "source_id": "vals-legal-research-v2-overall-2026-12-17",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "undisclosed",
+        "split": "Official overall leaderboard; source-defined task set",
+        "tool_access": "Source-defined benchmark affordances; see methodology",
+        "budget": "max_output_tokens=128000; measured tasks=200"
+      },
+      "source_settings": {
+        "temperature": null,
+        "top_p": null,
+        "max_output_tokens": 128000,
+        "reasoning": null,
+        "reasoning_effort": "max",
+        "verbosity": null,
+        "compute_effort": null,
+        "harness": null
+      },
+      "source_updated_date": "2026-12-17",
+      "uncertainty": {
+        "stderr": 3.475,
+        "unit": "percentage_points"
+      }
+    },
+    {
+      "model": {
+        "id": "claude-haiku-5-5",
+        "name": "Claude Haiku 5.5 (max)",
+        "provider": "Anthropic",
+        "reasoning_effort": "max",
+        "source_model_key": "anthropic/claude-haiku-5-5",
+        "source_effort_field": "compute_effort"
+      },
+      "value": 49.038,
+      "source_id": "vals-legal-research-v2-overall-2026-12-17",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "undisclosed",
+        "split": "Official overall leaderboard; source-defined task set",
+        "tool_access": "Source-defined benchmark affordances; see methodology",
+        "budget": "max_output_tokens=128000; measured tasks=206"
+      },
+      "source_settings": {
+        "temperature": null,
+        "top_p": null,
+        "max_output_tokens": 128000,
+        "reasoning": null,
+        "reasoning_effort": null,
+        "verbosity": null,
+        "compute_effort": "max",
+        "harness": null
+      },
+      "source_updated_date": "2026-12-17",
+      "uncertainty": {
+        "stderr": 3.475,
+        "unit": "percentage_points"
+      }
+    },
+    {
+      "model": {
+        "id": "minimax-m4",
+        "name": "MiniMax-M4 (max)",
+        "provider": "MiniMax",
+        "reasoning_effort": "max",
+        "source_model_key": "minimax/MiniMax-M4",
+        "source_effort_field": "compute_effort"
+      },
+      "value": 49.038,
+      "source_id": "vals-legal-research-v2-overall-2026-12-17",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "undisclosed",
+        "split": "Official overall leaderboard; source-defined task set",
+        "tool_access": "Source-defined benchmark affordances; see methodology",
+        "budget": "max_output_tokens=262144; measured tasks=184"
+      },
+      "source_settings": {
+        "temperature": 1,
+        "top_p": 0.95,
+        "max_output_tokens": 262144,
+        "reasoning": null,
+        "reasoning_effort": null,
+        "verbosity": null,
+        "compute_effort": "max",
+        "harness": null
+      },
+      "source_updated_date": "2026-12-17",
+      "uncertainty": {
+        "stderr": 3.475,
+        "unit": "percentage_points"
+      }
+    },
+    {
+      "model": {
+        "id": "vals-google-gemini-3-8-flash-reasoning-effort-high",
+        "name": "google/gemini-3.8-flash (reasoning_effort=high)",
+        "provider": "Google",
+        "reasoning_effort": "high",
+        "source_model_key": "google/gemini-3.8-flash",
+        "source_effort_field": "reasoning_effort"
+      },
+      "value": 46.154,
+      "source_id": "vals-legal-research-v2-overall-2026-12-17",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "undisclosed",
+        "split": "Official overall leaderboard; source-defined task set",
+        "tool_access": "Source-defined benchmark affordances; see methodology",
+        "budget": "max_output_tokens=65536; measured tasks=208"
+      },
+      "source_settings": {
+        "temperature": null,
+        "top_p": null,
+        "max_output_tokens": 65536,
+        "reasoning": null,
+        "reasoning_effort": "high",
+        "verbosity": null,
+        "compute_effort": null,
+        "harness": null
+      },
+      "source_updated_date": "2026-12-17",
+      "uncertainty": {
+        "stderr": 3.465,
+        "unit": "percentage_points"
+      }
+    },
+    {
+      "model": {
+        "id": "deepseek-v4-1-flash",
+        "name": "DeepSeek V4.1 Flash 1214 (max)",
+        "provider": "DeepSeek",
+        "reasoning_effort": "max",
+        "source_model_key": "deepseek/deepseek-v4.1-flash-1214",
+        "source_effort_field": "reasoning_effort"
+      },
+      "value": 44.231,
+      "source_id": "vals-legal-research-v2-overall-2026-12-17",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "undisclosed",
+        "split": "Official overall leaderboard; source-defined task set",
+        "tool_access": "Source-defined benchmark affordances; see methodology",
+        "budget": "max_output_tokens=384000; measured tasks=208"
+      },
+      "source_settings": {
+        "temperature": 1,
+        "top_p": 1,
+        "max_output_tokens": 384000,
+        "reasoning": null,
+        "reasoning_effort": "max",
+        "verbosity": null,
+        "compute_effort": null,
+        "harness": null
+      },
+      "source_updated_date": "2026-12-17",
+      "uncertainty": {
+        "stderr": 3.452,
+        "unit": "percentage_points"
+      }
+    },
+    {
+      "model": {
+        "id": "gpt-6-2-sol",
+        "name": "GPT-6.2 Sol (max)",
+        "provider": "OpenAI",
+        "reasoning_effort": "max",
+        "source_model_key": "openai/gpt-6.2-sol",
+        "source_effort_field": "reasoning_effort"
+      },
+      "value": 43.269,
+      "source_id": "vals-legal-research-v2-overall-2026-12-17",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "undisclosed",
+        "split": "Official overall leaderboard; source-defined task set",
+        "tool_access": "Source-defined benchmark affordances; see methodology",
+        "budget": "max_output_tokens=128000; measured tasks=203"
+      },
+      "source_settings": {
+        "temperature": null,
+        "top_p": null,
+        "max_output_tokens": 128000,
+        "reasoning": null,
+        "reasoning_effort": "max",
+        "verbosity": null,
+        "compute_effort": null,
+        "harness": null
+      },
+      "source_updated_date": "2026-12-17",
+      "uncertainty": {
+        "stderr": 3.444,
+        "unit": "percentage_points"
+      }
+    },
+    {
+      "model": {
+        "id": "vals-kimi-kimi-k3-1-pro-reasoning-effort-max",
+        "name": "kimi/kimi-k3.1-pro (reasoning_effort=max)",
+        "provider": "Moonshot AI",
+        "reasoning_effort": "max",
+        "source_model_key": "kimi/kimi-k3.1-pro",
+        "source_effort_field": "reasoning_effort"
+      },
+      "value": 42.788,
+      "source_id": "vals-legal-research-v2-overall-2026-12-17",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "undisclosed",
+        "split": "Official overall leaderboard; source-defined task set",
+        "tool_access": "Source-defined benchmark affordances; see methodology",
+        "budget": "max_output_tokens=262144; measured tasks=174"
+      },
+      "source_settings": {
+        "temperature": 1,
+        "top_p": 0.95,
+        "max_output_tokens": 262144,
+        "reasoning": null,
+        "reasoning_effort": "max",
+        "verbosity": null,
+        "compute_effort": null,
+        "harness": null
+      },
+      "source_updated_date": "2026-12-17",
+      "uncertainty": {
+        "stderr": 3.439,
+        "unit": "percentage_points"
+      }
+    },
+    {
+      "model": {
+        "id": "gpt-6-luna",
+        "name": "GPT-6 Luna (max)",
+        "provider": "OpenAI",
+        "reasoning_effort": "max",
+        "source_model_key": "openai/gpt-6-luna",
+        "source_effort_field": "reasoning_effort"
+      },
+      "value": 35.577,
+      "source_id": "vals-legal-research-v2-overall-2026-12-17",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "undisclosed",
+        "split": "Official overall leaderboard; source-defined task set",
+        "tool_access": "Source-defined benchmark affordances; see methodology",
+        "budget": "max_output_tokens=128000; measured tasks=206"
+      },
+      "source_settings": {
+        "temperature": null,
+        "top_p": null,
+        "max_output_tokens": 128000,
+        "reasoning": null,
+        "reasoning_effort": "max",
+        "verbosity": null,
+        "compute_effort": null,
+        "harness": null
+      },
+      "source_updated_date": "2026-12-17",
+      "uncertainty": {
+        "stderr": 3.328,
+        "unit": "percentage_points"
+      }
+    },
+    {
+      "model": {
+        "id": "gpt-6-1-terra",
+        "name": "GPT-6.1 Terra (max)",
+        "provider": "OpenAI",
+        "reasoning_effort": "max",
+        "source_model_key": "openai/gpt-6.1-terra",
+        "source_effort_field": "reasoning_effort"
+      },
+      "value": 29.808,
+      "source_id": "vals-legal-research-v2-overall-2026-12-17",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "undisclosed",
+        "split": "Official overall leaderboard; source-defined task set",
+        "tool_access": "Source-defined benchmark affordances; see methodology",
+        "budget": "max_output_tokens=128000; measured tasks=201"
+      },
+      "source_settings": {
+        "temperature": null,
+        "top_p": null,
+        "max_output_tokens": 128000,
+        "reasoning": null,
+        "reasoning_effort": "max",
+        "verbosity": null,
+        "compute_effort": null,
+        "harness": null
+      },
+      "source_updated_date": "2026-12-17",
+      "uncertainty": {
+        "stderr": 3.179,
+        "unit": "percentage_points"
+      }
+    }
+  ],
+  "provenance": {
+    "collection_method": "Downloaded official public score-data module; parsed JSON.parse payload without executing source code.",
+    "source_module_key": "legal_research_v2",
+    "source_updated_date": "2026-12-17",
+    "reported_total_models": 49,
+    "source_task_series": "overall",
+    "base_model_mappings": [
+      {
+        "source_model_key": "google/gemini-4-carbon",
+        "base_model_id": "gemini-4-carbon",
+        "effort_field": "reasoning_effort",
+        "effort": "high",
+        "source_provider": "Google",
+        "mapping_basis": "Exact source model identity, explicit matching effort; reviewed provider spelling alias only where needed."
+      },
+      {
+        "source_model_key": "google/gemini-4-neon",
+        "base_model_id": "gemini-4-neon",
+        "effort_field": "reasoning_effort",
+        "effort": "xhigh",
+        "source_provider": "Google",
+        "mapping_basis": "Exact source model identity, explicit matching effort; reviewed provider spelling alias only where needed."
+      },
+      {
+        "source_model_key": "google/gemini-4-hydrogen",
+        "base_model_id": "gemini-4-hydrogen",
+        "effort_field": "reasoning_effort",
+        "effort": "xhigh",
+        "source_provider": "Google",
+        "mapping_basis": "Exact source model identity, explicit matching effort; reviewed provider spelling alias only where needed."
+      },
+      {
+        "source_model_key": "openai/gpt-6.3-astra",
+        "base_model_id": "gpt-6-3-astra",
+        "effort_field": "reasoning_effort",
+        "effort": "max",
+        "source_provider": "OpenAI",
+        "mapping_basis": "Exact source model identity, explicit matching effort; reviewed provider spelling alias only where needed."
+      },
+      {
+        "source_model_key": "anthropic/claude-opus-5-5",
+        "base_model_id": "claude-opus-5-5",
+        "effort_field": "compute_effort",
+        "effort": "max",
+        "source_provider": "Anthropic",
+        "mapping_basis": "Exact source model identity, explicit matching effort; reviewed provider spelling alias only where needed."
+      },
+      {
+        "source_model_key": "meta/muse-wonder",
+        "base_model_id": "muse-wonder",
+        "effort_field": "reasoning_effort",
+        "effort": "max",
+        "source_provider": "Meta",
+        "mapping_basis": "Exact source model identity, explicit matching effort; reviewed provider spelling alias only where needed."
+      },
+      {
+        "source_model_key": "anthropic/claude-sonnet-5-5",
+        "base_model_id": "claude-sonnet-5-5",
+        "effort_field": "compute_effort",
+        "effort": "max",
+        "source_provider": "Anthropic",
+        "mapping_basis": "Exact source model identity, explicit matching effort; reviewed provider spelling alias only where needed."
+      },
+      {
+        "source_model_key": "grok/grok-4.7",
+        "base_model_id": "grok-4-7",
+        "effort_field": "reasoning_effort",
+        "effort": "xhigh",
+        "source_provider": "SpaceXAI",
+        "mapping_basis": "Exact source model identity, explicit matching effort; reviewed provider spelling alias only where needed."
+      },
+      {
+        "source_model_key": "zai/glm-5.4",
+        "base_model_id": "glm-5-4",
+        "effort_field": "reasoning_effort",
+        "effort": "max",
+        "source_provider": "Zhipu AI",
+        "mapping_basis": "Exact source model identity, explicit matching effort; reviewed provider spelling alias only where needed."
+      },
+      {
+        "source_model_key": "meta/muse-ember-1-1",
+        "base_model_id": "muse-ember-1-1",
+        "effort_field": "reasoning_effort",
+        "effort": "max",
+        "source_provider": "Meta",
+        "mapping_basis": "Exact source model identity, explicit matching effort; reviewed provider spelling alias only where needed."
+      },
+      {
+        "source_model_key": "anthropic/claude-haiku-5-5",
+        "base_model_id": "claude-haiku-5-5",
+        "effort_field": "compute_effort",
+        "effort": "max",
+        "source_provider": "Anthropic",
+        "mapping_basis": "Exact source model identity, explicit matching effort; reviewed provider spelling alias only where needed."
+      },
+      {
+        "source_model_key": "minimax/MiniMax-M4",
+        "base_model_id": "minimax-m4",
+        "effort_field": "compute_effort",
+        "effort": "max",
+        "source_provider": "MiniMax",
+        "mapping_basis": "Exact source model identity, explicit matching effort; reviewed provider spelling alias only where needed."
+      },
+      {
+        "source_model_key": "deepseek/deepseek-v4.1-flash-1214",
+        "base_model_id": "deepseek-v4-1-flash",
+        "effort_field": "reasoning_effort",
+        "effort": "max",
+        "source_provider": "DeepSeek",
+        "mapping_basis": "Exact source model identity, explicit matching effort; reviewed provider spelling alias only where needed."
+      },
+      {
+        "source_model_key": "openai/gpt-6.2-sol",
+        "base_model_id": "gpt-6-2-sol",
+        "effort_field": "reasoning_effort",
+        "effort": "max",
+        "source_provider": "OpenAI",
+        "mapping_basis": "Exact source model identity, explicit matching effort; reviewed provider spelling alias only where needed."
+      },
+      {
+        "source_model_key": "openai/gpt-6-luna",
+        "base_model_id": "gpt-6-luna",
+        "effort_field": "reasoning_effort",
+        "effort": "max",
+        "source_provider": "OpenAI",
+        "mapping_basis": "Exact source model identity, explicit matching effort; reviewed provider spelling alias only where needed."
+      },
+      {
+        "source_model_key": "openai/gpt-6.1-terra",
+        "base_model_id": "gpt-6-1-terra",
+        "effort_field": "reasoning_effort",
+        "effort": "max",
+        "source_provider": "OpenAI",
+        "mapping_basis": "Exact source model identity, explicit matching effort; reviewed provider spelling alias only where needed."
+      }
+    ],
+    "unmerged_base_like_configurations": [
+      {
+        "source_model_key": "thinkingmachines/inkling-2-small",
+        "effort": "0.99",
+        "effort_field": "reasoning_effort",
+        "provider": "Thinkingmachines",
+        "reason": "Exact checkpoint/effort/provider equivalence not established; retained as distinct source configuration."
+      },
+      {
+        "source_model_key": "anthropic/claude-fable-5-2",
+        "effort": "high",
+        "effort_field": "compute_effort",
+        "provider": "Anthropic",
+        "reason": "Exact checkpoint/effort/provider equivalence not established; retained as distinct source configuration."
+      },
+      {
+        "source_model_key": "kimi/kimi-k3.1-pro",
+        "effort": "max",
+        "effort_field": "reasoning_effort",
+        "provider": "Moonshot AI",
+        "reason": "Exact checkpoint/effort/provider equivalence not established; retained as distinct source configuration."
+      },
+      {
+        "source_model_key": "reflection/Beam-1.0",
+        "effort": "undisclosed",
+        "effort_field": null,
+        "provider": "Reflection",
+        "reason": "Exact checkpoint/effort/provider equivalence not established; retained as distinct source configuration."
+      }
+    ],
+    "normalization_note": "Preserve published percentage-point accuracy; normalized using documented percentage bounds 0–100. Do not impute missing configurations.",
+    "coverage_note": "Exact configuration overlap, not family-only matches. Fable 5.2 high is never merged with AA max. A generic DeepSeek revision is not merged with 1214."
+  }
+}

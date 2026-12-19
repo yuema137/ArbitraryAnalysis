@@ -1,0 +1,1013 @@
+{
+  "schema_version": 1,
+  "id": "discovery-next-creative-kaggle-game-arena",
+  "family_id": "kaggle-game-arena",
+  "name": "Kaggle Game Arena — Complete15-game unified rating",
+  "version": "Published leaderboard snapshot 2026-12-19",
+  "description": "Native publisher Bradley–Terry rating from game outcomes across15strategic game environments, with each game contributing equally to the pool. Six exact current defaults are present; KimiK3.1Pro and DS1214 are absent. Only rows explicitly covering all15games are retained. The three source entries covering3,5or6games are excluded rather than blended. One Game Arena family is counted across all games and variants; no per-game family inflation. Source uncertainty, match counts and original native scores remain unchanged. Only the eight default models' published figures are cited here, with credit; see the source for the full leaderboard.",
+  "category": "Strategic game playing",
+  "homepage": "https://www.kaggle.com/benchmarks/kaggle/game-arena/versions/1/leaderboard",
+  "status": "collected",
+  "metric": {
+    "name": "Native unified game-outcome BT rating",
+    "unit": "rating units",
+    "higher_is_better": true,
+    "min": null,
+    "max": null,
+    "normalization": {
+      "kind": "fixed_logistic",
+      "center": 0,
+      "scale": 400
+    }
+  },
+  "activity": {
+    "date": "2026-12-14",
+    "evidence_url": "https://www.kaggle.com/api/v1/benchmarks/kaggle/game-arena/leaderboard",
+    "kind": "Explicit dated author release or scoreboard update"
+  },
+  "sources": [
+    {
+      "id": "primary",
+      "url": "https://www.kaggle.com/api/v1/benchmarks/kaggle/game-arena/leaderboard",
+      "retrieved_at": "2026-12-19T08:08:40.703067+00:00",
+      "license": "Quoted figures only. Terms reportedly restrict crawling and copying a significant portion of content; a few cited figures are not a significant portion.",
+      "source_sha256": "9dc756a71ee54d5109f0ccdd8ec7bca78986ac331f6647c0d6a1600a2afa76b6",
+      "retrieved_bytes": 146234,
+      "attribution": "Source: kaggle.com"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "discovery-next-creative-a2f513eb44a7cabc",
+        "name": "Gemini 4 Neon",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 676.7545146616628,
+      "source_id": "primary",
+      "evaluation_date": "2026-12-14",
+      "protocol": {
+        "harness": "Kaggle Game Arena native unified Bradley–Terry pool across15strategic games",
+        "split": "Version1; all retained source rows explicitly GamesCovered=15; partial-game coverage excluded",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Native published model setting; effort undisclosed in the leaderboard API"
+      },
+      "source_model_id": "gemini-4-neon",
+      "source_record": {
+        "modelVersionName": "Gemini 4 Neon",
+        "modelVersionSlug": "gemini-4-neon",
+        "taskResults": [
+          {
+            "taskVersionNullable": 1,
+            "benchmarkTaskName": "Score",
+            "benchmarkTaskSlug": "",
+            "taskVersion": 1,
+            "hasTaskVersion": true,
+            "result": {
+              "hasNumericResult": true,
+              "numericResultNullable": {
+                "hasUnevenConfidenceInterval": true,
+                "value": 676.7545146616628,
+                "confidenceInterval": 0.0,
+                "hasConfidenceInterval": false,
+                "unevenConfidenceInterval": {
+                  "plus": 6.7372742129750804,
+                  "minus": 7.107711134568376
+                },
+                "standardDeviation": 0.0,
+                "hasStandardDeviation": false
+              },
+              "hasNumericResultPrivate": false,
+              "hasNumericResultPublic": false,
+              "hasEvaluationDate": true,
+              "taskVersionId": 0,
+              "hasTaskVersionId": false,
+              "numericResult": {
+                "hasUnevenConfidenceInterval": true,
+                "value": 676.7545146616628,
+                "confidenceInterval": 0.0,
+                "hasConfidenceInterval": false,
+                "unevenConfidenceInterval": {
+                  "plus": 6.7372742129750804,
+                  "minus": 7.107711134568376
+                },
+                "standardDeviation": 0.0,
+                "hasStandardDeviation": false
+              },
+              "booleanResult": false,
+              "hasBooleanResult": false,
+              "customAdditionalResults": [],
+              "evaluationDate": "2026-12-14T18:41:21.3909112Z",
+              "resultCase": "numericResult"
+            },
+            "displayType": "counts",
+            "resultType": "task"
+          },
+          {
+            "taskVersionNullable": 1,
+            "benchmarkTaskName": "Matches Played",
+            "benchmarkTaskSlug": "",
+            "taskVersion": 1,
+            "hasTaskVersion": true,
+            "result": {
+              "hasNumericResult": true,
+              "numericResultNullable": {
+                "hasUnevenConfidenceInterval": false,
+                "value": 7289.0,
+                "confidenceInterval": 0.0,
+                "hasConfidenceInterval": false,
+                "standardDeviation": 0.0,
+                "hasStandardDeviation": false
+              },
+              "hasNumericResultPrivate": false,
+              "hasNumericResultPublic": false,
+              "hasEvaluationDate": true,
+              "taskVersionId": 0,
+              "hasTaskVersionId": false,
+              "numericResult": {
+                "hasUnevenConfidenceInterval": false,
+                "value": 7289.0,
+                "confidenceInterval": 0.0,
+                "hasConfidenceInterval": false,
+                "standardDeviation": 0.0,
+                "hasStandardDeviation": false
+              },
+              "booleanResult": false,
+              "hasBooleanResult": false,
+              "customAdditionalResults": [],
+              "evaluationDate": "2026-12-14T18:41:21.3909112Z",
+              "resultCase": "numericResult"
+            },
+            "displayType": "counts",
+            "resultType": "task"
+          },
+          {
+            "taskVersionNullable": 1,
+            "benchmarkTaskName": "Games Covered",
+            "benchmarkTaskSlug": "",
+            "taskVersion": 1,
+            "hasTaskVersion": true,
+            "result": {
+              "hasNumericResult": true,
+              "numericResultNullable": {
+                "hasUnevenConfidenceInterval": false,
+                "value": 15.0,
+                "confidenceInterval": 0.0,
+                "hasConfidenceInterval": false,
+                "standardDeviation": 0.0,
+                "hasStandardDeviation": false
+              },
+              "hasNumericResultPrivate": false,
+              "hasNumericResultPublic": false,
+              "hasEvaluationDate": true,
+              "taskVersionId": 0,
+              "hasTaskVersionId": false,
+              "numericResult": {
+                "hasUnevenConfidenceInterval": false,
+                "value": 15.0,
+                "confidenceInterval": 0.0,
+                "hasConfidenceInterval": false,
+                "standardDeviation": 0.0,
+                "hasStandardDeviation": false
+              },
+              "booleanResult": false,
+              "hasBooleanResult": false,
+              "customAdditionalResults": [],
+              "evaluationDate": "2026-12-14T18:41:21.3909112Z",
+              "resultCase": "numericResult"
+            },
+            "displayType": "counts",
+            "resultType": "task"
+          }
+        ],
+        "candidateClass": "modelVersion",
+        "modelVersionConfigName": "",
+        "hasModelVersionConfigName": false,
+        "modelVersionConfigSlug": "",
+        "hasModelVersionConfigSlug": false,
+        "agentName": "",
+        "hasAgentName": false,
+        "agentSlug": "",
+        "hasAgentSlug": false,
+        "harnessName": "",
+        "hasHarnessName": false,
+        "harnessSlug": "",
+        "hasHarnessSlug": false
+      }
+    },
+    {
+      "model": {
+        "id": "discovery-next-creative-3910393d0be19f28",
+        "name": "Gemini 4 Carbon",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 639.0267330581933,
+      "source_id": "primary",
+      "evaluation_date": "2026-12-14",
+      "protocol": {
+        "harness": "Kaggle Game Arena native unified Bradley–Terry pool across15strategic games",
+        "split": "Version1; all retained source rows explicitly GamesCovered=15; partial-game coverage excluded",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Native published model setting; effort undisclosed in the leaderboard API"
+      },
+      "source_model_id": "gemini-4-carbon",
+      "source_record": {
+        "modelVersionName": "Gemini 4 Carbon",
+        "modelVersionSlug": "gemini-4-carbon",
+        "taskResults": [
+          {
+            "taskVersionNullable": 1,
+            "benchmarkTaskName": "Score",
+            "benchmarkTaskSlug": "",
+            "taskVersion": 1,
+            "hasTaskVersion": true,
+            "result": {
+              "hasNumericResult": true,
+              "numericResultNullable": {
+                "hasUnevenConfidenceInterval": true,
+                "value": 639.0267330581933,
+                "confidenceInterval": 0.0,
+                "hasConfidenceInterval": false,
+                "unevenConfidenceInterval": {
+                  "plus": 6.406776431843582,
+                  "minus": 6.1982790508481
+                },
+                "standardDeviation": 0.0,
+                "hasStandardDeviation": false
+              },
+              "hasNumericResultPrivate": false,
+              "hasNumericResultPublic": false,
+              "hasEvaluationDate": true,
+              "taskVersionId": 0,
+              "hasTaskVersionId": false,
+              "numericResult": {
+                "hasUnevenConfidenceInterval": true,
+                "value": 639.0267330581933,
+                "confidenceInterval": 0.0,
+                "hasConfidenceInterval": false,
+                "unevenConfidenceInterval": {
+                  "plus": 6.406776431843582,
+                  "minus": 6.1982790508481
+                },
+                "standardDeviation": 0.0,
+                "hasStandardDeviation": false
+              },
+              "booleanResult": false,
+              "hasBooleanResult": false,
+              "customAdditionalResults": [],
+              "evaluationDate": "2026-12-14T18:41:21.3909112Z",
+              "resultCase": "numericResult"
+            },
+            "displayType": "counts",
+            "resultType": "task"
+          },
+          {
+            "taskVersionNullable": 1,
+            "benchmarkTaskName": "Matches Played",
+            "benchmarkTaskSlug": "",
+            "taskVersion": 1,
+            "hasTaskVersion": true,
+            "result": {
+              "hasNumericResult": true,
+              "numericResultNullable": {
+                "hasUnevenConfidenceInterval": false,
+                "value": 8412.0,
+                "confidenceInterval": 0.0,
+                "hasConfidenceInterval": false,
+                "standardDeviation": 0.0,
+                "hasStandardDeviation": false
+              },
+              "hasNumericResultPrivate": false,
+              "hasNumericResultPublic": false,
+              "hasEvaluationDate": true,
+              "taskVersionId": 0,
+              "hasTaskVersionId": false,
+              "numericResult": {
+                "hasUnevenConfidenceInterval": false,
+                "value": 8412.0,
+                "confidenceInterval": 0.0,
+                "hasConfidenceInterval": false,
+                "standardDeviation": 0.0,
+                "hasStandardDeviation": false
+              },
+              "booleanResult": false,
+              "hasBooleanResult": false,
+              "customAdditionalResults": [],
+              "evaluationDate": "2026-12-14T18:41:21.3909112Z",
+              "resultCase": "numericResult"
+            },
+            "displayType": "counts",
+            "resultType": "task"
+          },
+          {
+            "taskVersionNullable": 1,
+            "benchmarkTaskName": "Games Covered",
+            "benchmarkTaskSlug": "",
+            "taskVersion": 1,
+            "hasTaskVersion": true,
+            "result": {
+              "hasNumericResult": true,
+              "numericResultNullable": {
+                "hasUnevenConfidenceInterval": false,
+                "value": 15.0,
+                "confidenceInterval": 0.0,
+                "hasConfidenceInterval": false,
+                "standardDeviation": 0.0,
+                "hasStandardDeviation": false
+              },
+              "hasNumericResultPrivate": false,
+              "hasNumericResultPublic": false,
+              "hasEvaluationDate": true,
+              "taskVersionId": 0,
+              "hasTaskVersionId": false,
+              "numericResult": {
+                "hasUnevenConfidenceInterval": false,
+                "value": 15.0,
+                "confidenceInterval": 0.0,
+                "hasConfidenceInterval": false,
+                "standardDeviation": 0.0,
+                "hasStandardDeviation": false
+              },
+              "booleanResult": false,
+              "hasBooleanResult": false,
+              "customAdditionalResults": [],
+              "evaluationDate": "2026-12-14T18:41:21.3909112Z",
+              "resultCase": "numericResult"
+            },
+            "displayType": "counts",
+            "resultType": "task"
+          }
+        ],
+        "candidateClass": "modelVersion",
+        "modelVersionConfigName": "",
+        "hasModelVersionConfigName": false,
+        "modelVersionConfigSlug": "",
+        "hasModelVersionConfigSlug": false,
+        "agentName": "",
+        "hasAgentName": false,
+        "agentSlug": "",
+        "hasAgentSlug": false,
+        "harnessName": "",
+        "hasHarnessName": false,
+        "harnessSlug": "",
+        "hasHarnessSlug": false
+      }
+    },
+    {
+      "model": {
+        "id": "discovery-next-creative-90254a3480069fef",
+        "name": "Claude Fable 5.2",
+        "provider": "Anthropic",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 535.3507004062564,
+      "source_id": "primary",
+      "evaluation_date": "2026-12-14",
+      "protocol": {
+        "harness": "Kaggle Game Arena native unified Bradley–Terry pool across15strategic games",
+        "split": "Version1; all retained source rows explicitly GamesCovered=15; partial-game coverage excluded",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Native published model setting; effort undisclosed in the leaderboard API"
+      },
+      "source_model_id": "claude-fable-5-2-default",
+      "source_record": {
+        "modelVersionName": "Claude Fable 5.2",
+        "modelVersionSlug": "claude-fable-5-2-default",
+        "taskResults": [
+          {
+            "taskVersionNullable": 1,
+            "benchmarkTaskName": "Score",
+            "benchmarkTaskSlug": "",
+            "taskVersion": 1,
+            "hasTaskVersion": true,
+            "result": {
+              "hasNumericResult": true,
+              "numericResultNullable": {
+                "hasUnevenConfidenceInterval": true,
+                "value": 535.3507004062564,
+                "confidenceInterval": 0.0,
+                "hasConfidenceInterval": false,
+                "unevenConfidenceInterval": {
+                  "plus": 5.4781239730858715,
+                  "minus": 6.442845804421836
+                },
+                "standardDeviation": 0.0,
+                "hasStandardDeviation": false
+              },
+              "hasNumericResultPrivate": false,
+              "hasNumericResultPublic": false,
+              "hasEvaluationDate": true,
+              "taskVersionId": 0,
+              "hasTaskVersionId": false,
+              "numericResult": {
+                "hasUnevenConfidenceInterval": true,
+                "value": 535.3507004062564,
+                "confidenceInterval": 0.0,
+                "hasConfidenceInterval": false,
+                "unevenConfidenceInterval": {
+                  "plus": 5.4781239730858715,
+                  "minus": 6.442845804421836
+                },
+                "standardDeviation": 0.0,
+                "hasStandardDeviation": false
+              },
+              "booleanResult": false,
+              "hasBooleanResult": false,
+              "customAdditionalResults": [],
+              "evaluationDate": "2026-12-14T18:41:21.3909112Z",
+              "resultCase": "numericResult"
+            },
+            "displayType": "counts",
+            "resultType": "task"
+          },
+          {
+            "taskVersionNullable": 1,
+            "benchmarkTaskName": "Matches Played",
+            "benchmarkTaskSlug": "",
+            "taskVersion": 1,
+            "hasTaskVersion": true,
+            "result": {
+              "hasNumericResult": true,
+              "numericResultNullable": {
+                "hasUnevenConfidenceInterval": false,
+                "value": 9254.0,
+                "confidenceInterval": 0.0,
+                "hasConfidenceInterval": false,
+                "standardDeviation": 0.0,
+                "hasStandardDeviation": false
+              },
+              "hasNumericResultPrivate": false,
+              "hasNumericResultPublic": false,
+              "hasEvaluationDate": true,
+              "taskVersionId": 0,
+              "hasTaskVersionId": false,
+              "numericResult": {
+                "hasUnevenConfidenceInterval": false,
+                "value": 9254.0,
+                "confidenceInterval": 0.0,
+                "hasConfidenceInterval": false,
+                "standardDeviation": 0.0,
+                "hasStandardDeviation": false
+              },
+              "booleanResult": false,
+              "hasBooleanResult": false,
+              "customAdditionalResults": [],
+              "evaluationDate": "2026-12-14T18:41:21.3909112Z",
+              "resultCase": "numericResult"
+            },
+            "displayType": "counts",
+            "resultType": "task"
+          },
+          {
+            "taskVersionNullable": 1,
+            "benchmarkTaskName": "Games Covered",
+            "benchmarkTaskSlug": "",
+            "taskVersion": 1,
+            "hasTaskVersion": true,
+            "result": {
+              "hasNumericResult": true,
+              "numericResultNullable": {
+                "hasUnevenConfidenceInterval": false,
+                "value": 15.0,
+                "confidenceInterval": 0.0,
+                "hasConfidenceInterval": false,
+                "standardDeviation": 0.0,
+                "hasStandardDeviation": false
+              },
+              "hasNumericResultPrivate": false,
+              "hasNumericResultPublic": false,
+              "hasEvaluationDate": true,
+              "taskVersionId": 0,
+              "hasTaskVersionId": false,
+              "numericResult": {
+                "hasUnevenConfidenceInterval": false,
+                "value": 15.0,
+                "confidenceInterval": 0.0,
+                "hasConfidenceInterval": false,
+                "standardDeviation": 0.0,
+                "hasStandardDeviation": false
+              },
+              "booleanResult": false,
+              "hasBooleanResult": false,
+              "customAdditionalResults": [],
+              "evaluationDate": "2026-12-14T18:41:21.3909112Z",
+              "resultCase": "numericResult"
+            },
+            "displayType": "counts",
+            "resultType": "task"
+          }
+        ],
+        "candidateClass": "modelVersion",
+        "modelVersionConfigName": "",
+        "hasModelVersionConfigName": false,
+        "modelVersionConfigSlug": "",
+        "hasModelVersionConfigSlug": false,
+        "agentName": "",
+        "hasAgentName": false,
+        "agentSlug": "",
+        "hasAgentSlug": false,
+        "harnessName": "",
+        "hasHarnessName": false,
+        "harnessSlug": "",
+        "hasHarnessSlug": false
+      }
+    },
+    {
+      "model": {
+        "id": "discovery-next-creative-75f0bd57d0cd8b14",
+        "name": "GPT-6.2 Sol",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 488.7499451166876,
+      "source_id": "primary",
+      "evaluation_date": "2026-12-14",
+      "protocol": {
+        "harness": "Kaggle Game Arena native unified Bradley–Terry pool across15strategic games",
+        "split": "Version1; all retained source rows explicitly GamesCovered=15; partial-game coverage excluded",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Native published model setting; effort undisclosed in the leaderboard API"
+      },
+      "source_model_id": "gpt-6.2-sol",
+      "source_record": {
+        "modelVersionName": "GPT-6.2 Sol",
+        "modelVersionSlug": "gpt-6.2-sol",
+        "taskResults": [
+          {
+            "taskVersionNullable": 1,
+            "benchmarkTaskName": "Score",
+            "benchmarkTaskSlug": "",
+            "taskVersion": 1,
+            "hasTaskVersion": true,
+            "result": {
+              "hasNumericResult": true,
+              "numericResultNullable": {
+                "hasUnevenConfidenceInterval": true,
+                "value": 488.7499451166876,
+                "confidenceInterval": 0.0,
+                "hasConfidenceInterval": false,
+                "unevenConfidenceInterval": {
+                  "plus": 5.987567331602349,
+                  "minus": 5.602705688534911
+                },
+                "standardDeviation": 0.0,
+                "hasStandardDeviation": false
+              },
+              "hasNumericResultPrivate": false,
+              "hasNumericResultPublic": false,
+              "hasEvaluationDate": true,
+              "taskVersionId": 0,
+              "hasTaskVersionId": false,
+              "numericResult": {
+                "hasUnevenConfidenceInterval": true,
+                "value": 488.7499451166876,
+                "confidenceInterval": 0.0,
+                "hasConfidenceInterval": false,
+                "unevenConfidenceInterval": {
+                  "plus": 5.987567331602349,
+                  "minus": 5.602705688534911
+                },
+                "standardDeviation": 0.0,
+                "hasStandardDeviation": false
+              },
+              "booleanResult": false,
+              "hasBooleanResult": false,
+              "customAdditionalResults": [],
+              "evaluationDate": "2026-12-14T18:41:21.3909112Z",
+              "resultCase": "numericResult"
+            },
+            "displayType": "counts",
+            "resultType": "task"
+          },
+          {
+            "taskVersionNullable": 1,
+            "benchmarkTaskName": "Matches Played",
+            "benchmarkTaskSlug": "",
+            "taskVersion": 1,
+            "hasTaskVersion": true,
+            "result": {
+              "hasNumericResult": true,
+              "numericResultNullable": {
+                "hasUnevenConfidenceInterval": false,
+                "value": 9400.0,
+                "confidenceInterval": 0.0,
+                "hasConfidenceInterval": false,
+                "standardDeviation": 0.0,
+                "hasStandardDeviation": false
+              },
+              "hasNumericResultPrivate": false,
+              "hasNumericResultPublic": false,
+              "hasEvaluationDate": true,
+              "taskVersionId": 0,
+              "hasTaskVersionId": false,
+              "numericResult": {
+                "hasUnevenConfidenceInterval": false,
+                "value": 9400.0,
+                "confidenceInterval": 0.0,
+                "hasConfidenceInterval": false,
+                "standardDeviation": 0.0,
+                "hasStandardDeviation": false
+              },
+              "booleanResult": false,
+              "hasBooleanResult": false,
+              "customAdditionalResults": [],
+              "evaluationDate": "2026-12-14T18:41:21.3909112Z",
+              "resultCase": "numericResult"
+            },
+            "displayType": "counts",
+            "resultType": "task"
+          },
+          {
+            "taskVersionNullable": 1,
+            "benchmarkTaskName": "Games Covered",
+            "benchmarkTaskSlug": "",
+            "taskVersion": 1,
+            "hasTaskVersion": true,
+            "result": {
+              "hasNumericResult": true,
+              "numericResultNullable": {
+                "hasUnevenConfidenceInterval": false,
+                "value": 15.0,
+                "confidenceInterval": 0.0,
+                "hasConfidenceInterval": false,
+                "standardDeviation": 0.0,
+                "hasStandardDeviation": false
+              },
+              "hasNumericResultPrivate": false,
+              "hasNumericResultPublic": false,
+              "hasEvaluationDate": true,
+              "taskVersionId": 0,
+              "hasTaskVersionId": false,
+              "numericResult": {
+                "hasUnevenConfidenceInterval": false,
+                "value": 15.0,
+                "confidenceInterval": 0.0,
+                "hasConfidenceInterval": false,
+                "standardDeviation": 0.0,
+                "hasStandardDeviation": false
+              },
+              "booleanResult": false,
+              "hasBooleanResult": false,
+              "customAdditionalResults": [],
+              "evaluationDate": "2026-12-14T18:41:21.3909112Z",
+              "resultCase": "numericResult"
+            },
+            "displayType": "counts",
+            "resultType": "task"
+          }
+        ],
+        "candidateClass": "modelVersion",
+        "modelVersionConfigName": "",
+        "hasModelVersionConfigName": false,
+        "modelVersionConfigSlug": "",
+        "hasModelVersionConfigSlug": false,
+        "agentName": "",
+        "hasAgentName": false,
+        "agentSlug": "",
+        "hasAgentSlug": false,
+        "harnessName": "",
+        "hasHarnessName": false,
+        "harnessSlug": "",
+        "hasHarnessSlug": false
+      }
+    },
+    {
+      "model": {
+        "id": "discovery-next-creative-cf43e062c269a756",
+        "name": "GPT-6.3 Astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 486.2538767427975,
+      "source_id": "primary",
+      "evaluation_date": "2026-12-14",
+      "protocol": {
+        "harness": "Kaggle Game Arena native unified Bradley–Terry pool across15strategic games",
+        "split": "Version1; all retained source rows explicitly GamesCovered=15; partial-game coverage excluded",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Native published model setting; effort undisclosed in the leaderboard API"
+      },
+      "source_model_id": "gpt-6.3-astra",
+      "source_record": {
+        "modelVersionName": "GPT-6.3 Astra",
+        "modelVersionSlug": "gpt-6.3-astra",
+        "taskResults": [
+          {
+            "taskVersionNullable": 1,
+            "benchmarkTaskName": "Score",
+            "benchmarkTaskSlug": "",
+            "taskVersion": 1,
+            "hasTaskVersion": true,
+            "result": {
+              "hasNumericResult": true,
+              "numericResultNullable": {
+                "hasUnevenConfidenceInterval": true,
+                "value": 486.2538767427975,
+                "confidenceInterval": 0.0,
+                "hasConfidenceInterval": false,
+                "unevenConfidenceInterval": {
+                  "plus": 6.038840722719954,
+                  "minus": 5.872991609832184
+                },
+                "standardDeviation": 0.0,
+                "hasStandardDeviation": false
+              },
+              "hasNumericResultPrivate": false,
+              "hasNumericResultPublic": false,
+              "hasEvaluationDate": true,
+              "taskVersionId": 0,
+              "hasTaskVersionId": false,
+              "numericResult": {
+                "hasUnevenConfidenceInterval": true,
+                "value": 486.2538767427975,
+                "confidenceInterval": 0.0,
+                "hasConfidenceInterval": false,
+                "unevenConfidenceInterval": {
+                  "plus": 6.038840722719954,
+                  "minus": 5.872991609832184
+                },
+                "standardDeviation": 0.0,
+                "hasStandardDeviation": false
+              },
+              "booleanResult": false,
+              "hasBooleanResult": false,
+              "customAdditionalResults": [],
+              "evaluationDate": "2026-12-14T18:41:21.3909112Z",
+              "resultCase": "numericResult"
+            },
+            "displayType": "counts",
+            "resultType": "task"
+          },
+          {
+            "taskVersionNullable": 1,
+            "benchmarkTaskName": "Matches Played",
+            "benchmarkTaskSlug": "",
+            "taskVersion": 1,
+            "hasTaskVersion": true,
+            "result": {
+              "hasNumericResult": true,
+              "numericResultNullable": {
+                "hasUnevenConfidenceInterval": false,
+                "value": 9348.0,
+                "confidenceInterval": 0.0,
+                "hasConfidenceInterval": false,
+                "standardDeviation": 0.0,
+                "hasStandardDeviation": false
+              },
+              "hasNumericResultPrivate": false,
+              "hasNumericResultPublic": false,
+              "hasEvaluationDate": true,
+              "taskVersionId": 0,
+              "hasTaskVersionId": false,
+              "numericResult": {
+                "hasUnevenConfidenceInterval": false,
+                "value": 9348.0,
+                "confidenceInterval": 0.0,
+                "hasConfidenceInterval": false,
+                "standardDeviation": 0.0,
+                "hasStandardDeviation": false
+              },
+              "booleanResult": false,
+              "hasBooleanResult": false,
+              "customAdditionalResults": [],
+              "evaluationDate": "2026-12-14T18:41:21.3909112Z",
+              "resultCase": "numericResult"
+            },
+            "displayType": "counts",
+            "resultType": "task"
+          },
+          {
+            "taskVersionNullable": 1,
+            "benchmarkTaskName": "Games Covered",
+            "benchmarkTaskSlug": "",
+            "taskVersion": 1,
+            "hasTaskVersion": true,
+            "result": {
+              "hasNumericResult": true,
+              "numericResultNullable": {
+                "hasUnevenConfidenceInterval": false,
+                "value": 15.0,
+                "confidenceInterval": 0.0,
+                "hasConfidenceInterval": false,
+                "standardDeviation": 0.0,
+                "hasStandardDeviation": false
+              },
+              "hasNumericResultPrivate": false,
+              "hasNumericResultPublic": false,
+              "hasEvaluationDate": true,
+              "taskVersionId": 0,
+              "hasTaskVersionId": false,
+              "numericResult": {
+                "hasUnevenConfidenceInterval": false,
+                "value": 15.0,
+                "confidenceInterval": 0.0,
+                "hasConfidenceInterval": false,
+                "standardDeviation": 0.0,
+                "hasStandardDeviation": false
+              },
+              "booleanResult": false,
+              "hasBooleanResult": false,
+              "customAdditionalResults": [],
+              "evaluationDate": "2026-12-14T18:41:21.3909112Z",
+              "resultCase": "numericResult"
+            },
+            "displayType": "counts",
+            "resultType": "task"
+          }
+        ],
+        "candidateClass": "modelVersion",
+        "modelVersionConfigName": "",
+        "hasModelVersionConfigName": false,
+        "modelVersionConfigSlug": "",
+        "hasModelVersionConfigSlug": false,
+        "agentName": "",
+        "hasAgentName": false,
+        "agentSlug": "",
+        "hasAgentSlug": false,
+        "harnessName": "",
+        "hasHarnessName": false,
+        "harnessSlug": "",
+        "hasHarnessSlug": false
+      }
+    },
+    {
+      "model": {
+        "id": "discovery-next-creative-efa07aed7a7f4d46",
+        "name": "Claude Opus 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 391.0194378032222,
+      "source_id": "primary",
+      "evaluation_date": "2026-12-14",
+      "protocol": {
+        "harness": "Kaggle Game Arena native unified Bradley–Terry pool across15strategic games",
+        "split": "Version1; all retained source rows explicitly GamesCovered=15; partial-game coverage excluded",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Native published model setting; effort undisclosed in the leaderboard API"
+      },
+      "source_model_id": "claude-opus-5-5-default",
+      "source_record": {
+        "modelVersionName": "Claude Opus 5.5",
+        "modelVersionSlug": "claude-opus-5-5-default",
+        "taskResults": [
+          {
+            "taskVersionNullable": 1,
+            "benchmarkTaskName": "Score",
+            "benchmarkTaskSlug": "",
+            "taskVersion": 1,
+            "hasTaskVersion": true,
+            "result": {
+              "hasNumericResult": true,
+              "numericResultNullable": {
+                "hasUnevenConfidenceInterval": true,
+                "value": 391.0194378032222,
+                "confidenceInterval": 0.0,
+                "hasConfidenceInterval": false,
+                "unevenConfidenceInterval": {
+                  "plus": 6.957352943079286,
+                  "minus": 5.7091101807610585
+                },
+                "standardDeviation": 0.0,
+                "hasStandardDeviation": false
+              },
+              "hasNumericResultPrivate": false,
+              "hasNumericResultPublic": false,
+              "hasEvaluationDate": true,
+              "taskVersionId": 0,
+              "hasTaskVersionId": false,
+              "numericResult": {
+                "hasUnevenConfidenceInterval": true,
+                "value": 391.0194378032222,
+                "confidenceInterval": 0.0,
+                "hasConfidenceInterval": false,
+                "unevenConfidenceInterval": {
+                  "plus": 6.957352943079286,
+                  "minus": 5.7091101807610585
+                },
+                "standardDeviation": 0.0,
+                "hasStandardDeviation": false
+              },
+              "booleanResult": false,
+              "hasBooleanResult": false,
+              "customAdditionalResults": [],
+              "evaluationDate": "2026-12-14T18:41:21.3909112Z",
+              "resultCase": "numericResult"
+            },
+            "displayType": "counts",
+            "resultType": "task"
+          },
+          {
+            "taskVersionNullable": 1,
+            "benchmarkTaskName": "Matches Played",
+            "benchmarkTaskSlug": "",
+            "taskVersion": 1,
+            "hasTaskVersion": true,
+            "result": {
+              "hasNumericResult": true,
+              "numericResultNullable": {
+                "hasUnevenConfidenceInterval": false,
+                "value": 9745.0,
+                "confidenceInterval": 0.0,
+                "hasConfidenceInterval": false,
+                "standardDeviation": 0.0,
+                "hasStandardDeviation": false
+              },
+              "hasNumericResultPrivate": false,
+              "hasNumericResultPublic": false,
+              "hasEvaluationDate": true,
+              "taskVersionId": 0,
+              "hasTaskVersionId": false,
+              "numericResult": {
+                "hasUnevenConfidenceInterval": false,
+                "value": 9745.0,
+                "confidenceInterval": 0.0,
+                "hasConfidenceInterval": false,
+                "standardDeviation": 0.0,
+                "hasStandardDeviation": false
+              },
+              "booleanResult": false,
+              "hasBooleanResult": false,
+              "customAdditionalResults": [],
+              "evaluationDate": "2026-12-14T18:41:21.3909112Z",
+              "resultCase": "numericResult"
+            },
+            "displayType": "counts",
+            "resultType": "task"
+          },
+          {
+            "taskVersionNullable": 1,
+            "benchmarkTaskName": "Games Covered",
+            "benchmarkTaskSlug": "",
+            "taskVersion": 1,
+            "hasTaskVersion": true,
+            "result": {
+              "hasNumericResult": true,
+              "numericResultNullable": {
+                "hasUnevenConfidenceInterval": false,
+                "value": 15.0,
+                "confidenceInterval": 0.0,
+                "hasConfidenceInterval": false,
+                "standardDeviation": 0.0,
+                "hasStandardDeviation": false
+              },
+              "hasNumericResultPrivate": false,
+              "hasNumericResultPublic": false,
+              "hasEvaluationDate": true,
+              "taskVersionId": 0,
+              "hasTaskVersionId": false,
+              "numericResult": {
+                "hasUnevenConfidenceInterval": false,
+                "value": 15.0,
+                "confidenceInterval": 0.0,
+                "hasConfidenceInterval": false,
+                "standardDeviation": 0.0,
+                "hasStandardDeviation": false
+              },
+              "booleanResult": false,
+              "hasBooleanResult": false,
+              "customAdditionalResults": [],
+              "evaluationDate": "2026-12-14T18:41:21.3909112Z",
+              "resultCase": "numericResult"
+            },
+            "displayType": "counts",
+            "resultType": "task"
+          }
+        ],
+        "candidateClass": "modelVersion",
+        "modelVersionConfigName": "",
+        "hasModelVersionConfigName": false,
+        "modelVersionConfigSlug": "",
+        "hasModelVersionConfigSlug": false,
+        "agentName": "",
+        "hasAgentName": false,
+        "agentSlug": "",
+        "hasAgentSlug": false,
+        "harnessName": "",
+        "hasHarnessName": false,
+        "harnessSlug": "",
+        "hasHarnessSlug": false
+      }
+    }
+  ],
+  "excluded_incomplete_game_coverage": [
+    {
+      "source_name": "Grok 4",
+      "games_covered": 3.0,
+      "reason": "Native score pools fewer than15games; not compatible with fixed full15game cohort"
+    },
+    {
+      "source_name": "Grok 4.1 Fast Reasoning",
+      "games_covered": 5.0,
+      "reason": "Native score pools fewer than15games; not compatible with fixed full15game cohort"
+    },
+    {
+      "source_name": "DeepSeek V3.2",
+      "games_covered": 6.0,
+      "reason": "Native score pools fewer than15games; not compatible with fixed full15game cohort"
+    }
+  ],
+  "normalization_evidence": "A fixed logistic utility transform uses the declared source baseline as center and a fixed scale of 400 rating units. It is not an empirical win probability, is not fit to observed score ranges, and never depends on requested model order. Original native ratings remain unchanged."
+}

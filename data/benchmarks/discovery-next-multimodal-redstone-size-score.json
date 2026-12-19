@@ -1,0 +1,967 @@
+{
+  "schema_version": 1,
+  "id": "discovery-next-multimodal-redstone-size-score",
+  "family_id": "redstonebench",
+  "name": "RedstoneBench — Whole16-task size score",
+  "version": "December19,2026 frozen source roster",
+  "description": "Source-authored16-task Minecraft redstone construction benchmark, checked by a deterministic vanillaMinecraftserver. Source headline size score averages per-task reference-volume/model-volume, failures0. All62configurations completed16tasks; exactDS1214 has onlyloweffort source row. Six exactdefaults are covered; Fable5.2/Kimi3.1Pro absent. Reference minima are publisher-defined and frozen with this snapshot, not collector normalization bounds. All16tasks count as onefamily.",
+  "category": "Games and circuit reasoning",
+  "homepage": "https://redstone-bench.adamholter.chatgpt.site/",
+  "status": "collected",
+  "metric": {
+    "name": "Source whole-suite size score",
+    "unit": "points",
+    "higher_is_better": true,
+    "min": 0,
+    "max": 100
+  },
+  "activity": {
+    "date": null,
+    "evidence_url": null,
+    "kind": "Individualscorepublication dates undisclosed; source run timestamps retained separately"
+  },
+  "sources": [
+    {
+      "id": "primary-score-data",
+      "url": "https://redstone-bench.adamholter.chatgpt.site/data/index.json",
+      "retrieved_at": "2026-12-19T08:09:24.992542+00:00",
+      "license": "MIT License",
+      "source_sha256": "e031cb12afc262c88c7f7f671065000e525a693839001ace64c2ab2ea0f34fff",
+      "snapshot_kind": "Aggregate numeric scores and factual identity/protocol metadata only; no tasks, generated code, builds, traces or media",
+      "retrieved_bytes": 80884,
+      "attribution": "Copyright (c) 2026 Adam Holter, MIT License"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "redstone-4f8cc7ce0fbc",
+        "name": "GPT-6.3 Astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "ultra"
+      },
+      "value": 85.23244598765433,
+      "source_id": "primary-score-data",
+      "evaluation_date": null,
+      "source_model_id": "astra63-ultra",
+      "assigned_task_count": 16,
+      "recorded_task_count": 16,
+      "solved_task_count": 16,
+      "protocol": {
+        "harness": "Source-native CLI agent, vanillaMinecraft26.3 deterministic simulationverifier",
+        "split": "Same16fixedredstone tasks; whole-suite size score",
+        "tool_access": "40verificationcalls; neutral scratch directory; no network",
+        "budget": "60minutes/task; literal sourceeffort retained"
+      }
+    },
+    {
+      "model": {
+        "id": "redstone-bf37f5a75460",
+        "name": "GPT-6.3 Astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "value": 86.13304093567251,
+      "source_id": "primary-score-data",
+      "evaluation_date": null,
+      "source_model_id": "astra63-max",
+      "assigned_task_count": 16,
+      "recorded_task_count": 16,
+      "solved_task_count": 16,
+      "protocol": {
+        "harness": "Source-native CLI agent, vanillaMinecraft26.3 deterministic simulationverifier",
+        "split": "Same16fixedredstone tasks; whole-suite size score",
+        "tool_access": "40verificationcalls; neutral scratch directory; no network",
+        "budget": "60minutes/task; literal sourceeffort retained"
+      }
+    },
+    {
+      "model": {
+        "id": "redstone-a1354d84352d",
+        "name": "GPT-6.3 Astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 81.81387403446226,
+      "source_id": "primary-score-data",
+      "evaluation_date": null,
+      "source_model_id": "astra63-xhigh",
+      "assigned_task_count": 16,
+      "recorded_task_count": 16,
+      "solved_task_count": 16,
+      "protocol": {
+        "harness": "Source-native CLI agent, vanillaMinecraft26.3 deterministic simulationverifier",
+        "split": "Same16fixedredstone tasks; whole-suite size score",
+        "tool_access": "40verificationcalls; neutral scratch directory; no network",
+        "budget": "60minutes/task; literal sourceeffort retained"
+      }
+    },
+    {
+      "model": {
+        "id": "redstone-9d485ab1e7fa",
+        "name": "GPT-6.3 Astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "high"
+      },
+      "value": 75.9793002136752,
+      "source_id": "primary-score-data",
+      "evaluation_date": null,
+      "source_model_id": "astra63-high",
+      "assigned_task_count": 16,
+      "recorded_task_count": 16,
+      "solved_task_count": 16,
+      "protocol": {
+        "harness": "Source-native CLI agent, vanillaMinecraft26.3 deterministic simulationverifier",
+        "split": "Same16fixedredstone tasks; whole-suite size score",
+        "tool_access": "40verificationcalls; neutral scratch directory; no network",
+        "budget": "60minutes/task; literal sourceeffort retained"
+      }
+    },
+    {
+      "model": {
+        "id": "redstone-0b62bb5ad302",
+        "name": "GPT-6.3 Astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "medium"
+      },
+      "value": 64.14665832493914,
+      "source_id": "primary-score-data",
+      "evaluation_date": null,
+      "source_model_id": "astra63-medium",
+      "assigned_task_count": 16,
+      "recorded_task_count": 16,
+      "solved_task_count": 16,
+      "protocol": {
+        "harness": "Source-native CLI agent, vanillaMinecraft26.3 deterministic simulationverifier",
+        "split": "Same16fixedredstone tasks; whole-suite size score",
+        "tool_access": "40verificationcalls; neutral scratch directory; no network",
+        "budget": "60minutes/task; literal sourceeffort retained"
+      }
+    },
+    {
+      "model": {
+        "id": "redstone-14153f3f044c",
+        "name": "GPT-6.3 Astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "low"
+      },
+      "value": 54.7723281251927,
+      "source_id": "primary-score-data",
+      "evaluation_date": null,
+      "source_model_id": "astra63-low",
+      "assigned_task_count": 16,
+      "recorded_task_count": 16,
+      "solved_task_count": 16,
+      "protocol": {
+        "harness": "Source-native CLI agent, vanillaMinecraft26.3 deterministic simulationverifier",
+        "split": "Same16fixedredstone tasks; whole-suite size score",
+        "tool_access": "40verificationcalls; neutral scratch directory; no network",
+        "budget": "60minutes/task; literal sourceeffort retained"
+      }
+    },
+    {
+      "model": {
+        "id": "redstone-87702d351374",
+        "name": "GPT-6.2 Sol",
+        "provider": "OpenAI",
+        "reasoning_effort": "ultra"
+      },
+      "value": 67.63837406806157,
+      "source_id": "primary-score-data",
+      "evaluation_date": null,
+      "source_model_id": "sol62-ultra",
+      "assigned_task_count": 16,
+      "recorded_task_count": 16,
+      "solved_task_count": 16,
+      "protocol": {
+        "harness": "Source-native CLI agent, vanillaMinecraft26.3 deterministic simulationverifier",
+        "split": "Same16fixedredstone tasks; whole-suite size score",
+        "tool_access": "40verificationcalls; neutral scratch directory; no network",
+        "budget": "60minutes/task; literal sourceeffort retained"
+      }
+    },
+    {
+      "model": {
+        "id": "redstone-c9e51236a1a4",
+        "name": "GPT-6.2 Sol",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "value": 74.09590486107031,
+      "source_id": "primary-score-data",
+      "evaluation_date": null,
+      "source_model_id": "sol62-max",
+      "assigned_task_count": 16,
+      "recorded_task_count": 16,
+      "solved_task_count": 16,
+      "protocol": {
+        "harness": "Source-native CLI agent, vanillaMinecraft26.3 deterministic simulationverifier",
+        "split": "Same16fixedredstone tasks; whole-suite size score",
+        "tool_access": "40verificationcalls; neutral scratch directory; no network",
+        "budget": "60minutes/task; literal sourceeffort retained"
+      }
+    },
+    {
+      "model": {
+        "id": "redstone-420c52e800d9",
+        "name": "GPT-6.2 Sol",
+        "provider": "OpenAI",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 59.463444103210584,
+      "source_id": "primary-score-data",
+      "evaluation_date": null,
+      "source_model_id": "sol62-xhigh",
+      "assigned_task_count": 16,
+      "recorded_task_count": 16,
+      "solved_task_count": 16,
+      "protocol": {
+        "harness": "Source-native CLI agent, vanillaMinecraft26.3 deterministic simulationverifier",
+        "split": "Same16fixedredstone tasks; whole-suite size score",
+        "tool_access": "40verificationcalls; neutral scratch directory; no network",
+        "budget": "60minutes/task; literal sourceeffort retained"
+      }
+    },
+    {
+      "model": {
+        "id": "redstone-ad05ea26d467",
+        "name": "GPT-6.2 Sol",
+        "provider": "OpenAI",
+        "reasoning_effort": "high"
+      },
+      "value": 62.6276494346208,
+      "source_id": "primary-score-data",
+      "evaluation_date": null,
+      "source_model_id": "sol62-high",
+      "assigned_task_count": 16,
+      "recorded_task_count": 16,
+      "solved_task_count": 16,
+      "protocol": {
+        "harness": "Source-native CLI agent, vanillaMinecraft26.3 deterministic simulationverifier",
+        "split": "Same16fixedredstone tasks; whole-suite size score",
+        "tool_access": "40verificationcalls; neutral scratch directory; no network",
+        "budget": "60minutes/task; literal sourceeffort retained"
+      }
+    },
+    {
+      "model": {
+        "id": "redstone-e74f802a8d61",
+        "name": "GPT-6.2 Sol",
+        "provider": "OpenAI",
+        "reasoning_effort": "medium"
+      },
+      "value": 56.63731494200243,
+      "source_id": "primary-score-data",
+      "evaluation_date": null,
+      "source_model_id": "sol62-medium",
+      "assigned_task_count": 16,
+      "recorded_task_count": 16,
+      "solved_task_count": 16,
+      "protocol": {
+        "harness": "Source-native CLI agent, vanillaMinecraft26.3 deterministic simulationverifier",
+        "split": "Same16fixedredstone tasks; whole-suite size score",
+        "tool_access": "40verificationcalls; neutral scratch directory; no network",
+        "budget": "60minutes/task; literal sourceeffort retained"
+      }
+    },
+    {
+      "model": {
+        "id": "redstone-ef2ceb9c3785",
+        "name": "GPT-6.2 Sol",
+        "provider": "OpenAI",
+        "reasoning_effort": "low"
+      },
+      "value": 47.04054647407976,
+      "source_id": "primary-score-data",
+      "evaluation_date": null,
+      "source_model_id": "sol62-low",
+      "assigned_task_count": 16,
+      "recorded_task_count": 16,
+      "solved_task_count": 16,
+      "protocol": {
+        "harness": "Source-native CLI agent, vanillaMinecraft26.3 deterministic simulationverifier",
+        "split": "Same16fixedredstone tasks; whole-suite size score",
+        "tool_access": "40verificationcalls; neutral scratch directory; no network",
+        "budget": "60minutes/task; literal sourceeffort retained"
+      }
+    },
+    {
+      "model": {
+        "id": "redstone-5cef4b30562b",
+        "name": "GPT-6.2 Astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "ultra"
+      },
+      "value": 85.30806433150182,
+      "source_id": "primary-score-data",
+      "evaluation_date": null,
+      "source_model_id": "astra62-ultra",
+      "assigned_task_count": 16,
+      "recorded_task_count": 16,
+      "solved_task_count": 16,
+      "protocol": {
+        "harness": "Source-native CLI agent, vanillaMinecraft26.3 deterministic simulationverifier",
+        "split": "Same16fixedredstone tasks; whole-suite size score",
+        "tool_access": "40verificationcalls; neutral scratch directory; no network",
+        "budget": "60minutes/task; literal sourceeffort retained"
+      }
+    },
+    {
+      "model": {
+        "id": "redstone-728b843fea99",
+        "name": "GPT-6.2 Astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "value": 86.58017676767678,
+      "source_id": "primary-score-data",
+      "evaluation_date": null,
+      "source_model_id": "astra62-max",
+      "assigned_task_count": 16,
+      "recorded_task_count": 16,
+      "solved_task_count": 16,
+      "protocol": {
+        "harness": "Source-native CLI agent, vanillaMinecraft26.3 deterministic simulationverifier",
+        "split": "Same16fixedredstone tasks; whole-suite size score",
+        "tool_access": "40verificationcalls; neutral scratch directory; no network",
+        "budget": "60minutes/task; literal sourceeffort retained"
+      }
+    },
+    {
+      "model": {
+        "id": "redstone-4f881aa99666",
+        "name": "GPT-6.2 Astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 79.8125,
+      "source_id": "primary-score-data",
+      "evaluation_date": null,
+      "source_model_id": "astra62-xhigh",
+      "assigned_task_count": 16,
+      "recorded_task_count": 16,
+      "solved_task_count": 16,
+      "protocol": {
+        "harness": "Source-native CLI agent, vanillaMinecraft26.3 deterministic simulationverifier",
+        "split": "Same16fixedredstone tasks; whole-suite size score",
+        "tool_access": "40verificationcalls; neutral scratch directory; no network",
+        "budget": "60minutes/task; literal sourceeffort retained"
+      }
+    },
+    {
+      "model": {
+        "id": "redstone-f67318e2109a",
+        "name": "GPT-6.2 Astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "high"
+      },
+      "value": 79.27130983052037,
+      "source_id": "primary-score-data",
+      "evaluation_date": null,
+      "source_model_id": "astra62-high",
+      "assigned_task_count": 16,
+      "recorded_task_count": 16,
+      "solved_task_count": 16,
+      "protocol": {
+        "harness": "Source-native CLI agent, vanillaMinecraft26.3 deterministic simulationverifier",
+        "split": "Same16fixedredstone tasks; whole-suite size score",
+        "tool_access": "40verificationcalls; neutral scratch directory; no network",
+        "budget": "60minutes/task; literal sourceeffort retained"
+      }
+    },
+    {
+      "model": {
+        "id": "redstone-784ca7c876ee",
+        "name": "GPT-6.2 Astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "medium"
+      },
+      "value": 70.54829366250401,
+      "source_id": "primary-score-data",
+      "evaluation_date": null,
+      "source_model_id": "astra62-medium",
+      "assigned_task_count": 16,
+      "recorded_task_count": 16,
+      "solved_task_count": 16,
+      "protocol": {
+        "harness": "Source-native CLI agent, vanillaMinecraft26.3 deterministic simulationverifier",
+        "split": "Same16fixedredstone tasks; whole-suite size score",
+        "tool_access": "40verificationcalls; neutral scratch directory; no network",
+        "budget": "60minutes/task; literal sourceeffort retained"
+      }
+    },
+    {
+      "model": {
+        "id": "redstone-fcc8e48658e6",
+        "name": "GPT-6.2 Astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "low"
+      },
+      "value": 59.98216693829674,
+      "source_id": "primary-score-data",
+      "evaluation_date": null,
+      "source_model_id": "astra62-low",
+      "assigned_task_count": 16,
+      "recorded_task_count": 16,
+      "solved_task_count": 16,
+      "protocol": {
+        "harness": "Source-native CLI agent, vanillaMinecraft26.3 deterministic simulationverifier",
+        "split": "Same16fixedredstone tasks; whole-suite size score",
+        "tool_access": "40verificationcalls; neutral scratch directory; no network",
+        "budget": "60minutes/task; literal sourceeffort retained"
+      }
+    },
+    {
+      "model": {
+        "id": "redstone-f2619e6d6293",
+        "name": "GPT-6.1 Terra",
+        "provider": "OpenAI",
+        "reasoning_effort": "ultra"
+      },
+      "value": 39.07575481679721,
+      "source_id": "primary-score-data",
+      "evaluation_date": null,
+      "source_model_id": "terra-ultra",
+      "assigned_task_count": 16,
+      "recorded_task_count": 16,
+      "solved_task_count": 13,
+      "protocol": {
+        "harness": "Source-native CLI agent, vanillaMinecraft26.3 deterministic simulationverifier",
+        "split": "Same16fixedredstone tasks; whole-suite size score",
+        "tool_access": "40verificationcalls; neutral scratch directory; no network",
+        "budget": "60minutes/task; literal sourceeffort retained"
+      }
+    },
+    {
+      "model": {
+        "id": "redstone-2d652c164ebe",
+        "name": "GPT-6.1 Terra",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "value": 48.66811636935475,
+      "source_id": "primary-score-data",
+      "evaluation_date": null,
+      "source_model_id": "terra-max",
+      "assigned_task_count": 16,
+      "recorded_task_count": 16,
+      "solved_task_count": 13,
+      "protocol": {
+        "harness": "Source-native CLI agent, vanillaMinecraft26.3 deterministic simulationverifier",
+        "split": "Same16fixedredstone tasks; whole-suite size score",
+        "tool_access": "40verificationcalls; neutral scratch directory; no network",
+        "budget": "60minutes/task; literal sourceeffort retained"
+      }
+    },
+    {
+      "model": {
+        "id": "redstone-4f51b3a4f57a",
+        "name": "GPT-6.1 Terra",
+        "provider": "OpenAI",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 36.09068362193362,
+      "source_id": "primary-score-data",
+      "evaluation_date": null,
+      "source_model_id": "terra-xhigh",
+      "assigned_task_count": 16,
+      "recorded_task_count": 16,
+      "solved_task_count": 13,
+      "protocol": {
+        "harness": "Source-native CLI agent, vanillaMinecraft26.3 deterministic simulationverifier",
+        "split": "Same16fixedredstone tasks; whole-suite size score",
+        "tool_access": "40verificationcalls; neutral scratch directory; no network",
+        "budget": "60minutes/task; literal sourceeffort retained"
+      }
+    },
+    {
+      "model": {
+        "id": "redstone-5099bd00a4fd",
+        "name": "GPT-6.1 Terra",
+        "provider": "OpenAI",
+        "reasoning_effort": "high"
+      },
+      "value": 33.61607142857143,
+      "source_id": "primary-score-data",
+      "evaluation_date": null,
+      "source_model_id": "terra-high",
+      "assigned_task_count": 16,
+      "recorded_task_count": 16,
+      "solved_task_count": 10,
+      "protocol": {
+        "harness": "Source-native CLI agent, vanillaMinecraft26.3 deterministic simulationverifier",
+        "split": "Same16fixedredstone tasks; whole-suite size score",
+        "tool_access": "40verificationcalls; neutral scratch directory; no network",
+        "budget": "60minutes/task; literal sourceeffort retained"
+      }
+    },
+    {
+      "model": {
+        "id": "redstone-1e8894eeebee",
+        "name": "GPT-6.1 Terra",
+        "provider": "OpenAI",
+        "reasoning_effort": "medium"
+      },
+      "value": 31.769179894179896,
+      "source_id": "primary-score-data",
+      "evaluation_date": null,
+      "source_model_id": "terra-medium",
+      "assigned_task_count": 16,
+      "recorded_task_count": 16,
+      "solved_task_count": 10,
+      "protocol": {
+        "harness": "Source-native CLI agent, vanillaMinecraft26.3 deterministic simulationverifier",
+        "split": "Same16fixedredstone tasks; whole-suite size score",
+        "tool_access": "40verificationcalls; neutral scratch directory; no network",
+        "budget": "60minutes/task; literal sourceeffort retained"
+      }
+    },
+    {
+      "model": {
+        "id": "redstone-3a340fc6f0a9",
+        "name": "GPT-6.1 Terra",
+        "provider": "OpenAI",
+        "reasoning_effort": "low"
+      },
+      "value": 32.45225694444444,
+      "source_id": "primary-score-data",
+      "evaluation_date": null,
+      "source_model_id": "terra-low",
+      "assigned_task_count": 16,
+      "recorded_task_count": 16,
+      "solved_task_count": 9,
+      "protocol": {
+        "harness": "Source-native CLI agent, vanillaMinecraft26.3 deterministic simulationverifier",
+        "split": "Same16fixedredstone tasks; whole-suite size score",
+        "tool_access": "40verificationcalls; neutral scratch directory; no network",
+        "budget": "60minutes/task; literal sourceeffort retained"
+      }
+    },
+    {
+      "model": {
+        "id": "redstone-b06fd8ffd621",
+        "name": "GPT-6 Luna",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "value": 19.08747068903319,
+      "source_id": "primary-score-data",
+      "evaluation_date": null,
+      "source_model_id": "luna-max",
+      "assigned_task_count": 16,
+      "recorded_task_count": 16,
+      "solved_task_count": 8,
+      "protocol": {
+        "harness": "Source-native CLI agent, vanillaMinecraft26.3 deterministic simulationverifier",
+        "split": "Same16fixedredstone tasks; whole-suite size score",
+        "tool_access": "40verificationcalls; neutral scratch directory; no network",
+        "budget": "60minutes/task; literal sourceeffort retained"
+      }
+    },
+    {
+      "model": {
+        "id": "redstone-64c59336e6f1",
+        "name": "GPT-6 Luna",
+        "provider": "OpenAI",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 17.70728403540903,
+      "source_id": "primary-score-data",
+      "evaluation_date": null,
+      "source_model_id": "luna-xhigh",
+      "assigned_task_count": 16,
+      "recorded_task_count": 16,
+      "solved_task_count": 8,
+      "protocol": {
+        "harness": "Source-native CLI agent, vanillaMinecraft26.3 deterministic simulationverifier",
+        "split": "Same16fixedredstone tasks; whole-suite size score",
+        "tool_access": "40verificationcalls; neutral scratch directory; no network",
+        "budget": "60minutes/task; literal sourceeffort retained"
+      }
+    },
+    {
+      "model": {
+        "id": "redstone-80b9a264d74b",
+        "name": "GPT-6 Luna",
+        "provider": "OpenAI",
+        "reasoning_effort": "high"
+      },
+      "value": 8.467261904761905,
+      "source_id": "primary-score-data",
+      "evaluation_date": null,
+      "source_model_id": "luna-high",
+      "assigned_task_count": 16,
+      "recorded_task_count": 16,
+      "solved_task_count": 3,
+      "protocol": {
+        "harness": "Source-native CLI agent, vanillaMinecraft26.3 deterministic simulationverifier",
+        "split": "Same16fixedredstone tasks; whole-suite size score",
+        "tool_access": "40verificationcalls; neutral scratch directory; no network",
+        "budget": "60minutes/task; literal sourceeffort retained"
+      }
+    },
+    {
+      "model": {
+        "id": "redstone-b37868749425",
+        "name": "GPT-6 Luna",
+        "provider": "OpenAI",
+        "reasoning_effort": "medium"
+      },
+      "value": 7.738095238095238,
+      "source_id": "primary-score-data",
+      "evaluation_date": null,
+      "source_model_id": "luna-medium",
+      "assigned_task_count": 16,
+      "recorded_task_count": 16,
+      "solved_task_count": 2,
+      "protocol": {
+        "harness": "Source-native CLI agent, vanillaMinecraft26.3 deterministic simulationverifier",
+        "split": "Same16fixedredstone tasks; whole-suite size score",
+        "tool_access": "40verificationcalls; neutral scratch directory; no network",
+        "budget": "60minutes/task; literal sourceeffort retained"
+      }
+    },
+    {
+      "model": {
+        "id": "redstone-499bc6473c8b",
+        "name": "GPT-6 Luna",
+        "provider": "OpenAI",
+        "reasoning_effort": "low"
+      },
+      "value": 4.166666666666666,
+      "source_id": "primary-score-data",
+      "evaluation_date": null,
+      "source_model_id": "luna-low",
+      "assigned_task_count": 16,
+      "recorded_task_count": 16,
+      "solved_task_count": 1,
+      "protocol": {
+        "harness": "Source-native CLI agent, vanillaMinecraft26.3 deterministic simulationverifier",
+        "split": "Same16fixedredstone tasks; whole-suite size score",
+        "tool_access": "40verificationcalls; neutral scratch directory; no network",
+        "budget": "60minutes/task; literal sourceeffort retained"
+      }
+    },
+    {
+      "model": {
+        "id": "redstone-43c6c42cf45d",
+        "name": "Gemini 4 Neon",
+        "provider": "Google",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 59.50111334949521,
+      "source_id": "primary-score-data",
+      "evaluation_date": null,
+      "source_model_id": "neon-xhigh",
+      "assigned_task_count": 16,
+      "recorded_task_count": 16,
+      "solved_task_count": 15,
+      "protocol": {
+        "harness": "Source-native CLI agent, vanillaMinecraft26.3 deterministic simulationverifier",
+        "split": "Same16fixedredstone tasks; whole-suite size score",
+        "tool_access": "40verificationcalls; neutral scratch directory; no network",
+        "budget": "60minutes/task; literal sourceeffort retained"
+      }
+    },
+    {
+      "model": {
+        "id": "redstone-9672e1c6f32f",
+        "name": "Gemini 4 Neon",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "value": 62.09544253489566,
+      "source_id": "primary-score-data",
+      "evaluation_date": null,
+      "source_model_id": "neon-high",
+      "assigned_task_count": 16,
+      "recorded_task_count": 16,
+      "solved_task_count": 16,
+      "protocol": {
+        "harness": "Source-native CLI agent, vanillaMinecraft26.3 deterministic simulationverifier",
+        "split": "Same16fixedredstone tasks; whole-suite size score",
+        "tool_access": "40verificationcalls; neutral scratch directory; no network",
+        "budget": "60minutes/task; literal sourceeffort retained"
+      }
+    },
+    {
+      "model": {
+        "id": "redstone-ac6c1bbbdde2",
+        "name": "Gemini 4 Neon",
+        "provider": "Google",
+        "reasoning_effort": "medium"
+      },
+      "value": 66.48492458062772,
+      "source_id": "primary-score-data",
+      "evaluation_date": null,
+      "source_model_id": "neon-medium",
+      "assigned_task_count": 16,
+      "recorded_task_count": 16,
+      "solved_task_count": 16,
+      "protocol": {
+        "harness": "Source-native CLI agent, vanillaMinecraft26.3 deterministic simulationverifier",
+        "split": "Same16fixedredstone tasks; whole-suite size score",
+        "tool_access": "40verificationcalls; neutral scratch directory; no network",
+        "budget": "60minutes/task; literal sourceeffort retained"
+      }
+    },
+    {
+      "model": {
+        "id": "redstone-48575c05ef19",
+        "name": "Gemini 4 Neon",
+        "provider": "Google",
+        "reasoning_effort": "low"
+      },
+      "value": 50.84988540870894,
+      "source_id": "primary-score-data",
+      "evaluation_date": null,
+      "source_model_id": "neon-low",
+      "assigned_task_count": 16,
+      "recorded_task_count": 16,
+      "solved_task_count": 15,
+      "protocol": {
+        "harness": "Source-native CLI agent, vanillaMinecraft26.3 deterministic simulationverifier",
+        "split": "Same16fixedredstone tasks; whole-suite size score",
+        "tool_access": "40verificationcalls; neutral scratch directory; no network",
+        "budget": "60minutes/task; literal sourceeffort retained"
+      }
+    },
+    {
+      "model": {
+        "id": "redstone-48499f9c1fb9",
+        "name": "Gemini 4 Carbon",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "value": 58.11878975031094,
+      "source_id": "primary-score-data",
+      "evaluation_date": null,
+      "source_model_id": "carbon-high",
+      "assigned_task_count": 16,
+      "recorded_task_count": 16,
+      "solved_task_count": 14,
+      "protocol": {
+        "harness": "Source-native CLI agent, vanillaMinecraft26.3 deterministic simulationverifier",
+        "split": "Same16fixedredstone tasks; whole-suite size score",
+        "tool_access": "40verificationcalls; neutral scratch directory; no network",
+        "budget": "60minutes/task; literal sourceeffort retained"
+      }
+    },
+    {
+      "model": {
+        "id": "redstone-0ee22be5be03",
+        "name": "Claude Opus 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "max"
+      },
+      "value": 27.77777777777778,
+      "source_id": "primary-score-data",
+      "evaluation_date": null,
+      "source_model_id": "opus55-max",
+      "assigned_task_count": 16,
+      "recorded_task_count": 16,
+      "solved_task_count": 5,
+      "protocol": {
+        "harness": "Source-native CLI agent, vanillaMinecraft26.3 deterministic simulationverifier",
+        "split": "Same16fixedredstone tasks; whole-suite size score",
+        "tool_access": "40verificationcalls; neutral scratch directory; no network",
+        "budget": "60minutes/task; literal sourceeffort retained"
+      }
+    },
+    {
+      "model": {
+        "id": "redstone-9dbff304aad6",
+        "name": "Claude Opus 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 48.37978861416361,
+      "source_id": "primary-score-data",
+      "evaluation_date": null,
+      "source_model_id": "opus55-xhigh",
+      "assigned_task_count": 16,
+      "recorded_task_count": 16,
+      "solved_task_count": 10,
+      "protocol": {
+        "harness": "Source-native CLI agent, vanillaMinecraft26.3 deterministic simulationverifier",
+        "split": "Same16fixedredstone tasks; whole-suite size score",
+        "tool_access": "40verificationcalls; neutral scratch directory; no network",
+        "budget": "60minutes/task; literal sourceeffort retained"
+      }
+    },
+    {
+      "model": {
+        "id": "redstone-26498a99bd03",
+        "name": "Claude Opus 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "high"
+      },
+      "value": 49.23115079365079,
+      "source_id": "primary-score-data",
+      "evaluation_date": null,
+      "source_model_id": "opus55-high",
+      "assigned_task_count": 16,
+      "recorded_task_count": 16,
+      "solved_task_count": 10,
+      "protocol": {
+        "harness": "Source-native CLI agent, vanillaMinecraft26.3 deterministic simulationverifier",
+        "split": "Same16fixedredstone tasks; whole-suite size score",
+        "tool_access": "40verificationcalls; neutral scratch directory; no network",
+        "budget": "60minutes/task; literal sourceeffort retained"
+      }
+    },
+    {
+      "model": {
+        "id": "redstone-05b34ced8895",
+        "name": "Claude Opus 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "medium"
+      },
+      "value": 56.10294117647059,
+      "source_id": "primary-score-data",
+      "evaluation_date": null,
+      "source_model_id": "opus55-medium",
+      "assigned_task_count": 16,
+      "recorded_task_count": 16,
+      "solved_task_count": 14,
+      "protocol": {
+        "harness": "Source-native CLI agent, vanillaMinecraft26.3 deterministic simulationverifier",
+        "split": "Same16fixedredstone tasks; whole-suite size score",
+        "tool_access": "40verificationcalls; neutral scratch directory; no network",
+        "budget": "60minutes/task; literal sourceeffort retained"
+      }
+    },
+    {
+      "model": {
+        "id": "redstone-af1cdeacce53",
+        "name": "Claude Opus 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "low"
+      },
+      "value": 43.122665732959845,
+      "source_id": "primary-score-data",
+      "evaluation_date": null,
+      "source_model_id": "opus55-low",
+      "assigned_task_count": 16,
+      "recorded_task_count": 16,
+      "solved_task_count": 14,
+      "protocol": {
+        "harness": "Source-native CLI agent, vanillaMinecraft26.3 deterministic simulationverifier",
+        "split": "Same16fixedredstone tasks; whole-suite size score",
+        "tool_access": "40verificationcalls; neutral scratch directory; no network",
+        "budget": "60minutes/task; literal sourceeffort retained"
+      }
+    },
+    {
+      "model": {
+        "id": "redstone-5fce9dbd88ac",
+        "name": "Grok 4.7",
+        "provider": "xAI",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 21.430555555555554,
+      "source_id": "primary-score-data",
+      "evaluation_date": null,
+      "source_model_id": "grok-xhigh",
+      "assigned_task_count": 16,
+      "recorded_task_count": 16,
+      "solved_task_count": 6,
+      "protocol": {
+        "harness": "Source-native CLI agent, vanillaMinecraft26.3 deterministic simulationverifier",
+        "split": "Same16fixedredstone tasks; whole-suite size score",
+        "tool_access": "40verificationcalls; neutral scratch directory; no network",
+        "budget": "60minutes/task; literal sourceeffort retained"
+      }
+    },
+    {
+      "model": {
+        "id": "redstone-c3f5a88875a2",
+        "name": "Grok 4.7",
+        "provider": "xAI",
+        "reasoning_effort": "high"
+      },
+      "value": 28.916288737717306,
+      "source_id": "primary-score-data",
+      "evaluation_date": null,
+      "source_model_id": "grok-high",
+      "assigned_task_count": 16,
+      "recorded_task_count": 16,
+      "solved_task_count": 8,
+      "protocol": {
+        "harness": "Source-native CLI agent, vanillaMinecraft26.3 deterministic simulationverifier",
+        "split": "Same16fixedredstone tasks; whole-suite size score",
+        "tool_access": "40verificationcalls; neutral scratch directory; no network",
+        "budget": "60minutes/task; literal sourceeffort retained"
+      }
+    },
+    {
+      "model": {
+        "id": "redstone-beb4d421a3c9",
+        "name": "Grok 4.7",
+        "provider": "xAI",
+        "reasoning_effort": "medium"
+      },
+      "value": 26.956845238095234,
+      "source_id": "primary-score-data",
+      "evaluation_date": null,
+      "source_model_id": "grok-medium",
+      "assigned_task_count": 16,
+      "recorded_task_count": 16,
+      "solved_task_count": 7,
+      "protocol": {
+        "harness": "Source-native CLI agent, vanillaMinecraft26.3 deterministic simulationverifier",
+        "split": "Same16fixedredstone tasks; whole-suite size score",
+        "tool_access": "40verificationcalls; neutral scratch directory; no network",
+        "budget": "60minutes/task; literal sourceeffort retained"
+      }
+    },
+    {
+      "model": {
+        "id": "redstone-db8a9d3ce92c",
+        "name": "Grok 4.7",
+        "provider": "xAI",
+        "reasoning_effort": "low"
+      },
+      "value": 16.12847222222222,
+      "source_id": "primary-score-data",
+      "evaluation_date": null,
+      "source_model_id": "grok-low",
+      "assigned_task_count": 16,
+      "recorded_task_count": 16,
+      "solved_task_count": 5,
+      "protocol": {
+        "harness": "Source-native CLI agent, vanillaMinecraft26.3 deterministic simulationverifier",
+        "split": "Same16fixedredstone tasks; whole-suite size score",
+        "tool_access": "40verificationcalls; neutral scratch directory; no network",
+        "budget": "60minutes/task; literal sourceeffort retained"
+      }
+    },
+    {
+      "model": {
+        "id": "redstone-fdff18fb2e4b",
+        "name": "DeepSeek V4.1 Flash 1214",
+        "provider": "DeepSeek",
+        "reasoning_effort": "low"
+      },
+      "value": 22.745084776334775,
+      "source_id": "primary-score-data",
+      "evaluation_date": null,
+      "source_model_id": "dsflash1214-low",
+      "assigned_task_count": 16,
+      "recorded_task_count": 16,
+      "solved_task_count": 9,
+      "protocol": {
+        "harness": "Source-native CLI agent, vanillaMinecraft26.3 deterministic simulationverifier",
+        "split": "Same16fixedredstone tasks; whole-suite size score",
+        "tool_access": "40verificationcalls; neutral scratch directory; no network",
+        "budget": "60minutes/task; literal sourceeffort retained"
+      }
+    }
+  ],
+  "reference_roster_caveat": "Publisher-reference roster changes can shift historical source size scores. Do not compare across snapshots without re-aggregating all rows.",
+  "missing_default_releases": [
+    "Claude Fable 5.2",
+    "Kimi K3.1 Pro"
+  ],
+  "source_effort_caveat": "Literalultraeffort exists in source for OpenAIrows; not reclassified to max. ExactDS1214source onlylow, despite secondarysummaryclaimmax."
+}

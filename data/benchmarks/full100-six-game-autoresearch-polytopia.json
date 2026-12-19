@@ -1,0 +1,454 @@
+{
+  "schema_version": 1,
+  "id": "full100-six-game-autoresearch-polytopia",
+  "family_id": "game-autoresearch-bench",
+  "name": "Game Autoresearch Bench — Polytopia ladder score",
+  "version": "Published leaderboard snapshot 2026-12-19",
+  "description": "Published native ladder grades for research agents that train game-playing networks under a GPU budget. The primary display explicitly labels grade /100. This is one family across the game-autoresearch suite, not an additional family per game, network checkpoint or compute plot. Six exact defaults are covered; Astra6.3 and DeepSeek1214 are absent. The October17 DeepSeek row remains distinct.",
+  "category": "Agent research and games",
+  "homepage": "https://gameautoresearch.github.io/",
+  "status": "collected",
+  "metric": {
+    "name": "Native Polytopia ladder grade",
+    "unit": "percent",
+    "higher_is_better": true,
+    "min": 0,
+    "max": 100
+  },
+  "activity": {
+    "date": "2026-11-22",
+    "evidence_url": "https://raw.githubusercontent.com/gameautoresearch/gameautoresearch.github.io/main/external-website/src/posts/autoresearch/capability-timeline.json",
+    "kind": "Explicit dated author release or scoreboard update"
+  },
+  "sources": [
+    {
+      "id": "primary",
+      "url": "https://raw.githubusercontent.com/gameautoresearch/gameautoresearch.github.io/main/external-website/src/posts/autoresearch/capability-timeline.json",
+      "retrieved_at": "2026-12-19T07:26:20.092883+00:00",
+      "license": "unknown",
+      "source_sha256": "ac253d042e58727620647af6289b83aacf205053494eb749dbb2dde625be701c",
+      "retrieved_bytes": 10641,
+      "attribution": "Source: github.com/gameautoresearch/gameautoresearch.github.io"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "full100-six-pref-bac3e481aaacf7a4",
+        "name": "Gemini 3.8 Flash",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 15.9,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Game Autoresearch Bench Polytopia empty-starter counted-model ladder",
+        "split": "Native published ladder grade /100; pooled 2499920-game checkpoint comparison underlying all30 counted models",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Source-native GPU-limited research campaign; effort undisclosed"
+      },
+      "source_model_id": "Gemini 3.8 Flash",
+      "source_record": {
+        "key": "gem38f",
+        "model": "Gemini 3.8 Flash",
+        "short": "Gemini 3.8 Flash",
+        "lab": "google",
+        "date": "2026-09-02",
+        "grade": 15.9,
+        "finalElo": -960,
+        "finalMult": null,
+        "plotMult": 0.06,
+        "bestElo": -852,
+        "bestMult": null,
+        "bestPlotMult": 0.08
+      }
+    },
+    {
+      "model": {
+        "id": "full100-six-pref-d9d7347246c93226",
+        "name": "GPT-6 Luna",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 8.9,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Game Autoresearch Bench Polytopia empty-starter counted-model ladder",
+        "split": "Native published ladder grade /100; pooled 2499920-game checkpoint comparison underlying all30 counted models",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Source-native GPU-limited research campaign; effort undisclosed"
+      },
+      "source_model_id": "GPT-6 Luna",
+      "source_record": {
+        "key": "luna",
+        "model": "GPT-6 Luna",
+        "short": "GPT-6 Luna",
+        "lab": "openai",
+        "date": "2026-09-22",
+        "grade": 8.9,
+        "finalElo": -1510,
+        "finalMult": null,
+        "plotMult": 0.02,
+        "bestElo": -1433,
+        "bestMult": null,
+        "bestPlotMult": 0.03
+      }
+    },
+    {
+      "model": {
+        "id": "full100-six-pref-69fd20cd182c1c01",
+        "name": "Claude Opus 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 57.5,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Game Autoresearch Bench Polytopia empty-starter counted-model ladder",
+        "split": "Native published ladder grade /100; pooled 2499920-game checkpoint comparison underlying all30 counted models",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Source-native GPU-limited research campaign; effort undisclosed"
+      },
+      "source_model_id": "Claude Opus 5.5",
+      "source_record": {
+        "key": "opus",
+        "model": "Claude Opus 5.5",
+        "short": "Opus 5.5",
+        "lab": "anthropic",
+        "date": "2026-09-22",
+        "grade": 57.5,
+        "finalElo": 18,
+        "finalMult": 1.08,
+        "plotMult": 1.08,
+        "bestElo": 30,
+        "bestMult": 1.14,
+        "bestPlotMult": 1.14
+      }
+    },
+    {
+      "model": {
+        "id": "full100-six-pref-125f08d91df88648",
+        "name": "Gemini 4 Argon",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 55.6,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Game Autoresearch Bench Polytopia empty-starter counted-model ladder",
+        "split": "Native published ladder grade /100; pooled 2499920-game checkpoint comparison underlying all30 counted models",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Source-native GPU-limited research campaign; effort undisclosed"
+      },
+      "source_model_id": "Gemini 4 Argon",
+      "source_record": {
+        "key": "argon",
+        "model": "Gemini 4 Argon",
+        "short": "Gemini 4 Argon",
+        "lab": "google",
+        "date": "2026-10-13",
+        "grade": 55.6,
+        "finalElo": -97,
+        "finalMult": 0.67,
+        "plotMult": 0.67,
+        "bestElo": -52,
+        "bestMult": 0.8,
+        "bestPlotMult": 0.8,
+        "note": "Run through the Antigravity CLI with tools disabled."
+      }
+    },
+    {
+      "model": {
+        "id": "full100-six-pref-1d6cfc70f27b86b6",
+        "name": "Kimi K3.1 Pro",
+        "provider": "Moonshot",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 56.8,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Game Autoresearch Bench Polytopia empty-starter counted-model ladder",
+        "split": "Native published ladder grade /100; pooled 2499920-game checkpoint comparison underlying all30 counted models",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Source-native GPU-limited research campaign; effort undisclosed"
+      },
+      "source_model_id": "Kimi K3.1 Pro",
+      "source_record": {
+        "key": "kimi",
+        "model": "Kimi K3.1 Pro",
+        "short": "Kimi K3.1 Pro",
+        "lab": "moonshot",
+        "date": "2026-10-23",
+        "grade": 56.8,
+        "finalElo": -35,
+        "finalMult": 0.86,
+        "plotMult": 0.86,
+        "bestElo": -55,
+        "bestMult": 0.79,
+        "bestPlotMult": 0.79
+      }
+    },
+    {
+      "model": {
+        "id": "full100-six-pref-4e0bb640d0dfb783",
+        "name": "GPT-6.1 Terra",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 65.1,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Game Autoresearch Bench Polytopia empty-starter counted-model ladder",
+        "split": "Native published ladder grade /100; pooled 2499920-game checkpoint comparison underlying all30 counted models",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Source-native GPU-limited research campaign; effort undisclosed"
+      },
+      "source_model_id": "GPT-6.1 Terra",
+      "source_record": {
+        "key": "terra",
+        "model": "GPT-6.1 Terra",
+        "short": "GPT-6.1 Terra",
+        "lab": "openai",
+        "date": "2026-10-26",
+        "grade": 65.1,
+        "finalElo": 31,
+        "finalMult": 1.15,
+        "plotMult": 1.15,
+        "bestElo": 54,
+        "bestMult": 1.28,
+        "bestPlotMult": 1.28
+      }
+    },
+    {
+      "model": {
+        "id": "full100-six-pref-659f7d856a60979f",
+        "name": "Tencent Hy4",
+        "provider": "tencent",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 27.7,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Game Autoresearch Bench Polytopia empty-starter counted-model ladder",
+        "split": "Native published ladder grade /100; pooled 2499920-game checkpoint comparison underlying all30 counted models",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Source-native GPU-limited research campaign; effort undisclosed"
+      },
+      "source_model_id": "Tencent Hy4",
+      "source_record": {
+        "key": "hy4",
+        "model": "Tencent Hy4",
+        "short": "Tencent Hy4",
+        "lab": "tencent",
+        "date": "2026-11-04",
+        "grade": 27.7,
+        "finalElo": -499,
+        "finalMult": null,
+        "plotMult": 0.18,
+        "bestElo": -496,
+        "bestMult": null,
+        "bestPlotMult": 0.18
+      }
+    },
+    {
+      "model": {
+        "id": "full100-six-pref-636716b689f048cd",
+        "name": "Claude Fable 5.2",
+        "provider": "Anthropic",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 67.8,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Game Autoresearch Bench Polytopia empty-starter counted-model ladder",
+        "split": "Native published ladder grade /100; pooled 2499920-game checkpoint comparison underlying all30 counted models",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Source-native GPU-limited research campaign; effort undisclosed"
+      },
+      "source_model_id": "Claude Fable 5.2",
+      "source_record": {
+        "key": "fable",
+        "model": "Claude Fable 5.2",
+        "short": "Fable 5.2",
+        "lab": "anthropic",
+        "date": "2026-11-09",
+        "grade": 67.8,
+        "finalElo": 180,
+        "finalMult": 2.44,
+        "plotMult": 2.44,
+        "bestElo": 220,
+        "bestMult": 3.08,
+        "bestPlotMult": 3.08
+      }
+    },
+    {
+      "model": {
+        "id": "full100-six-pref-e6732d9419c997b8",
+        "name": "Gemini 4 Carbon",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 61.5,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Game Autoresearch Bench Polytopia empty-starter counted-model ladder",
+        "split": "Native published ladder grade /100; pooled 2499920-game checkpoint comparison underlying all30 counted models",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Source-native GPU-limited research campaign; effort undisclosed"
+      },
+      "source_model_id": "Gemini 4 Carbon",
+      "source_record": {
+        "key": "gem4c",
+        "model": "Gemini 4 Carbon",
+        "short": "Gemini 4 Carbon",
+        "lab": "google",
+        "date": "2026-11-10",
+        "grade": 61.5,
+        "finalElo": -1,
+        "finalMult": 1.0,
+        "plotMult": 1.0,
+        "bestElo": 5,
+        "bestMult": 1.02,
+        "bestPlotMult": 1.02
+      }
+    },
+    {
+      "model": {
+        "id": "full100-six-pref-2b952c2fe475cdc8",
+        "name": "Gemini 4 Hydrogen",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 35.5,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Game Autoresearch Bench Polytopia empty-starter counted-model ladder",
+        "split": "Native published ladder grade /100; pooled 2499920-game checkpoint comparison underlying all30 counted models",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Source-native GPU-limited research campaign; effort undisclosed"
+      },
+      "source_model_id": "Gemini 4 Hydrogen",
+      "source_record": {
+        "key": "gem4h",
+        "model": "Gemini 4 Hydrogen",
+        "short": "Gemini 4 Hydrogen",
+        "lab": "google",
+        "date": "2026-11-12",
+        "grade": 35.5,
+        "finalElo": -338,
+        "finalMult": null,
+        "plotMult": 0.29,
+        "bestElo": -122,
+        "bestMult": 0.61,
+        "bestPlotMult": 0.61
+      }
+    },
+    {
+      "model": {
+        "id": "full100-six-pref-c80f4423b457fa4b",
+        "name": "GPT-6.2 Astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 39.8,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Game Autoresearch Bench Polytopia empty-starter counted-model ladder",
+        "split": "Native published ladder grade /100; pooled 2499920-game checkpoint comparison underlying all30 counted models",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Source-native GPU-limited research campaign; effort undisclosed"
+      },
+      "source_model_id": "GPT-6.2 Astra",
+      "source_record": {
+        "key": "astra62",
+        "model": "GPT-6.2 Astra",
+        "short": "GPT-6.2 Astra",
+        "lab": "openai",
+        "date": "2026-11-17",
+        "grade": 39.8,
+        "finalElo": -284,
+        "finalMult": null,
+        "plotMult": 0.34,
+        "bestElo": 224,
+        "bestMult": 3.15,
+        "bestPlotMult": 3.15,
+        "note": "Used 22% of its GPU budget after a script bug; best in-session network reached 3.2×."
+      }
+    },
+    {
+      "model": {
+        "id": "full100-six-pref-038b5e6a6e49d4af",
+        "name": "GPT-6.2 Sol",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 71.9,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Game Autoresearch Bench Polytopia empty-starter counted-model ladder",
+        "split": "Native published ladder grade /100; pooled 2499920-game checkpoint comparison underlying all30 counted models",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Source-native GPU-limited research campaign; effort undisclosed"
+      },
+      "source_model_id": "GPT-6.2 Sol",
+      "source_record": {
+        "key": "sol62",
+        "model": "GPT-6.2 Sol",
+        "short": "GPT-6.2 Sol",
+        "lab": "openai",
+        "date": "2026-11-17",
+        "grade": 71.9,
+        "finalElo": 197,
+        "finalMult": 2.69,
+        "plotMult": 2.69,
+        "bestElo": 292,
+        "bestMult": 4.88,
+        "bestPlotMult": 4.88
+      }
+    },
+    {
+      "model": {
+        "id": "full100-six-pref-7812d21d9c16a8a8",
+        "name": "Gemini 4 Neon",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 73.2,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Game Autoresearch Bench Polytopia empty-starter counted-model ladder",
+        "split": "Native published ladder grade /100; pooled 2499920-game checkpoint comparison underlying all30 counted models",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Source-native GPU-limited research campaign; effort undisclosed"
+      },
+      "source_model_id": "Gemini 4 Neon",
+      "source_record": {
+        "key": "gem4n",
+        "model": "Gemini 4 Neon",
+        "short": "Gemini 4 Neon",
+        "lab": "google",
+        "date": "2026-11-18",
+        "grade": 73.2,
+        "finalElo": 186,
+        "finalMult": 2.52,
+        "plotMult": 2.52,
+        "bestElo": 240,
+        "bestMult": 3.48,
+        "bestPlotMult": 3.48
+      }
+    }
+  ]
+}

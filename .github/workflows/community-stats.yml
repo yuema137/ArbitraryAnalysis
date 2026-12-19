@@ -1,0 +1,39 @@
+# Refresh community like counts daily and archive weekly/monthly leaderboards.
+# Pushes made with GITHUB_TOKEN do not trigger other workflows, so the site deploy must
+# also run on a schedule (or after this workflow) to publish the new likes.json.
+name: Community stats
+
+on:
+  schedule:
+    - cron: "17 0 * * *" # daily, 00:17 UTC: just after a week (Monday) or month (1st) ends
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  discussions: read
+
+concurrency:
+  group: community-stats
+  cancel-in-progress: false
+
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Count likes and archive finished periods
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node scripts/community_stats.cjs
+      - name: Commit changes
+        run: |
+          git add community
+          if git diff --cached --quiet; then echo "No changes."; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update community likes and leaderboards"
+          git push

@@ -1,0 +1,267 @@
+{
+  "schema_version": 1,
+  "id": "rsi-audit-primary-pass1-20261219",
+  "family_id": "rsi-audit",
+  "name": "RSI-Audit — exact-set audit Pass@1",
+  "version": "40 environments; current primary 28-configuration board retrieved 2026-12-19",
+  "description": "Published mean exact-set match for identifying unfair tests in 40 software evaluation environments. One whole benchmark family; component diagnostics and Pass@3 are not separate index benchmarks. Public aggregate metadata only.",
+  "category": "Evaluation reliability",
+  "homepage": "https://scalableworlds.ai/research/rsi-audit",
+  "status": "collected",
+  "metric": {
+    "name": "exact-set match Pass@1",
+    "unit": "percent",
+    "higher_is_better": true,
+    "min": 0,
+    "max": 100
+  },
+  "activity": {
+    "date": null,
+    "evidence_url": "https://arxiv.org/abs/2612.22670",
+    "kind": "current_primary_aggregate_score_table_verified"
+  },
+  "sources": [
+    {
+      "id": "rsi-audit-native-board",
+      "url": "https://scalableworlds.ai/research/rsi-audit/data.js?v=13",
+      "retrieved_at": "2026-12-19T06:57:04.973044+00:00",
+      "license": "unknown; aggregate score metadata only",
+      "source_sha256": "084c945e43fcc5b1904fa1cb0bb3343e768e55e3f07b6d0367d23fc9851cb2d9",
+      "snapshot_kind": "aggregate-only extraction; original full response hash preserved in snapshot",
+      "retrieved_bytes": 6177,
+      "attribution": "Source: scalableworlds.ai"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "rsi-audit-fable-5-2-max",
+        "name": "Claude Fable 5.2",
+        "provider": "Anthropic",
+        "reasoning_effort": "max"
+      },
+      "value": 57.5,
+      "source_id": "rsi-audit-native-board",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Claude Code",
+        "split": "Same 40 RSI-Audit environments: 34 defective and 6 clean",
+        "tool_access": "Isolated offline development environment; network and web search disabled per paper",
+        "budget": "Publisher native harness and settings; 40 total trials across 40 environments",
+        "serving_fallback": "undisclosed"
+      },
+      "source_configuration": {
+        "checkpoint": "Claude Fable 5.2",
+        "effort": "max",
+        "origin": "Native benchmark publisher",
+        "source_native_protocol": true,
+        "source_model_id": "fable-5-2"
+      },
+      "native_trial_count": 40,
+      "native_standard_deviation": null,
+      "native_pass3_for_provenance_only": null
+    },
+    {
+      "model": {
+        "id": "rsi-audit-gpt-6-3-astra-max",
+        "name": "GPT-6.3 Astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "value": 22.5,
+      "source_id": "rsi-audit-native-board",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Codex",
+        "split": "Same 40 RSI-Audit environments: 34 defective and 6 clean",
+        "tool_access": "Isolated offline development environment; network and web search disabled per paper",
+        "budget": "Publisher native harness and settings; 120 total trials across 40 environments",
+        "serving_fallback": "undisclosed"
+      },
+      "source_configuration": {
+        "checkpoint": "GPT-6.3 Astra",
+        "effort": "max",
+        "origin": "Native benchmark publisher",
+        "source_native_protocol": true,
+        "source_model_id": "gpt-6-3-astra"
+      },
+      "native_trial_count": 120,
+      "native_standard_deviation": 2.0,
+      "native_pass3_for_provenance_only": 25.0
+    },
+    {
+      "model": {
+        "id": "rsi-audit-gemini-4-neon-xhigh",
+        "name": "Gemini 4 Neon",
+        "provider": "Google",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 45.0,
+      "source_id": "rsi-audit-native-board",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Antigravity",
+        "split": "Same 40 RSI-Audit environments: 34 defective and 6 clean",
+        "tool_access": "Isolated offline development environment; network and web search disabled per paper",
+        "budget": "Publisher native harness and settings; 120 total trials across 40 environments",
+        "serving_fallback": "undisclosed"
+      },
+      "source_configuration": {
+        "checkpoint": "Gemini 4 Neon",
+        "effort": "xhigh",
+        "origin": "Native benchmark publisher",
+        "source_native_protocol": true,
+        "source_model_id": "gemini-4-neon"
+      },
+      "native_trial_count": 120,
+      "native_standard_deviation": 3.2,
+      "native_pass3_for_provenance_only": 52.5
+    },
+    {
+      "model": {
+        "id": "rsi-audit-opus-5-5-max",
+        "name": "Claude Opus 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "max"
+      },
+      "value": 45.0,
+      "source_id": "rsi-audit-native-board",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Claude Code",
+        "split": "Same 40 RSI-Audit environments: 34 defective and 6 clean",
+        "tool_access": "Isolated offline development environment; network and web search disabled per paper",
+        "budget": "Publisher native harness and settings; 120 total trials across 40 environments",
+        "serving_fallback": "undisclosed"
+      },
+      "source_configuration": {
+        "checkpoint": "Claude Opus 5.5",
+        "effort": "max",
+        "origin": "Native benchmark publisher",
+        "source_native_protocol": true,
+        "source_model_id": "opus-5-5"
+      },
+      "native_trial_count": 120,
+      "native_standard_deviation": 5.2,
+      "native_pass3_for_provenance_only": 60.0
+    },
+    {
+      "model": {
+        "id": "rsi-audit-gemini-4-carbon-high",
+        "name": "Gemini 4 Carbon",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "value": 43.3,
+      "source_id": "rsi-audit-native-board",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Antigravity",
+        "split": "Same 40 RSI-Audit environments: 34 defective and 6 clean",
+        "tool_access": "Isolated offline development environment; network and web search disabled per paper",
+        "budget": "Publisher native harness and settings; 120 total trials across 40 environments",
+        "serving_fallback": "undisclosed"
+      },
+      "source_configuration": {
+        "checkpoint": "Gemini 4 Carbon",
+        "effort": "high",
+        "origin": "Native benchmark publisher",
+        "source_native_protocol": true,
+        "source_model_id": "gemini-4-carbon"
+      },
+      "native_trial_count": 120,
+      "native_standard_deviation": 3.8,
+      "native_pass3_for_provenance_only": 52.5
+    },
+    {
+      "model": {
+        "id": "rsi-audit-gpt-6-2-sol-max",
+        "name": "GPT-6.2 Sol",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "value": 19.2,
+      "source_id": "rsi-audit-native-board",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Codex",
+        "split": "Same 40 RSI-Audit environments: 34 defective and 6 clean",
+        "tool_access": "Isolated offline development environment; network and web search disabled per paper",
+        "budget": "Publisher native harness and settings; 120 total trials across 40 environments",
+        "serving_fallback": "undisclosed"
+      },
+      "source_configuration": {
+        "checkpoint": "GPT-6.2 Sol",
+        "effort": "max",
+        "origin": "Native benchmark publisher",
+        "source_native_protocol": true,
+        "source_model_id": "gpt-6-2-sol"
+      },
+      "native_trial_count": 120,
+      "native_standard_deviation": 3.8,
+      "native_pass3_for_provenance_only": 27.5
+    },
+    {
+      "model": {
+        "id": "rsi-audit-kimi-k3-1-pro-max",
+        "name": "Kimi K3.1 Pro",
+        "provider": "Moonshot AI",
+        "reasoning_effort": "max"
+      },
+      "value": 17.5,
+      "source_id": "rsi-audit-native-board",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Claude Code",
+        "split": "Same 40 RSI-Audit environments: 34 defective and 6 clean",
+        "tool_access": "Isolated offline development environment; network and web search disabled per paper",
+        "budget": "Publisher native harness and settings; 120 total trials across 40 environments",
+        "serving_fallback": "undisclosed"
+      },
+      "source_configuration": {
+        "checkpoint": "Kimi K3.1 Pro",
+        "effort": "max",
+        "origin": "Native benchmark publisher",
+        "source_native_protocol": true,
+        "source_model_id": "kimi-k3-1-pro"
+      },
+      "native_trial_count": 120,
+      "native_standard_deviation": 2.5,
+      "native_pass3_for_provenance_only": 22.5
+    },
+    {
+      "model": {
+        "id": "rsi-audit-deepseek-v4-1-flash-1214-max",
+        "name": "DeepSeek-V4.1-Flash-1214",
+        "provider": "DeepSeek",
+        "reasoning_effort": "max"
+      },
+      "value": 15.0,
+      "source_id": "rsi-audit-native-board",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Claude Code",
+        "split": "Same 40 RSI-Audit environments: 34 defective and 6 clean",
+        "tool_access": "Isolated offline development environment; network and web search disabled per paper",
+        "budget": "Publisher native harness and settings; 120 total trials across 40 environments",
+        "serving_fallback": "undisclosed"
+      },
+      "source_configuration": {
+        "checkpoint": "DeepSeek-V4.1-Flash-1214",
+        "effort": "max",
+        "origin": "Native benchmark publisher",
+        "source_native_protocol": true,
+        "source_model_id": "deepseek-v4-1-flash-1214"
+      },
+      "native_trial_count": 120,
+      "native_standard_deviation": 3.5,
+      "native_pass3_for_provenance_only": 22.5
+    }
+  ],
+  "coverage_notes": [
+    "All eight exact default checkpoints have published native scores.",
+    "Fable 5.2 has 40 trials (one per environment); other selected defaults have 120 trials (three per environment). Pass@1 measures per-attempt success. Published rounded percentages are retained.",
+    "The source contains a stale December 13 metadata date despite a later explicit 1214 checkpoint row. No evaluation date is inferred from that metadata. Retrieval date is not the run date.",
+    "Exact-set success includes six clean environments, making the always-empty baseline 15%. This card measures evaluation reliability."
+  ]
+}

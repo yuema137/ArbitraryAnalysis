@@ -1,0 +1,245 @@
+{
+  "schema_version": 1,
+  "id": "full100-spreadsheetbench2-native-medium",
+  "family_id": "spreadsheetbench",
+  "name": "SpreadsheetBench 2 Verified — Native CLI medium",
+  "version": "v2-verified / 2026-12-19 official snapshot",
+  "description": "Agentic modification of 247 verified Excel spreadsheets with modification and regression checks. Each record is a source-published model/harness setting. Native CLI medium excludes Antigravity in favor of the publisher Gemini agent row by a fixed harness rule, never by score. The two harness protocols and all subtask categories share one family; Google Sheets results are not joined into Excel.",
+  "category": "Professional / spreadsheets",
+  "homepage": "https://spreadsheetbench.github.io/leaderboard/",
+  "status": "collected",
+  "metric": {
+    "name": "Passed all modification and regression checks",
+    "unit": "percent",
+    "higher_is_better": true,
+    "min": 0,
+    "max": 100
+  },
+  "activity": {
+    "date": null,
+    "evidence_url": "https://spreadsheetbench.github.io/leaderboard/",
+    "kind": "Live scoreboard; retrieval date not used as update evidence"
+  },
+  "sources": [
+    {
+      "id": "official-table",
+      "url": "https://spreadsheetbench.github.io/data/leaderboard-v2-verified-additional.json",
+      "retrieved_at": "2026-12-19T07:01:39.547669+00:00",
+      "license": "unknown",
+      "source_sha256": "086ee4e32bbed5db6fc084bd9bab6ce27b7c94b69fb78c7045e1fb475751d5a2",
+      "retrieved_bytes": 32815,
+      "attribution": "Source: spreadsheetbench.github.io"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "full100-sheet-b9839812f94f7b75",
+        "name": "Gemini 4 Neon",
+        "provider": "Google",
+        "reasoning_effort": "medium"
+      },
+      "value": 63.56,
+      "source_id": "official-table",
+      "evaluation_date": null,
+      "source_model_name": "Gemini 4 Neon",
+      "protocol": {
+        "harness": "Gemini agent",
+        "split": "SpreadsheetBench 2 Verified; same 247 Excel tasks, all categories",
+        "tool_access": "Publisher spreadsheet files, native CLI or mini-swe-agent as recorded; no model execution by this project",
+        "budget": "medium"
+      },
+      "source_passed": 157
+    },
+    {
+      "model": {
+        "id": "full100-sheet-95fd3f5ee414d5d7",
+        "name": "Claude Fable 5.2",
+        "provider": "Anthropic",
+        "reasoning_effort": "medium"
+      },
+      "value": 51.82,
+      "source_id": "official-table",
+      "evaluation_date": null,
+      "source_model_name": "Fable 5.2",
+      "protocol": {
+        "harness": "Claude Code",
+        "split": "SpreadsheetBench 2 Verified; same 247 Excel tasks, all categories",
+        "tool_access": "Publisher spreadsheet files, native CLI or mini-swe-agent as recorded; no model execution by this project",
+        "budget": "medium"
+      },
+      "source_passed": 128
+    },
+    {
+      "model": {
+        "id": "full100-sheet-b2dfbbfc0c2c8e14",
+        "name": "Claude Opus 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "medium"
+      },
+      "value": 47.37,
+      "source_id": "official-table",
+      "evaluation_date": null,
+      "source_model_name": "Opus 5.5",
+      "protocol": {
+        "harness": "Claude Code",
+        "split": "SpreadsheetBench 2 Verified; same 247 Excel tasks, all categories",
+        "tool_access": "Publisher spreadsheet files, native CLI or mini-swe-agent as recorded; no model execution by this project",
+        "budget": "medium"
+      },
+      "source_passed": 117
+    },
+    {
+      "model": {
+        "id": "full100-sheet-651603b275823026",
+        "name": "Kimi K3.1 Pro",
+        "provider": "Moonshot AI",
+        "reasoning_effort": "medium"
+      },
+      "value": 47.37,
+      "source_id": "official-table",
+      "evaluation_date": null,
+      "source_model_name": "Kimi K3.1 Pro",
+      "protocol": {
+        "harness": "Claude Code",
+        "split": "SpreadsheetBench 2 Verified; same 247 Excel tasks, all categories",
+        "tool_access": "Publisher spreadsheet files, native CLI or mini-swe-agent as recorded; no model execution by this project",
+        "budget": "medium"
+      },
+      "source_passed": 117
+    },
+    {
+      "model": {
+        "id": "full100-sheet-cbe6cde968afff52",
+        "name": "DeepSeek V4.1 Flash 1214",
+        "provider": "DeepSeek",
+        "reasoning_effort": "medium"
+      },
+      "value": 46.96,
+      "source_id": "official-table",
+      "evaluation_date": null,
+      "source_model_name": "DeepSeek V4.1 Flash-1214",
+      "protocol": {
+        "harness": "Claude Code",
+        "split": "SpreadsheetBench 2 Verified; same 247 Excel tasks, all categories",
+        "tool_access": "Publisher spreadsheet files, native CLI or mini-swe-agent as recorded; no model execution by this project",
+        "budget": "medium"
+      },
+      "source_passed": 116
+    },
+    {
+      "model": {
+        "id": "full100-sheet-dbdaa85686bbfd32",
+        "name": "GPT-6.2 Astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "medium"
+      },
+      "value": 42.51,
+      "source_id": "official-table",
+      "evaluation_date": null,
+      "source_model_name": "GPT-6.2 Astra",
+      "protocol": {
+        "harness": "Codex",
+        "split": "SpreadsheetBench 2 Verified; same 247 Excel tasks, all categories",
+        "tool_access": "Publisher spreadsheet files, native CLI or mini-swe-agent as recorded; no model execution by this project",
+        "budget": "medium"
+      },
+      "source_passed": 105
+    },
+    {
+      "model": {
+        "id": "full100-sheet-e61547140580d305",
+        "name": "GPT-6.3 Astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "medium"
+      },
+      "value": 42.11,
+      "source_id": "official-table",
+      "evaluation_date": null,
+      "source_model_name": "GPT-6.3 Astra",
+      "protocol": {
+        "harness": "Codex",
+        "split": "SpreadsheetBench 2 Verified; same 247 Excel tasks, all categories",
+        "tool_access": "Publisher spreadsheet files, native CLI or mini-swe-agent as recorded; no model execution by this project",
+        "budget": "medium"
+      },
+      "source_passed": 104
+    },
+    {
+      "model": {
+        "id": "full100-sheet-66323d4cc9010843",
+        "name": "Claude Sonnet 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "medium"
+      },
+      "value": 41.3,
+      "source_id": "official-table",
+      "evaluation_date": null,
+      "source_model_name": "Sonnet 5.5",
+      "protocol": {
+        "harness": "Claude Code",
+        "split": "SpreadsheetBench 2 Verified; same 247 Excel tasks, all categories",
+        "tool_access": "Publisher spreadsheet files, native CLI or mini-swe-agent as recorded; no model execution by this project",
+        "budget": "medium"
+      },
+      "source_passed": 102
+    },
+    {
+      "model": {
+        "id": "full100-sheet-9246142a102f4275",
+        "name": "GPT-6.2 Sol",
+        "provider": "OpenAI",
+        "reasoning_effort": "medium"
+      },
+      "value": 35.22,
+      "source_id": "official-table",
+      "evaluation_date": null,
+      "source_model_name": "GPT-6.2 Sol",
+      "protocol": {
+        "harness": "Codex",
+        "split": "SpreadsheetBench 2 Verified; same 247 Excel tasks, all categories",
+        "tool_access": "Publisher spreadsheet files, native CLI or mini-swe-agent as recorded; no model execution by this project",
+        "budget": "medium"
+      },
+      "source_passed": 87
+    },
+    {
+      "model": {
+        "id": "full100-sheet-bcb04c4e064183e2",
+        "name": "Claude Haiku 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "medium"
+      },
+      "value": 33.6,
+      "source_id": "official-table",
+      "evaluation_date": null,
+      "source_model_name": "Haiku 5.5",
+      "protocol": {
+        "harness": "Claude Code",
+        "split": "SpreadsheetBench 2 Verified; same 247 Excel tasks, all categories",
+        "tool_access": "Publisher spreadsheet files, native CLI or mini-swe-agent as recorded; no model execution by this project",
+        "budget": "medium"
+      },
+      "source_passed": 83
+    },
+    {
+      "model": {
+        "id": "full100-sheet-d79ebe36c55c5e1b",
+        "name": "GPT-6 Luna",
+        "provider": "OpenAI",
+        "reasoning_effort": "medium"
+      },
+      "value": 28.34,
+      "source_id": "official-table",
+      "evaluation_date": null,
+      "source_model_name": "GPT-6 Luna",
+      "protocol": {
+        "harness": "Codex",
+        "split": "SpreadsheetBench 2 Verified; same 247 Excel tasks, all categories",
+        "tool_access": "Publisher spreadsheet files, native CLI or mini-swe-agent as recorded; no model execution by this project",
+        "budget": "medium"
+      },
+      "source_passed": 70
+    }
+  ]
+}

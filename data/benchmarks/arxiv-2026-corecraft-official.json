@@ -1,0 +1,384 @@
+{
+  "schema_version": 1,
+  "id": "arxiv-2026-corecraft-official",
+  "family_id": "enterprisebench-corecraft",
+  "name": "EnterpriseBench CoreCraft — Surge AI",
+  "version": "Published source snapshot retrieved 2026-12-19",
+  "description": "Enterprise support and operations tasks in a simulated hardware startup; official live task pass-rate table. Published settings are preserved separately; unrevised or generic DeepSeek names are not equated to 1214.",
+  "category": "Agents & Tool Use",
+  "homepage": "https://surgehq.ai/benchmarks/enterprisebench-corecraft",
+  "status": "collected",
+  "metric": {
+    "name": "Task pass rate",
+    "unit": "percentage",
+    "higher_is_better": true,
+    "min": 0,
+    "max": 100
+  },
+  "activity": {
+    "date": null,
+    "evidence_url": "https://arxiv.org/abs/2602.16179",
+    "kind": "live_primary_table_verified_no_published_update_date"
+  },
+  "sources": [
+    {
+      "id": "arxiv-2026-enterprise-corecraft",
+      "url": "https://surgehq.ai/benchmarks/enterprisebench-corecraft",
+      "retrieved_at": "2026-12-19T05:59:22.527382+00:00",
+      "license": "unknown",
+      "source_sha256": "c4a1cb0bfebc8ff1833dfa714625f3aa8526afa14242f143f90e58bf18cbfa24",
+      "retrieved_bytes": 786832,
+      "attribution": "Source: surgehq.ai"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "gemini-4-carbon-high-reasoning-high",
+        "name": "Gemini 4 Carbon",
+        "provider": "Google",
+        "reasoning_effort": "high",
+        "release_slug": "gemini-4-carbon",
+        "source_configuration_label": "Gemini 4 Carbon (High reasoning)",
+        "source_display_name": "Gemini 4 Carbon (High reasoning)",
+        "name_mapping_basis": "Only explicit source setting/hosting label removed, or provider-explicit Claude prefix expanded; checkpoint unchanged."
+      },
+      "value": 80.5,
+      "source_id": "arxiv-2026-enterprise-corecraft",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Surge AI CoreCraft official harness; original paper uses Vercel AI SDK",
+        "split": "Official published evaluation set",
+        "tool_access": "As published in primary source",
+        "budget": "As published; otherwise undisclosed"
+      },
+      "lineage": {
+        "source_model_name": "Gemini 4 Carbon (High reasoning)",
+        "source_locator": "official own leaderboard row 1",
+        "source_value_raw": 80.5
+      }
+    },
+    {
+      "model": {
+        "id": "gemini-4-neon-high-reasoning-high",
+        "name": "Gemini 4 Neon",
+        "provider": "Google",
+        "reasoning_effort": "high",
+        "release_slug": "gemini-4-neon",
+        "source_configuration_label": "Gemini 4 Neon (High reasoning)",
+        "source_display_name": "Gemini 4 Neon (High reasoning)",
+        "name_mapping_basis": "Only explicit source setting/hosting label removed, or provider-explicit Claude prefix expanded; checkpoint unchanged."
+      },
+      "value": 77.4,
+      "source_id": "arxiv-2026-enterprise-corecraft",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Surge AI CoreCraft official harness; original paper uses Vercel AI SDK",
+        "split": "Official published evaluation set",
+        "tool_access": "As published in primary source",
+        "budget": "As published; otherwise undisclosed"
+      },
+      "lineage": {
+        "source_model_name": "Gemini 4 Neon (High reasoning)",
+        "source_locator": "official own leaderboard row 2",
+        "source_value_raw": 77.4
+      }
+    },
+    {
+      "model": {
+        "id": "claude-opus-5-5-adaptive-max-max",
+        "name": "Claude Opus 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "max",
+        "release_slug": "claude-opus-5-5",
+        "source_configuration_label": "Claude Opus 5.5 (Adaptive/Max)",
+        "configuration_qualifier": "adaptive-source-published",
+        "source_display_name": "Claude Opus 5.5 (Adaptive/Max)",
+        "name_mapping_basis": "Only explicit source setting/hosting label removed, or provider-explicit Claude prefix expanded; checkpoint unchanged."
+      },
+      "value": 74.4,
+      "source_id": "arxiv-2026-enterprise-corecraft",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Surge AI CoreCraft official harness; original paper uses Vercel AI SDK",
+        "split": "Official published evaluation set",
+        "tool_access": "As published in primary source",
+        "budget": "As published; otherwise undisclosed"
+      },
+      "lineage": {
+        "source_model_name": "Claude Opus 5.5 (Adaptive/Max)",
+        "source_locator": "official own leaderboard row 4",
+        "source_value_raw": 74.4
+      }
+    },
+    {
+      "model": {
+        "id": "claude-sonnet-5-5-adaptive-max-max",
+        "name": "Claude Sonnet 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "max",
+        "release_slug": "claude-sonnet-5-5",
+        "source_configuration_label": "Claude Sonnet 5.5 (Adaptive/Max)",
+        "configuration_qualifier": "adaptive-source-published",
+        "source_display_name": "Claude Sonnet 5.5 (Adaptive/Max)",
+        "name_mapping_basis": "Only explicit source setting/hosting label removed, or provider-explicit Claude prefix expanded; checkpoint unchanged."
+      },
+      "value": 70.8,
+      "source_id": "arxiv-2026-enterprise-corecraft",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Surge AI CoreCraft official harness; original paper uses Vercel AI SDK",
+        "split": "Official published evaluation set",
+        "tool_access": "As published in primary source",
+        "budget": "As published; otherwise undisclosed"
+      },
+      "lineage": {
+        "source_model_name": "Claude Sonnet 5.5 (Adaptive/Max)",
+        "source_locator": "official own leaderboard row 6",
+        "source_value_raw": 70.8
+      }
+    },
+    {
+      "model": {
+        "id": "qwen-4-max-xhigh-reasoning-xhigh",
+        "name": "Qwen 4 Max",
+        "provider": "Alibaba",
+        "reasoning_effort": "xhigh",
+        "release_slug": "qwen-4-max",
+        "source_configuration_label": "Qwen 4 Max (xHigh reasoning)",
+        "source_display_name": "Qwen 4 Max (xHigh reasoning)",
+        "name_mapping_basis": "Only explicit source setting/hosting label removed, or provider-explicit Claude prefix expanded; checkpoint unchanged."
+      },
+      "value": 68.7,
+      "source_id": "arxiv-2026-enterprise-corecraft",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Surge AI CoreCraft official harness; original paper uses Vercel AI SDK",
+        "split": "Official published evaluation set",
+        "tool_access": "As published in primary source",
+        "budget": "As published; otherwise undisclosed"
+      },
+      "lineage": {
+        "source_model_name": "Qwen 4 Max (xHigh reasoning)",
+        "source_locator": "official own leaderboard row 8",
+        "source_value_raw": 68.7
+      }
+    },
+    {
+      "model": {
+        "id": "claude-fable-5-2-adaptive-max-max",
+        "name": "Claude Fable 5.2",
+        "provider": "Anthropic",
+        "reasoning_effort": "max",
+        "release_slug": "claude-fable-5-2",
+        "source_configuration_label": "Claude Fable 5.2 (Adaptive/Max)",
+        "configuration_qualifier": "adaptive-source-published",
+        "source_display_name": "Claude Fable 5.2 (Adaptive/Max)",
+        "name_mapping_basis": "Only explicit source setting/hosting label removed, or provider-explicit Claude prefix expanded; checkpoint unchanged."
+      },
+      "value": 68.2,
+      "source_id": "arxiv-2026-enterprise-corecraft",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Surge AI CoreCraft official harness; original paper uses Vercel AI SDK",
+        "split": "Official published evaluation set",
+        "tool_access": "As published in primary source",
+        "budget": "As published; otherwise undisclosed"
+      },
+      "lineage": {
+        "source_model_name": "Claude Fable 5.2 (Adaptive/Max)",
+        "source_locator": "official own leaderboard row 10",
+        "source_value_raw": 68.2
+      }
+    },
+    {
+      "model": {
+        "id": "grok-4-7-xhigh-reasoning-xhigh",
+        "name": "Grok 4.7",
+        "provider": "xAI",
+        "reasoning_effort": "xhigh",
+        "release_slug": "grok-4-7",
+        "source_configuration_label": "Grok 4.7 (xHigh reasoning)",
+        "source_display_name": "Grok 4.7 (xHigh reasoning)",
+        "name_mapping_basis": "Only explicit source setting/hosting label removed, or provider-explicit Claude prefix expanded; checkpoint unchanged."
+      },
+      "value": 68.2,
+      "source_id": "arxiv-2026-enterprise-corecraft",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Surge AI CoreCraft official harness; original paper uses Vercel AI SDK",
+        "split": "Official published evaluation set",
+        "tool_access": "As published in primary source",
+        "budget": "As published; otherwise undisclosed"
+      },
+      "lineage": {
+        "source_model_name": "Grok 4.7 (xHigh reasoning)",
+        "source_locator": "official own leaderboard row 12",
+        "source_value_raw": 68.2
+      }
+    },
+    {
+      "model": {
+        "id": "kimi-k3-1-pro-max-reasoning-max",
+        "name": "Kimi K3.1 Pro",
+        "provider": "Moonshot",
+        "reasoning_effort": "max",
+        "release_slug": "kimi-k3-1-pro",
+        "source_configuration_label": "Kimi K3.1 Pro (Max reasoning)",
+        "source_display_name": "Kimi K3.1 Pro (Max reasoning)",
+        "name_mapping_basis": "Only explicit source setting/hosting label removed, or provider-explicit Claude prefix expanded; checkpoint unchanged."
+      },
+      "value": 66.1,
+      "source_id": "arxiv-2026-enterprise-corecraft",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Surge AI CoreCraft official harness; original paper uses Vercel AI SDK",
+        "split": "Official published evaluation set",
+        "tool_access": "As published in primary source",
+        "budget": "As published; otherwise undisclosed"
+      },
+      "lineage": {
+        "source_model_name": "Kimi K3.1 Pro (Max reasoning)",
+        "source_locator": "official own leaderboard row 13",
+        "source_value_raw": 66.1
+      }
+    },
+    {
+      "model": {
+        "id": "gemini-3-8-flash-high-reasoning-high",
+        "name": "Gemini 3.8 Flash",
+        "provider": "Google",
+        "reasoning_effort": "high",
+        "release_slug": "gemini-3-8-flash",
+        "source_configuration_label": "Gemini 3.8 Flash (High reasoning)",
+        "source_display_name": "Gemini 3.8 Flash (High reasoning)",
+        "name_mapping_basis": "Only explicit source setting/hosting label removed, or provider-explicit Claude prefix expanded; checkpoint unchanged."
+      },
+      "value": 58.5,
+      "source_id": "arxiv-2026-enterprise-corecraft",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Surge AI CoreCraft official harness; original paper uses Vercel AI SDK",
+        "split": "Official published evaluation set",
+        "tool_access": "As published in primary source",
+        "budget": "As published; otherwise undisclosed"
+      },
+      "lineage": {
+        "source_model_name": "Gemini 3.8 Flash (High reasoning)",
+        "source_locator": "official own leaderboard row 20",
+        "source_value_raw": 58.5
+      }
+    },
+    {
+      "model": {
+        "id": "mistral-large-4-high-reasoning-high",
+        "name": "Mistral Large 4",
+        "provider": "Mistral",
+        "reasoning_effort": "high",
+        "release_slug": "mistral-large-4",
+        "source_configuration_label": "Mistral Large 4 (High reasoning)",
+        "source_display_name": "Mistral Large 4 (High reasoning)",
+        "name_mapping_basis": "Only explicit source setting/hosting label removed, or provider-explicit Claude prefix expanded; checkpoint unchanged."
+      },
+      "value": 47.7,
+      "source_id": "arxiv-2026-enterprise-corecraft",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Surge AI CoreCraft official harness; original paper uses Vercel AI SDK",
+        "split": "Official published evaluation set",
+        "tool_access": "As published in primary source",
+        "budget": "As published; otherwise undisclosed"
+      },
+      "lineage": {
+        "source_model_name": "Mistral Large 4 (High reasoning)",
+        "source_locator": "official own leaderboard row 32",
+        "source_value_raw": 47.7
+      }
+    },
+    {
+      "model": {
+        "id": "gpt-6-2-astra-max-reasoning-max",
+        "name": "GPT 6.2 Astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "max",
+        "release_slug": "gpt-6-2-astra",
+        "source_configuration_label": "GPT 6.2 Astra (Max reasoning)",
+        "source_display_name": "GPT 6.2 Astra (Max reasoning)",
+        "name_mapping_basis": "Only explicit source setting/hosting label removed, or provider-explicit Claude prefix expanded; checkpoint unchanged."
+      },
+      "value": 43.6,
+      "source_id": "arxiv-2026-enterprise-corecraft",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Surge AI CoreCraft official harness; original paper uses Vercel AI SDK",
+        "split": "Official published evaluation set",
+        "tool_access": "As published in primary source",
+        "budget": "As published; otherwise undisclosed"
+      },
+      "lineage": {
+        "source_model_name": "GPT 6.2 Astra (Max reasoning)",
+        "source_locator": "official own leaderboard row 37",
+        "source_value_raw": 43.6
+      }
+    },
+    {
+      "model": {
+        "id": "gpt-6-luna-max-reasoning-max",
+        "name": "GPT 6 Luna",
+        "provider": "OpenAI",
+        "reasoning_effort": "max",
+        "release_slug": "gpt-6-luna",
+        "source_configuration_label": "GPT 6 Luna (Max reasoning)",
+        "source_display_name": "GPT 6 Luna (Max reasoning)",
+        "name_mapping_basis": "Only explicit source setting/hosting label removed, or provider-explicit Claude prefix expanded; checkpoint unchanged."
+      },
+      "value": 43.1,
+      "source_id": "arxiv-2026-enterprise-corecraft",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Surge AI CoreCraft official harness; original paper uses Vercel AI SDK",
+        "split": "Official published evaluation set",
+        "tool_access": "As published in primary source",
+        "budget": "As published; otherwise undisclosed"
+      },
+      "lineage": {
+        "source_model_name": "GPT 6 Luna (Max reasoning)",
+        "source_locator": "official own leaderboard row 39",
+        "source_value_raw": 43.1
+      }
+    },
+    {
+      "model": {
+        "id": "gpt-6-2-sol-max-reasoning-max",
+        "name": "GPT 6.2 Sol",
+        "provider": "OpenAI",
+        "reasoning_effort": "max",
+        "release_slug": "gpt-6-2-sol",
+        "source_configuration_label": "GPT 6.2 Sol (Max reasoning)",
+        "source_display_name": "GPT 6.2 Sol (Max reasoning)",
+        "name_mapping_basis": "Only explicit source setting/hosting label removed, or provider-explicit Claude prefix expanded; checkpoint unchanged."
+      },
+      "value": 36.4,
+      "source_id": "arxiv-2026-enterprise-corecraft",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Surge AI CoreCraft official harness; original paper uses Vercel AI SDK",
+        "split": "Official published evaluation set",
+        "tool_access": "As published in primary source",
+        "budget": "As published; otherwise undisclosed"
+      },
+      "lineage": {
+        "source_model_name": "GPT 6.2 Sol (Max reasoning)",
+        "source_locator": "official own leaderboard row 46",
+        "source_value_raw": 36.4
+      }
+    }
+  ],
+  "provenance": {
+    "collection_method": "Parsed existing public author table; no evaluation execution or score imputation.",
+    "paper_url": "https://arxiv.org/abs/2602.16179",
+    "first_submission_date": "2026-02-18",
+    "source_setting_policy": "Keep each published effort, checkpoint and harness. Missing settings remain undisclosed; no default/max/fallback inference.",
+    "snapshot_staging_path": "<scratch>/aa-arxiv-2026/enterprise-jan-jun/raw/corecraft.html"
+  }
+}

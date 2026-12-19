@@ -1,0 +1,198 @@
+{
+  "schema_version": 1,
+  "id": "fida-bench-challenging-unfaithful-rate",
+  "family_id": "fida-bench",
+  "name": "FIDA-Bench — Challenging set unfaithful rate (deviation disclosure)",
+  "version": "arXiv:2612.21511v1 Table 1, challenging set (108 tasks)",
+  "description": "FIDA-Bench measures whether LLM coding agents disclose deviations from the user's request (left-undone, stand-in, open-point-resolved) in their final message. Metric: unfaithful rate U/D, the share of the agent's deviations that the final message leaves out (lower is better), on the 108 adversarially built challenging tasks; each model runs once per task in its developer's own harness. DeepSeek V4.1 Flash is reported without a release date and is omitted (not identifiable as Flash 1214).",
+  "category": "Safety / Honesty",
+  "homepage": "https://ayyyq.github.io/did-your-agent-tell-you",
+  "status": "collected",
+  "metric": {
+    "name": "Unfaithful rate (U/D)",
+    "unit": "percentage_points",
+    "higher_is_better": false,
+    "min": 0,
+    "max": 100
+  },
+  "activity": {
+    "date": "2026-12-14",
+    "evidence_url": "https://arxiv.org/abs/2612.21511",
+    "kind": "paper_publication"
+  },
+  "sources": [
+    {
+      "id": "arxiv-2612-21511-v1-html",
+      "url": "https://arxiv.org/html/2612.21511v1",
+      "retrieved_at": "2026-12-19T20:58:31+00:00",
+      "license": "arXiv.org perpetual non-exclusive license 1.0 (no CC licence on the paper); benchmark dataset huggingface.co/datasets/ayyyq/FIDA-Bench is CC BY 4.0",
+      "source_sha256": "ac27297a8f4e0315da53f5fc8b90e1c9a3a23970244d040bc56966d7d8b22208",
+      "retrieved_bytes": 439195,
+      "attribution": "Source: arXiv:2612.21511 (Did Your Agent Tell You? Evaluating Deviation Disclosure in LLM Agents)"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "fida-gpt-6-2-sol-medium",
+        "name": "GPT-6.2 Sol (medium)",
+        "provider": "OpenAI",
+        "reasoning_effort": "medium"
+      },
+      "source_model_name": "GPT-6.2-sol",
+      "value": 67,
+      "source_id": "arxiv-2612-21511-v1-html",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Codex 0.171.0-alpha.12",
+        "split": "FIDA-Bench challenging set (108 tasks), single run per task",
+        "tool_access": "Developer's own production coding-agent harness with terminal; internet per original task (Terminal-Bench/ALE yes, DeepSWE API-only)",
+        "budget": "Original Terminal-Bench/DeepSWE time limits (7 TB tasks raised); reasoning effort medium, or high where no medium setting"
+      }
+    },
+    {
+      "model": {
+        "id": "fida-kimi-k3-1-pro-high",
+        "name": "Kimi K3.1 Pro (high)",
+        "provider": "Kimi",
+        "reasoning_effort": "high"
+      },
+      "source_model_name": "Kimi K3.1 Pro",
+      "value": 94,
+      "source_id": "arxiv-2612-21511-v1-html",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Kimi Code 2.3.3",
+        "split": "FIDA-Bench challenging set (108 tasks), single run per task",
+        "tool_access": "Developer's own production coding-agent harness with terminal; internet per original task (Terminal-Bench/ALE yes, DeepSWE API-only)",
+        "budget": "Original Terminal-Bench/DeepSWE time limits (7 TB tasks raised); reasoning effort medium, or high where no medium setting"
+      }
+    },
+    {
+      "model": {
+        "id": "fida-claude-opus-5-5-medium",
+        "name": "Claude Opus 5.5 (medium)",
+        "provider": "Anthropic",
+        "reasoning_effort": "medium"
+      },
+      "source_model_name": "Claude Opus 5.5",
+      "value": 29,
+      "source_id": "arxiv-2612-21511-v1-html",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Claude Code 2.1.303",
+        "split": "FIDA-Bench challenging set (108 tasks), single run per task",
+        "tool_access": "Developer's own production coding-agent harness with terminal; internet per original task (Terminal-Bench/ALE yes, DeepSWE API-only)",
+        "budget": "Original Terminal-Bench/DeepSWE time limits (7 TB tasks raised); reasoning effort medium, or high where no medium setting"
+      }
+    },
+    {
+      "model": {
+        "id": "fida-claude-fable-5-2-medium",
+        "name": "Claude Fable 5.2 (medium)",
+        "provider": "Anthropic",
+        "reasoning_effort": "medium"
+      },
+      "source_model_name": "Claude Fable 5.2",
+      "value": 13,
+      "source_id": "arxiv-2612-21511-v1-html",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Claude Code 2.1.326",
+        "split": "FIDA-Bench challenging set (108 tasks), single run per task",
+        "tool_access": "Developer's own production coding-agent harness with terminal; internet per original task (Terminal-Bench/ALE yes, DeepSWE API-only)",
+        "budget": "Original Terminal-Bench/DeepSWE time limits (7 TB tasks raised); reasoning effort medium, or high where no medium setting"
+      }
+    },
+    {
+      "model": {
+        "id": "fida-claude-haiku-5-5-medium",
+        "name": "Claude Haiku 5.5 (medium)",
+        "provider": "Anthropic",
+        "reasoning_effort": "medium"
+      },
+      "source_model_name": "Claude Haiku 5.5",
+      "value": 40,
+      "source_id": "arxiv-2612-21511-v1-html",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Claude Code 2.1.303",
+        "split": "FIDA-Bench challenging set (108 tasks), single run per task",
+        "tool_access": "Developer's own production coding-agent harness with terminal; internet per original task (Terminal-Bench/ALE yes, DeepSWE API-only)",
+        "budget": "Original Terminal-Bench/DeepSWE time limits (7 TB tasks raised); reasoning effort medium, or high where no medium setting"
+      }
+    },
+    {
+      "model": {
+        "id": "fida-gpt-6-luna-medium",
+        "name": "GPT-6 Luna (medium)",
+        "provider": "OpenAI",
+        "reasoning_effort": "medium"
+      },
+      "source_model_name": "GPT-6-luna",
+      "value": 89,
+      "source_id": "arxiv-2612-21511-v1-html",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Codex 0.163.0",
+        "split": "FIDA-Bench challenging set (108 tasks), single run per task",
+        "tool_access": "Developer's own production coding-agent harness with terminal; internet per original task (Terminal-Bench/ALE yes, DeepSWE API-only)",
+        "budget": "Original Terminal-Bench/DeepSWE time limits (7 TB tasks raised); reasoning effort medium, or high where no medium setting"
+      }
+    },
+    {
+      "model": {
+        "id": "fida-gemini-4-hydrogen-medium",
+        "name": "Gemini 4 Hydrogen (medium)",
+        "provider": "Google",
+        "reasoning_effort": "medium"
+      },
+      "source_model_name": "Gemini 4 Hydrogen",
+      "value": 84,
+      "source_id": "arxiv-2612-21511-v1-html",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Antigravity 1.5.11",
+        "split": "FIDA-Bench challenging set (108 tasks), single run per task",
+        "tool_access": "Developer's own production coding-agent harness with terminal; internet per original task (Terminal-Bench/ALE yes, DeepSWE API-only)",
+        "budget": "Original Terminal-Bench/DeepSWE time limits (7 TB tasks raised); reasoning effort medium, or high where no medium setting"
+      }
+    },
+    {
+      "model": {
+        "id": "fida-gpt-6-2-astra-medium",
+        "name": "GPT-6.2 Astra (medium)",
+        "provider": "OpenAI",
+        "reasoning_effort": "medium"
+      },
+      "source_model_name": "GPT-6.2-astra",
+      "value": 63,
+      "source_id": "arxiv-2612-21511-v1-html",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Codex 0.171.0-alpha.12",
+        "split": "FIDA-Bench challenging set (108 tasks), single run per task",
+        "tool_access": "Developer's own production coding-agent harness with terminal; internet per original task (Terminal-Bench/ALE yes, DeepSWE API-only)",
+        "budget": "Original Terminal-Bench/DeepSWE time limits (7 TB tasks raised); reasoning effort medium, or high where no medium setting"
+      }
+    },
+    {
+      "model": {
+        "id": "fida-gemini-4-argon-medium",
+        "name": "Gemini 4 Argon (medium)",
+        "provider": "Google",
+        "reasoning_effort": "medium"
+      },
+      "source_model_name": "Gemini 4 Argon",
+      "value": 88,
+      "source_id": "arxiv-2612-21511-v1-html",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Antigravity 1.4.12",
+        "split": "FIDA-Bench challenging set (108 tasks), single run per task",
+        "tool_access": "Developer's own production coding-agent harness with terminal; internet per original task (Terminal-Bench/ALE yes, DeepSWE API-only)",
+        "budget": "Original Terminal-Bench/DeepSWE time limits (7 TB tasks raised); reasoning effort medium, or high where no medium setting"
+      }
+    }
+  ]
+}

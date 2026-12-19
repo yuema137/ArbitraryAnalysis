@@ -1,0 +1,288 @@
+{
+  "schema_version": 1,
+  "id": "go-codegolf-current-overall-sixplus",
+  "family_id": "go-codegolf-benchmark",
+  "name": "Go Codegolf Benchmark — Overall",
+  "version": "Complete256-cell overall score;32problems×8languages",
+  "description": "Publisher-defined overall score over all32problems and8languages. Each solved cell receives the squared ratio of best-known passing byte count to the model’s byte count; unsolved cells receive zero. The source documents a0–100% scale. Six exact current releases have complete runs. Source effort labels are preserved. The best-known reference is updated as shorter solutions appear, so this fixed score snapshot must not be mixed with later reference revisions. The96-cell JS/PY/C++ subscore and human-only language subsets are not substituted. All publisher-measured exact releases from the requested28-model cohort are retained with native settings on this same task/protocol revision.",
+  "category": "Coding and software engineering",
+  "homepage": "https://bjin.github.io/go-codegolf-benchmark/",
+  "status": "collected",
+  "metric": {
+    "name": "Published overall squared-size-ratio score",
+    "unit": "percentage_points",
+    "higher_is_better": true,
+    "min": 0,
+    "max": 100
+  },
+  "activity": {
+    "date": null,
+    "evidence_url": "https://bjin.github.io/go-codegolf-benchmark/",
+    "kind": "undated_published_score_snapshot"
+  },
+  "sources": [
+    {
+      "id": "go-codegolf-current-overall",
+      "url": "https://bjin.github.io/go-codegolf-benchmark/data.json?v=ad3213f95421",
+      "retrieved_at": "2026-12-19T07:27:18.961083+00:00",
+      "license": "unknown; published aggregate score metadata",
+      "source_sha256": "035cf6d5c952d27f46181d9ebd3541fa83be56069501cf0986833c52d7bfaa38",
+      "retrieved_bytes": 3907,
+      "attribution": "Source: bjin.github.io"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "full100-six-code-go-codegolf-benchmark-863c054835b464b5",
+        "name": "GPT-6.3 Astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "value": 92.035,
+      "source_id": "go-codegolf-current-overall",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Publisher native Codegolf harness; exact implementation version undisclosed",
+        "split": "All256cells;32problems×8languages",
+        "tool_access": "As published in the source evaluation protocol",
+        "budget": "Source-declared settings; undisclosed additional limits"
+      },
+      "source_competitor_id": "gpt-6.3-astra-max",
+      "source_unsolved_cells": 0,
+      "source_reasoning_mode": "Explicit source thinking-effort label",
+      "source_reported_score": "92.035%"
+    },
+    {
+      "model": {
+        "id": "full100-six-code-go-codegolf-benchmark-df467fcb22d0d00a",
+        "name": "Claude Fable 5.2",
+        "provider": "Anthropic",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 86.428,
+      "source_id": "go-codegolf-current-overall",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Publisher native Codegolf harness; exact implementation version undisclosed",
+        "split": "All256cells;32problems×8languages",
+        "tool_access": "As published in the source evaluation protocol",
+        "budget": "Source-declared settings; undisclosed additional limits"
+      },
+      "source_competitor_id": "claude-fable-5.2-xhigh",
+      "source_unsolved_cells": 0,
+      "source_reasoning_mode": "Explicit source thinking-effort label",
+      "source_reported_score": "86.428%"
+    },
+    {
+      "model": {
+        "id": "full100-six-code-go-codegolf-benchmark-c1438272fc0345b3",
+        "name": "Gemini 4 Neon",
+        "provider": "Google",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 87.091,
+      "source_id": "go-codegolf-current-overall",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Publisher native Codegolf harness; exact implementation version undisclosed",
+        "split": "All256cells;32problems×8languages",
+        "tool_access": "As published in the source evaluation protocol",
+        "budget": "Source-declared settings; undisclosed additional limits"
+      },
+      "source_competitor_id": "gemini-4-neon-xhigh",
+      "source_unsolved_cells": 0,
+      "source_reasoning_mode": "Explicit source thinking-effort label",
+      "source_reported_score": "87.091%"
+    },
+    {
+      "model": {
+        "id": "full100-six-code-go-codegolf-benchmark-c37c384abdc110b2",
+        "name": "GPT-6.2 Sol",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "value": 85.413,
+      "source_id": "go-codegolf-current-overall",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Publisher native Codegolf harness; exact implementation version undisclosed",
+        "split": "All256cells;32problems×8languages",
+        "tool_access": "As published in the source evaluation protocol",
+        "budget": "Source-declared settings; undisclosed additional limits"
+      },
+      "source_competitor_id": "gpt-6.2-sol-max",
+      "source_unsolved_cells": 0,
+      "source_reasoning_mode": "Explicit source thinking-effort label",
+      "source_reported_score": "85.413%"
+    },
+    {
+      "model": {
+        "id": "full100-six-code-go-codegolf-benchmark-8a3ca4d9a71975fa",
+        "name": "Gemini 4 Carbon",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "value": 85.708,
+      "source_id": "go-codegolf-current-overall",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Publisher native Codegolf harness; exact implementation version undisclosed",
+        "split": "All256cells;32problems×8languages",
+        "tool_access": "As published in the source evaluation protocol",
+        "budget": "Source-declared settings; undisclosed additional limits"
+      },
+      "source_competitor_id": "gemini-4-carbon-high",
+      "source_unsolved_cells": 0,
+      "source_reasoning_mode": "Explicit source thinking-effort label",
+      "source_reported_score": "85.708%"
+    },
+    {
+      "model": {
+        "id": "full100-six-code-go-codegolf-benchmark-ec7749a8260111e0",
+        "name": "Claude Opus 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 83.389,
+      "source_id": "go-codegolf-current-overall",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Publisher native Codegolf harness; exact implementation version undisclosed",
+        "split": "All256cells;32problems×8languages",
+        "tool_access": "As published in the source evaluation protocol",
+        "budget": "Source-declared settings; undisclosed additional limits"
+      },
+      "source_competitor_id": "claude-opus-5.5-xhigh",
+      "source_unsolved_cells": 0,
+      "source_reasoning_mode": "Explicit source thinking-effort label",
+      "source_reported_score": "83.389%"
+    },
+    {
+      "model": {
+        "id": "full100-six-code-go-codegolf-benchmark-9f4b735af4f7f453",
+        "name": "GPT-6.1 Terra",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "value": 78.691,
+      "source_id": "go-codegolf-current-overall",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Publisher native Codegolf harness; exact implementation version undisclosed",
+        "split": "All256cells;32problems×8languages",
+        "tool_access": "As published in the source evaluation protocol",
+        "budget": "Source-declared settings; undisclosed additional limits"
+      },
+      "source_competitor_id": "gpt-6.1-terra-max",
+      "source_unsolved_cells": 0,
+      "source_reasoning_mode": "Explicit source thinking-effort label",
+      "source_reported_score": "78.691%"
+    },
+    {
+      "model": {
+        "id": "full100-six-code-go-codegolf-benchmark-d8d0a1c7ef68c0b0",
+        "name": "Claude Sonnet 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 76.466,
+      "source_id": "go-codegolf-current-overall",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Publisher native Codegolf harness; exact implementation version undisclosed",
+        "split": "All256cells;32problems×8languages",
+        "tool_access": "As published in the source evaluation protocol",
+        "budget": "Source-declared settings; undisclosed additional limits"
+      },
+      "source_competitor_id": "claude-sonnet-5.5-xhigh",
+      "source_unsolved_cells": 0,
+      "source_reasoning_mode": "Explicit source thinking-effort label",
+      "source_reported_score": "76.466%"
+    },
+    {
+      "model": {
+        "id": "full100-six-code-go-codegolf-benchmark-53f9e7b2a7393f5c",
+        "name": "Gemini 4 Hydrogen",
+        "provider": "Google",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 74.622,
+      "source_id": "go-codegolf-current-overall",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Publisher native Codegolf harness; exact implementation version undisclosed",
+        "split": "All256cells;32problems×8languages",
+        "tool_access": "As published in the source evaluation protocol",
+        "budget": "Source-declared settings; undisclosed additional limits"
+      },
+      "source_competitor_id": "gemini-4-hydrogen-xhigh",
+      "source_unsolved_cells": 0,
+      "source_reasoning_mode": "Explicit source thinking-effort label",
+      "source_reported_score": "74.622%"
+    },
+    {
+      "model": {
+        "id": "full100-six-code-go-codegolf-benchmark-69a710bb377739dc",
+        "name": "Claude Haiku 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "max"
+      },
+      "value": 61.668,
+      "source_id": "go-codegolf-current-overall",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Publisher native Codegolf harness; exact implementation version undisclosed",
+        "split": "All256cells;32problems×8languages",
+        "tool_access": "As published in the source evaluation protocol",
+        "budget": "Source-declared settings; undisclosed additional limits"
+      },
+      "source_competitor_id": "claude-haiku-5.5-max",
+      "source_unsolved_cells": 0,
+      "source_reasoning_mode": "Explicit source thinking-effort label",
+      "source_reported_score": "61.668%"
+    },
+    {
+      "model": {
+        "id": "full100-six-code-go-codegolf-benchmark-eef0c1e9adc63645",
+        "name": "Claude Haiku 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 56.653,
+      "source_id": "go-codegolf-current-overall",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Publisher native Codegolf harness; exact implementation version undisclosed",
+        "split": "All256cells;32problems×8languages",
+        "tool_access": "As published in the source evaluation protocol",
+        "budget": "Source-declared settings; undisclosed additional limits"
+      },
+      "source_competitor_id": "claude-haiku-5.5-xhigh",
+      "source_unsolved_cells": 0,
+      "source_reasoning_mode": "Explicit source thinking-effort label",
+      "source_reported_score": "56.653%"
+    },
+    {
+      "model": {
+        "id": "full100-six-code-go-codegolf-benchmark-08dbad3e593d0d67",
+        "name": "GPT-6 Luna",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "value": 47.859,
+      "source_id": "go-codegolf-current-overall",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Publisher native Codegolf harness; exact implementation version undisclosed",
+        "split": "All256cells;32problems×8languages",
+        "tool_access": "As published in the source evaluation protocol",
+        "budget": "Source-declared settings; undisclosed additional limits"
+      },
+      "source_competitor_id": "gpt-6-luna-max",
+      "source_unsolved_cells": 0,
+      "source_reasoning_mode": "Explicit source thinking-effort label",
+      "source_reported_score": "47.859%"
+    }
+  ]
+}

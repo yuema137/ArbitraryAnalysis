@@ -1,0 +1,909 @@
+{
+  "schema_version": 1,
+  "id": "pydantic-ai-customer-support-tool-calling-dec2026",
+  "family_id": "pydantic-ai-customer-support",
+  "name": "Pydantic AI - Customer support",
+  "version": "Native tool-calling suite; results updated 2026-12-17",
+  "description": "Customer support measures how well an agent handles real customer-support conversations.\nEach case is a conversation with [TutorCruncher](https://tutorcruncher.com), which makes software for tutoring agencies, cut at the point where support has to answer.\nThe agent can search TutorCruncher's help centre and earlier support conversations, and must choose to reply, ask for more information or escalate to the developers, then write the message and cite its sources.\n\nA case passes when the agent chose the expected action, every article and conversation it cited exists, and a panel of four judge models agrees that the message covers the key points of the reply TutorCruncher's support staff actually sent, contradicts nothing in the help centre and promises nothing the product can't do.\nThe judges come from four labs, never including the tested model's.\n\nThe 10 conversations are from September to November 2026, after the tested models' training cutoffs, and the help centre is a snapshot from 25 November 2026.\n\nWe are grateful to [TutorCruncher](https://tutorcruncher.com) for letting us use its support conversations.\nThey were anonymised before use: names, organisations, contact details, IDs, amounts and dates were replaced with fictitious ones, and sensitive conversations were left out.\nThe conversations are not published: this page shows each run's scores, costs and usage, with no outputs or summaries.",
+  "category": "Enterprise / agent workflows",
+  "homepage": "https://pydantic.dev/models/benchmarks/customer_support/",
+  "status": "collected",
+  "metric": {
+    "name": "native_tool_calling_score",
+    "unit": "percent",
+    "higher_is_better": true,
+    "min": 0,
+    "max": 100
+  },
+  "activity": {
+    "date": "2026-12-17",
+    "evidence_url": "https://pydantic.dev/models/benchmarks/customer_support/",
+    "kind": "official_publisher_results_update"
+  },
+  "sources": [
+    {
+      "id": "pydantic-customer_support-primary",
+      "url": "https://pydantic.dev/models/benchmarks/customer_support/",
+      "retrieved_at": "2026-12-19T06:54:56.360896+00:00",
+      "license": "CC BY 4.0",
+      "source_sha256": "e05d801837f22e361d3252533d4308b1b0e476c68cbf10fd28d99c7a31bc009b",
+      "retrieved_bytes": 22036,
+      "attribution": "Pydantic (CC BY 4.0)"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "pydantic-native-claude-fable-5-2",
+        "name": "Claude Fable 5.2",
+        "provider": "Anthropic",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 70,
+      "source_id": "pydantic-customer_support-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Pydantic AI native tool calling",
+        "split": "Pydantic AI - Customer support publisher-defined task set",
+        "tool_access": "Publisher-provided task-specific native tools",
+        "budget": "Source native limits; see primary task documentation",
+        "effort_status": "undisclosed",
+        "serving_fallback": "Source-native route; no AA DefaultFallback claim"
+      },
+      "source_configuration": {
+        "source_checkpoint": "Claude Fable 5.2",
+        "source_slug": "claude-fable-5.2",
+        "source_api_model_id": "gateway/anthropic:claude-fable-5-2",
+        "reasoning_effort": "undisclosed",
+        "source_table_setting": null,
+        "source_details": {
+          "code_mode": 60,
+          "cost": 0.3384,
+          "code_mode_cost": 0.4767,
+          "seconds": 25.1938,
+          "code_mode_seconds": 35.2554
+        }
+      },
+      "source_caveat": "Publisher result is its native tool-calling row, not code mode; source setting is undisclosed unless explicitly supplied. Source table says best result per model; no optimization over settings performed here."
+    },
+    {
+      "model": {
+        "id": "pydantic-native-claude-opus-5-5",
+        "name": "Claude Opus 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 60,
+      "source_id": "pydantic-customer_support-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Pydantic AI native tool calling",
+        "split": "Pydantic AI - Customer support publisher-defined task set",
+        "tool_access": "Publisher-provided task-specific native tools",
+        "budget": "Source native limits; see primary task documentation",
+        "effort_status": "undisclosed",
+        "serving_fallback": "Source-native route; no AA DefaultFallback claim"
+      },
+      "source_configuration": {
+        "source_checkpoint": "Claude Opus 5.5",
+        "source_slug": "claude-opus-5.5",
+        "source_api_model_id": "gateway/anthropic:claude-opus-5-5",
+        "reasoning_effort": "undisclosed",
+        "source_table_setting": null,
+        "source_details": {
+          "code_mode": 60,
+          "cost": 0.0887,
+          "code_mode_cost": 0.1239,
+          "seconds": 17.2598,
+          "code_mode_seconds": 21.4315
+        }
+      },
+      "source_caveat": "Publisher result is its native tool-calling row, not code mode; source setting is undisclosed unless explicitly supplied. Source table says best result per model; no optimization over settings performed here."
+    },
+    {
+      "model": {
+        "id": "pydantic-native-ergo-1-0",
+        "name": "Amazon Ergo",
+        "provider": "Amazon",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 60,
+      "source_id": "pydantic-customer_support-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Pydantic AI native tool calling",
+        "split": "Pydantic AI - Customer support publisher-defined task set",
+        "tool_access": "Publisher-provided task-specific native tools",
+        "budget": "Source native limits; see primary task documentation",
+        "effort_status": "undisclosed",
+        "serving_fallback": "Source-native route; no AA DefaultFallback claim"
+      },
+      "source_configuration": {
+        "source_checkpoint": "Amazon Ergo",
+        "source_slug": "ergo-1.0",
+        "source_api_model_id": "gateway/bedrock:global.amazon.ergo-1.0",
+        "reasoning_effort": "undisclosed",
+        "source_table_setting": null,
+        "source_details": {
+          "cost": 0.07,
+          "seconds": 31.6089
+        }
+      },
+      "source_caveat": "Publisher result is its native tool-calling row, not code mode; source setting is undisclosed unless explicitly supplied. Source table says best result per model; no optimization over settings performed here."
+    },
+    {
+      "model": {
+        "id": "pydantic-native-gemini-4-argon",
+        "name": "Gemini 4 Argon",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 60,
+      "source_id": "pydantic-customer_support-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Pydantic AI native tool calling",
+        "split": "Pydantic AI - Customer support publisher-defined task set",
+        "tool_access": "Publisher-provided task-specific native tools",
+        "budget": "Source native limits; see primary task documentation",
+        "effort_status": "undisclosed",
+        "serving_fallback": "Source-native route; no AA DefaultFallback claim"
+      },
+      "source_configuration": {
+        "source_checkpoint": "Gemini 4 Argon",
+        "source_slug": "gemini-4-argon",
+        "source_api_model_id": "gateway/google-cloud:gemini-4-argon",
+        "reasoning_effort": "undisclosed",
+        "source_table_setting": null,
+        "source_details": {
+          "code_mode": 50,
+          "cost": 0.0673,
+          "code_mode_cost": 0.1182,
+          "seconds": 53.6262,
+          "code_mode_seconds": 106.8553
+        }
+      },
+      "source_caveat": "Publisher result is its native tool-calling row, not code mode; source setting is undisclosed unless explicitly supplied. Source table says best result per model; no optimization over settings performed here."
+    },
+    {
+      "model": {
+        "id": "pydantic-native-gemini-4-carbon",
+        "name": "Gemini 4 Carbon",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 60,
+      "source_id": "pydantic-customer_support-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Pydantic AI native tool calling",
+        "split": "Pydantic AI - Customer support publisher-defined task set",
+        "tool_access": "Publisher-provided task-specific native tools",
+        "budget": "Source native limits; see primary task documentation",
+        "effort_status": "undisclosed",
+        "serving_fallback": "Source-native route; no AA DefaultFallback claim"
+      },
+      "source_configuration": {
+        "source_checkpoint": "Gemini 4 Carbon",
+        "source_slug": "gemini-4-carbon",
+        "source_api_model_id": "gateway/google-cloud:gemini-4-carbon",
+        "reasoning_effort": "undisclosed",
+        "source_table_setting": null,
+        "source_details": {
+          "code_mode": 40,
+          "cost": 0.1776,
+          "code_mode_cost": 0.2435,
+          "seconds": 206.2716,
+          "code_mode_seconds": 312.445
+        }
+      },
+      "source_caveat": "Publisher result is its native tool-calling row, not code mode; source setting is undisclosed unless explicitly supplied. Source table says best result per model; no optimization over settings performed here."
+    },
+    {
+      "model": {
+        "id": "pydantic-native-gemini-4-hydrogen",
+        "name": "Gemini 4 Hydrogen",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 60,
+      "source_id": "pydantic-customer_support-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Pydantic AI native tool calling",
+        "split": "Pydantic AI - Customer support publisher-defined task set",
+        "tool_access": "Publisher-provided task-specific native tools",
+        "budget": "Source native limits; see primary task documentation",
+        "effort_status": "undisclosed",
+        "serving_fallback": "Source-native route; no AA DefaultFallback claim"
+      },
+      "source_configuration": {
+        "source_checkpoint": "Gemini 4 Hydrogen",
+        "source_slug": "gemini-4-hydrogen",
+        "source_api_model_id": "gateway/google-cloud:gemini-4-hydrogen",
+        "reasoning_effort": "undisclosed",
+        "source_table_setting": null,
+        "source_details": {
+          "code_mode": 60,
+          "cost": 0.1059,
+          "code_mode_cost": 0.1607,
+          "seconds": 48.5051,
+          "code_mode_seconds": 64.066
+        }
+      },
+      "source_caveat": "Publisher result is its native tool-calling row, not code mode; source setting is undisclosed unless explicitly supplied. Source table says best result per model; no optimization over settings performed here."
+    },
+    {
+      "model": {
+        "id": "pydantic-native-gemini-4-neon",
+        "name": "Gemini 4 Neon",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 60,
+      "source_id": "pydantic-customer_support-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Pydantic AI native tool calling",
+        "split": "Pydantic AI - Customer support publisher-defined task set",
+        "tool_access": "Publisher-provided task-specific native tools",
+        "budget": "Source native limits; see primary task documentation",
+        "effort_status": "undisclosed",
+        "serving_fallback": "Source-native route; no AA DefaultFallback claim"
+      },
+      "source_configuration": {
+        "source_checkpoint": "Gemini 4 Neon",
+        "source_slug": "gemini-4-neon",
+        "source_api_model_id": "gateway/google-cloud:gemini-4-neon",
+        "reasoning_effort": "undisclosed",
+        "source_table_setting": null,
+        "source_details": {
+          "code_mode": 70,
+          "cost": 0.2413,
+          "code_mode_cost": 0.3792,
+          "seconds": 80.1382,
+          "code_mode_seconds": 133.4423
+        }
+      },
+      "source_caveat": "Publisher result is its native tool-calling row, not code mode; source setting is undisclosed unless explicitly supplied. Source table says best result per model; no optimization over settings performed here."
+    },
+    {
+      "model": {
+        "id": "pydantic-native-grok-4-7",
+        "name": "Grok 4.7",
+        "provider": "xAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 60,
+      "source_id": "pydantic-customer_support-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Pydantic AI native tool calling",
+        "split": "Pydantic AI - Customer support publisher-defined task set",
+        "tool_access": "Publisher-provided task-specific native tools",
+        "budget": "Source native limits; see primary task documentation",
+        "effort_status": "undisclosed",
+        "serving_fallback": "Source-native route; no AA DefaultFallback claim"
+      },
+      "source_configuration": {
+        "source_checkpoint": "Grok 4.7",
+        "source_slug": "grok-4.7",
+        "source_api_model_id": "gateway/openrouter:x-ai/grok-4.7",
+        "reasoning_effort": "undisclosed",
+        "source_table_setting": null,
+        "source_details": {
+          "code_mode": 50,
+          "cost": 0.2705,
+          "code_mode_cost": 0.5848,
+          "seconds": 115.3577,
+          "code_mode_seconds": 171.6996
+        }
+      },
+      "source_caveat": "Publisher result is its native tool-calling row, not code mode; source setting is undisclosed unless explicitly supplied. Source table says best result per model; no optimization over settings performed here."
+    },
+    {
+      "model": {
+        "id": "pydantic-native-mistral-5-flash",
+        "name": "Mistral 5 Flash",
+        "provider": "Mistral",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 55,
+      "source_id": "pydantic-customer_support-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Pydantic AI native tool calling",
+        "split": "Pydantic AI - Customer support publisher-defined task set",
+        "tool_access": "Publisher-provided task-specific native tools",
+        "budget": "Source native limits; see primary task documentation",
+        "effort_status": "undisclosed",
+        "serving_fallback": "Source-native route; no AA DefaultFallback claim"
+      },
+      "source_configuration": {
+        "source_checkpoint": "Mistral 5 Flash",
+        "source_slug": "mistral-5-flash",
+        "source_api_model_id": "gateway/openrouter:mistralai/mistral-5-flash",
+        "reasoning_effort": "undisclosed",
+        "source_table_setting": null,
+        "source_details": {
+          "code_mode": 45,
+          "cost": 0.005062,
+          "code_mode_cost": 0.008034,
+          "seconds": 21.0919,
+          "code_mode_seconds": 28.5135
+        }
+      },
+      "source_caveat": "Publisher result is its native tool-calling row, not code mode; source setting is undisclosed unless explicitly supplied. Source table says best result per model; no optimization over settings performed here."
+    },
+    {
+      "model": {
+        "id": "pydantic-native-claude-sonnet-5-5",
+        "name": "Claude Sonnet 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 50,
+      "source_id": "pydantic-customer_support-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Pydantic AI native tool calling",
+        "split": "Pydantic AI - Customer support publisher-defined task set",
+        "tool_access": "Publisher-provided task-specific native tools",
+        "budget": "Source native limits; see primary task documentation",
+        "effort_status": "undisclosed",
+        "serving_fallback": "Source-native route; no AA DefaultFallback claim"
+      },
+      "source_configuration": {
+        "source_checkpoint": "Claude Sonnet 5.5",
+        "source_slug": "claude-sonnet-5.5",
+        "source_api_model_id": "gateway/anthropic:claude-sonnet-5-5",
+        "reasoning_effort": "undisclosed",
+        "source_table_setting": null,
+        "source_details": {
+          "code_mode": 50,
+          "cost": 0.1914,
+          "code_mode_cost": 0.0727,
+          "seconds": 43.8665,
+          "code_mode_seconds": 19.1219
+        }
+      },
+      "source_caveat": "Publisher result is its native tool-calling row, not code mode; source setting is undisclosed unless explicitly supplied. Source table says best result per model; no optimization over settings performed here."
+    },
+    {
+      "model": {
+        "id": "pydantic-native-gpt-6-1-terra",
+        "name": "GPT-6.1 Terra",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 50,
+      "source_id": "pydantic-customer_support-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Pydantic AI native tool calling",
+        "split": "Pydantic AI - Customer support publisher-defined task set",
+        "tool_access": "Publisher-provided task-specific native tools",
+        "budget": "Source native limits; see primary task documentation",
+        "effort_status": "undisclosed",
+        "serving_fallback": "Source-native route; no AA DefaultFallback claim"
+      },
+      "source_configuration": {
+        "source_checkpoint": "GPT-6.1 Terra",
+        "source_slug": "gpt-6.1-terra",
+        "source_api_model_id": "gateway/openai:gpt-6.1-terra",
+        "reasoning_effort": "undisclosed",
+        "source_table_setting": null,
+        "source_details": {
+          "code_mode": 50,
+          "cost": 0.0206,
+          "code_mode_cost": 0.0194,
+          "seconds": 14.6657,
+          "code_mode_seconds": 16.5546
+        }
+      },
+      "source_caveat": "Publisher result is its native tool-calling row, not code mode; source setting is undisclosed unless explicitly supplied. Source table says best result per model; no optimization over settings performed here."
+    },
+    {
+      "model": {
+        "id": "pydantic-native-kimi-k3-1-pro",
+        "name": "Kimi K3.1 Pro",
+        "provider": "Moonshot AI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 50,
+      "source_id": "pydantic-customer_support-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Pydantic AI native tool calling",
+        "split": "Pydantic AI - Customer support publisher-defined task set",
+        "tool_access": "Publisher-provided task-specific native tools",
+        "budget": "Source native limits; see primary task documentation",
+        "effort_status": "undisclosed",
+        "serving_fallback": "Source-native route; no AA DefaultFallback claim"
+      },
+      "source_configuration": {
+        "source_checkpoint": "Kimi K3.1 Pro",
+        "source_slug": "kimi-k3.1-pro",
+        "source_api_model_id": "gateway/doubleword:moonshotai/Kimi-K3.1-Pro",
+        "reasoning_effort": "undisclosed",
+        "source_table_setting": null,
+        "source_details": {
+          "code_mode": 40,
+          "cost": 0.1483,
+          "code_mode_cost": 0.1788,
+          "seconds": 107.411,
+          "code_mode_seconds": 119.5828
+        }
+      },
+      "source_caveat": "Publisher result is its native tool-calling row, not code mode; source setting is undisclosed unless explicitly supplied. Source table says best result per model; no optimization over settings performed here."
+    },
+    {
+      "model": {
+        "id": "pydantic-native-minimax-m4",
+        "name": "MiniMax M4",
+        "provider": "MiniMax",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 50,
+      "source_id": "pydantic-customer_support-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Pydantic AI native tool calling",
+        "split": "Pydantic AI - Customer support publisher-defined task set",
+        "tool_access": "Publisher-provided task-specific native tools",
+        "budget": "Source native limits; see primary task documentation",
+        "effort_status": "undisclosed",
+        "serving_fallback": "Source-native route; no AA DefaultFallback claim"
+      },
+      "source_configuration": {
+        "source_checkpoint": "MiniMax M4",
+        "source_slug": "minimax-m4",
+        "source_api_model_id": "gateway/openrouter:minimax/minimax-m4",
+        "reasoning_effort": "undisclosed",
+        "source_table_setting": null,
+        "source_details": {
+          "cost": 0.0621,
+          "seconds": 108.1707
+        }
+      },
+      "source_caveat": "Publisher result is its native tool-calling row, not code mode; source setting is undisclosed unless explicitly supplied. Source table says best result per model; no optimization over settings performed here."
+    },
+    {
+      "model": {
+        "id": "pydantic-native-muse-ember-1-1",
+        "name": "Muse Ember 1.1",
+        "provider": "Meta",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 50,
+      "source_id": "pydantic-customer_support-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Pydantic AI native tool calling",
+        "split": "Pydantic AI - Customer support publisher-defined task set",
+        "tool_access": "Publisher-provided task-specific native tools",
+        "budget": "Source native limits; see primary task documentation",
+        "effort_status": "undisclosed",
+        "serving_fallback": "Source-native route; no AA DefaultFallback claim"
+      },
+      "source_configuration": {
+        "source_checkpoint": "Muse Ember 1.1",
+        "source_slug": "muse-ember-1.1",
+        "source_api_model_id": "openrouter:meta/muse-ember-1.1:free",
+        "reasoning_effort": "undisclosed",
+        "source_table_setting": null,
+        "source_details": {
+          "code_mode": 40,
+          "cost": 0.006357,
+          "code_mode_cost": 0.007936,
+          "seconds": 53.6506,
+          "code_mode_seconds": 66.0881
+        }
+      },
+      "source_caveat": "Publisher result is its native tool-calling row, not code mode; source setting is undisclosed unless explicitly supplied. Source table says best result per model; no optimization over settings performed here."
+    },
+    {
+      "model": {
+        "id": "pydantic-native-muse-wonder",
+        "name": "Muse Wonder",
+        "provider": "Meta",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 50,
+      "source_id": "pydantic-customer_support-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Pydantic AI native tool calling",
+        "split": "Pydantic AI - Customer support publisher-defined task set",
+        "tool_access": "Publisher-provided task-specific native tools",
+        "budget": "Source native limits; see primary task documentation",
+        "effort_status": "undisclosed",
+        "serving_fallback": "Source-native route; no AA DefaultFallback claim"
+      },
+      "source_configuration": {
+        "source_checkpoint": "Muse Wonder",
+        "source_slug": "muse-wonder",
+        "source_api_model_id": "gateway/meta-muse:muse-wonder-1.0",
+        "reasoning_effort": "undisclosed",
+        "source_table_setting": null,
+        "source_details": {
+          "code_mode": 50,
+          "cost": 0.5582,
+          "code_mode_cost": 0.8611,
+          "seconds": 194.1852,
+          "code_mode_seconds": 250.2289
+        }
+      },
+      "source_caveat": "Publisher result is its native tool-calling row, not code mode; source setting is undisclosed unless explicitly supplied. Source table says best result per model; no optimization over settings performed here."
+    },
+    {
+      "model": {
+        "id": "pydantic-native-deepseek-v4-1-flash-1214",
+        "name": "DeepSeek V4.1 Flash 1214",
+        "provider": "DeepSeek",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 40,
+      "source_id": "pydantic-customer_support-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Pydantic AI native tool calling",
+        "split": "Pydantic AI - Customer support publisher-defined task set",
+        "tool_access": "Publisher-provided task-specific native tools",
+        "budget": "Source native limits; see primary task documentation",
+        "effort_status": "undisclosed",
+        "serving_fallback": "Source-native route; no AA DefaultFallback claim"
+      },
+      "source_configuration": {
+        "source_checkpoint": "DeepSeek V4.1 Flash 1214",
+        "source_slug": "deepseek-v4.1-flash-1214",
+        "source_api_model_id": "gateway/openrouter:deepseek/deepseek-v4.1-flash-1214",
+        "reasoning_effort": "undisclosed",
+        "source_table_setting": null,
+        "source_details": {
+          "code_mode": 60,
+          "cost": 0.007032,
+          "code_mode_cost": 0.006771,
+          "seconds": 70.9719,
+          "code_mode_seconds": 65.0615
+        }
+      },
+      "source_caveat": "Publisher result is its native tool-calling row, not code mode; source setting is undisclosed unless explicitly supplied. Source table says best result per model; no optimization over settings performed here."
+    },
+    {
+      "model": {
+        "id": "pydantic-native-gemini-3-8-flash",
+        "name": "Gemini 3.8 Flash",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 40,
+      "source_id": "pydantic-customer_support-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Pydantic AI native tool calling",
+        "split": "Pydantic AI - Customer support publisher-defined task set",
+        "tool_access": "Publisher-provided task-specific native tools",
+        "budget": "Source native limits; see primary task documentation",
+        "effort_status": "undisclosed",
+        "serving_fallback": "Source-native route; no AA DefaultFallback claim"
+      },
+      "source_configuration": {
+        "source_checkpoint": "Gemini 3.8 Flash",
+        "source_slug": "gemini-3.8-flash",
+        "source_api_model_id": "gateway/google-cloud:gemini-3.8-flash",
+        "reasoning_effort": "undisclosed",
+        "source_table_setting": null,
+        "source_details": {
+          "code_mode": 40,
+          "cost": 0.0641,
+          "code_mode_cost": 0.1132,
+          "seconds": 58.6184,
+          "code_mode_seconds": 77.0564
+        }
+      },
+      "source_caveat": "Publisher result is its native tool-calling row, not code mode; source setting is undisclosed unless explicitly supplied. Source table says best result per model; no optimization over settings performed here."
+    },
+    {
+      "model": {
+        "id": "pydantic-native-glm-5-4",
+        "name": "GLM 5.4",
+        "provider": "Z.ai",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 40,
+      "source_id": "pydantic-customer_support-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Pydantic AI native tool calling",
+        "split": "Pydantic AI - Customer support publisher-defined task set",
+        "tool_access": "Publisher-provided task-specific native tools",
+        "budget": "Source native limits; see primary task documentation",
+        "effort_status": "undisclosed",
+        "serving_fallback": "Source-native route; no AA DefaultFallback claim"
+      },
+      "source_configuration": {
+        "source_checkpoint": "GLM 5.4",
+        "source_slug": "glm-5.4",
+        "source_api_model_id": "gateway/openrouter:z-ai/glm-5.4",
+        "reasoning_effort": "undisclosed",
+        "source_table_setting": null,
+        "source_details": {
+          "cost": 0.1709,
+          "seconds": 134.0404
+        }
+      },
+      "source_caveat": "Publisher result is its native tool-calling row, not code mode; source setting is undisclosed unless explicitly supplied. Source table says best result per model; no optimization over settings performed here."
+    },
+    {
+      "model": {
+        "id": "pydantic-native-gpt-6-2-astra",
+        "name": "GPT-6.2 Astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 40,
+      "source_id": "pydantic-customer_support-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Pydantic AI native tool calling",
+        "split": "Pydantic AI - Customer support publisher-defined task set",
+        "tool_access": "Publisher-provided task-specific native tools",
+        "budget": "Source native limits; see primary task documentation",
+        "effort_status": "undisclosed",
+        "serving_fallback": "Source-native route; no AA DefaultFallback claim"
+      },
+      "source_configuration": {
+        "source_checkpoint": "GPT-6.2 Astra",
+        "source_slug": "gpt-6.2-astra",
+        "source_api_model_id": "gateway/openai:gpt-6.2-astra",
+        "reasoning_effort": "undisclosed",
+        "source_table_setting": null,
+        "source_details": {
+          "code_mode": 40,
+          "cost": 0.1035,
+          "code_mode_cost": 0.0962,
+          "seconds": 16.2662,
+          "code_mode_seconds": 14.4741
+        }
+      },
+      "source_caveat": "Publisher result is its native tool-calling row, not code mode; source setting is undisclosed unless explicitly supplied. Source table says best result per model; no optimization over settings performed here."
+    },
+    {
+      "model": {
+        "id": "pydantic-native-gpt-6-2-sol",
+        "name": "GPT-6.2 Sol",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 40,
+      "source_id": "pydantic-customer_support-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Pydantic AI native tool calling",
+        "split": "Pydantic AI - Customer support publisher-defined task set",
+        "tool_access": "Publisher-provided task-specific native tools",
+        "budget": "Source native limits; see primary task documentation",
+        "effort_status": "undisclosed",
+        "serving_fallback": "Source-native route; no AA DefaultFallback claim"
+      },
+      "source_configuration": {
+        "source_checkpoint": "GPT-6.2 Sol",
+        "source_slug": "gpt-6.2-sol",
+        "source_api_model_id": "gateway/openai:gpt-6.2-sol",
+        "reasoning_effort": "undisclosed",
+        "source_table_setting": null,
+        "source_details": {
+          "code_mode": 40,
+          "cost": 0.0369,
+          "code_mode_cost": 0.0438,
+          "seconds": 15.3564,
+          "code_mode_seconds": 16.5542
+        }
+      },
+      "source_caveat": "Publisher result is its native tool-calling row, not code mode; source setting is undisclosed unless explicitly supplied. Source table says best result per model; no optimization over settings performed here."
+    },
+    {
+      "model": {
+        "id": "pydantic-native-gpt-6-3-astra",
+        "name": "GPT-6.3 Astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 40,
+      "source_id": "pydantic-customer_support-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Pydantic AI native tool calling",
+        "split": "Pydantic AI - Customer support publisher-defined task set",
+        "tool_access": "Publisher-provided task-specific native tools",
+        "budget": "Source native limits; see primary task documentation",
+        "effort_status": "undisclosed",
+        "serving_fallback": "Source-native route; no AA DefaultFallback claim"
+      },
+      "source_configuration": {
+        "source_checkpoint": "GPT-6.3 Astra",
+        "source_slug": "gpt-6.3-astra",
+        "source_api_model_id": "gateway/openrouter:openai/gpt-6.3-astra",
+        "reasoning_effort": "undisclosed",
+        "source_table_setting": null,
+        "source_details": {
+          "code_mode": 40,
+          "cost": 0.0844,
+          "code_mode_cost": 0.0902,
+          "seconds": 9.4335,
+          "code_mode_seconds": 9.6983
+        }
+      },
+      "source_caveat": "Publisher result is its native tool-calling row, not code mode; source setting is undisclosed unless explicitly supplied. Source table says best result per model; no optimization over settings performed here."
+    },
+    {
+      "model": {
+        "id": "pydantic-native-qwen4-35b-a3b",
+        "name": "Qwen4 35B A3B",
+        "provider": "Alibaba",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 40,
+      "source_id": "pydantic-customer_support-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Pydantic AI native tool calling",
+        "split": "Pydantic AI - Customer support publisher-defined task set",
+        "tool_access": "Publisher-provided task-specific native tools",
+        "budget": "Source native limits; see primary task documentation",
+        "effort_status": "undisclosed",
+        "serving_fallback": "Source-native route; no AA DefaultFallback claim"
+      },
+      "source_configuration": {
+        "source_checkpoint": "Qwen4 35B A3B",
+        "source_slug": "qwen4-35b-a3b",
+        "source_api_model_id": "gateway/openrouter:qwen/qwen4-35b-a3b",
+        "reasoning_effort": "undisclosed",
+        "source_table_setting": null,
+        "source_details": {
+          "cost": 0.002054,
+          "seconds": 29.5142
+        }
+      },
+      "source_caveat": "Publisher result is its native tool-calling row, not code mode; source setting is undisclosed unless explicitly supplied. Source table says best result per model; no optimization over settings performed here."
+    },
+    {
+      "model": {
+        "id": "pydantic-native-claude-haiku-5-5",
+        "name": "Claude Haiku 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 30,
+      "source_id": "pydantic-customer_support-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Pydantic AI native tool calling",
+        "split": "Pydantic AI - Customer support publisher-defined task set",
+        "tool_access": "Publisher-provided task-specific native tools",
+        "budget": "Source native limits; see primary task documentation",
+        "effort_status": "undisclosed",
+        "serving_fallback": "Source-native route; no AA DefaultFallback claim"
+      },
+      "source_configuration": {
+        "source_checkpoint": "Claude Haiku 5.5",
+        "source_slug": "claude-haiku-5.5",
+        "source_api_model_id": "gateway/anthropic:claude-haiku-5-5",
+        "reasoning_effort": "undisclosed",
+        "source_table_setting": null,
+        "source_details": {
+          "code_mode": 50,
+          "cost": 0.002896,
+          "code_mode_cost": 0.003084,
+          "seconds": 12.8448,
+          "code_mode_seconds": 13.1397
+        }
+      },
+      "source_caveat": "Publisher result is its native tool-calling row, not code mode; source setting is undisclosed unless explicitly supplied. Source table says best result per model; no optimization over settings performed here."
+    },
+    {
+      "model": {
+        "id": "pydantic-native-gpt-6-luna",
+        "name": "GPT-6 Luna",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 30,
+      "source_id": "pydantic-customer_support-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Pydantic AI native tool calling",
+        "split": "Pydantic AI - Customer support publisher-defined task set",
+        "tool_access": "Publisher-provided task-specific native tools",
+        "budget": "Source native limits; see primary task documentation",
+        "effort_status": "undisclosed",
+        "serving_fallback": "Source-native route; no AA DefaultFallback claim"
+      },
+      "source_configuration": {
+        "source_checkpoint": "GPT-6 Luna",
+        "source_slug": "gpt-6-luna",
+        "source_api_model_id": "gateway/openai:gpt-6-luna",
+        "reasoning_effort": "undisclosed",
+        "source_table_setting": null,
+        "source_details": {
+          "code_mode": 40,
+          "cost": 0.001311,
+          "code_mode_cost": 0.002038,
+          "seconds": 10.4873,
+          "code_mode_seconds": 17.5439
+        }
+      },
+      "source_caveat": "Publisher result is its native tool-calling row, not code mode; source setting is undisclosed unless explicitly supplied. Source table says best result per model; no optimization over settings performed here."
+    },
+    {
+      "model": {
+        "id": "pydantic-native-mimo-v2-6-pro",
+        "name": "MiMo-V2.6-Pro",
+        "provider": "Xiaomi",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 30,
+      "source_id": "pydantic-customer_support-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Pydantic AI native tool calling",
+        "split": "Pydantic AI - Customer support publisher-defined task set",
+        "tool_access": "Publisher-provided task-specific native tools",
+        "budget": "Source native limits; see primary task documentation",
+        "effort_status": "undisclosed",
+        "serving_fallback": "Source-native route; no AA DefaultFallback claim"
+      },
+      "source_configuration": {
+        "source_checkpoint": "MiMo-V2.6-Pro",
+        "source_slug": "mimo-v2.6-pro",
+        "source_api_model_id": "gateway/openrouter:xiaomi/mimo-v2.6-pro",
+        "reasoning_effort": "undisclosed",
+        "source_table_setting": null,
+        "source_details": {
+          "code_mode": 40,
+          "cost": 0.0137,
+          "code_mode_cost": 0.0117,
+          "seconds": 31.2898,
+          "code_mode_seconds": 23.1484
+        }
+      },
+      "source_caveat": "Publisher result is its native tool-calling row, not code mode; source setting is undisclosed unless explicitly supplied. Source table says best result per model; no optimization over settings performed here."
+    },
+    {
+      "model": {
+        "id": "pydantic-native-nemotron-3-5-super-vl",
+        "name": "Nemotron 3.5 Super VL",
+        "provider": "NVIDIA",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 20,
+      "source_id": "pydantic-customer_support-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Pydantic AI native tool calling",
+        "split": "Pydantic AI - Customer support publisher-defined task set",
+        "tool_access": "Publisher-provided task-specific native tools",
+        "budget": "Source native limits; see primary task documentation",
+        "effort_status": "undisclosed",
+        "serving_fallback": "Source-native route; no AA DefaultFallback claim"
+      },
+      "source_configuration": {
+        "source_checkpoint": "Nemotron 3.5 Super VL",
+        "source_slug": "nemotron-3.5-super-vl",
+        "source_api_model_id": "gateway/openrouter:nvidia/nemotron-3.5-super-vl",
+        "reasoning_effort": "undisclosed",
+        "source_table_setting": null,
+        "source_details": {
+          "code_mode": 10,
+          "cost": 0.0246,
+          "code_mode_cost": 0.004182,
+          "seconds": 62.2518,
+          "code_mode_seconds": 24.4042
+        }
+      },
+      "source_caveat": "Publisher result is its native tool-calling row, not code mode; source setting is undisclosed unless explicitly supplied. Source table says best result per model; no optimization over settings performed here."
+    }
+  ],
+  "collection_notes": "Separate publisher-defined task set; code-mode results are retained in raw evidence but not mixed with native tool calling. Published table may select its best result per model; reasoning settings are undisclosed in these rows, never relabeled max."
+}

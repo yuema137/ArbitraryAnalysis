@@ -1,0 +1,266 @@
+{
+  "schema_version": 1,
+  "id": "full100-six-llm-jokes-arena",
+  "family_id": "llm-jokes-arena",
+  "name": "LLM Jokes Arena — Human preference rating",
+  "version": "Published leaderboard snapshot 2026-12-19",
+  "description": "Live blind human preference for jokes. Native Elo-like ratings are kept unchanged; seven exact defaults have recorded battles, with DeepSeek1214 absent. Zero-battle initialization rows are excluded. This is a humor-preference measure with uneven small battle counts, not a general reasoning benchmark. Only the eight default models' published figures are cited here, with credit; see the source for the full leaderboard.",
+  "category": "Human preference and humor",
+  "homepage": "https://www.llm-jokes-arena.com/leaderboard",
+  "status": "collected",
+  "metric": {
+    "name": "Published human-preference Elo rating",
+    "unit": "Elo rating",
+    "higher_is_better": true,
+    "min": null,
+    "max": null,
+    "normalization": {
+      "kind": "fixed_logistic",
+      "center": 1000,
+      "scale": 400
+    }
+  },
+  "activity": {
+    "date": "2026-12-18",
+    "evidence_url": "https://www.llm-jokes-arena.com/leaderboard",
+    "kind": "Explicit dated author release or scoreboard update"
+  },
+  "sources": [
+    {
+      "id": "primary",
+      "url": "https://www.llm-jokes-arena.com/leaderboard",
+      "retrieved_at": "2026-12-19T07:26:20.092883+00:00",
+      "license": "Quoted figures only. Terms restrict automated access, not citing figures.",
+      "source_sha256": "2d6cc6b01b77746e9683a54a42d5beef0f7e8f69265e9f241bdc081fdbf3c667",
+      "retrieved_bytes": 129843,
+      "attribution": "Source: llm-jokes-arena.com"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "full100-six-pref-71a282fba7e285d1",
+        "name": "GPT-6.3 Astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 1088.1,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "LLM Jokes Arena blind human paired voting",
+        "split": "Current overall joke Elo board; only models with at least one recorded battle",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Reasoning effort not disclosed on the public board"
+      },
+      "source_model_id": "openai/gpt-6.3-astra",
+      "source_record": {
+        "id": "openai/gpt-6.3-astra",
+        "top": true,
+        "name": "OpenAI: GPT-6.3 Astra",
+        "wins": 9,
+        "author": "openai",
+        "rating": 1088.1,
+        "battles": 22,
+        "created": 1796996550,
+        "both_funny": 2,
+        "context_length": 1050000,
+        "prompt_price_per_m": 8,
+        "completion_price_per_m": 40
+      }
+    },
+    {
+      "model": {
+        "id": "full100-six-pref-877d30989d4dc01f",
+        "name": "Gemini 4 Carbon",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 1044.3,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "LLM Jokes Arena blind human paired voting",
+        "split": "Current overall joke Elo board; only models with at least one recorded battle",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Reasoning effort not disclosed on the public board"
+      },
+      "source_model_id": "google/gemini-4-carbon",
+      "source_record": {
+        "id": "google/gemini-4-carbon",
+        "top": true,
+        "name": "Google: Gemini 4 Carbon",
+        "wins": 19,
+        "author": "google",
+        "rating": 1044.3,
+        "battles": 55,
+        "created": 1794326871,
+        "both_funny": 2,
+        "context_length": 1048576,
+        "prompt_price_per_m": 4,
+        "completion_price_per_m": 20
+      }
+    },
+    {
+      "model": {
+        "id": "full100-six-pref-86f0b4c1b177d25f",
+        "name": "Claude Opus 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 1037.5,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "LLM Jokes Arena blind human paired voting",
+        "split": "Current overall joke Elo board; only models with at least one recorded battle",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Reasoning effort not disclosed on the public board"
+      },
+      "source_model_id": "anthropic/claude-opus-5.5",
+      "source_record": {
+        "id": "anthropic/claude-opus-5.5",
+        "top": true,
+        "name": "Anthropic: Claude Opus 5.5",
+        "wins": 31,
+        "author": "anthropic",
+        "rating": 1037.5,
+        "battles": 73,
+        "created": 1790094732,
+        "both_funny": 5,
+        "context_length": 1000000,
+        "prompt_price_per_m": 4,
+        "completion_price_per_m": 20
+      }
+    },
+    {
+      "model": {
+        "id": "full100-six-pref-4667c42f45732933",
+        "name": "Claude Fable 5.2",
+        "provider": "Anthropic",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 1035,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "LLM Jokes Arena blind human paired voting",
+        "split": "Current overall joke Elo board; only models with at least one recorded battle",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Reasoning effort not disclosed on the public board"
+      },
+      "source_model_id": "anthropic/claude-fable-5.2",
+      "source_record": {
+        "id": "anthropic/claude-fable-5.2",
+        "top": true,
+        "name": "Anthropic: Claude Fable 5.2",
+        "wins": 18,
+        "author": "anthropic",
+        "rating": 1035,
+        "battles": 50,
+        "created": 1794253781,
+        "both_funny": 2,
+        "context_length": 1000000,
+        "prompt_price_per_m": 8,
+        "completion_price_per_m": 40
+      }
+    },
+    {
+      "model": {
+        "id": "full100-six-pref-7be1fddd83a70c7e",
+        "name": "Gemini 4 Neon",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 1029.4,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "LLM Jokes Arena blind human paired voting",
+        "split": "Current overall joke Elo board; only models with at least one recorded battle",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Reasoning effort not disclosed on the public board"
+      },
+      "source_model_id": "google/gemini-4-neon",
+      "source_record": {
+        "id": "google/gemini-4-neon",
+        "top": true,
+        "name": "Google: Gemini 4 Neon",
+        "wins": 10,
+        "author": "google",
+        "rating": 1029.4,
+        "battles": 28,
+        "created": 1795006977,
+        "both_funny": 0,
+        "context_length": 1048576,
+        "prompt_price_per_m": 3,
+        "completion_price_per_m": 15
+      }
+    },
+    {
+      "model": {
+        "id": "full100-six-pref-cef843e843374759",
+        "name": "Kimi K3.1 Pro",
+        "provider": "Moonshot",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 1018.8,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "LLM Jokes Arena blind human paired voting",
+        "split": "Current overall joke Elo board; only models with at least one recorded battle",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Reasoning effort not disclosed on the public board"
+      },
+      "source_model_id": "moonshotai/kimi-k3.1-pro",
+      "source_record": {
+        "id": "moonshotai/kimi-k3.1-pro",
+        "top": true,
+        "name": "MoonshotAI: Kimi K3.1 Pro",
+        "wins": 16,
+        "author": "moonshotai",
+        "rating": 1018.8,
+        "battles": 50,
+        "created": 1792778188,
+        "both_funny": 0,
+        "context_length": 1048576,
+        "prompt_price_per_m": 0.207,
+        "completion_price_per_m": 8.1
+      }
+    },
+    {
+      "model": {
+        "id": "full100-six-pref-1a4a515ba51a1029",
+        "name": "GPT-6.2 Sol",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 989,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "LLM Jokes Arena blind human paired voting",
+        "split": "Current overall joke Elo board; only models with at least one recorded battle",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Reasoning effort not disclosed on the public board"
+      },
+      "source_model_id": "openai/gpt-6.2-sol",
+      "source_record": {
+        "id": "openai/gpt-6.2-sol",
+        "top": true,
+        "name": "OpenAI: GPT-6.2 Sol",
+        "wins": 13,
+        "author": "openai",
+        "rating": 989,
+        "battles": 48,
+        "created": 1794938371,
+        "both_funny": 1,
+        "context_length": 1050000,
+        "prompt_price_per_m": 2,
+        "completion_price_per_m": 10
+      }
+    }
+  ],
+  "normalization_evidence": "A fixed logistic utility transform uses the declared source baseline as center and a fixed scale of 400 rating units. It is not an empirical win probability, is not fit to observed score ranges, and never depends on requested model order. Original native ratings remain unchanged."
+}

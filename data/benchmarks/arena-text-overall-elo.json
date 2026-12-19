@@ -1,0 +1,666 @@
+{
+  "schema_version": 1,
+  "id": "arena-text-overall-elo",
+  "family_id": "arena-text",
+  "name": "ArenaText overall BT/Elo rating",
+  "version": "2026-12-19 published score snapshot",
+  "description": "Official overall blind human text-preference ratings. Other task/language/style-control categories remain the samefamily. Raw unbounded Elo is transformed only by the documented fixed1000reference,400pointbase10scale; transformed probability is source-implied rather than an empirical winrate.",
+  "category": "Multimodal and general reasoning",
+  "homepage": "https://arena.ai/leaderboard/text",
+  "status": "collected",
+  "metric": {
+    "name": "BT/Elo rating",
+    "unit": "Elo",
+    "higher_is_better": true,
+    "min": null,
+    "max": null,
+    "normalization": {
+      "kind": "elo_reference_probability",
+      "reference_rating": 1000,
+      "rating_scale": 400
+    }
+  },
+  "activity": {
+    "date": "2026-12-18",
+    "evidence_url": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/resolve/89fca2b172af5547b5a42d9bf00dbd719fc05545/text/latest-00000-of-00001.parquet",
+    "kind": "Explicit publication date inofficialoverall scoreexport"
+  },
+  "sources": [
+    {
+      "id": "primary",
+      "url": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/resolve/89fca2b172af5547b5a42d9bf00dbd719fc05545/text/latest-00000-of-00001.parquet",
+      "retrieved_at": "2026-12-19T07:00:47.344915+00:00",
+      "license": "unknown",
+      "source_sha256": "7d6d4ea1670ae40fa7b6a4ae0b3e7c9b646e1aaac17852134c901badaaf9d950",
+      "snapshot_kind": "Official overall aggregate records only; no individual prompts, responses or votes.",
+      "retrieved_bytes": 173711,
+      "attribution": "LMArena leaderboard dataset, CC BY 4.0"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "arena-text-c5db0e6296a4",
+        "name": "GPT-6.3 Astra (Max)",
+        "provider": "openai",
+        "reasoning_effort": "max"
+      },
+      "value": 1545.2478133731245,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "ArenaText blind paired preference protocol",
+        "split": "Official overall textboard; singlecategoryonly",
+        "tool_access": "Published source-native tools",
+        "budget": "Literal source model effort: max"
+      },
+      "source_model_id": "GPT-6.3 Astra (Max)",
+      "source_record": {
+        "model_name": "GPT-6.3 Astra (Max)",
+        "organization": "openai",
+        "license": "Proprietary",
+        "rating": 1545.2478133731245,
+        "rating_lower": 1534.210687862572,
+        "rating_upper": 1556.284938883677,
+        "variance": 31.711426627678076,
+        "vote_count": 4143.0,
+        "rank": 1.0,
+        "category": "overall",
+        "leaderboard_publish_date": "2026-12-18"
+      }
+    },
+    {
+      "model": {
+        "id": "arena-text-54e458eba4e7",
+        "name": "Gemini 4 Carbon (High)",
+        "provider": "google",
+        "reasoning_effort": "high"
+      },
+      "value": 1537.3505517145636,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "ArenaText blind paired preference protocol",
+        "split": "Official overall textboard; singlecategoryonly",
+        "tool_access": "Published source-native tools",
+        "budget": "Literal source model effort: high"
+      },
+      "source_model_id": "Gemini 4 Carbon (High)",
+      "source_record": {
+        "model_name": "Gemini 4 Carbon (High)",
+        "organization": "google",
+        "license": "Proprietary",
+        "rating": 1537.3505517145636,
+        "rating_lower": 1530.7668853702328,
+        "rating_upper": 1543.9342180588947,
+        "variance": 11.283385962638631,
+        "vote_count": 12069.0,
+        "rank": 2.0,
+        "category": "overall",
+        "leaderboard_publish_date": "2026-12-18"
+      }
+    },
+    {
+      "model": {
+        "id": "arena-text-07867396d3c3",
+        "name": "Gemini 4 Argon (High)",
+        "provider": "google",
+        "reasoning_effort": "high"
+      },
+      "value": 1530.9041021840017,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "ArenaText blind paired preference protocol",
+        "split": "Official overall textboard; singlecategoryonly",
+        "tool_access": "Published source-native tools",
+        "budget": "Literal source model effort: high"
+      },
+      "source_model_id": "Gemini 4 Argon (High)",
+      "source_record": {
+        "model_name": "Gemini 4 Argon (High)",
+        "organization": "google",
+        "license": "Proprietary",
+        "rating": 1530.9041021840017,
+        "rating_lower": 1526.385953578257,
+        "rating_upper": 1535.4222507897464,
+        "variance": 5.314040258253822,
+        "vote_count": 44564.0,
+        "rank": 3.0,
+        "category": "overall",
+        "leaderboard_publish_date": "2026-12-18"
+      }
+    },
+    {
+      "model": {
+        "id": "arena-text-1293a3ada28f",
+        "name": "Gemini 4 Neon (xHigh)",
+        "provider": "google",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 1523.5120610088952,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "ArenaText blind paired preference protocol",
+        "split": "Official overall textboard; singlecategoryonly",
+        "tool_access": "Published source-native tools",
+        "budget": "Literal source model effort: xhigh"
+      },
+      "source_model_id": "Gemini 4 Neon (xHigh)",
+      "source_record": {
+        "model_name": "Gemini 4 Neon (xHigh)",
+        "organization": "google",
+        "license": "Proprietary",
+        "rating": 1523.5120610088952,
+        "rating_lower": 1517.1882086880626,
+        "rating_upper": 1529.8359133297276,
+        "variance": 10.41039616519285,
+        "vote_count": 13829.0,
+        "rank": 4.0,
+        "category": "overall",
+        "leaderboard_publish_date": "2026-12-18"
+      }
+    },
+    {
+      "model": {
+        "id": "arena-text-3387a9a75138",
+        "name": "Claude Opus 5.5 (High)",
+        "provider": "anthropic",
+        "reasoning_effort": "high"
+      },
+      "value": 1510.7505394334635,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "ArenaText blind paired preference protocol",
+        "split": "Official overall textboard; singlecategoryonly",
+        "tool_access": "Published source-native tools",
+        "budget": "Literal source model effort: high"
+      },
+      "source_model_id": "Claude Opus 5.5 (High)",
+      "source_record": {
+        "model_name": "Claude Opus 5.5 (High)",
+        "organization": "anthropic",
+        "license": "Proprietary",
+        "rating": 1510.7505394334635,
+        "rating_lower": 1505.5121476526133,
+        "rating_upper": 1515.9889312143139,
+        "variance": 7.143314488197771,
+        "vote_count": 24236.0,
+        "rank": 5.0,
+        "category": "overall",
+        "leaderboard_publish_date": "2026-12-18"
+      }
+    },
+    {
+      "model": {
+        "id": "arena-text-7c16f1d0a25a",
+        "name": "Gemini 4 Hydrogen (xHigh)",
+        "provider": "google",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 1505.9908958808091,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "ArenaText blind paired preference protocol",
+        "split": "Official overall textboard; singlecategoryonly",
+        "tool_access": "Published source-native tools",
+        "budget": "Literal source model effort: xhigh"
+      },
+      "source_model_id": "Gemini 4 Hydrogen (xHigh)",
+      "source_record": {
+        "model_name": "Gemini 4 Hydrogen (xHigh)",
+        "organization": "google",
+        "license": "Proprietary",
+        "rating": 1505.9908958808091,
+        "rating_lower": 1499.6824050094735,
+        "rating_upper": 1512.299386752145,
+        "variance": 10.359881214745085,
+        "vote_count": 12936.0,
+        "rank": 8.0,
+        "category": "overall",
+        "leaderboard_publish_date": "2026-12-18"
+      }
+    },
+    {
+      "model": {
+        "id": "arena-text-5f89d859548f",
+        "name": "Muse Wonder (Max)",
+        "provider": "meta",
+        "reasoning_effort": "max"
+      },
+      "value": 1504.8162470022035,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "ArenaText blind paired preference protocol",
+        "split": "Official overall textboard; singlecategoryonly",
+        "tool_access": "Published source-native tools",
+        "budget": "Literal source model effort: max"
+      },
+      "source_model_id": "Muse Wonder (Max)",
+      "source_record": {
+        "model_name": "Muse Wonder (Max)",
+        "organization": "meta",
+        "license": "Proprietary",
+        "rating": 1504.8162470022035,
+        "rating_lower": 1499.649032217435,
+        "rating_upper": 1509.983461786972,
+        "variance": 6.9505127812629395,
+        "vote_count": 24740.0,
+        "rank": 9.0,
+        "category": "overall",
+        "leaderboard_publish_date": "2026-12-18"
+      }
+    },
+    {
+      "model": {
+        "id": "arena-text-2f864ce7fd5a",
+        "name": "Gemini 3.8 Flash (High)",
+        "provider": "google",
+        "reasoning_effort": "high"
+      },
+      "value": 1499.1340329411107,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "ArenaText blind paired preference protocol",
+        "split": "Official overall textboard; singlecategoryonly",
+        "tool_access": "Published source-native tools",
+        "budget": "Literal source model effort: high"
+      },
+      "source_model_id": "Gemini 3.8 Flash (High)",
+      "source_record": {
+        "model_name": "Gemini 3.8 Flash (High)",
+        "organization": "google",
+        "license": "Proprietary",
+        "rating": 1499.1340329411107,
+        "rating_lower": 1495.4532385932127,
+        "rating_upper": 1502.8148272890085,
+        "variance": 3.5268494766966305,
+        "vote_count": 108650.0,
+        "rank": 13.0,
+        "category": "overall",
+        "leaderboard_publish_date": "2026-12-18"
+      }
+    },
+    {
+      "model": {
+        "id": "arena-text-926bdcddfc46",
+        "name": "MiMo-V2.6-Pro",
+        "provider": "xiaomi",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 1491.7466294221208,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "ArenaText blind paired preference protocol",
+        "split": "Official overall textboard; singlecategoryonly",
+        "tool_access": "Published source-native tools",
+        "budget": "Literal source model effort: undisclosed"
+      },
+      "source_model_id": "MiMo-V2.6-Pro",
+      "source_record": {
+        "model_name": "MiMo-V2.6-Pro",
+        "organization": "xiaomi",
+        "license": "MIT",
+        "rating": 1491.7466294221208,
+        "rating_lower": 1482.289418561118,
+        "rating_upper": 1501.2038402831238,
+        "variance": 23.28251881489913,
+        "vote_count": 4024.0,
+        "rank": 16.0,
+        "category": "overall",
+        "leaderboard_publish_date": "2026-12-18"
+      }
+    },
+    {
+      "model": {
+        "id": "arena-text-6bb6bb1027b0",
+        "name": "Claude Fable 5.2 (Max)",
+        "provider": "anthropic",
+        "reasoning_effort": "max"
+      },
+      "value": 1480.9471611076667,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "ArenaText blind paired preference protocol",
+        "split": "Official overall textboard; singlecategoryonly",
+        "tool_access": "Published source-native tools",
+        "budget": "Literal source model effort: max"
+      },
+      "source_model_id": "Claude Fable 5.2 (Max)",
+      "source_record": {
+        "model_name": "Claude Fable 5.2 (Max)",
+        "organization": "anthropic",
+        "license": "Proprietary",
+        "rating": 1480.9471611076667,
+        "rating_lower": 1473.9396540616663,
+        "rating_upper": 1487.9546681536672,
+        "variance": 12.782944524932772,
+        "vote_count": 10305.0,
+        "rank": 24.0,
+        "category": "overall",
+        "leaderboard_publish_date": "2026-12-18"
+      }
+    },
+    {
+      "model": {
+        "id": "arena-text-1c230a87eb65",
+        "name": "Claude Sonnet 5.5 (xHigh)",
+        "provider": "anthropic",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 1469.5855401994386,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "ArenaText blind paired preference protocol",
+        "split": "Official overall textboard; singlecategoryonly",
+        "tool_access": "Published source-native tools",
+        "budget": "Literal source model effort: xhigh"
+      },
+      "source_model_id": "Claude Sonnet 5.5 (xHigh)",
+      "source_record": {
+        "model_name": "Claude Sonnet 5.5 (xHigh)",
+        "organization": "anthropic",
+        "license": "Proprietary",
+        "rating": 1469.5855401994386,
+        "rating_lower": 1464.3591492654582,
+        "rating_upper": 1474.811931133419,
+        "variance": 7.1106221541786265,
+        "vote_count": 22883.0,
+        "rank": 36.0,
+        "category": "overall",
+        "leaderboard_publish_date": "2026-12-18"
+      }
+    },
+    {
+      "model": {
+        "id": "arena-text-a2a86eda5071",
+        "name": "Kimi K3.1 Pro (Max)",
+        "provider": "moonshot",
+        "reasoning_effort": "max"
+      },
+      "value": 1460.804491811172,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "ArenaText blind paired preference protocol",
+        "split": "Official overall textboard; singlecategoryonly",
+        "tool_access": "Published source-native tools",
+        "budget": "Literal source model effort: max"
+      },
+      "source_model_id": "Kimi K3.1 Pro (Max)",
+      "source_record": {
+        "model_name": "Kimi K3.1 Pro (Max)",
+        "organization": "moonshot",
+        "license": "Kimi K3.1 Pro License",
+        "rating": 1460.804491811172,
+        "rating_lower": 1454.3708911149151,
+        "rating_upper": 1467.2380925074292,
+        "variance": 10.774869613570393,
+        "vote_count": 13832.0,
+        "rank": 47.0,
+        "category": "overall",
+        "leaderboard_publish_date": "2026-12-18"
+      }
+    },
+    {
+      "model": {
+        "id": "arena-text-a5de6567c6cf",
+        "name": "MiniMax-M4",
+        "provider": "minimax",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 1445.778997457393,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "ArenaText blind paired preference protocol",
+        "split": "Official overall textboard; singlecategoryonly",
+        "tool_access": "Published source-native tools",
+        "budget": "Literal source model effort: undisclosed"
+      },
+      "source_model_id": "MiniMax-M4",
+      "source_record": {
+        "model_name": "MiniMax-M4",
+        "organization": "minimax",
+        "license": "Proprietary",
+        "rating": 1445.778997457393,
+        "rating_lower": 1434.704498021081,
+        "rating_upper": 1456.8534968937047,
+        "variance": 31.926552773175604,
+        "vote_count": 3336.0,
+        "rank": 69.0,
+        "category": "overall",
+        "leaderboard_publish_date": "2026-12-18"
+      }
+    },
+    {
+      "model": {
+        "id": "arena-text-8b82ecc24847",
+        "name": "GPT-6.1 Terra (Max)",
+        "provider": "openai",
+        "reasoning_effort": "max"
+      },
+      "value": 1425.2372927138565,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "ArenaText blind paired preference protocol",
+        "split": "Official overall textboard; singlecategoryonly",
+        "tool_access": "Published source-native tools",
+        "budget": "Literal source model effort: max"
+      },
+      "source_model_id": "GPT-6.1 Terra (Max)",
+      "source_record": {
+        "model_name": "GPT-6.1 Terra (Max)",
+        "organization": "openai",
+        "license": "Proprietary",
+        "rating": 1425.2372927138565,
+        "rating_lower": 1418.7222729515556,
+        "rating_upper": 1431.7523124761574,
+        "variance": 11.049313420858361,
+        "vote_count": 15497.0,
+        "rank": 110.0,
+        "category": "overall",
+        "leaderboard_publish_date": "2026-12-18"
+      }
+    },
+    {
+      "model": {
+        "id": "arena-text-8f85116e4332",
+        "name": "Mistral Large 4",
+        "provider": "mistral",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 1413.7677449944565,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "ArenaText blind paired preference protocol",
+        "split": "Official overall textboard; singlecategoryonly",
+        "tool_access": "Published source-native tools",
+        "budget": "Literal source model effort: undisclosed"
+      },
+      "source_model_id": "Mistral Large 4",
+      "source_record": {
+        "model_name": "Mistral Large 4",
+        "organization": "mistral",
+        "license": "Modified MIT",
+        "rating": 1413.7677449944565,
+        "rating_lower": 1407.685578964799,
+        "rating_upper": 1419.849911024114,
+        "variance": 9.629868583528044,
+        "vote_count": 18556.0,
+        "rank": 144.0,
+        "category": "overall",
+        "leaderboard_publish_date": "2026-12-18"
+      }
+    },
+    {
+      "model": {
+        "id": "arena-text-959d4d0cd20d",
+        "name": "GPT-6.2 Sol (Max)",
+        "provider": "openai",
+        "reasoning_effort": "max"
+      },
+      "value": 1413.0098072203048,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "ArenaText blind paired preference protocol",
+        "split": "Official overall textboard; singlecategoryonly",
+        "tool_access": "Published source-native tools",
+        "budget": "Literal source model effort: max"
+      },
+      "source_model_id": "GPT-6.2 Sol (Max)",
+      "source_record": {
+        "model_name": "GPT-6.2 Sol (Max)",
+        "organization": "openai",
+        "license": "Proprietary",
+        "rating": 1413.0098072203048,
+        "rating_lower": 1407.464533383615,
+        "rating_upper": 1418.5550810569946,
+        "variance": 8.004787597415962,
+        "vote_count": 23171.0,
+        "rank": 146.0,
+        "category": "overall",
+        "leaderboard_publish_date": "2026-12-18"
+      }
+    },
+    {
+      "model": {
+        "id": "arena-text-414470c10cbc",
+        "name": "GPT-6.2 Astra (Max)",
+        "provider": "openai",
+        "reasoning_effort": "max"
+      },
+      "value": 1405.9634735267678,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "ArenaText blind paired preference protocol",
+        "split": "Official overall textboard; singlecategoryonly",
+        "tool_access": "Published source-native tools",
+        "budget": "Literal source model effort: max"
+      },
+      "source_model_id": "GPT-6.2 Astra (Max)",
+      "source_record": {
+        "model_name": "GPT-6.2 Astra (Max)",
+        "organization": "openai",
+        "license": "Proprietary",
+        "rating": 1405.9634735267678,
+        "rating_lower": 1400.3444436559319,
+        "rating_upper": 1411.5825033976037,
+        "variance": 8.219142300643156,
+        "vote_count": 21194.0,
+        "rank": 158.0,
+        "category": "overall",
+        "leaderboard_publish_date": "2026-12-18"
+      }
+    },
+    {
+      "model": {
+        "id": "arena-text-603e4f47f8fa",
+        "name": "Claude Haiku 5.5 (High)",
+        "provider": "anthropic",
+        "reasoning_effort": "high"
+      },
+      "value": 1398.9215277021588,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "ArenaText blind paired preference protocol",
+        "split": "Official overall textboard; singlecategoryonly",
+        "tool_access": "Published source-native tools",
+        "budget": "Literal source model effort: high"
+      },
+      "source_model_id": "Claude Haiku 5.5 (High)",
+      "source_record": {
+        "model_name": "Claude Haiku 5.5 (High)",
+        "organization": "anthropic",
+        "license": "Proprietary",
+        "rating": 1398.9215277021588,
+        "rating_lower": 1393.7288649760503,
+        "rating_upper": 1404.1141904282674,
+        "variance": 7.019142322146472,
+        "vote_count": 26410.0,
+        "rank": 169.0,
+        "category": "overall",
+        "leaderboard_publish_date": "2026-12-18"
+      }
+    },
+    {
+      "model": {
+        "id": "arena-text-7cf9adc3087f",
+        "name": "Grok 4.7 (xHigh)",
+        "provider": "xai",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 1398.8046846839954,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "ArenaText blind paired preference protocol",
+        "split": "Official overall textboard; singlecategoryonly",
+        "tool_access": "Published source-native tools",
+        "budget": "Literal source model effort: xhigh"
+      },
+      "source_model_id": "Grok 4.7 (xHigh)",
+      "source_record": {
+        "model_name": "Grok 4.7 (xHigh)",
+        "organization": "xai",
+        "license": "Proprietary",
+        "rating": 1398.8046846839954,
+        "rating_lower": 1394.104731146113,
+        "rating_upper": 1403.504638221878,
+        "variance": 5.7503058836023,
+        "vote_count": 33993.0,
+        "rank": 170.0,
+        "category": "overall",
+        "leaderboard_publish_date": "2026-12-18"
+      }
+    },
+    {
+      "model": {
+        "id": "arena-text-41d6989924a1",
+        "name": "GPT-6 Luna (Max)",
+        "provider": "openai",
+        "reasoning_effort": "max"
+      },
+      "value": 1388.5406348170375,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "ArenaText blind paired preference protocol",
+        "split": "Official overall textboard; singlecategoryonly",
+        "tool_access": "Published source-native tools",
+        "budget": "Literal source model effort: max"
+      },
+      "source_model_id": "GPT-6 Luna (Max)",
+      "source_record": {
+        "model_name": "GPT-6 Luna (Max)",
+        "organization": "openai",
+        "license": "Proprietary",
+        "rating": 1388.5406348170375,
+        "rating_lower": 1384.9655151056588,
+        "rating_upper": 1392.1157545284163,
+        "variance": 3.3272466391764977,
+        "vote_count": 151642.0,
+        "rank": 182.0,
+        "category": "overall",
+        "leaderboard_publish_date": "2026-12-18"
+      }
+    }
+  ],
+  "excluded_ambiguous_source_names": [
+    "Qwen3.8-27B",
+    "Qwen3.8-27B"
+  ]
+}

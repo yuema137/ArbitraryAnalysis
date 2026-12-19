@@ -1,0 +1,713 @@
+{
+  "schema_version": 1,
+  "id": "discovery-next-code-ale-bench-self-refine1",
+  "family_id": "ale-bench",
+  "name": "ALE-Bench — All40tasks, self-refine ×1",
+  "version": "Official2026-12-19 snapshot; uniform self-refine1; complete166-model table",
+  "description": "Published whole40-task contest-performance mean at a uniform self-refine1 setting, retaining all166native model configurations. Source describes15sampling iterations and selection by median score over50local cases for this setting. No best-of-refinement choice is made. The exact current8checkpoints, Grok4.7 and GLM5.4 are explicitly measured with their source effort labels; older dated releases remain separate. Performance is an unbounded contest rating, not a solve fraction or Elo probability. A declared fixed logistic utility uses center1600 and scale400, anchored to AtCoder400-point color bands, chosen before optimization and never fitted to the score range. Every selected configuration covers the identical40task IDs. Source evaluation timestamps are not supplied; the page-update date is not a model-release or evaluation date.",
+  "category": "Coding and software engineering",
+  "homepage": "https://sakanaai.github.io/ALE-Bench-Leaderboard/",
+  "status": "collected",
+  "metric": {
+    "name": "Mean contest performance (all40tasks; self-refine1)",
+    "unit": "performance rating",
+    "higher_is_better": true,
+    "min": null,
+    "max": null,
+    "normalization": {
+      "kind": "fixed_logistic",
+      "center": 1600,
+      "scale": 400
+    }
+  },
+  "activity": {
+    "date": "2026-12-19",
+    "kind": "source_reported_leaderboard_update",
+    "evidence_url": "https://sakanaai.github.io/ALE-Bench-Leaderboard/"
+  },
+  "sources": [
+    {
+      "id": "discovery-next-code-ale-bench",
+      "url": "https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json",
+      "retrieved_at": "2026-12-19T08:06:36.577716+00:00",
+      "license": "Apache-2.0 repository; published aggregate score metadata",
+      "source_sha256": "2b8dde3c5eaed1c9ebb3c8c6e7330308d5c89c8ae64887901e9f1f5c9d46b979",
+      "retrieved_bytes": 81078,
+      "attribution": "sakanaai.github.io (Apache-2.0 repository)"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "discovery-next-code-ale-fb0342119057ca09",
+        "name": "Claude Fable 5.2",
+        "provider": "Anthropic",
+        "reasoning_effort": "high"
+      },
+      "value": 2509.8,
+      "source_id": "discovery-next-code-ale-bench",
+      "evaluation_date": null,
+      "source_model_name": "claude-fable-5.2-high",
+      "source_reasoning_mode": "explicit source effort; separate enabled flag undisclosed",
+      "protocol": {
+        "harness": "Official ALE-Bench evaluator; self-refine1",
+        "split": "All40tasks; common source task-set hash 03aded9af8e02d2431d78bb10bce67ef036afa4d8bb3fea4836f47e2820379cd",
+        "tool_access": "Source evaluation harness as published; no execution by collector",
+        "budget": "Self-refine1;15sampling iterations with selection by median score over50local cases"
+      },
+      "source_task_count": 40,
+      "source_num_self_refine": 1,
+      "source_performance_summary": {
+        "mean": 2509.8,
+        "median": 2519.5,
+        "min": -61,
+        "max": 3745,
+        "stdev": 652.2104505409828
+      }
+    },
+    {
+      "model": {
+        "id": "discovery-next-code-ale-19516198e5ae29d5",
+        "name": "claude-haiku-5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "high"
+      },
+      "value": 1587.0,
+      "source_id": "discovery-next-code-ale-bench",
+      "evaluation_date": null,
+      "source_model_name": "claude-haiku-5.5-high",
+      "source_reasoning_mode": "explicit source effort; separate enabled flag undisclosed",
+      "protocol": {
+        "harness": "Official ALE-Bench evaluator; self-refine1",
+        "split": "All40tasks; common source task-set hash 03aded9af8e02d2431d78bb10bce67ef036afa4d8bb3fea4836f47e2820379cd",
+        "tool_access": "Source evaluation harness as published; no execution by collector",
+        "budget": "Self-refine1;15sampling iterations with selection by median score over50local cases"
+      },
+      "source_task_count": 40,
+      "source_num_self_refine": 1,
+      "source_performance_summary": {
+        "mean": 1587.0,
+        "median": 1589.0,
+        "min": -61,
+        "max": 2783,
+        "stdev": 555.4407351431926
+      }
+    },
+    {
+      "model": {
+        "id": "discovery-next-code-ale-f48aca728dcc0b2a",
+        "name": "Claude Opus 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "high"
+      },
+      "value": 2147.375,
+      "source_id": "discovery-next-code-ale-bench",
+      "evaluation_date": null,
+      "source_model_name": "claude-opus-5.5-high",
+      "source_reasoning_mode": "explicit source effort; separate enabled flag undisclosed",
+      "protocol": {
+        "harness": "Official ALE-Bench evaluator; self-refine1",
+        "split": "All40tasks; common source task-set hash 03aded9af8e02d2431d78bb10bce67ef036afa4d8bb3fea4836f47e2820379cd",
+        "tool_access": "Source evaluation harness as published; no execution by collector",
+        "budget": "Self-refine1;15sampling iterations with selection by median score over50local cases"
+      },
+      "source_task_count": 40,
+      "source_num_self_refine": 1,
+      "source_performance_summary": {
+        "mean": 2147.375,
+        "median": 2148.0,
+        "min": -61,
+        "max": 3496,
+        "stdev": 605.6970423002592
+      }
+    },
+    {
+      "model": {
+        "id": "discovery-next-code-ale-d089510308fc3117",
+        "name": "claude-sonnet-5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "high"
+      },
+      "value": 1819.125,
+      "source_id": "discovery-next-code-ale-bench",
+      "evaluation_date": null,
+      "source_model_name": "claude-sonnet-5.5-high",
+      "source_reasoning_mode": "explicit source effort; separate enabled flag undisclosed",
+      "protocol": {
+        "harness": "Official ALE-Bench evaluator; self-refine1",
+        "split": "All40tasks; common source task-set hash 03aded9af8e02d2431d78bb10bce67ef036afa4d8bb3fea4836f47e2820379cd",
+        "tool_access": "Source evaluation harness as published; no execution by collector",
+        "budget": "Self-refine1;15sampling iterations with selection by median score over50local cases"
+      },
+      "source_task_count": 40,
+      "source_num_self_refine": 1,
+      "source_performance_summary": {
+        "mean": 1819.125,
+        "median": 1794.5,
+        "min": 912,
+        "max": 3496,
+        "stdev": 539.6602058893288
+      }
+    },
+    {
+      "model": {
+        "id": "discovery-next-code-ale-a7c7b54a4e251487",
+        "name": "DeepSeek V4.1 Flash1214",
+        "provider": "DeepSeek",
+        "reasoning_effort": "max"
+      },
+      "value": 1966.375,
+      "source_id": "discovery-next-code-ale-bench",
+      "evaluation_date": null,
+      "source_model_name": "deepseek-v4.1-flash-1214-max",
+      "source_reasoning_mode": "explicit source effort; separate enabled flag undisclosed",
+      "protocol": {
+        "harness": "Official ALE-Bench evaluator; self-refine1",
+        "split": "All40tasks; common source task-set hash 03aded9af8e02d2431d78bb10bce67ef036afa4d8bb3fea4836f47e2820379cd",
+        "tool_access": "Source evaluation harness as published; no execution by collector",
+        "budget": "Self-refine1;15sampling iterations with selection by median score over50local cases"
+      },
+      "source_task_count": 40,
+      "source_num_self_refine": 1,
+      "source_performance_summary": {
+        "mean": 1966.375,
+        "median": 1843.0,
+        "min": 1036,
+        "max": 3496,
+        "stdev": 572.5557945043547
+      }
+    },
+    {
+      "model": {
+        "id": "discovery-next-code-ale-ab92b864a47dcb51",
+        "name": "gemini-3.8-flash",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "value": 1269.725,
+      "source_id": "discovery-next-code-ale-bench",
+      "evaluation_date": null,
+      "source_model_name": "gemini-3.8-flash-high",
+      "source_reasoning_mode": "explicit source effort; separate enabled flag undisclosed",
+      "protocol": {
+        "harness": "Official ALE-Bench evaluator; self-refine1",
+        "split": "All40tasks; common source task-set hash 03aded9af8e02d2431d78bb10bce67ef036afa4d8bb3fea4836f47e2820379cd",
+        "tool_access": "Source evaluation harness as published; no execution by collector",
+        "budget": "Self-refine1;15sampling iterations with selection by median score over50local cases"
+      },
+      "source_task_count": 40,
+      "source_num_self_refine": 1,
+      "source_performance_summary": {
+        "mean": 1269.725,
+        "median": 1480.5,
+        "min": -61,
+        "max": 2714,
+        "stdev": 800.9890356655391
+      }
+    },
+    {
+      "model": {
+        "id": "discovery-next-code-ale-0048b4c8edba6794",
+        "name": "gemini-4-argon",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "value": 2100.1,
+      "source_id": "discovery-next-code-ale-bench",
+      "evaluation_date": null,
+      "source_model_name": "gemini-4-argon-high",
+      "source_reasoning_mode": "explicit source effort; separate enabled flag undisclosed",
+      "protocol": {
+        "harness": "Official ALE-Bench evaluator; self-refine1",
+        "split": "All40tasks; common source task-set hash 03aded9af8e02d2431d78bb10bce67ef036afa4d8bb3fea4836f47e2820379cd",
+        "tool_access": "Source evaluation harness as published; no execution by collector",
+        "budget": "Self-refine1;15sampling iterations with selection by median score over50local cases"
+      },
+      "source_task_count": 40,
+      "source_num_self_refine": 1,
+      "source_performance_summary": {
+        "mean": 2100.1,
+        "median": 2281.5,
+        "min": -80,
+        "max": 3523,
+        "stdev": 1114.4690997775463
+      }
+    },
+    {
+      "model": {
+        "id": "discovery-next-code-ale-34a0fbe1bea5d9b2",
+        "name": "gemini-4-argon",
+        "provider": "Google",
+        "reasoning_effort": "low"
+      },
+      "value": 1705.4,
+      "source_id": "discovery-next-code-ale-bench",
+      "evaluation_date": null,
+      "source_model_name": "gemini-4-argon-low",
+      "source_reasoning_mode": "explicit source effort; separate enabled flag undisclosed",
+      "protocol": {
+        "harness": "Official ALE-Bench evaluator; self-refine1",
+        "split": "All40tasks; common source task-set hash 03aded9af8e02d2431d78bb10bce67ef036afa4d8bb3fea4836f47e2820379cd",
+        "tool_access": "Source evaluation harness as published; no execution by collector",
+        "budget": "Self-refine1;15sampling iterations with selection by median score over50local cases"
+      },
+      "source_task_count": 40,
+      "source_num_self_refine": 1,
+      "source_performance_summary": {
+        "mean": 1705.4,
+        "median": 1871.5,
+        "min": -80,
+        "max": 3066,
+        "stdev": 884.339382584392
+      }
+    },
+    {
+      "model": {
+        "id": "discovery-next-code-ale-0a3f9f11eef9991b",
+        "name": "Gemini 4 Carbon",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "value": 2374.7,
+      "source_id": "discovery-next-code-ale-bench",
+      "evaluation_date": null,
+      "source_model_name": "gemini-4-carbon-high",
+      "source_reasoning_mode": "explicit source effort; separate enabled flag undisclosed",
+      "protocol": {
+        "harness": "Official ALE-Bench evaluator; self-refine1",
+        "split": "All40tasks; common source task-set hash 03aded9af8e02d2431d78bb10bce67ef036afa4d8bb3fea4836f47e2820379cd",
+        "tool_access": "Source evaluation harness as published; no execution by collector",
+        "budget": "Self-refine1;15sampling iterations with selection by median score over50local cases"
+      },
+      "source_task_count": 40,
+      "source_num_self_refine": 1,
+      "source_performance_summary": {
+        "mean": 2374.7,
+        "median": 2509.5,
+        "min": -102,
+        "max": 3529,
+        "stdev": 987.1341893037176
+      }
+    },
+    {
+      "model": {
+        "id": "discovery-next-code-ale-d3fa5fcaef3a33d2",
+        "name": "gemini-4-hydrogen",
+        "provider": "Google",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 1825.675,
+      "source_id": "discovery-next-code-ale-bench",
+      "evaluation_date": null,
+      "source_model_name": "gemini-4-hydrogen-xhigh",
+      "source_reasoning_mode": "explicit source effort; separate enabled flag undisclosed",
+      "protocol": {
+        "harness": "Official ALE-Bench evaluator; self-refine1",
+        "split": "All40tasks; common source task-set hash 03aded9af8e02d2431d78bb10bce67ef036afa4d8bb3fea4836f47e2820379cd",
+        "tool_access": "Source evaluation harness as published; no execution by collector",
+        "budget": "Self-refine1;15sampling iterations with selection by median score over50local cases"
+      },
+      "source_task_count": 40,
+      "source_num_self_refine": 1,
+      "source_performance_summary": {
+        "mean": 1825.675,
+        "median": 2191.5,
+        "min": -155,
+        "max": 3496,
+        "stdev": 1088.836508824313
+      }
+    },
+    {
+      "model": {
+        "id": "discovery-next-code-ale-1d2762acc6d31442",
+        "name": "Gemini 4 Neon",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "value": 2571.625,
+      "source_id": "discovery-next-code-ale-bench",
+      "evaluation_date": null,
+      "source_model_name": "gemini-4-neon-high",
+      "source_reasoning_mode": "explicit source effort; separate enabled flag undisclosed",
+      "protocol": {
+        "harness": "Official ALE-Bench evaluator; self-refine1",
+        "split": "All40tasks; common source task-set hash 03aded9af8e02d2431d78bb10bce67ef036afa4d8bb3fea4836f47e2820379cd",
+        "tool_access": "Source evaluation harness as published; no execution by collector",
+        "budget": "Self-refine1;15sampling iterations with selection by median score over50local cases"
+      },
+      "source_task_count": 40,
+      "source_num_self_refine": 1,
+      "source_performance_summary": {
+        "mean": 2571.625,
+        "median": 2842.0,
+        "min": -70,
+        "max": 3578,
+        "stdev": 917.5512753785033
+      }
+    },
+    {
+      "model": {
+        "id": "discovery-next-code-ale-5c40214c0395ffe6",
+        "name": "GLM 5.4",
+        "provider": "Zhipu AI",
+        "reasoning_effort": "max"
+      },
+      "value": 1491.7,
+      "source_id": "discovery-next-code-ale-bench",
+      "evaluation_date": null,
+      "source_model_name": "glm-5.4-max",
+      "source_reasoning_mode": "explicit source effort; separate enabled flag undisclosed",
+      "protocol": {
+        "harness": "Official ALE-Bench evaluator; self-refine1",
+        "split": "All40tasks; common source task-set hash 03aded9af8e02d2431d78bb10bce67ef036afa4d8bb3fea4836f47e2820379cd",
+        "tool_access": "Source evaluation harness as published; no execution by collector",
+        "budget": "Self-refine1;15sampling iterations with selection by median score over50local cases"
+      },
+      "source_task_count": 40,
+      "source_num_self_refine": 1,
+      "source_performance_summary": {
+        "mean": 1491.7,
+        "median": 1429.0,
+        "min": 223,
+        "max": 3066,
+        "stdev": 532.9955115989396
+      }
+    },
+    {
+      "model": {
+        "id": "discovery-next-code-ale-60f3f814cf84192a",
+        "name": "gpt-6-luna",
+        "provider": "OpenAI",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 1576.925,
+      "source_id": "discovery-next-code-ale-bench",
+      "evaluation_date": null,
+      "source_model_name": "gpt-6-luna-xhigh",
+      "source_reasoning_mode": "explicit source effort; separate enabled flag undisclosed",
+      "protocol": {
+        "harness": "Official ALE-Bench evaluator; self-refine1",
+        "split": "All40tasks; common source task-set hash 03aded9af8e02d2431d78bb10bce67ef036afa4d8bb3fea4836f47e2820379cd",
+        "tool_access": "Source evaluation harness as published; no execution by collector",
+        "budget": "Self-refine1;15sampling iterations with selection by median score over50local cases"
+      },
+      "source_task_count": 40,
+      "source_num_self_refine": 1,
+      "source_performance_summary": {
+        "mean": 1576.925,
+        "median": 1537.5,
+        "min": 655,
+        "max": 2921,
+        "stdev": 427.06946456531233
+      }
+    },
+    {
+      "model": {
+        "id": "discovery-next-code-ale-608266e149351d48",
+        "name": "gpt-6.1-terra",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "value": 2608.825,
+      "source_id": "discovery-next-code-ale-bench",
+      "evaluation_date": null,
+      "source_model_name": "gpt-6.1-terra-max",
+      "source_reasoning_mode": "explicit source effort; separate enabled flag undisclosed",
+      "protocol": {
+        "harness": "Official ALE-Bench evaluator; self-refine1",
+        "split": "All40tasks; common source task-set hash 03aded9af8e02d2431d78bb10bce67ef036afa4d8bb3fea4836f47e2820379cd",
+        "tool_access": "Source evaluation harness as published; no execution by collector",
+        "budget": "Self-refine1;15sampling iterations with selection by median score over50local cases"
+      },
+      "source_task_count": 40,
+      "source_num_self_refine": 1,
+      "source_performance_summary": {
+        "mean": 2608.825,
+        "median": 2593.0,
+        "min": -42,
+        "max": 3745,
+        "stdev": 722.0571000753547
+      }
+    },
+    {
+      "model": {
+        "id": "discovery-next-code-ale-c8dfc6b9b60772ca",
+        "name": "gpt-6.2-astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "value": 3017.125,
+      "source_id": "discovery-next-code-ale-bench",
+      "evaluation_date": null,
+      "source_model_name": "gpt-6.2-astra-max",
+      "source_reasoning_mode": "explicit source effort; separate enabled flag undisclosed",
+      "protocol": {
+        "harness": "Official ALE-Bench evaluator; self-refine1",
+        "split": "All40tasks; common source task-set hash 03aded9af8e02d2431d78bb10bce67ef036afa4d8bb3fea4836f47e2820379cd",
+        "tool_access": "Source evaluation harness as published; no execution by collector",
+        "budget": "Self-refine1;15sampling iterations with selection by median score over50local cases"
+      },
+      "source_task_count": 40,
+      "source_num_self_refine": 1,
+      "source_performance_summary": {
+        "mean": 3017.125,
+        "median": 3386.0,
+        "min": -200,
+        "max": 3745,
+        "stdev": 841.0888299530525
+      }
+    },
+    {
+      "model": {
+        "id": "discovery-next-code-ale-6b17bdc7e374d4dc",
+        "name": "GPT-6.2 Sol",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "value": 3036.025,
+      "source_id": "discovery-next-code-ale-bench",
+      "evaluation_date": null,
+      "source_model_name": "gpt-6.2-sol-max",
+      "source_reasoning_mode": "explicit source effort; separate enabled flag undisclosed",
+      "protocol": {
+        "harness": "Official ALE-Bench evaluator; self-refine1",
+        "split": "All40tasks; common source task-set hash 03aded9af8e02d2431d78bb10bce67ef036afa4d8bb3fea4836f47e2820379cd",
+        "tool_access": "Source evaluation harness as published; no execution by collector",
+        "budget": "Self-refine1;15sampling iterations with selection by median score over50local cases"
+      },
+      "source_task_count": 40,
+      "source_num_self_refine": 1,
+      "source_performance_summary": {
+        "mean": 3036.025,
+        "median": 3103.0,
+        "min": 1527,
+        "max": 3745,
+        "stdev": 492.1305063257207
+      }
+    },
+    {
+      "model": {
+        "id": "discovery-next-code-ale-70fd0adc30a3ca3c",
+        "name": "GPT-6.3 Astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "value": 3372.475,
+      "source_id": "discovery-next-code-ale-bench",
+      "evaluation_date": null,
+      "source_model_name": "gpt-6.3-astra-max",
+      "source_reasoning_mode": "explicit source effort; separate enabled flag undisclosed",
+      "protocol": {
+        "harness": "Official ALE-Bench evaluator; self-refine1",
+        "split": "All40tasks; common source task-set hash 03aded9af8e02d2431d78bb10bce67ef036afa4d8bb3fea4836f47e2820379cd",
+        "tool_access": "Source evaluation harness as published; no execution by collector",
+        "budget": "Self-refine1;15sampling iterations with selection by median score over50local cases"
+      },
+      "source_task_count": 40,
+      "source_num_self_refine": 1,
+      "source_performance_summary": {
+        "mean": 3372.475,
+        "median": 3475.0,
+        "min": 2325,
+        "max": 3745,
+        "stdev": 257.7006798295561
+      }
+    },
+    {
+      "model": {
+        "id": "discovery-next-code-ale-ccb17ee097983560",
+        "name": "Grok 4.7",
+        "provider": "xAI",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 1545.85,
+      "source_id": "discovery-next-code-ale-bench",
+      "evaluation_date": null,
+      "source_model_name": "grok-4.7-xhigh",
+      "source_reasoning_mode": "explicit source effort; separate enabled flag undisclosed",
+      "protocol": {
+        "harness": "Official ALE-Bench evaluator; self-refine1",
+        "split": "All40tasks; common source task-set hash 03aded9af8e02d2431d78bb10bce67ef036afa4d8bb3fea4836f47e2820379cd",
+        "tool_access": "Source evaluation harness as published; no execution by collector",
+        "budget": "Self-refine1;15sampling iterations with selection by median score over50local cases"
+      },
+      "source_task_count": 40,
+      "source_num_self_refine": 1,
+      "source_performance_summary": {
+        "mean": 1545.85,
+        "median": 1521.5,
+        "min": -61,
+        "max": 2631,
+        "stdev": 493.7425650202953
+      }
+    },
+    {
+      "model": {
+        "id": "discovery-next-code-ale-d3879556e6b24379",
+        "name": "Kimi K3.1 Pro",
+        "provider": "Moonshot AI",
+        "reasoning_effort": "max"
+      },
+      "value": 1932.75,
+      "source_id": "discovery-next-code-ale-bench",
+      "evaluation_date": null,
+      "source_model_name": "kimi-k3.1-pro-max",
+      "source_reasoning_mode": "explicit source effort; separate enabled flag undisclosed",
+      "protocol": {
+        "harness": "Official ALE-Bench evaluator; self-refine1",
+        "split": "All40tasks; common source task-set hash 03aded9af8e02d2431d78bb10bce67ef036afa4d8bb3fea4836f47e2820379cd",
+        "tool_access": "Source evaluation harness as published; no execution by collector",
+        "budget": "Self-refine1;15sampling iterations with selection by median score over50local cases"
+      },
+      "source_task_count": 40,
+      "source_num_self_refine": 1,
+      "source_performance_summary": {
+        "mean": 1932.75,
+        "median": 1859.5,
+        "min": 1127,
+        "max": 3496,
+        "stdev": 540.27109766705
+      }
+    },
+    {
+      "model": {
+        "id": "discovery-next-code-ale-42f4aabe21fcf6e9",
+        "name": "mimo-v2.6-pro",
+        "provider": "Xiaomi",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 1158.1,
+      "source_id": "discovery-next-code-ale-bench",
+      "evaluation_date": null,
+      "source_model_name": "mimo-v2.6-pro",
+      "source_reasoning_mode": "undisclosed",
+      "protocol": {
+        "harness": "Official ALE-Bench evaluator; self-refine1",
+        "split": "All40tasks; common source task-set hash 03aded9af8e02d2431d78bb10bce67ef036afa4d8bb3fea4836f47e2820379cd",
+        "tool_access": "Source evaluation harness as published; no execution by collector",
+        "budget": "Self-refine1;15sampling iterations with selection by median score over50local cases"
+      },
+      "source_task_count": 40,
+      "source_num_self_refine": 1,
+      "source_performance_summary": {
+        "mean": 1158.1,
+        "median": 1249.5,
+        "min": -80,
+        "max": 2312,
+        "stdev": 477.8328642463243
+      }
+    },
+    {
+      "model": {
+        "id": "discovery-next-code-ale-fc3b533246d44548",
+        "name": "mistral-5-flash",
+        "provider": "Mistral",
+        "reasoning_effort": "max"
+      },
+      "value": 1825.575,
+      "source_id": "discovery-next-code-ale-bench",
+      "evaluation_date": null,
+      "source_model_name": "mistral-5-flash-max",
+      "source_reasoning_mode": "explicit source effort; separate enabled flag undisclosed",
+      "protocol": {
+        "harness": "Official ALE-Bench evaluator; self-refine1",
+        "split": "All40tasks; common source task-set hash 03aded9af8e02d2431d78bb10bce67ef036afa4d8bb3fea4836f47e2820379cd",
+        "tool_access": "Source evaluation harness as published; no execution by collector",
+        "budget": "Self-refine1;15sampling iterations with selection by median score over50local cases"
+      },
+      "source_task_count": 40,
+      "source_num_self_refine": 1,
+      "source_performance_summary": {
+        "mean": 1825.575,
+        "median": 1691.5,
+        "min": 1128,
+        "max": 3496,
+        "stdev": 527.0353409791659
+      }
+    },
+    {
+      "model": {
+        "id": "discovery-next-code-ale-1382198253aa94ae",
+        "name": "mistral-large-4",
+        "provider": "Mistral",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 1213.15,
+      "source_id": "discovery-next-code-ale-bench",
+      "evaluation_date": null,
+      "source_model_name": "mistral-large-4",
+      "source_reasoning_mode": "undisclosed",
+      "protocol": {
+        "harness": "Official ALE-Bench evaluator; self-refine1",
+        "split": "All40tasks; common source task-set hash 03aded9af8e02d2431d78bb10bce67ef036afa4d8bb3fea4836f47e2820379cd",
+        "tool_access": "Source evaluation harness as published; no execution by collector",
+        "budget": "Self-refine1;15sampling iterations with selection by median score over50local cases"
+      },
+      "source_task_count": 40,
+      "source_num_self_refine": 1,
+      "source_performance_summary": {
+        "mean": 1213.15,
+        "median": 1310.0,
+        "min": -80,
+        "max": 2712,
+        "stdev": 597.636350711959
+      }
+    },
+    {
+      "model": {
+        "id": "discovery-next-code-ale-65650771b7467428",
+        "name": "nemotron-3.5-super-vl",
+        "provider": "NVIDIA",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 956.725,
+      "source_id": "discovery-next-code-ale-bench",
+      "evaluation_date": null,
+      "source_model_name": "nemotron-3.5-super-vl",
+      "source_reasoning_mode": "undisclosed",
+      "protocol": {
+        "harness": "Official ALE-Bench evaluator; self-refine1",
+        "split": "All40tasks; common source task-set hash 03aded9af8e02d2431d78bb10bce67ef036afa4d8bb3fea4836f47e2820379cd",
+        "tool_access": "Source evaluation harness as published; no execution by collector",
+        "budget": "Self-refine1;15sampling iterations with selection by median score over50local cases"
+      },
+      "source_task_count": 40,
+      "source_num_self_refine": 1,
+      "source_performance_summary": {
+        "mean": 956.725,
+        "median": 1064.0,
+        "min": -80,
+        "max": 2247,
+        "stdev": 550.4046990100172
+      }
+    },
+    {
+      "model": {
+        "id": "discovery-next-code-ale-741499c0b40edc86",
+        "name": "qwen4-max",
+        "provider": "Alibaba",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 1830.975,
+      "source_id": "discovery-next-code-ale-bench",
+      "evaluation_date": null,
+      "source_model_name": "qwen4-max-xhigh",
+      "source_reasoning_mode": "explicit source effort; separate enabled flag undisclosed",
+      "protocol": {
+        "harness": "Official ALE-Bench evaluator; self-refine1",
+        "split": "All40tasks; common source task-set hash 03aded9af8e02d2431d78bb10bce67ef036afa4d8bb3fea4836f47e2820379cd",
+        "tool_access": "Source evaluation harness as published; no execution by collector",
+        "budget": "Self-refine1;15sampling iterations with selection by median score over50local cases"
+      },
+      "source_task_count": 40,
+      "source_num_self_refine": 1,
+      "source_performance_summary": {
+        "mean": 1830.975,
+        "median": 1765.0,
+        "min": 717,
+        "max": 3229,
+        "stdev": 589.0195890478103
+      }
+    }
+  ]
+}

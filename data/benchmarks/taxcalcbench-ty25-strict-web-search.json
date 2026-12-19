@@ -1,0 +1,398 @@
+{
+  "schema_version": 1,
+  "id": "taxcalcbench-ty25-strict-web-search",
+  "family_id": "taxcalcbench",
+  "name": "TaxCalcBench TY2025 — Correct returns (strict), with web search",
+  "version": "v2 Tax Year 2025 edition (50 cases); README @ abd2749c0a43",
+  "description": "TaxCalcBench (Column Tax) asks a model to compute a full US federal+state personal income tax return from user inputs in one response; strict accuracy is the share of returns where every evaluated Form 1040 line exactly matches the expected amount. Web search tool enabled; runs whose searches looked for the test case are scored incorrect. Each leaderboard row is one thinking level chosen by the source (normally best strict accuracy); the level and native effort are recorded per row. Rows marked (n/50) are scored over covered cases only — Gemini 4 Carbon w/ Web Search covers only 28/50 and the source says it likely overstates Carbon. Kimi K3.1 Pro was run on Moonshot's High Speed endpoint (same checkpoint per source). Undated 'DeepSeek V4.1 Flash' (Fireworks deepseek-v4p1-flash) is omitted.",
+  "category": "Finance / Tax",
+  "homepage": "https://github.com/column-tax/tax-calc-bench",
+  "status": "collected",
+  "metric": {
+    "name": "Correct returns (strict)",
+    "unit": "percentage_points",
+    "higher_is_better": true,
+    "min": 0,
+    "max": 100
+  },
+  "activity": {
+    "date": "2026-12-13",
+    "evidence_url": "https://github.com/column-tax/tax-calc-bench/commit/abd2749c0a431d7fe8ca7c82f8caa492fada48dd",
+    "kind": "official_leaderboard_update"
+  },
+  "sources": [
+    {
+      "id": "taxcalcbench-readme-abd2749c",
+      "url": "https://raw.githubusercontent.com/column-tax/tax-calc-bench/abd2749c0a431d7fe8ca7c82f8caa492fada48dd/README.md",
+      "retrieved_at": "2026-12-19T21:01:07+00:00",
+      "license": "MIT (repository licence, github.com/column-tax/tax-calc-bench); no separate results licence",
+      "source_sha256": "dfe419b1880fad2253f506c7f0c27d80df2c2da74c3e5221ff3c14f546cac7bd",
+      "retrieved_bytes": 162840,
+      "attribution": "Column Tax, TaxCalcBench (github.com/column-tax/tax-calc-bench, MIT)"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "tcb25-ws-gemini-4-neon-high",
+        "name": "Gemini 4 Neon (high)",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "source_model_name": "Gemini 4 Neon w/ Web Search (49/50)",
+      "value": 89.8,
+      "source_id": "taxcalcbench-readme-abd2749c",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "TaxCalcBench TY25 single-prompt harness (provider API), web search tool enabled",
+        "split": "TY2025 edition, 50 cases; scored over 49/50 cases covered",
+        "tool_access": "Provider web search",
+        "budget": "Benchmark thinking level 'high' (native effort high); one run per case; README leaderboard row (source selects one level per row, normally best strict accuracy)"
+      },
+      "source_thinking_level": "high"
+    },
+    {
+      "model": {
+        "id": "tcb25-ws-claude-fable-5-2-xhigh",
+        "name": "Claude Fable 5.2 (xhigh)",
+        "provider": "Anthropic",
+        "reasoning_effort": "xhigh"
+      },
+      "source_model_name": "Claude Fable 5.2 w/ Web Search",
+      "value": 84.0,
+      "source_id": "taxcalcbench-readme-abd2749c",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "TaxCalcBench TY25 single-prompt harness (provider API), web search tool enabled",
+        "split": "TY2025 edition, 50 cases; scored over 50/50 cases covered",
+        "tool_access": "Provider web search",
+        "budget": "Benchmark thinking level 'high' (native effort xhigh); one run per case; README leaderboard row (source selects one level per row, normally best strict accuracy)"
+      },
+      "source_thinking_level": "high"
+    },
+    {
+      "model": {
+        "id": "tcb25-ws-muse-wonder-max",
+        "name": "Muse Wonder (max)",
+        "provider": "Meta",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "Meta Muse Wonder w/ Web Search",
+      "value": 84.0,
+      "source_id": "taxcalcbench-readme-abd2749c",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "TaxCalcBench TY25 single-prompt harness (provider API), web search tool enabled",
+        "split": "TY2025 edition, 50 cases; scored over 50/50 cases covered",
+        "tool_access": "Provider web search",
+        "budget": "Benchmark thinking level 'ultrathink' (native effort max); one run per case; README leaderboard row (source selects one level per row, normally best strict accuracy)"
+      },
+      "source_thinking_level": "ultrathink"
+    },
+    {
+      "model": {
+        "id": "tcb25-ws-gemini-4-hydrogen-high",
+        "name": "Gemini 4 Hydrogen (high)",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "source_model_name": "Gemini 4 Hydrogen w/ Web Search",
+      "value": 82.0,
+      "source_id": "taxcalcbench-readme-abd2749c",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "TaxCalcBench TY25 single-prompt harness (provider API), web search tool enabled",
+        "split": "TY2025 edition, 50 cases; scored over 50/50 cases covered",
+        "tool_access": "Provider web search",
+        "budget": "Benchmark thinking level 'high' (native effort high); one run per case; README leaderboard row (source selects one level per row, normally best strict accuracy)"
+      },
+      "source_thinking_level": "high"
+    },
+    {
+      "model": {
+        "id": "tcb25-ws-gpt-6-3-astra-high",
+        "name": "GPT-6.3 Astra (high)",
+        "provider": "OpenAI",
+        "reasoning_effort": "high"
+      },
+      "source_model_name": "GPT-6.3 Astra w/ Web Search",
+      "value": 82.0,
+      "source_id": "taxcalcbench-readme-abd2749c",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "TaxCalcBench TY25 single-prompt harness (provider API), web search tool enabled",
+        "split": "TY2025 edition, 50 cases; scored over 50/50 cases covered",
+        "tool_access": "Provider web search",
+        "budget": "Benchmark thinking level 'high' (native effort high); one run per case; README leaderboard row (source selects one level per row, normally best strict accuracy)"
+      },
+      "source_thinking_level": "high"
+    },
+    {
+      "model": {
+        "id": "tcb25-ws-gemini-4-argon-high",
+        "name": "Gemini 4 Argon (high)",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "source_model_name": "Gemini 4 Argon w/ Web Search (49/50)",
+      "value": 79.59,
+      "source_id": "taxcalcbench-readme-abd2749c",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "TaxCalcBench TY25 single-prompt harness (provider API), web search tool enabled",
+        "split": "TY2025 edition, 50 cases; scored over 49/50 cases covered",
+        "tool_access": "Provider web search",
+        "budget": "Benchmark thinking level 'high' (native effort high); one run per case; README leaderboard row (source selects one level per row, normally best strict accuracy)"
+      },
+      "source_thinking_level": "high"
+    },
+    {
+      "model": {
+        "id": "tcb25-ws-gpt-6-2-astra-max",
+        "name": "GPT-6.2 Astra (max)",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "GPT-6.2 Astra w/ Web Search",
+      "value": 76.0,
+      "source_id": "taxcalcbench-readme-abd2749c",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "TaxCalcBench TY25 single-prompt harness (provider API), web search tool enabled",
+        "split": "TY2025 edition, 50 cases; scored over 50/50 cases covered",
+        "tool_access": "Provider web search",
+        "budget": "Benchmark thinking level 'ultrathink' (native effort max); one run per case; README leaderboard row (source selects one level per row, normally best strict accuracy)"
+      },
+      "source_thinking_level": "ultrathink"
+    },
+    {
+      "model": {
+        "id": "tcb25-ws-gemini-4-carbon-high",
+        "name": "Gemini 4 Carbon (high)",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "source_model_name": "Gemini 4 Carbon w/ Web Search (28/50)",
+      "value": 75.0,
+      "source_id": "taxcalcbench-readme-abd2749c",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "TaxCalcBench TY25 single-prompt harness (provider API), web search tool enabled",
+        "split": "TY2025 edition, 50 cases; scored over 28/50 cases covered",
+        "tool_access": "Provider web search",
+        "budget": "Benchmark thinking level 'high' (native effort high); one run per case; README leaderboard row (source selects one level per row, normally best strict accuracy)"
+      },
+      "source_thinking_level": "high"
+    },
+    {
+      "model": {
+        "id": "tcb25-ws-claude-opus-5-5-max",
+        "name": "Claude Opus 5.5 (max)",
+        "provider": "Anthropic",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "Claude Opus 5.5 w/ Web Search",
+      "value": 70.0,
+      "source_id": "taxcalcbench-readme-abd2749c",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "TaxCalcBench TY25 single-prompt harness (provider API), web search tool enabled",
+        "split": "TY2025 edition, 50 cases; scored over 50/50 cases covered",
+        "tool_access": "Provider web search",
+        "budget": "Benchmark thinking level 'ultrathink' (native effort max); one run per case; README leaderboard row (source selects one level per row, normally best strict accuracy)"
+      },
+      "source_thinking_level": "ultrathink"
+    },
+    {
+      "model": {
+        "id": "tcb25-ws-muse-ember-1-1-max",
+        "name": "Muse Ember 1.1 (max)",
+        "provider": "Meta",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "Meta Muse Ember 1.1 w/ Web Search",
+      "value": 64.0,
+      "source_id": "taxcalcbench-readme-abd2749c",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "TaxCalcBench TY25 single-prompt harness (provider API), web search tool enabled",
+        "split": "TY2025 edition, 50 cases; scored over 50/50 cases covered",
+        "tool_access": "Provider web search",
+        "budget": "Benchmark thinking level 'ultrathink' (native effort max); one run per case; README leaderboard row (source selects one level per row, normally best strict accuracy)"
+      },
+      "source_thinking_level": "ultrathink"
+    },
+    {
+      "model": {
+        "id": "tcb25-ws-kimi-k3-1-pro-max",
+        "name": "Kimi K3.1 Pro (max)",
+        "provider": "Kimi",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "Kimi K3.1 Pro High Speed w/ Web Search",
+      "value": 64.0,
+      "source_id": "taxcalcbench-readme-abd2749c",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "TaxCalcBench TY25 single-prompt harness (provider API), web search tool enabled",
+        "split": "TY2025 edition, 50 cases; scored over 50/50 cases covered",
+        "tool_access": "Provider web search",
+        "budget": "Benchmark thinking level 'ultrathink' (native effort max); one run per case; README leaderboard row (source selects one level per row, normally best strict accuracy)"
+      },
+      "source_thinking_level": "ultrathink",
+      "source_route": "OpenRouter moonshotai/kimi-k3.1-pro-highspeed = Kimi K3.1 Pro (moonshotai/kimi-k3.1-pro) pinned to Moonshot High Speed endpoint, fallbacks disabled (per source README)"
+    },
+    {
+      "model": {
+        "id": "tcb25-ws-gpt-6-1-terra-max",
+        "name": "GPT-6.1 Terra (max)",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "GPT-6.1 Terra w/ Web Search",
+      "value": 64.0,
+      "source_id": "taxcalcbench-readme-abd2749c",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "TaxCalcBench TY25 single-prompt harness (provider API), web search tool enabled",
+        "split": "TY2025 edition, 50 cases; scored over 50/50 cases covered",
+        "tool_access": "Provider web search",
+        "budget": "Benchmark thinking level 'ultrathink' (native effort max); one run per case; README leaderboard row (source selects one level per row, normally best strict accuracy)"
+      },
+      "source_thinking_level": "ultrathink"
+    },
+    {
+      "model": {
+        "id": "tcb25-ws-gpt-6-2-sol-max",
+        "name": "GPT-6.2 Sol (max)",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "GPT-6.2 Sol w/ Web Search",
+      "value": 62.0,
+      "source_id": "taxcalcbench-readme-abd2749c",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "TaxCalcBench TY25 single-prompt harness (provider API), web search tool enabled",
+        "split": "TY2025 edition, 50 cases; scored over 50/50 cases covered",
+        "tool_access": "Provider web search",
+        "budget": "Benchmark thinking level 'ultrathink' (native effort max); one run per case; README leaderboard row (source selects one level per row, normally best strict accuracy)"
+      },
+      "source_thinking_level": "ultrathink"
+    },
+    {
+      "model": {
+        "id": "tcb25-ws-claude-sonnet-5-5-max",
+        "name": "Claude Sonnet 5.5 (max)",
+        "provider": "Anthropic",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "Claude Sonnet 5.5 w/ Web Search",
+      "value": 50.0,
+      "source_id": "taxcalcbench-readme-abd2749c",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "TaxCalcBench TY25 single-prompt harness (provider API), web search tool enabled",
+        "split": "TY2025 edition, 50 cases; scored over 50/50 cases covered",
+        "tool_access": "Provider web search",
+        "budget": "Benchmark thinking level 'ultrathink' (native effort max); one run per case; README leaderboard row (source selects one level per row, normally best strict accuracy)"
+      },
+      "source_thinking_level": "ultrathink"
+    },
+    {
+      "model": {
+        "id": "tcb25-ws-grok-4-7-xhigh",
+        "name": "Grok 4.7 (xhigh)",
+        "provider": "SpaceXAI",
+        "reasoning_effort": "xhigh"
+      },
+      "source_model_name": "Grok 4.7 w/ Web Search",
+      "value": 48.0,
+      "source_id": "taxcalcbench-readme-abd2749c",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "TaxCalcBench TY25 single-prompt harness (provider API), web search tool enabled",
+        "split": "TY2025 edition, 50 cases; scored over 50/50 cases covered",
+        "tool_access": "Provider web search",
+        "budget": "Benchmark thinking level 'ultrathink' (native effort xhigh); one run per case; README leaderboard row (source selects one level per row, normally best strict accuracy)"
+      },
+      "source_thinking_level": "ultrathink"
+    },
+    {
+      "model": {
+        "id": "tcb25-ws-gemini-3-8-flash-high",
+        "name": "Gemini 3.8 Flash (high)",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "source_model_name": "Gemini 3.8 Flash w/ Web Search (41/50)",
+      "value": 46.34,
+      "source_id": "taxcalcbench-readme-abd2749c",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "TaxCalcBench TY25 single-prompt harness (provider API), web search tool enabled",
+        "split": "TY2025 edition, 50 cases; scored over 41/50 cases covered",
+        "tool_access": "Provider web search",
+        "budget": "Benchmark thinking level 'high' (native effort high); one run per case; README leaderboard row (source selects one level per row, normally best strict accuracy)"
+      },
+      "source_thinking_level": "high"
+    },
+    {
+      "model": {
+        "id": "tcb25-ws-gpt-6-luna-max",
+        "name": "GPT-6 Luna (max)",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "GPT-6 Luna w/ Web Search",
+      "value": 38.0,
+      "source_id": "taxcalcbench-readme-abd2749c",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "TaxCalcBench TY25 single-prompt harness (provider API), web search tool enabled",
+        "split": "TY2025 edition, 50 cases; scored over 50/50 cases covered",
+        "tool_access": "Provider web search",
+        "budget": "Benchmark thinking level 'ultrathink' (native effort max); one run per case; README leaderboard row (source selects one level per row, normally best strict accuracy)"
+      },
+      "source_thinking_level": "ultrathink"
+    },
+    {
+      "model": {
+        "id": "tcb25-ws-claude-haiku-5-5-xhigh",
+        "name": "Claude Haiku 5.5 (xhigh)",
+        "provider": "Anthropic",
+        "reasoning_effort": "xhigh"
+      },
+      "source_model_name": "Claude Haiku 5.5 w/ Web Search",
+      "value": 22.0,
+      "source_id": "taxcalcbench-readme-abd2749c",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "TaxCalcBench TY25 single-prompt harness (provider API), web search tool enabled",
+        "split": "TY2025 edition, 50 cases; scored over 50/50 cases covered",
+        "tool_access": "Provider web search",
+        "budget": "Benchmark thinking level 'high' (native effort xhigh); one run per case; README leaderboard row (source selects one level per row, normally best strict accuracy)"
+      },
+      "source_thinking_level": "high"
+    },
+    {
+      "model": {
+        "id": "tcb25-ws-mistral-large-4-high",
+        "name": "Mistral Large 4 (high)",
+        "provider": "Mistral",
+        "reasoning_effort": "high"
+      },
+      "source_model_name": "Mistral Large 4 w/ Web Search",
+      "value": 8.0,
+      "source_id": "taxcalcbench-readme-abd2749c",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "TaxCalcBench TY25 single-prompt harness (provider API), web search tool enabled",
+        "split": "TY2025 edition, 50 cases; scored over 50/50 cases covered",
+        "tool_access": "Provider web search",
+        "budget": "Benchmark thinking level 'high' (native effort high); one run per case; README leaderboard row (source selects one level per row, normally best strict accuracy)"
+      },
+      "source_thinking_level": "high"
+    }
+  ]
+}

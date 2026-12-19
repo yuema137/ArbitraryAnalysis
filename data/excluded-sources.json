@@ -1,0 +1,172 @@
+{
+  "schema_version": 1,
+  "description": "Sources checked by maintainers. 'excluded': do not collect from these hosts. 'quote_only': cite at most the default models' published figures, with credit and a link to the full results. If you represent one of these sources and see things differently, please open an issue.",
+  "excluded": [
+    {
+      "host": "artificialanalysis.ai",
+      "reason": "The site's terms of use do not permit automated collection, compiling or republishing of its data; its API terms do not permit redistribution."
+    },
+    {
+      "host": "arcprize.org",
+      "reason": "The site's terms of use do not permit automated collection, compiling or republishing of its data."
+    },
+    {
+      "host": "intelligence.ai",
+      "reason": "The site's terms of use do not permit automated collection, compiling or republishing of its data."
+    },
+    {
+      "host": "visionindex.ai",
+      "reason": "The site's terms of use do not permit automated collection, compiling or republishing of its data."
+    },
+    {
+      "host": "scale.com",
+      "reason": "The site's terms of use do not permit automated collection, compiling or republishing of its data."
+    },
+    {
+      "host": "rapidata.ai",
+      "reason": "The website's terms do not permit republishing; the official CC BY 4.0 Hugging Face datasets may be used instead."
+    },
+    {
+      "host": "benchmark.ai",
+      "reason": "Operated by Rapidata; see rapidata.ai."
+    },
+    {
+      "host": "opencompass.org.cn",
+      "reason": "The site's terms of use do not permit automated collection, compiling or republishing of its data."
+    },
+    {
+      "host": "fireworks.ai",
+      "reason": "Aggregator that republishes other benchmarks, and its terms do not permit scraping or redistribution; use the benchmark owners' own sources."
+    },
+    {
+      "host": "mercor.com",
+      "reason": "The site's terms of use do not permit automated collection, compiling or republishing of its data."
+    },
+    {
+      "host": "arena.ai",
+      "reason": "The website's terms do not permit scraping; the official lmarena-ai Hugging Face dataset (CC BY 4.0) may be used instead."
+    },
+    {
+      "host": "alterralabs.com",
+      "reason": "The site's terms of use do not permit automated collection, compiling or republishing of its data."
+    },
+    {
+      "host": "roboflow.com",
+      "reason": "The site's terms of use do not permit automated collection, compiling or republishing of its data."
+    },
+    {
+      "host": "zapier.com",
+      "reason": "The site's terms of use do not permit automated collection, compiling or republishing of its data."
+    },
+    {
+      "host": "aicodingdaily.com",
+      "reason": "The site's terms of use do not permit automated collection, compiling or republishing of its data."
+    },
+    {
+      "host": "bito.ai",
+      "reason": "The site's terms of use do not permit automated collection, compiling or republishing of its data."
+    },
+    {
+      "host": "deepprinciple.com",
+      "reason": "The site's terms of use do not permit automated collection, compiling or republishing of its data."
+    },
+    {
+      "host": "coxit.co",
+      "reason": "The site's terms of use do not permit automated collection, compiling or republishing of its data."
+    },
+    {
+      "host": "dualentry.com",
+      "reason": "The site's terms of use do not permit automated collection, compiling or republishing of its data."
+    },
+    {
+      "host": "endex.ai",
+      "reason": "The site's terms of use do not permit automated collection, compiling or republishing of its data."
+    },
+    {
+      "host": "greatcommissionbenchmark.ai",
+      "reason": "The site's terms of use do not permit automated collection, compiling or republishing of its data."
+    },
+    {
+      "host": "aimultiple.com",
+      "reason": "The site's terms of use do not permit automated collection, compiling or republishing of its data."
+    },
+    {
+      "host": "primerapp.com",
+      "reason": "The site's terms of use do not permit automated collection, compiling or republishing of its data."
+    },
+    {
+      "host": "openai.com",
+      "reason": "The website's terms do not permit programmatic data extraction."
+    },
+    {
+      "host": "vercel.com",
+      "reason": "The site's terms of use do not permit automated collection, compiling or republishing of its data."
+    },
+    {
+      "host": "nextjs.org",
+      "reason": "Covered by Vercel's terms; see vercel.com."
+    },
+    {
+      "host": "lingo.dev",
+      "reason": "The site's terms of use do not permit automated collection, compiling or republishing of its data."
+    },
+    {
+      "host": "orivel.net",
+      "reason": "The site's terms of use do not permit automated collection, compiling or republishing of its data."
+    },
+    {
+      "host": "macroscope.com",
+      "reason": "The site's terms of use do not permit automated collection, compiling or republishing of its data."
+    }
+  ],
+  "quote_only": [
+    {
+      "host": "zavo.ai",
+      "reason": "The site's terms restrict scraping or bulk reuse; only a few figures are quoted, with credit."
+    },
+    {
+      "host": "kaggle.com",
+      "reason": "The site's terms restrict scraping or bulk reuse; only a few figures are quoted, with credit."
+    },
+    {
+      "host": "cognition.com",
+      "reason": "The site's terms restrict scraping or bulk reuse; only a few figures are quoted, with credit."
+    },
+    {
+      "host": "kradle.ai",
+      "reason": "The site's terms restrict scraping or bulk reuse; only a few figures are quoted, with credit."
+    },
+    {
+      "host": "theaggregate.ai",
+      "reason": "The site's terms restrict scraping or bulk reuse; only a few figures are quoted, with credit."
+    },
+    {
+      "host": "cursor.com",
+      "reason": "The site's terms restrict scraping or bulk reuse; only a few figures are quoted, with credit."
+    },
+    {
+      "host": "levelcfo.com",
+      "reason": "The site's terms restrict scraping or bulk reuse; only a few figures are quoted, with credit."
+    },
+    {
+      "host": "llm-jokes-arena.com",
+      "reason": "The site's terms restrict scraping or bulk reuse; only a few figures are quoted, with credit."
+    },
+    {
+      "host": "olamlabs.ai",
+      "reason": "The site's terms restrict scraping or bulk reuse; only a few figures are quoted, with credit."
+    },
+    {
+      "host": "requesty.ai",
+      "reason": "The site's terms restrict scraping or bulk reuse; only a few figures are quoted, with credit."
+    },
+    {
+      "host": "goodhartlabs.com",
+      "reason": "The site's terms restrict scraping or bulk reuse; only a few figures are quoted, with credit."
+    },
+    {
+      "host": "minebench.ai",
+      "reason": "The site's terms restrict scraping or bulk reuse; only a few figures are quoted, with credit."
+    }
+  ]
+}

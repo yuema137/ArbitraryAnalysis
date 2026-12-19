@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "slug": "deepseek-cooks",
+  "title": "Deepseek cooks",
+  "author": "yuema137",
+  "description": "DeepSeek V4.1 Flash 1214 fixed first; the other seven models left free.",
+  "built_with": "ranking",
+  "catalog_sha256": "fa270db8db26387d6d51ad1b2fe32355350939f76e4e193b67e593fbf2718eff",
+  "models": [
+    "published-41fa2380c6e1d67e2807",
+    "published-7d68dbf5202fc644e080",
+    "published-a0fb6b029b2c0f257b31",
+    "published-232b8dc4609172946316",
+    "published-25c5033f41e1f564684f",
+    "published-3e515fd9937470dce771",
+    "published-6a7ce749c955719813de",
+    "published-ad793310e2c1352d02e6"
+  ],
+  "weights": [
+    {
+      "benchmark_id": "full8-threejseval-eiffel-tower-rating",
+      "weight_percent": 12
+    },
+    {
+      "benchmark_id": "reversebench-v4-audited-exposure",
+      "weight_percent": 25
+    },
+    {
+      "benchmark_id": "vals-tax-agent-bench-overall",
+      "weight_percent": 5
+    },
+    {
+      "benchmark_id": "pydantic-ai-llm-judge-native-dec2026",
+      "weight_percent": 25
+    },
+    {
+      "benchmark_id": "vals-hlab-v1-1-overall",
+      "weight_percent": 13
+    },
+    {
+      "benchmark_id": "speechmap-complete-response-rate",
+      "weight_percent": 20
+    }
+  ],
+  "ranking": [
+    "published-41fa2380c6e1d67e2807",
+    "published-7d68dbf5202fc644e080",
+    "published-ad793310e2c1352d02e6",
+    "published-a0fb6b029b2c0f257b31",
+    "published-232b8dc4609172946316",
+    "published-25c5033f41e1f564684f",
+    "published-6a7ce749c955719813de",
+    "published-3e515fd9937470dce771"
+  ]
+}

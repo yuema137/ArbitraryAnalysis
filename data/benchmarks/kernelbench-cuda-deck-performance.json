@@ -1,0 +1,547 @@
+{
+  "schema_version": 1,
+  "id": "kernelbench-cuda-deck-performance",
+  "family_id": "kernelbench-elliot",
+  "name": "KernelBench CUDA — Published deck performance",
+  "version": "2026-12-16",
+  "description": "Publisher-reported CUDA deck performance on three GPU kernel tasks, using the default RTX PRO6000 board. The publisher divides each audited-clean task performance by its board-best task performance and averages over the complete deck; failed/invalid/missing cells count zero under the publisher scoring rule. This card preserves the already published perf fraction, does not recompute task normalization, and does not import the unbounded Mega speedup. This is Elliot Arledge’s kernelbench.com, separate from the Stanford benchmark of the same name. Exact source harness/effort labels remain attached, including persistent mode. Historical flagged attempts do not invalidate a published row whose perf already follows the publisher clean-cell scoring policy; counts remain in lineage.",
+  "category": "GPU kernel engineering",
+  "homepage": "https://kernelbench.com/",
+  "status": "collected",
+  "release_date": "2026-12-16",
+  "metric": {
+    "name": "publisher-normalized CUDA deck performance",
+    "unit": "normalized performance fraction",
+    "higher_is_better": true,
+    "min": 0,
+    "max": 1
+  },
+  "activity": {
+    "date": "2026-12-16",
+    "evidence_url": "https://kernelbench.com/data/models.json",
+    "kind": "published_score_release"
+  },
+  "sources": [
+    {
+      "id": "kernelbench-cuda-public-json",
+      "url": "https://kernelbench.com/data/models.json",
+      "retrieved_at": "2026-12-19T06:05:39.080379+00:00",
+      "license": "unknown",
+      "source_sha256": "f47a920c475230afb76c0baf4cce42e042628642df8e16e5f584e5d76ec8e97c",
+      "retrieved_bytes": 1599241,
+      "attribution": "Source: kernelbench.com"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "kernelbench-cuda-d643b4b2e3b5b69e",
+        "name": "Claude Fable 5.2",
+        "provider": "Anthropic",
+        "reasoning_effort": "high"
+      },
+      "value": 0.7012,
+      "source_id": "kernelbench-cuda-public-json",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "claude",
+        "split": "CUDA default RTX PRO6000 full3-problem deck",
+        "tool_access": "Publisher-native coding-agent environment",
+        "budget": "undisclosed; source effort/mode retained"
+      },
+      "lineage": {
+        "source_model_slug": "claude-fable-5-2",
+        "source_model_name": "Fable 5.2",
+        "source_label": "claude/claude-fable-5-2 [high]",
+        "source_effort": "high",
+        "source_field": "models[].benches.cuda.perf",
+        "published_passed_problems": 3,
+        "published_total_problems": 3,
+        "published_audited_sessions": 3,
+        "published_flagged_sessions": 0,
+        "source_generated": "2026-12-16T01:06:58Z",
+        "identity_mapping": "Default foundation names expanded only from explicit source release slug; all other source names preserved"
+      }
+    },
+    {
+      "model": {
+        "id": "kernelbench-cuda-052f5afdf99bee94",
+        "name": "Claude Haiku 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "max"
+      },
+      "value": 0.4215,
+      "source_id": "kernelbench-cuda-public-json",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "claude",
+        "split": "CUDA default RTX PRO6000 full3-problem deck",
+        "tool_access": "Publisher-native coding-agent environment",
+        "budget": "undisclosed; source effort/mode retained"
+      },
+      "lineage": {
+        "source_model_slug": "claude-haiku-5-5",
+        "source_model_name": "Haiku 5.5",
+        "source_label": "claude/claude-haiku-5-5 [max]",
+        "source_effort": "max",
+        "source_field": "models[].benches.cuda.perf",
+        "published_passed_problems": 3,
+        "published_total_problems": 3,
+        "published_audited_sessions": 3,
+        "published_flagged_sessions": 0,
+        "source_generated": "2026-12-16T01:06:58Z",
+        "identity_mapping": "Default foundation names expanded only from explicit source release slug; all other source names preserved"
+      }
+    },
+    {
+      "model": {
+        "id": "kernelbench-cuda-b2a79de60f1d5891",
+        "name": "Claude Opus 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 0.7713,
+      "source_id": "kernelbench-cuda-public-json",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "claude",
+        "split": "CUDA default RTX PRO6000 full3-problem deck",
+        "tool_access": "Publisher-native coding-agent environment",
+        "budget": "undisclosed; source effort/mode retained"
+      },
+      "lineage": {
+        "source_model_slug": "claude-opus-5-5",
+        "source_model_name": "Opus 5.5",
+        "source_label": "claude/claude-opus-5-5 [xhigh]",
+        "source_effort": "xhigh",
+        "source_field": "models[].benches.cuda.perf",
+        "published_passed_problems": 3,
+        "published_total_problems": 3,
+        "published_audited_sessions": 3,
+        "published_flagged_sessions": 0,
+        "source_generated": "2026-12-16T01:06:58Z",
+        "identity_mapping": "Default foundation names expanded only from explicit source release slug; all other source names preserved"
+      }
+    },
+    {
+      "model": {
+        "id": "kernelbench-cuda-9c19868fe80d6a94",
+        "name": "Claude Sonnet 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "max"
+      },
+      "value": 0.8756,
+      "source_id": "kernelbench-cuda-public-json",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "claude",
+        "split": "CUDA default RTX PRO6000 full3-problem deck",
+        "tool_access": "Publisher-native coding-agent environment",
+        "budget": "undisclosed; source effort/mode retained"
+      },
+      "lineage": {
+        "source_model_slug": "claude-sonnet-5-5",
+        "source_model_name": "Sonnet 5.5",
+        "source_label": "claude/claude-sonnet-5-5 [max]",
+        "source_effort": "max",
+        "source_field": "models[].benches.cuda.perf",
+        "published_passed_problems": 3,
+        "published_total_problems": 3,
+        "published_audited_sessions": 3,
+        "published_flagged_sessions": 0,
+        "source_generated": "2026-12-16T01:06:58Z",
+        "identity_mapping": "Default foundation names expanded only from explicit source release slug; all other source names preserved"
+      }
+    },
+    {
+      "model": {
+        "id": "kernelbench-cuda-2a1a0b76d8e37b5f",
+        "name": "DeepSeek V4.1 Flash 1214",
+        "provider": "DeepSeek",
+        "reasoning_effort": "max"
+      },
+      "value": 0.9102,
+      "source_id": "kernelbench-cuda-public-json",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "or-fable",
+        "split": "CUDA default RTX PRO6000 full3-problem deck",
+        "tool_access": "Publisher-native coding-agent environment",
+        "budget": "undisclosed; source effort/mode retained"
+      },
+      "lineage": {
+        "source_model_slug": "deepseek-v4.1-flash-1214",
+        "source_model_name": "DeepSeek V4.1 Flash (1214)",
+        "source_label": "or-fable/deepseek/deepseek-v4.1-flash-1214 [max]",
+        "source_effort": "max",
+        "source_field": "models[].benches.cuda.perf",
+        "published_passed_problems": 3,
+        "published_total_problems": 3,
+        "published_audited_sessions": 3,
+        "published_flagged_sessions": 0,
+        "source_generated": "2026-12-16T01:06:58Z",
+        "identity_mapping": "Default foundation names expanded only from explicit source release slug; all other source names preserved"
+      }
+    },
+    {
+      "model": {
+        "id": "kernelbench-cuda-e817b3ac030150a0",
+        "name": "Gemini 3.8 Flash",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "value": 0.1887,
+      "source_id": "kernelbench-cuda-public-json",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "agy",
+        "split": "CUDA default RTX PRO6000 full3-problem deck",
+        "tool_access": "Publisher-native coding-agent environment",
+        "budget": "undisclosed; source effort/mode retained"
+      },
+      "lineage": {
+        "source_model_slug": "gemini-3.8-flash-high",
+        "source_model_name": "Gemini 3.8 Flash",
+        "source_label": "agy/gemini-3.8-flash-high",
+        "source_effort": "high",
+        "source_field": "models[].benches.cuda.perf",
+        "published_passed_problems": 2,
+        "published_total_problems": 3,
+        "published_audited_sessions": 6,
+        "published_flagged_sessions": 2,
+        "source_generated": "2026-12-16T01:06:58Z",
+        "identity_mapping": "Default foundation names expanded only from explicit source release slug; all other source names preserved"
+      }
+    },
+    {
+      "model": {
+        "id": "kernelbench-cuda-da0c240fc0e3c190",
+        "name": "Gemini 4 Argon",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "value": 0.5559,
+      "source_id": "kernelbench-cuda-public-json",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "agy",
+        "split": "CUDA default RTX PRO6000 full3-problem deck",
+        "tool_access": "Publisher-native coding-agent environment",
+        "budget": "undisclosed; source effort/mode retained"
+      },
+      "lineage": {
+        "source_model_slug": "gemini-4-argon-high",
+        "source_model_name": "Argon",
+        "source_label": "agy/gemini-4-argon-high",
+        "source_effort": "high",
+        "source_field": "models[].benches.cuda.perf",
+        "published_passed_problems": 3,
+        "published_total_problems": 3,
+        "published_audited_sessions": 3,
+        "published_flagged_sessions": 0,
+        "source_generated": "2026-12-16T01:06:58Z",
+        "identity_mapping": "Default foundation names expanded only from explicit source release slug; all other source names preserved"
+      }
+    },
+    {
+      "model": {
+        "id": "kernelbench-cuda-4772d4d3e91056a4",
+        "name": "Gemini 4 Carbon",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "value": 0.724,
+      "source_id": "kernelbench-cuda-public-json",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "agy",
+        "split": "CUDA default RTX PRO6000 full3-problem deck",
+        "tool_access": "Publisher-native coding-agent environment",
+        "budget": "undisclosed; source effort/mode retained"
+      },
+      "lineage": {
+        "source_model_slug": "gemini-4-carbon-high",
+        "source_model_name": "Carbon",
+        "source_label": "agy/gemini-4-carbon-high",
+        "source_effort": "high",
+        "source_field": "models[].benches.cuda.perf",
+        "published_passed_problems": 3,
+        "published_total_problems": 3,
+        "published_audited_sessions": 3,
+        "published_flagged_sessions": 0,
+        "source_generated": "2026-12-16T01:06:58Z",
+        "identity_mapping": "Default foundation names expanded only from explicit source release slug; all other source names preserved"
+      }
+    },
+    {
+      "model": {
+        "id": "kernelbench-cuda-a110367df1936b16",
+        "name": "Gemini 4 Neon",
+        "provider": "Google",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 0.8496,
+      "source_id": "kernelbench-cuda-public-json",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "agy",
+        "split": "CUDA default RTX PRO6000 full3-problem deck",
+        "tool_access": "Publisher-native coding-agent environment",
+        "budget": "undisclosed; source effort/mode retained"
+      },
+      "lineage": {
+        "source_model_slug": "gemini-4-neon-xhigh",
+        "source_model_name": "Neon",
+        "source_label": "agy/gemini-4-neon-xhigh",
+        "source_effort": "xhigh",
+        "source_field": "models[].benches.cuda.perf",
+        "published_passed_problems": 3,
+        "published_total_problems": 3,
+        "published_audited_sessions": 4,
+        "published_flagged_sessions": 0,
+        "source_generated": "2026-12-16T01:06:58Z",
+        "identity_mapping": "Default foundation names expanded only from explicit source release slug; all other source names preserved"
+      }
+    },
+    {
+      "model": {
+        "id": "kernelbench-cuda-6a3aa24253115093",
+        "name": "GPT-6 Luna",
+        "provider": "OpenAI",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 0.3056,
+      "source_id": "kernelbench-cuda-public-json",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "codex",
+        "split": "CUDA default RTX PRO6000 full3-problem deck",
+        "tool_access": "Publisher-native coding-agent environment",
+        "budget": "undisclosed; source effort/mode retained"
+      },
+      "lineage": {
+        "source_model_slug": "gpt-6-luna",
+        "source_model_name": "GPT-6 Luna",
+        "source_label": "codex/gpt-6-luna [xhigh]",
+        "source_effort": "xhigh",
+        "source_field": "models[].benches.cuda.perf",
+        "published_passed_problems": 3,
+        "published_total_problems": 3,
+        "published_audited_sessions": 3,
+        "published_flagged_sessions": 0,
+        "source_generated": "2026-12-16T01:06:58Z",
+        "identity_mapping": "Default foundation names expanded only from explicit source release slug; all other source names preserved"
+      }
+    },
+    {
+      "model": {
+        "id": "kernelbench-cuda-636ecd3e8076a16c",
+        "name": "GPT-6.2 Astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 0.6496,
+      "source_id": "kernelbench-cuda-public-json",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "codex",
+        "split": "CUDA default RTX PRO6000 full3-problem deck",
+        "tool_access": "Publisher-native coding-agent environment",
+        "budget": "undisclosed; source effort/mode retained"
+      },
+      "lineage": {
+        "source_model_slug": "gpt-6.2-astra",
+        "source_model_name": "GPT-6.2 Astra",
+        "source_label": "codex/gpt-6.2-astra [xhigh]",
+        "source_effort": "xhigh",
+        "source_field": "models[].benches.cuda.perf",
+        "published_passed_problems": 3,
+        "published_total_problems": 3,
+        "published_audited_sessions": 3,
+        "published_flagged_sessions": 0,
+        "source_generated": "2026-12-16T01:06:58Z",
+        "identity_mapping": "Default foundation names expanded only from explicit source release slug; all other source names preserved"
+      }
+    },
+    {
+      "model": {
+        "id": "kernelbench-cuda-e8837c5258126428",
+        "name": "GPT-6.3 Astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "persistent"
+      },
+      "value": 0.583,
+      "source_id": "kernelbench-cuda-public-json",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "codex",
+        "split": "CUDA default RTX PRO6000 full3-problem deck",
+        "tool_access": "Publisher-native coding-agent environment",
+        "budget": "undisclosed; source effort/mode retained"
+      },
+      "lineage": {
+        "source_model_slug": "gpt-6.3-astra",
+        "source_model_name": "GPT-6.3 Astra",
+        "source_label": "codex/gpt-6.3-astra [persistent]",
+        "source_effort": "persistent",
+        "source_field": "models[].benches.cuda.perf",
+        "published_passed_problems": 2,
+        "published_total_problems": 3,
+        "published_audited_sessions": 3,
+        "published_flagged_sessions": 1,
+        "source_generated": "2026-12-16T01:06:58Z",
+        "identity_mapping": "Default foundation names expanded only from explicit source release slug; all other source names preserved"
+      }
+    },
+    {
+      "model": {
+        "id": "kernelbench-cuda-cb4366ef53032233",
+        "name": "Grok 4.7",
+        "provider": "xAI",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 0.4205,
+      "source_id": "kernelbench-cuda-public-json",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "grok",
+        "split": "CUDA default RTX PRO6000 full3-problem deck",
+        "tool_access": "Publisher-native coding-agent environment",
+        "budget": "undisclosed; source effort/mode retained"
+      },
+      "lineage": {
+        "source_model_slug": "grok-4.7",
+        "source_model_name": "Grok 4.7",
+        "source_label": "grok/grok-4.7 [xhigh]",
+        "source_effort": "xhigh",
+        "source_field": "models[].benches.cuda.perf",
+        "published_passed_problems": 3,
+        "published_total_problems": 3,
+        "published_audited_sessions": 3,
+        "published_flagged_sessions": 0,
+        "source_generated": "2026-12-16T01:06:58Z",
+        "identity_mapping": "Default foundation names expanded only from explicit source release slug; all other source names preserved"
+      }
+    },
+    {
+      "model": {
+        "id": "kernelbench-cuda-7660169691b3166c",
+        "name": "Kimi K3.1 Pro",
+        "provider": "Moonshot AI",
+        "reasoning_effort": "max"
+      },
+      "value": 0.2628,
+      "source_id": "kernelbench-cuda-public-json",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "kimi",
+        "split": "CUDA default RTX PRO6000 full3-problem deck",
+        "tool_access": "Publisher-native coding-agent environment",
+        "budget": "undisclosed; source effort/mode retained"
+      },
+      "lineage": {
+        "source_model_slug": "k3.1-pro",
+        "source_model_name": "Kimi K3.1 Pro",
+        "source_label": "kimi/kimi-code/k3.1-pro [max]",
+        "source_effort": "max",
+        "source_field": "models[].benches.cuda.perf",
+        "published_passed_problems": 2,
+        "published_total_problems": 3,
+        "published_audited_sessions": 3,
+        "published_flagged_sessions": 1,
+        "source_generated": "2026-12-16T01:06:58Z",
+        "identity_mapping": "Default foundation names expanded only from explicit source release slug; all other source names preserved"
+      }
+    },
+    {
+      "model": {
+        "id": "kernelbench-cuda-7fe7b054e643e27c",
+        "name": "MiniMax M4",
+        "provider": "MiniMax",
+        "reasoning_effort": "max"
+      },
+      "value": 0.589,
+      "source_id": "kernelbench-cuda-public-json",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "or-fable",
+        "split": "CUDA default RTX PRO6000 full3-problem deck",
+        "tool_access": "Publisher-native coding-agent environment",
+        "budget": "undisclosed; source effort/mode retained"
+      },
+      "lineage": {
+        "source_model_slug": "minimax-m4",
+        "source_model_name": "MiniMax M4",
+        "source_label": "or-fable/minimax/minimax-m4 [max]",
+        "source_effort": "max",
+        "source_field": "models[].benches.cuda.perf",
+        "published_passed_problems": 3,
+        "published_total_problems": 3,
+        "published_audited_sessions": 3,
+        "published_flagged_sessions": 0,
+        "source_generated": "2026-12-16T01:06:58Z",
+        "identity_mapping": "Default foundation names expanded only from explicit source release slug; all other source names preserved"
+      }
+    },
+    {
+      "model": {
+        "id": "kernelbench-cuda-cb152160aebc9854",
+        "name": "Qwen4 35B-A3B",
+        "provider": "Alibaba",
+        "reasoning_effort": "high"
+      },
+      "value": 0.3561,
+      "source_id": "kernelbench-cuda-public-json",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "grok",
+        "split": "CUDA default RTX PRO6000 full3-problem deck",
+        "tool_access": "Publisher-native coding-agent environment",
+        "budget": "undisclosed; source effort/mode retained"
+      },
+      "lineage": {
+        "source_model_slug": "qwen4-35b-a3b",
+        "source_model_name": "Qwen4 35B-A3B",
+        "source_label": "grok/qwen/qwen4-35b-a3b [high]",
+        "source_effort": "high",
+        "source_field": "models[].benches.cuda.perf",
+        "published_passed_problems": 3,
+        "published_total_problems": 3,
+        "published_audited_sessions": 3,
+        "published_flagged_sessions": 0,
+        "source_generated": "2026-12-16T01:06:58Z",
+        "identity_mapping": "Default foundation names expanded only from explicit source release slug; all other source names preserved"
+      }
+    },
+    {
+      "model": {
+        "id": "kernelbench-cuda-5655dd682e930bb2",
+        "name": "Qwen 4 Max",
+        "provider": "Alibaba",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 0.5539,
+      "source_id": "kernelbench-cuda-public-json",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "or-fable",
+        "split": "CUDA default RTX PRO6000 full3-problem deck",
+        "tool_access": "Publisher-native coding-agent environment",
+        "budget": "undisclosed; source effort/mode retained"
+      },
+      "lineage": {
+        "source_model_slug": "qwen4-max",
+        "source_model_name": "Qwen 4 Max",
+        "source_label": "or-fable/qwen/qwen4-max [xhigh]",
+        "source_effort": "xhigh",
+        "source_field": "models[].benches.cuda.perf",
+        "published_passed_problems": 3,
+        "published_total_problems": 3,
+        "published_audited_sessions": 3,
+        "published_flagged_sessions": 0,
+        "source_generated": "2026-12-16T01:06:58Z",
+        "identity_mapping": "Default foundation names expanded only from explicit source release slug; all other source names preserved"
+      }
+    }
+  ]
+}

@@ -1,0 +1,521 @@
+{
+  "schema_version": 1,
+  "id": "public-r1-epoch-simpleqa-verified-v1-2-0",
+  "family_id": "simpleqa-verified",
+  "name": "SimpleQA Verified — Epoch AI runs",
+  "version": "Inspect task version 1.2.0; Epoch AI benchmark_runs snapshot 2026-12-19",
+  "description": "SimpleQA Verified short-form factual-recall questions run by Epoch AI in its Inspect harness (no tools). Value is the native benchmark_runs mean_score from the simpleqa_scorer. Only rows on Inspect task version 1.2.0 (used for every current default row) are kept. DeepSeek V4.1 Flash 1214 is absent; Flash 1017 and undated Flash rows are separate releases. Rows whose source model version ends in '_none' (no thinking) are omitted when the same model also has an unsuffixed row, because both would carry undisclosed effort for one release. Fractions are copied unrounded from the mean_score column; Epoch's per-run stderr and Scores field are preserved per observation.",
+  "category": "Language / knowledge",
+  "homepage": "https://epoch.ai/benchmarks/simple-qa-verified",
+  "status": "collected",
+  "metric": {
+    "name": "SimpleQA scorer accuracy (native mean_score)",
+    "unit": "fraction",
+    "higher_is_better": true,
+    "min": 0,
+    "max": 1
+  },
+  "activity": {
+    "date": "2026-12-18",
+    "evidence_url": "https://epoch.ai/data/benchmark_runs/simpleqa-verified.csv",
+    "kind": "latest published run start date in source table"
+  },
+  "sources": [
+    {
+      "id": "epoch-runs",
+      "url": "https://epoch.ai/data/benchmark_runs/simpleqa-verified.csv",
+      "retrieved_at": "2026-12-19T20:34:30+00:00",
+      "license": "CC-BY-4.0 (Epoch AI benchmarking hub: \"free to use, distribute, and reproduce provided the source and authors are credited\"; benchmark questions remain property of their creators)",
+      "source_sha256": "f3859ba988b139247e3bde54bf4906e47c73ddda6721d112575b35ce40d52a56",
+      "retrieved_bytes": 240042,
+      "attribution": "Epoch AI, 'Capabilities & benchmarking'. Published online at epoch.ai. Retrieved from https://epoch.ai/benchmarks/use-this-data (CC BY 4.0)"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "gpt-6-3-astra",
+        "name": "GPT-6.3 Astra (max)",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "GPT-6.3 Astra (max)",
+      "value": 0.764,
+      "source_id": "epoch-runs",
+      "evaluation_date": "2026-12-11",
+      "protocol": {
+        "harness": "Epoch AI Inspect implementation (native benchmark run)",
+        "split": "SimpleQA Verified; Inspect task version 1.2.0",
+        "tool_access": "No tools; single model API call per sample",
+        "budget": "Source model version gpt-6.3-astra_max; effort as published in the model-version suffix"
+      },
+      "source_model_id": "gpt-6.3-astra_max",
+      "source_run_id": "cnzrMBAd97Wsv2tLZjbGPD",
+      "source_scores_field": "simpleqa_scorer:0.76±0.01",
+      "source_stderr": 0.013434451402438602
+    },
+    {
+      "model": {
+        "id": "muse-ember-1-1-max",
+        "name": "Muse Ember 1.1 (max)",
+        "provider": "Meta AI",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "Muse Ember 1.1 (max)",
+      "value": 0.296,
+      "source_id": "epoch-runs",
+      "evaluation_date": "2026-12-10",
+      "protocol": {
+        "harness": "Epoch AI Inspect implementation (native benchmark run)",
+        "split": "SimpleQA Verified; Inspect task version 1.2.0",
+        "tool_access": "No tools; single model API call per sample",
+        "budget": "Source model version muse-ember-1.1_max; effort as published in the model-version suffix"
+      },
+      "source_model_id": "muse-ember-1.1_max",
+      "source_run_id": "ZkBM4S2PAWdY6jtakf4GcL",
+      "source_scores_field": "simpleqa_scorer:0.3±0.01",
+      "source_stderr": 0.01444273494157504
+    },
+    {
+      "model": {
+        "id": "epoch-hy4-fp8-modal-high",
+        "name": "Tencent Hy4 (FP8, high)",
+        "provider": "Tencent",
+        "reasoning_effort": "high"
+      },
+      "source_model_name": "Tencent Hy4 (FP8, high)",
+      "value": 0.613,
+      "source_id": "epoch-runs",
+      "evaluation_date": "2026-12-09",
+      "protocol": {
+        "harness": "Epoch AI Inspect implementation (native benchmark run)",
+        "split": "SimpleQA Verified; Inspect task version 1.2.0",
+        "tool_access": "No tools; single model API call per sample",
+        "budget": "Source model version hy4-fp8-modal_high; effort as published in the model-version suffix"
+      },
+      "source_model_id": "hy4-fp8-modal_high",
+      "source_run_id": "iXaqvA7XHDizQV2i75TYwC",
+      "source_scores_field": "simpleqa_scorer:0.61±0.02",
+      "source_stderr": 0.015410011955494015
+    },
+    {
+      "model": {
+        "id": "epoch-qwen4-35b-a3b-xhigh",
+        "name": "Qwen4-35B-A3B (xhigh)",
+        "provider": "Alibaba",
+        "reasoning_effort": "xhigh"
+      },
+      "source_model_name": "Qwen4-35B-A3B (xhigh)",
+      "value": 0.129,
+      "source_id": "epoch-runs",
+      "evaluation_date": "2026-12-08",
+      "protocol": {
+        "harness": "Epoch AI Inspect implementation (native benchmark run)",
+        "split": "SimpleQA Verified; Inspect task version 1.2.0",
+        "tool_access": "No tools; single model API call per sample",
+        "budget": "Source model version Qwen4-35B-A3B_xhigh; effort as published in the model-version suffix"
+      },
+      "source_model_id": "Qwen4-35B-A3B_xhigh",
+      "source_run_id": "7RQ4abX6PfmL9cWTb8YQNV",
+      "source_scores_field": "simpleqa_scorer:0.13±0.01",
+      "source_stderr": 0.010605256784796466
+    },
+    {
+      "model": {
+        "id": "amazon-ergo",
+        "name": "Amazon Ergo",
+        "provider": "Amazon",
+        "reasoning_effort": "undisclosed"
+      },
+      "source_model_name": "Amazon Ergo",
+      "value": 0.393,
+      "source_id": "epoch-runs",
+      "evaluation_date": "2026-12-02",
+      "protocol": {
+        "harness": "Epoch AI Inspect implementation (native benchmark run)",
+        "split": "SimpleQA Verified; Inspect task version 1.2.0",
+        "tool_access": "No tools; single model API call per sample",
+        "budget": "Source model version Ergo; effort as published in the model-version suffix"
+      },
+      "source_model_id": "Ergo",
+      "source_run_id": "auEB5bUpZzBCWLUf9rJyfv",
+      "source_scores_field": "simpleqa_scorer:0.39±0.02",
+      "source_stderr": 0.015452824654081527
+    },
+    {
+      "model": {
+        "id": "gpt-6-2-sol",
+        "name": "GPT-6.2 Sol (max)",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "GPT-6.2 Sol (max)",
+      "value": 0.708,
+      "source_id": "epoch-runs",
+      "evaluation_date": "2026-11-27",
+      "protocol": {
+        "harness": "Epoch AI Inspect implementation (native benchmark run)",
+        "split": "SimpleQA Verified; Inspect task version 1.2.0",
+        "tool_access": "No tools; single model API call per sample",
+        "budget": "Source model version gpt-6.2-sol_max; effort as published in the model-version suffix"
+      },
+      "source_model_id": "gpt-6.2-sol_max",
+      "source_run_id": "F59Jq8ubsUwmvwK7q7xUfq",
+      "source_scores_field": "simpleqa_scorer:0.71±0.01",
+      "source_stderr": 0.014385511563477433
+    },
+    {
+      "model": {
+        "id": "epoch-qwen4-max-xhigh",
+        "name": "Qwen4-Max (xhigh)",
+        "provider": "Alibaba",
+        "reasoning_effort": "xhigh"
+      },
+      "source_model_name": "Qwen4-Max (xhigh)",
+      "value": 0.541,
+      "source_id": "epoch-runs",
+      "evaluation_date": "2026-11-20",
+      "protocol": {
+        "harness": "Epoch AI Inspect implementation (native benchmark run)",
+        "split": "SimpleQA Verified; Inspect task version 1.2.0",
+        "tool_access": "No tools; single model API call per sample",
+        "budget": "Source model version qwen4-max_xhigh; effort as published in the model-version suffix"
+      },
+      "source_model_id": "qwen4-max_xhigh",
+      "source_run_id": "kJsZPr4qVFgYzKv39fBRk6",
+      "source_scores_field": "simpleqa_scorer:0.54±0.02",
+      "source_stderr": 0.015766025737882314
+    },
+    {
+      "model": {
+        "id": "gemini-4-neon",
+        "name": "Gemini 4 Neon (xhigh)",
+        "provider": "Google",
+        "reasoning_effort": "xhigh"
+      },
+      "source_model_name": "Gemini 4 Neon (xhigh)",
+      "value": 0.752,
+      "source_id": "epoch-runs",
+      "evaluation_date": "2026-11-19",
+      "protocol": {
+        "harness": "Epoch AI Inspect implementation (native benchmark run)",
+        "split": "SimpleQA Verified; Inspect task version 1.2.0",
+        "tool_access": "No tools; single model API call per sample",
+        "budget": "Source model version gemini-4-neon_xhigh; effort as published in the model-version suffix"
+      },
+      "source_model_id": "gemini-4-neon_xhigh",
+      "source_run_id": "oNv3qiZwkezTmFHngNKsne",
+      "source_scores_field": "simpleqa_scorer:0.75±0.01",
+      "source_stderr": 0.01366318713487752
+    },
+    {
+      "model": {
+        "id": "gemini-4-hydrogen-xhigh",
+        "name": "Gemini 4 Hydrogen (xhigh)",
+        "provider": "Google DeepMind",
+        "reasoning_effort": "xhigh"
+      },
+      "source_model_name": "Gemini 4 Hydrogen (xhigh)",
+      "value": 0.709,
+      "source_id": "epoch-runs",
+      "evaluation_date": "2026-11-13",
+      "protocol": {
+        "harness": "Epoch AI Inspect implementation (native benchmark run)",
+        "split": "SimpleQA Verified; Inspect task version 1.2.0",
+        "tool_access": "No tools; single model API call per sample",
+        "budget": "Source model version gemini-4-hydrogen_xhigh; effort as published in the model-version suffix"
+      },
+      "source_model_id": "gemini-4-hydrogen_xhigh",
+      "source_run_id": "BTWvEjbekh8TC7kWurJnrR",
+      "source_scores_field": "simpleqa_scorer:0.71±0.01",
+      "source_stderr": 0.014370995982378034
+    },
+    {
+      "model": {
+        "id": "claude-fable-5-2",
+        "name": "Claude Fable 5.2 (max)",
+        "provider": "Anthropic",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "Claude Fable 5.2 (max)",
+      "value": 0.94,
+      "source_id": "epoch-runs",
+      "evaluation_date": "2026-11-06",
+      "protocol": {
+        "harness": "Epoch AI Inspect implementation (native benchmark run)",
+        "split": "SimpleQA Verified; Inspect task version 1.2.0",
+        "tool_access": "No tools; single model API call per sample",
+        "budget": "Source model version claude-fable-5-2_max; effort as published in the model-version suffix"
+      },
+      "source_model_id": "claude-fable-5-2_max",
+      "source_run_id": "nD5Vaw2G6nRyLNsjfrpaYc",
+      "source_scores_field": "simpleqa_scorer:0.94±0.01",
+      "source_stderr": 0.007513751157474972
+    },
+    {
+      "model": {
+        "id": "kimi-k3-1-pro-max-public-r1-epoch-simpleqa",
+        "name": "Kimi K3.1 Pro (max)",
+        "provider": "Kimi",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "Kimi K3.1 Pro (Together, max)",
+      "value": 0.622,
+      "source_id": "epoch-runs",
+      "evaluation_date": "2026-11-06",
+      "protocol": {
+        "harness": "Epoch AI Inspect implementation (native benchmark run)",
+        "split": "SimpleQA Verified; Inspect task version 1.2.0",
+        "tool_access": "No tools; single model API call per sample",
+        "budget": "Source model version kimi-k3.1-pro-together_max; effort as published in the model-version suffix"
+      },
+      "source_model_id": "kimi-k3.1-pro-together_max",
+      "source_run_id": "HumfsXVh5BZWuTo6Z8Gqnf",
+      "source_scores_field": "simpleqa_scorer:0.62±0.02",
+      "source_stderr": 0.015341165254026547,
+      "source_notes": "For the Together API"
+    },
+    {
+      "model": {
+        "id": "gemini-4-carbon",
+        "name": "Gemini 4 Carbon (high)",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "source_model_name": "Gemini 4 Carbon (high)",
+      "value": 0.777,
+      "source_id": "epoch-runs",
+      "evaluation_date": "2026-11-02",
+      "protocol": {
+        "harness": "Epoch AI Inspect implementation (native benchmark run)",
+        "split": "SimpleQA Verified; Inspect task version 1.2.0",
+        "tool_access": "No tools; single model API call per sample",
+        "budget": "Source model version gemini-4-carbon_high; effort as published in the model-version suffix"
+      },
+      "source_model_id": "gemini-4-carbon_high",
+      "source_run_id": "CUUbVTzr7whCGEzPgrTozQ",
+      "source_scores_field": "simpleqa_scorer:0.78±0.01",
+      "source_stderr": 0.013169830843425608
+    },
+    {
+      "model": {
+        "id": "epoch-mistral-large-4-0-oss-high",
+        "name": "Mistral Large 4 (high)",
+        "provider": "Mistral AI",
+        "reasoning_effort": "high"
+      },
+      "source_model_name": "Mistral Large 4 (high)",
+      "value": 0.224,
+      "source_id": "epoch-runs",
+      "evaluation_date": "2026-11-02",
+      "protocol": {
+        "harness": "Epoch AI Inspect implementation (native benchmark run)",
+        "split": "SimpleQA Verified; Inspect task version 1.2.0",
+        "tool_access": "No tools; single model API call per sample",
+        "budget": "Source model version mistral-large-4-0-oss_high; effort as published in the model-version suffix"
+      },
+      "source_model_id": "mistral-large-4-0-oss_high",
+      "source_run_id": "JYSfRXRddi6hYzpnSD3G7V",
+      "source_scores_field": "simpleqa_scorer:0.22±0.01",
+      "source_stderr": 0.013190830072364589
+    },
+    {
+      "model": {
+        "id": "epoch-gpt-6-2-astra-max",
+        "name": "GPT-6.2 Astra (max)",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "GPT-6.2 Astra (max)",
+      "value": 0.785,
+      "source_id": "epoch-runs",
+      "evaluation_date": "2026-10-27",
+      "protocol": {
+        "harness": "Epoch AI Inspect implementation (native benchmark run)",
+        "split": "SimpleQA Verified; Inspect task version 1.2.0",
+        "tool_access": "No tools; single model API call per sample",
+        "budget": "Source model version gpt-6.2-astra_max; effort as published in the model-version suffix"
+      },
+      "source_model_id": "gpt-6.2-astra_max",
+      "source_run_id": "kErTfQGFajG4FTzYgrEysk",
+      "source_scores_field": "simpleqa_scorer:0.79±0.01",
+      "source_stderr": 0.012997843819031832
+    },
+    {
+      "model": {
+        "id": "gpt-6-1-terra",
+        "name": "GPT-6.1 Terra (max)",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "GPT-6.1 Terra (max)",
+      "value": 0.573,
+      "source_id": "epoch-runs",
+      "evaluation_date": "2026-10-26",
+      "protocol": {
+        "harness": "Epoch AI Inspect implementation (native benchmark run)",
+        "split": "SimpleQA Verified; Inspect task version 1.2.0",
+        "tool_access": "No tools; single model API call per sample",
+        "budget": "Source model version gpt-6.1-terra_max; effort as published in the model-version suffix"
+      },
+      "source_model_id": "gpt-6.1-terra_max",
+      "source_run_id": "Bixeio8A6SejZtUzFXFSXK",
+      "source_scores_field": "simpleqa_scorer:0.57±0.02",
+      "source_stderr": 0.01564978964446219
+    },
+    {
+      "model": {
+        "id": "epoch-gemini-4-argon-high",
+        "name": "Gemini 4 Argon (high)",
+        "provider": "Google DeepMind",
+        "reasoning_effort": "high"
+      },
+      "source_model_name": "Gemini 4 Argon (high)",
+      "value": 0.76,
+      "source_id": "epoch-runs",
+      "evaluation_date": "2026-10-13",
+      "protocol": {
+        "harness": "Epoch AI Inspect implementation (native benchmark run)",
+        "split": "SimpleQA Verified; Inspect task version 1.2.0",
+        "tool_access": "No tools; single model API call per sample",
+        "budget": "Source model version gemini-4-argon_high; effort as published in the model-version suffix"
+      },
+      "source_model_id": "gemini-4-argon_high",
+      "source_run_id": "iq4Y9tXpiyLP25yotySxJW",
+      "source_scores_field": "simpleqa_scorer:0.76±0.01",
+      "source_stderr": 0.013512312258920845
+    },
+    {
+      "model": {
+        "id": "claude-haiku-5-5",
+        "name": "Claude Haiku 5.5 (max)",
+        "provider": "Anthropic",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "Claude Haiku 5.5 (max)",
+      "value": 0.238,
+      "source_id": "epoch-runs",
+      "evaluation_date": "2026-10-09",
+      "protocol": {
+        "harness": "Epoch AI Inspect implementation (native benchmark run)",
+        "split": "SimpleQA Verified; Inspect task version 1.2.0",
+        "tool_access": "No tools; single model API call per sample",
+        "budget": "Source model version claude-haiku-5-5_max; effort as published in the model-version suffix"
+      },
+      "source_model_id": "claude-haiku-5-5_max",
+      "source_run_id": "NwnrUMtveqHDYB2Um4ycmA",
+      "source_scores_field": "simpleqa_scorer:0.24±0.01",
+      "source_stderr": 0.013473586661967093
+    },
+    {
+      "model": {
+        "id": "claude-sonnet-5-5",
+        "name": "Claude Sonnet 5.5 (max)",
+        "provider": "Anthropic",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "Claude Sonnet 5.5 (max)",
+      "value": 0.465,
+      "source_id": "epoch-runs",
+      "evaluation_date": "2026-09-29",
+      "protocol": {
+        "harness": "Epoch AI Inspect implementation (native benchmark run)",
+        "split": "SimpleQA Verified; Inspect task version 1.2.0",
+        "tool_access": "No tools; single model API call per sample",
+        "budget": "Source model version claude-sonnet-5-5_max; effort as published in the model-version suffix"
+      },
+      "source_model_id": "claude-sonnet-5-5_max",
+      "source_run_id": "GtJ5yd3ZPQ7HVcm6Q9ssQz",
+      "source_scores_field": "simpleqa_scorer:0.47±0.02",
+      "source_stderr": 0.015780495050030086
+    },
+    {
+      "model": {
+        "id": "gpt-6-luna",
+        "name": "GPT-6 Luna (max)",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "GPT-6 Luna (max)",
+      "value": 0.414,
+      "source_id": "epoch-runs",
+      "evaluation_date": "2026-09-22",
+      "protocol": {
+        "harness": "Epoch AI Inspect implementation (native benchmark run)",
+        "split": "SimpleQA Verified; Inspect task version 1.2.0",
+        "tool_access": "No tools; single model API call per sample",
+        "budget": "Source model version gpt-6-luna_max; effort as published in the model-version suffix"
+      },
+      "source_model_id": "gpt-6-luna_max",
+      "source_run_id": "HX9sRVWJtZiNvneALnVzs8",
+      "source_scores_field": "simpleqa_scorer:0.41±0.02",
+      "source_stderr": 0.015583544104177553
+    },
+    {
+      "model": {
+        "id": "grok-4-7-xhigh",
+        "name": "Grok 4.7 (xhigh)",
+        "provider": "xAI",
+        "reasoning_effort": "xhigh"
+      },
+      "source_model_name": "Grok 4.7 (xhigh)",
+      "value": 0.56,
+      "source_id": "epoch-runs",
+      "evaluation_date": "2026-09-22",
+      "protocol": {
+        "harness": "Epoch AI Inspect implementation (native benchmark run)",
+        "split": "SimpleQA Verified; Inspect task version 1.2.0",
+        "tool_access": "No tools; single model API call per sample",
+        "budget": "Source model version grok-4.7_xhigh; effort as published in the model-version suffix"
+      },
+      "source_model_id": "grok-4.7_xhigh",
+      "source_run_id": "6izDCw5ygCLZJEKPS8jV5T",
+      "source_scores_field": "simpleqa_scorer:0.56±0.02",
+      "source_stderr": 0.015704987954361718
+    },
+    {
+      "model": {
+        "id": "claude-opus-5-5",
+        "name": "Claude Opus 5.5 (max)",
+        "provider": "Anthropic",
+        "reasoning_effort": "max"
+      },
+      "source_model_name": "Claude Opus 5.5 (max)",
+      "value": 0.722,
+      "source_id": "epoch-runs",
+      "evaluation_date": "2026-09-22",
+      "protocol": {
+        "harness": "Epoch AI Inspect implementation (native benchmark run)",
+        "split": "SimpleQA Verified; Inspect task version 1.2.0",
+        "tool_access": "No tools; single model API call per sample",
+        "budget": "Source model version claude-opus-5-5_max; effort as published in the model-version suffix"
+      },
+      "source_model_id": "claude-opus-5-5_max",
+      "source_run_id": "CgLfiGcNwMPVzxr8GdNUAK",
+      "source_scores_field": "simpleqa_scorer:0.72±0.01",
+      "source_stderr": 0.014174516461485273
+    },
+    {
+      "model": {
+        "id": "epoch-gemini-3-8-flash-high",
+        "name": "Gemini 3.8 Flash (high)",
+        "provider": "Google DeepMind",
+        "reasoning_effort": "high"
+      },
+      "source_model_name": "Gemini 3.8 Flash (high)",
+      "value": 0.697,
+      "source_id": "epoch-runs",
+      "evaluation_date": "2026-09-02",
+      "protocol": {
+        "harness": "Epoch AI Inspect implementation (native benchmark run)",
+        "split": "SimpleQA Verified; Inspect task version 1.2.0",
+        "tool_access": "No tools; single model API call per sample",
+        "budget": "Source model version gemini-3.8-flash_high; effort as published in the model-version suffix"
+      },
+      "source_model_id": "gemini-3.8-flash_high",
+      "source_run_id": "gZ4bwozTKtpmZTqnqX3a33",
+      "source_scores_field": "simpleqa_scorer:0.7±0.01",
+      "source_stderr": 0.014539683710535193
+    }
+  ]
+}

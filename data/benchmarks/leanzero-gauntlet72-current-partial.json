@@ -1,0 +1,514 @@
+{
+  "schema_version": 1,
+  "id": "leanzero-gauntlet72-current-partial",
+  "family_id": "leanzero-gauntlet",
+  "name": "LeanZero Gauntlet — Payments app",
+  "version": "Gauntlet sb-7.2",
+  "category": "Coding and agent tools",
+  "description": "Execution-graded payments application construction, Gauntlet scorer7.2 only. This is a different task and scorer from LeanZero Forge. Every matching current-checkpoint run in this revision is preserved; no best-run or cross-revision selection. Original build ID, submission date and wrap-up nudge setting retained. Native reasoning effort is undisclosed. Missing Astra6.3 and Fable5.2 remain missing. All other exact requested28-cohort releases measured in the same source version are retained; no older checkpoint or incompatible protocol is substituted.",
+  "homepage": "https://leanzero.net/agentic-benchmarks?family=gauntlet",
+  "status": "collected",
+  "metric": {
+    "name": "Published Gauntlet7.2 final score",
+    "unit": "fraction",
+    "higher_is_better": true,
+    "min": 0,
+    "max": 1
+  },
+  "activity": {
+    "date": null,
+    "evidence_url": "https://leanzero.net/agentic-benchmarks?family=gauntlet",
+    "kind": "undated_live_score_table"
+  },
+  "sources": [
+    {
+      "id": "leanzero-gauntlet72-current",
+      "url": "https://leanzero.net/agentic-benchmarks?family=gauntlet",
+      "retrieved_at": "2026-12-19T07:02:47.091347+00:00",
+      "license": "unknown; published aggregate score metadata",
+      "source_sha256": "cddaf9816314c89fd53e64d464760cbad0dc6231128203ada207577119d3fa70",
+      "retrieved_bytes": 10875,
+      "attribution": "Source: leanzero.net"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "full100-code-ae1b7412a82dbe529748",
+        "name": "openai/gpt-6.2-sol",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 0.7981,
+      "source_id": "leanzero-gauntlet72-current",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "LeanZero native desktop agent; source version-specific run metadata",
+        "split": "Gauntlet7.2 payments application",
+        "tool_access": "As published in source protocol",
+        "budget": "undisclosed unless recorded in row"
+      },
+      "source_run_id": "brun-9fd5d11d-5819-4120-aebe-ea17fe15abb5",
+      "source_submitted_at": "2026-11-18T06:00:50.701Z",
+      "source_run_metadata": {
+        "buildId": "cloud-1a9aa8d0-21a0-403b-a35a-cd02fb354ee3",
+        "engineEvents": 0,
+        "finishedAt": "2026-11-18T06:00:32.863Z",
+        "repairRounds": 0,
+        "startedAt": "2026-11-18T05:32:09.210Z",
+        "wrapUpNudge": 2
+      }
+    },
+    {
+      "model": {
+        "id": "full100-code-53c0256bbb49c804fd0c",
+        "name": "google/gemini-4-carbon",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 0.7981,
+      "source_id": "leanzero-gauntlet72-current",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "LeanZero native desktop agent; source version-specific run metadata",
+        "split": "Gauntlet7.2 payments application",
+        "tool_access": "As published in source protocol",
+        "budget": "undisclosed unless recorded in row"
+      },
+      "source_run_id": "brun-d722679e-43e5-4d55-96d4-2f4166b41cb8",
+      "source_submitted_at": "2026-11-11T22:07:02.562Z",
+      "source_run_metadata": {
+        "buildId": "cloud-108d2734-47cb-4947-a2bf-be563e4e26ab",
+        "engineEvents": 0,
+        "finishedAt": "2026-11-11T22:06:25.347Z",
+        "repairRounds": 0,
+        "startedAt": "2026-11-11T20:34:40.899Z",
+        "wrapUpNudge": 2
+      }
+    },
+    {
+      "model": {
+        "id": "full100-code-9ee5bd50165354f015e7",
+        "name": "anthropic/claude-opus-5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 0.7926,
+      "source_id": "leanzero-gauntlet72-current",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "LeanZero native desktop agent; source version-specific run metadata",
+        "split": "Gauntlet7.2 payments application",
+        "tool_access": "As published in source protocol",
+        "budget": "undisclosed unless recorded in row"
+      },
+      "source_run_id": "brun-87528b9a-d858-4ba5-97a4-be01aa87dbed",
+      "source_submitted_at": "2026-10-04T11:41:21.999Z",
+      "source_run_metadata": {
+        "buildId": "cloud-101fec13-8af8-4edb-ad00-72360cc2b5e8",
+        "engineEvents": 0,
+        "finishedAt": "2026-10-04T11:40:21.350Z",
+        "repairRounds": 0,
+        "startedAt": "2026-10-04T10:37:06.388Z"
+      }
+    },
+    {
+      "model": {
+        "id": "full100-code-37b4e09cf97a376771da",
+        "name": "deepseek/deepseek-v4.1-flash-1214",
+        "provider": "DeepSeek",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 0.7323,
+      "source_id": "leanzero-gauntlet72-current",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "LeanZero native desktop agent; source version-specific run metadata",
+        "split": "Gauntlet7.2 payments application",
+        "tool_access": "As published in source protocol",
+        "budget": "undisclosed unless recorded in row"
+      },
+      "source_run_id": "brun-bd4d21d7-31d9-419d-8907-b9785208c883",
+      "source_submitted_at": "2026-12-14T18:35:20.916Z",
+      "source_run_metadata": {
+        "buildId": "cloud-d270ed7b-3401-43ad-a2fb-3fbfb372ed93",
+        "engineEvents": 0,
+        "finishedAt": "2026-12-14T18:35:05.714Z",
+        "repairRounds": 0,
+        "startedAt": "2026-12-14T18:05:21.138Z",
+        "wrapUpNudge": 2
+      }
+    },
+    {
+      "model": {
+        "id": "full100-code-106769db018b6284391d",
+        "name": "moonshotai/kimi-k3.1-pro",
+        "provider": "Moonshot AI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 0.6893,
+      "source_id": "leanzero-gauntlet72-current",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "LeanZero native desktop agent; source version-specific run metadata",
+        "split": "Gauntlet7.2 payments application",
+        "tool_access": "As published in source protocol",
+        "budget": "undisclosed unless recorded in row"
+      },
+      "source_run_id": "brun-1063e440-895e-418f-83c0-8e3eb2c3b475",
+      "source_submitted_at": "2026-10-24T08:40:16.148Z",
+      "source_run_metadata": {
+        "buildId": "cloud-54998ac0-687a-49a5-930b-cdf861cf4def",
+        "engineEvents": 0,
+        "finishedAt": "2026-10-24T08:39:04.979Z",
+        "repairRounds": 0,
+        "startedAt": "2026-10-24T07:39:39.783Z"
+      }
+    },
+    {
+      "model": {
+        "id": "full100-code-9c42976a3100332b0b6b",
+        "name": "google/gemini-4-neon",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 0.6658,
+      "source_id": "leanzero-gauntlet72-current",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "LeanZero native desktop agent; source version-specific run metadata",
+        "split": "Gauntlet7.2 payments application",
+        "tool_access": "As published in source protocol",
+        "budget": "undisclosed unless recorded in row"
+      },
+      "source_run_id": "brun-c678a9c3-a4f7-4fa7-b463-1fe591977289",
+      "source_submitted_at": "2026-11-23T13:48:25.499Z",
+      "source_run_metadata": {
+        "buildId": "cloud-eb103e71-5ca0-4dce-8062-8e504af838e8",
+        "engineEvents": 0,
+        "finishedAt": "2026-11-23T13:42:33.761Z",
+        "repairRounds": 0,
+        "startedAt": "2026-11-23T13:09:20.982Z",
+        "wrapUpNudge": 2
+      }
+    },
+    {
+      "model": {
+        "id": "full100-code-576fe53a077d624e86da",
+        "name": "anthropic/claude-sonnet-5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 0.7984,
+      "source_id": "leanzero-gauntlet72-current",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "LeanZero native desktop agent; source version-specific run metadata",
+        "split": "Gauntlet7.2 payments application",
+        "tool_access": "As published in source protocol",
+        "budget": "undisclosed unless recorded in row"
+      },
+      "source_run_id": "brun-e0341d35-5f6a-44f1-8a74-dfad9bd9b074",
+      "source_submitted_at": "2026-10-04T08:08:58.861Z",
+      "source_run_metadata": {
+        "buildId": "cloud-72ef556b-6f3a-4739-a4a8-9262eb65a881",
+        "engineEvents": 0,
+        "finishedAt": "2026-10-04T08:08:08.020Z",
+        "repairRounds": 0,
+        "startedAt": "2026-10-04T07:10:13.001Z"
+      }
+    },
+    {
+      "model": {
+        "id": "full100-code-07f1fd9983ed6bcde724",
+        "name": "minimax/minimax-m4",
+        "provider": "MiniMax",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 0.7978,
+      "source_id": "leanzero-gauntlet72-current",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "LeanZero native desktop agent; source version-specific run metadata",
+        "split": "Gauntlet7.2 payments application",
+        "tool_access": "As published in source protocol",
+        "budget": "undisclosed unless recorded in row"
+      },
+      "source_run_id": "brun-5c8b5b31-2d90-4530-9e19-bfe87e55f8c4",
+      "source_submitted_at": "2026-12-08T14:35:26.487Z",
+      "source_run_metadata": {
+        "buildId": "cloud-5c6dc039-1521-472d-9167-662082567c58",
+        "engineEvents": 0,
+        "finishedAt": "2026-12-08T14:33:09.560Z",
+        "repairRounds": 0,
+        "startedAt": "2026-12-08T13:53:06.163Z",
+        "wrapUpNudge": 2
+      }
+    },
+    {
+      "model": {
+        "id": "full100-code-51b8957bed849143d9e0",
+        "name": "meta/muse-wonder",
+        "provider": "Meta",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 0.7638,
+      "source_id": "leanzero-gauntlet72-current",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "LeanZero native desktop agent; source version-specific run metadata",
+        "split": "Gauntlet7.2 payments application",
+        "tool_access": "As published in source protocol",
+        "budget": "undisclosed unless recorded in row"
+      },
+      "source_run_id": "brun-fa48d39e-74b5-47db-b303-cd085019d401",
+      "source_submitted_at": "2026-10-15T16:32:13.163Z",
+      "source_run_metadata": {
+        "buildId": "cloud-40d2e297-6251-49b6-b334-b5e8ad72b9bc",
+        "engineEvents": 0,
+        "finishedAt": "2026-10-15T16:10:10.473Z",
+        "repairRounds": 0,
+        "startedAt": "2026-10-15T15:41:11.001Z"
+      }
+    },
+    {
+      "model": {
+        "id": "full100-code-fe4de064e2a82909eacc",
+        "name": "qwen/qwen4-max",
+        "provider": "Alibaba",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 0.7365,
+      "source_id": "leanzero-gauntlet72-current",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "LeanZero native desktop agent; source version-specific run metadata",
+        "split": "Gauntlet7.2 payments application",
+        "tool_access": "As published in source protocol",
+        "budget": "undisclosed unless recorded in row"
+      },
+      "source_run_id": "brun-2e736ff0-9d91-4ba2-ab11-b1c7c105b699",
+      "source_submitted_at": "2026-11-16T12:04:52.172Z",
+      "source_run_metadata": {
+        "buildId": "cloud-db4e39fc-f8cf-4d78-845d-58da83458287",
+        "engineEvents": 0,
+        "finishedAt": "2026-11-16T11:55:29.971Z",
+        "repairRounds": 0,
+        "startedAt": "2026-11-16T10:36:58.932Z",
+        "wrapUpNudge": 2
+      }
+    },
+    {
+      "model": {
+        "id": "full100-code-76cd0716dae3b608f6b3",
+        "name": "openai/gpt-6.1-terra",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 0.6953,
+      "source_id": "leanzero-gauntlet72-current",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "LeanZero native desktop agent; source version-specific run metadata",
+        "split": "Gauntlet7.2 payments application",
+        "tool_access": "As published in source protocol",
+        "budget": "undisclosed unless recorded in row"
+      },
+      "source_run_id": "brun-b1d77a00-d6b3-44e5-86cc-8102f632860c",
+      "source_submitted_at": "2026-10-27T07:02:30.617Z",
+      "source_run_metadata": {
+        "buildId": "cloud-bdd868ca-f8e7-4963-be99-295a1ec3eecb",
+        "engineEvents": 0,
+        "finishedAt": "2026-10-27T07:01:23.402Z",
+        "repairRounds": 0,
+        "startedAt": "2026-10-27T06:36:32.651Z"
+      }
+    },
+    {
+      "model": {
+        "id": "full100-code-275776d0031f351ce5aa",
+        "name": "x-ai/grok-4.7",
+        "provider": "SpaceXAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 0.6937,
+      "source_id": "leanzero-gauntlet72-current",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "LeanZero native desktop agent; source version-specific run metadata",
+        "split": "Gauntlet7.2 payments application",
+        "tool_access": "As published in source protocol",
+        "budget": "undisclosed unless recorded in row"
+      },
+      "source_run_id": "brun-cf7e0d2f-91c6-4269-9d17-f237e727c5ee",
+      "source_submitted_at": "2026-10-06T21:36:08.615Z",
+      "source_run_metadata": {
+        "buildId": "cloud-3627b1ae-0b5b-4be3-8877-574c4dd221a5",
+        "engineEvents": 0,
+        "finishedAt": "2026-10-06T21:35:07.243Z",
+        "repairRounds": 0,
+        "startedAt": "2026-10-06T21:04:27.425Z"
+      }
+    },
+    {
+      "model": {
+        "id": "full100-code-d65c6119573d3fc68cd4",
+        "name": "anthropic/claude-haiku-5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 0.661,
+      "source_id": "leanzero-gauntlet72-current",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "LeanZero native desktop agent; source version-specific run metadata",
+        "split": "Gauntlet7.2 payments application",
+        "tool_access": "As published in source protocol",
+        "budget": "undisclosed unless recorded in row"
+      },
+      "source_run_id": "brun-ba6c0b51-c5d4-4dd7-b0fc-546ca9643efc",
+      "source_submitted_at": "2026-10-09T14:17:58.535Z",
+      "source_run_metadata": {
+        "buildId": "cloud-579a8b6a-8aaa-4476-942d-56e054064395",
+        "engineEvents": 0,
+        "finishedAt": "2026-10-09T14:17:16.355Z",
+        "repairRounds": 0,
+        "startedAt": "2026-10-09T13:29:16.481Z"
+      }
+    },
+    {
+      "model": {
+        "id": "full100-code-e188629d37097a7fa03f",
+        "name": "google/gemini-4-hydrogen",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 0.5926,
+      "source_id": "leanzero-gauntlet72-current",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "LeanZero native desktop agent; source version-specific run metadata",
+        "split": "Gauntlet7.2 payments application",
+        "tool_access": "As published in source protocol",
+        "budget": "undisclosed unless recorded in row"
+      },
+      "source_run_id": "brun-98d845cd-d36e-42db-b6ea-4146891e06ff",
+      "source_submitted_at": "2026-11-13T20:29:26.404Z",
+      "source_run_metadata": {
+        "buildId": "cloud-3b6b96b8-5794-4bb3-b483-83f099b043db",
+        "engineEvents": 0,
+        "finishedAt": "2026-11-13T20:28:33.649Z",
+        "repairRounds": 0,
+        "startedAt": "2026-11-13T20:14:12.232Z",
+        "wrapUpNudge": 2
+      }
+    },
+    {
+      "model": {
+        "id": "full100-code-63c7c275bf93ea0406b4",
+        "name": "qwen/qwen4-35b-a3b",
+        "provider": "Alibaba",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 0.5834,
+      "source_id": "leanzero-gauntlet72-current",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "LeanZero native desktop agent; source version-specific run metadata",
+        "split": "Gauntlet7.2 payments application",
+        "tool_access": "As published in source protocol",
+        "budget": "undisclosed unless recorded in row"
+      },
+      "source_run_id": "brun-d20c9728-7829-48c4-9576-5f434a2482b8",
+      "source_submitted_at": "2026-12-07T20:46:45.782Z",
+      "source_run_metadata": {
+        "buildId": "cloud-36216ff6-fbfe-4723-b918-4fde7396af9b",
+        "engineEvents": 0,
+        "finishedAt": "2026-12-07T20:39:52.623Z",
+        "repairRounds": 0,
+        "startedAt": "2026-12-07T19:32:11.023Z",
+        "wrapUpNudge": 2
+      }
+    },
+    {
+      "model": {
+        "id": "full100-code-e73a1406b70ffafbfe78",
+        "name": "z-ai/glm-5.4",
+        "provider": "Z.ai",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 0.5832,
+      "source_id": "leanzero-gauntlet72-current",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "LeanZero native desktop agent; source version-specific run metadata",
+        "split": "Gauntlet7.2 payments application",
+        "tool_access": "As published in source protocol",
+        "budget": "undisclosed unless recorded in row"
+      },
+      "source_run_id": "brun-5e377473-4b16-4695-9c7b-700785cdaabf",
+      "source_submitted_at": "2026-12-02T19:35:31.710Z",
+      "source_run_metadata": {
+        "buildId": "cloud-a9a354d4-8a77-409e-9703-66991579ac8b",
+        "engineEvents": 0,
+        "finishedAt": "2026-12-02T19:28:36.561Z",
+        "repairRounds": 0,
+        "startedAt": "2026-12-02T18:46:23.064Z",
+        "wrapUpNudge": 2
+      }
+    },
+    {
+      "model": {
+        "id": "full100-code-11b6a57a7156b148f4db",
+        "name": "openai/gpt-6-luna",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 0.4797,
+      "source_id": "leanzero-gauntlet72-current",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "LeanZero native desktop agent; source version-specific run metadata",
+        "split": "Gauntlet7.2 payments application",
+        "tool_access": "As published in source protocol",
+        "budget": "undisclosed unless recorded in row"
+      },
+      "source_run_id": "brun-2cbdb9f5-48c9-4845-ac7a-9d025c1cc0d0",
+      "source_submitted_at": "2026-10-04T04:15:54.352Z",
+      "source_run_metadata": {
+        "buildId": "cloud-b36032ee-8fc6-4278-9e7b-a674e50e520c",
+        "engineEvents": 0,
+        "finishedAt": "2026-10-02T16:02:07.525Z",
+        "repairRounds": 0,
+        "rescoredAt": "2026-10-04T04:05:21.495Z",
+        "startedAt": "2026-10-02T15:19:07.122Z"
+      }
+    },
+    {
+      "model": {
+        "id": "full100-code-ae00c7f0c45fde0e3cdc",
+        "name": "nvidia/nemotron-3.5-super-vl",
+        "provider": "NVIDIA",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 0.3781,
+      "source_id": "leanzero-gauntlet72-current",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "LeanZero native desktop agent; source version-specific run metadata",
+        "split": "Gauntlet7.2 payments application",
+        "tool_access": "As published in source protocol",
+        "budget": "undisclosed unless recorded in row"
+      },
+      "source_run_id": "brun-cbe20eeb-c966-4bc9-a358-8d048b31894f",
+      "source_submitted_at": "2026-10-18T16:59:01.256Z",
+      "source_run_metadata": {
+        "buildId": "cloud-86330642-7bb3-444e-a1e8-8c8ce2427547",
+        "engineEvents": 0,
+        "finishedAt": "2026-10-18T16:57:56.791Z",
+        "repairRounds": 0,
+        "startedAt": "2026-10-18T16:16:34.807Z"
+      }
+    }
+  ]
+}

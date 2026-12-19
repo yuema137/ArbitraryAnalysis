@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "id": "replace-with-benchmark-id",
+  "family_id": "replace-with-family-id",
+  "name": "Replace with benchmark name",
+  "version": "Replace with exact version",
+  "description": "Describe the evaluation protocol and published metric.",
+  "category": "Replace with category",
+  "homepage": "https://example.org/benchmark",
+  "status": "candidate",
+  "metric": {
+    "name": "accuracy",
+    "unit": "fraction",
+    "higher_is_better": true,
+    "min": 0,
+    "max": 1
+  },
+  "activity": {
+    "date": null,
+    "evidence_url": null,
+    "kind": "unknown"
+  },
+  "sources": [],
+  "scores": []
+}

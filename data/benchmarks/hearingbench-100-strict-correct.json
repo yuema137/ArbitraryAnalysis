@@ -1,0 +1,1963 @@
+{
+  "schema_version": 1,
+  "id": "hearingbench-100-strict-correct",
+  "family_id": "hearingbench",
+  "name": "HearingBench strict sound recognition",
+  "version": "2026-12-19 published score snapshot",
+  "description": "Strictly correct answers out of100fixed spectrogram-image sound clips,20per difficulty tier. All published effort variants retained. Models see images, never the audio. This is distinct from speech-spectrogram generation benchmarks.",
+  "category": "Multimodal and general reasoning",
+  "homepage": "https://hearing-bench.adamholter.chatgpt.site/",
+  "status": "collected",
+  "metric": {
+    "name": "Strictly correct clips out of100",
+    "unit": "percent",
+    "higher_is_better": true,
+    "min": 0,
+    "max": 100
+  },
+  "activity": {
+    "date": null,
+    "evidence_url": null,
+    "kind": "Score publication date undisclosed; collection and model release dates not used"
+  },
+  "sources": [
+    {
+      "id": "primary",
+      "url": "https://hearing-bench.adamholter.chatgpt.site/",
+      "retrieved_at": "2026-12-19T07:00:47.344915+00:00",
+      "license": "unknown",
+      "source_sha256": "3ec14357dacea1862a1f1bcf487b53e95571ddd22da7fdb4bfc351d7151d54cd",
+      "retrieved_bytes": 498476,
+      "attribution": "Source: hearing-bench.adamholter.chatgpt.site"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "hearingbench-e77dfa35c633",
+        "name": "Gemini 4 Carbon (medium)",
+        "provider": "Google",
+        "reasoning_effort": "medium"
+      },
+      "value": 46.0,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "HearingBench source-native CLI/product route",
+        "split": "Same100spectrogram-image clips;20per tier; strict correct column; near misses excluded",
+        "tool_access": "Published source-native tools",
+        "budget": "Literal source reasoning effort: medium"
+      },
+      "source_model_id": "Gemini 4 Carbon (medium)",
+      "source_record": [
+        "Gemini 4 Carbon (medium)",
+        "15",
+        "9",
+        "6",
+        "16",
+        "0",
+        "46",
+        "2",
+        "52",
+        "16",
+        "47",
+        "60%",
+        "25,491",
+        "311s",
+        "$27.99"
+      ]
+    },
+    {
+      "model": {
+        "id": "hearingbench-bc9b99aa2c09",
+        "name": "Gemini 4 Neon (high)",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "value": 45.0,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "HearingBench source-native CLI/product route",
+        "split": "Same100spectrogram-image clips;20per tier; strict correct column; near misses excluded",
+        "tool_access": "Published source-native tools",
+        "budget": "Literal source reasoning effort: high"
+      },
+      "source_model_id": "Gemini 4 Neon (high)",
+      "source_record": [
+        "Gemini 4 Neon (high)",
+        "14",
+        "10",
+        "6",
+        "15",
+        "0",
+        "45",
+        "2",
+        "53",
+        "23",
+        "49",
+        "78%",
+        "25,859",
+        "222s",
+        "n/a"
+      ]
+    },
+    {
+      "model": {
+        "id": "hearingbench-899f4e76f7a9",
+        "name": "GPT-6.3 Astra (max)",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "value": 44.0,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "HearingBench source-native CLI/product route",
+        "split": "Same100spectrogram-image clips;20per tier; strict correct column; near misses excluded",
+        "tool_access": "Published source-native tools",
+        "budget": "Literal source reasoning effort: max"
+      },
+      "source_model_id": "GPT-6.3 Astra (max)",
+      "source_record": [
+        "GPT-6.3 Astra (max)",
+        "17",
+        "8",
+        "6",
+        "13",
+        "0",
+        "44",
+        "6",
+        "50",
+        "0",
+        "44",
+        "54%",
+        "966",
+        "42s",
+        "n/a"
+      ]
+    },
+    {
+      "model": {
+        "id": "hearingbench-2cb844669483",
+        "name": "Gemini 4 Carbon (high)",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "value": 44.0,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "HearingBench source-native CLI/product route",
+        "split": "Same100spectrogram-image clips;20per tier; strict correct column; near misses excluded",
+        "tool_access": "Published source-native tools",
+        "budget": "Literal source reasoning effort: high"
+      },
+      "source_model_id": "Gemini 4 Carbon (high)",
+      "source_record": [
+        "Gemini 4 Carbon (high)",
+        "13",
+        "9",
+        "7",
+        "15",
+        "0",
+        "44",
+        "6",
+        "50",
+        "8",
+        "47",
+        "67%",
+        "47,108",
+        "576s",
+        "$49.58"
+      ]
+    },
+    {
+      "model": {
+        "id": "hearingbench-605b213bce96",
+        "name": "Gemini 4 Argon (high)",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "value": 44.0,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "HearingBench source-native CLI/product route",
+        "split": "Same100spectrogram-image clips;20per tier; strict correct column; near misses excluded",
+        "tool_access": "Published source-native tools",
+        "budget": "Literal source reasoning effort: high"
+      },
+      "source_model_id": "Gemini 4 Argon (high)",
+      "source_record": [
+        "Gemini 4 Argon (high)",
+        "15",
+        "8",
+        "6",
+        "15",
+        "0",
+        "44",
+        "1",
+        "55",
+        "32",
+        "51",
+        "66%",
+        "20,230",
+        "178s",
+        "$22.87"
+      ]
+    },
+    {
+      "model": {
+        "id": "hearingbench-255da9b569d5",
+        "name": "Claude Opus 5.5 (xhigh)",
+        "provider": "Anthropic",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 43.0,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "HearingBench source-native CLI/product route",
+        "split": "Same100spectrogram-image clips;20per tier; strict correct column; near misses excluded",
+        "tool_access": "Published source-native tools",
+        "budget": "Literal source reasoning effort: xhigh"
+      },
+      "source_model_id": "Claude Opus 5.5 (xhigh)",
+      "source_record": [
+        "Claude Opus 5.5 (xhigh)",
+        "15",
+        "8",
+        "6",
+        "14",
+        "0",
+        "43",
+        "6",
+        "51",
+        "79",
+        "56",
+        "55%",
+        "9,057",
+        "103s",
+        "$20.35"
+      ]
+    },
+    {
+      "model": {
+        "id": "hearingbench-9c19db94f73c",
+        "name": "Gemini 4 Argon (medium)",
+        "provider": "Google",
+        "reasoning_effort": "medium"
+      },
+      "value": 43.0,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "HearingBench source-native CLI/product route",
+        "split": "Same100spectrogram-image clips;20per tier; strict correct column; near misses excluded",
+        "tool_access": "Published source-native tools",
+        "budget": "Literal source reasoning effort: medium"
+      },
+      "source_model_id": "Gemini 4 Argon (medium)",
+      "source_record": [
+        "Gemini 4 Argon (medium)",
+        "15",
+        "7",
+        "7",
+        "14",
+        "0",
+        "43",
+        "4",
+        "53",
+        "56",
+        "50",
+        "53%",
+        "2,073",
+        "33s",
+        "$4.66"
+      ]
+    },
+    {
+      "model": {
+        "id": "hearingbench-6a7bd650f484",
+        "name": "GPT-6.2 Astra (max)",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "value": 43.0,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "HearingBench source-native CLI/product route",
+        "split": "Same100spectrogram-image clips;20per tier; strict correct column; near misses excluded",
+        "tool_access": "Published source-native tools",
+        "budget": "Literal source reasoning effort: max"
+      },
+      "source_model_id": "GPT-6.2 Astra (max)",
+      "source_record": [
+        "GPT-6.2 Astra (max)",
+        "17",
+        "10",
+        "5",
+        "11",
+        "0",
+        "43",
+        "3",
+        "54",
+        "0",
+        "43",
+        "51%",
+        "2,899",
+        "238s",
+        "$15.23"
+      ]
+    },
+    {
+      "model": {
+        "id": "hearingbench-32d014d61ae3",
+        "name": "GPT-6.3 Astra (high)",
+        "provider": "OpenAI",
+        "reasoning_effort": "high"
+      },
+      "value": 42.0,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "HearingBench source-native CLI/product route",
+        "split": "Same100spectrogram-image clips;20per tier; strict correct column; near misses excluded",
+        "tool_access": "Published source-native tools",
+        "budget": "Literal source reasoning effort: high"
+      },
+      "source_model_id": "GPT-6.3 Astra (high)",
+      "source_record": [
+        "GPT-6.3 Astra (high)",
+        "16",
+        "8",
+        "6",
+        "12",
+        "0",
+        "42",
+        "4",
+        "54",
+        "1",
+        "43",
+        "54%",
+        "392",
+        "22s",
+        "n/a"
+      ]
+    },
+    {
+      "model": {
+        "id": "hearingbench-6d901854f3b3",
+        "name": "Claude Fable 5.2 (xhigh)",
+        "provider": "Anthropic",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 41.0,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "HearingBench source-native CLI/product route",
+        "split": "Same100spectrogram-image clips;20per tier; strict correct column; near misses excluded",
+        "tool_access": "Published source-native tools",
+        "budget": "Literal source reasoning effort: xhigh"
+      },
+      "source_model_id": "Claude Fable 5.2 (xhigh)",
+      "source_record": [
+        "Claude Fable 5.2 (xhigh)",
+        "14",
+        "8",
+        "5",
+        "14",
+        "0",
+        "41",
+        "1",
+        "58",
+        "85",
+        "50",
+        "48%",
+        "9,877",
+        "112s",
+        "$44.53"
+      ]
+    },
+    {
+      "model": {
+        "id": "hearingbench-b56c1b8b62d2",
+        "name": "GPT-6.3 Astra (xhigh)",
+        "provider": "OpenAI",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 39.0,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "HearingBench source-native CLI/product route",
+        "split": "Same100spectrogram-image clips;20per tier; strict correct column; near misses excluded",
+        "tool_access": "Published source-native tools",
+        "budget": "Literal source reasoning effort: xhigh"
+      },
+      "source_model_id": "GPT-6.3 Astra (xhigh)",
+      "source_record": [
+        "GPT-6.3 Astra (xhigh)",
+        "16",
+        "7",
+        "5",
+        "11",
+        "0",
+        "39",
+        "10",
+        "51",
+        "0",
+        "39",
+        "54%",
+        "621",
+        "31s",
+        "n/a"
+      ]
+    },
+    {
+      "model": {
+        "id": "hearingbench-5de6903fc1d6",
+        "name": "Claude Opus 5.5 (high)",
+        "provider": "Anthropic",
+        "reasoning_effort": "high"
+      },
+      "value": 39.0,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "HearingBench source-native CLI/product route",
+        "split": "Same100spectrogram-image clips;20per tier; strict correct column; near misses excluded",
+        "tool_access": "Published source-native tools",
+        "budget": "Literal source reasoning effort: high"
+      },
+      "source_model_id": "Claude Opus 5.5 (high)",
+      "source_record": [
+        "Claude Opus 5.5 (high)",
+        "15",
+        "8",
+        "5",
+        "11",
+        "0",
+        "39",
+        "4",
+        "57",
+        "80",
+        "49",
+        "55%",
+        "1,855",
+        "23s",
+        "$5.94"
+      ]
+    },
+    {
+      "model": {
+        "id": "hearingbench-d2e67d1bc36b",
+        "name": "GPT-6.2 Sol (max)",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "value": 39.0,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "HearingBench source-native CLI/product route",
+        "split": "Same100spectrogram-image clips;20per tier; strict correct column; near misses excluded",
+        "tool_access": "Published source-native tools",
+        "budget": "Literal source reasoning effort: max"
+      },
+      "source_model_id": "GPT-6.2 Sol (max)",
+      "source_record": [
+        "GPT-6.2 Sol (max)",
+        "15",
+        "8",
+        "4",
+        "12",
+        "0",
+        "39",
+        "0",
+        "61",
+        "0",
+        "39",
+        "51%",
+        "2,932",
+        "81s",
+        "$4.13"
+      ]
+    },
+    {
+      "model": {
+        "id": "hearingbench-09387b924995",
+        "name": "GPT-6.2 Astra (xhigh)",
+        "provider": "OpenAI",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 38.0,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "HearingBench source-native CLI/product route",
+        "split": "Same100spectrogram-image clips;20per tier; strict correct column; near misses excluded",
+        "tool_access": "Published source-native tools",
+        "budget": "Literal source reasoning effort: xhigh"
+      },
+      "source_model_id": "GPT-6.2 Astra (xhigh)",
+      "source_record": [
+        "GPT-6.2 Astra (xhigh)",
+        "16",
+        "8",
+        "5",
+        "9",
+        "0",
+        "38",
+        "4",
+        "58",
+        "0",
+        "39",
+        "47%",
+        "773",
+        "65s",
+        "$6.46"
+      ]
+    },
+    {
+      "model": {
+        "id": "hearingbench-226f7446f6cb",
+        "name": "Gemini 4 Hydrogen (xhigh)",
+        "provider": "Google",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 38.0,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "HearingBench source-native CLI/product route",
+        "split": "Same100spectrogram-image clips;20per tier; strict correct column; near misses excluded",
+        "tool_access": "Published source-native tools",
+        "budget": "Literal source reasoning effort: xhigh"
+      },
+      "source_model_id": "Gemini 4 Hydrogen (xhigh)",
+      "source_record": [
+        "Gemini 4 Hydrogen (xhigh)",
+        "12",
+        "11",
+        "6",
+        "9",
+        "0",
+        "38",
+        "2",
+        "60",
+        "51",
+        "38",
+        "64%",
+        "70,806",
+        "349s",
+        "$55.13"
+      ]
+    },
+    {
+      "model": {
+        "id": "hearingbench-41b5b6f22701",
+        "name": "Claude Opus 5.5 (medium)",
+        "provider": "Anthropic",
+        "reasoning_effort": "medium"
+      },
+      "value": 35.0,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "HearingBench source-native CLI/product route",
+        "split": "Same100spectrogram-image clips;20per tier; strict correct column; near misses excluded",
+        "tool_access": "Published source-native tools",
+        "budget": "Literal source reasoning effort: medium"
+      },
+      "source_model_id": "Claude Opus 5.5 (medium)",
+      "source_record": [
+        "Claude Opus 5.5 (medium)",
+        "13",
+        "7",
+        "4",
+        "11",
+        "0",
+        "35",
+        "3",
+        "62",
+        "82",
+        "48",
+        "54%",
+        "1,021",
+        "13s",
+        "$4.28"
+      ]
+    },
+    {
+      "model": {
+        "id": "hearingbench-9fd19ad91a3d",
+        "name": "Gemini 4 Hydrogen (medium)",
+        "provider": "Google",
+        "reasoning_effort": "medium"
+      },
+      "value": 35.0,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "HearingBench source-native CLI/product route",
+        "split": "Same100spectrogram-image clips;20per tier; strict correct column; near misses excluded",
+        "tool_access": "Published source-native tools",
+        "budget": "Literal source reasoning effort: medium"
+      },
+      "source_model_id": "Gemini 4 Hydrogen (medium)",
+      "source_record": [
+        "Gemini 4 Hydrogen (medium)",
+        "15",
+        "5",
+        "6",
+        "9",
+        "0",
+        "35",
+        "1",
+        "64",
+        "28",
+        "38",
+        "73%",
+        "3,696",
+        "24s",
+        "$4.66"
+      ]
+    },
+    {
+      "model": {
+        "id": "hearingbench-6305472637e5",
+        "name": "GPT-6.3 Astra (low)",
+        "provider": "OpenAI",
+        "reasoning_effort": "low"
+      },
+      "value": 34.0,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "HearingBench source-native CLI/product route",
+        "split": "Same100spectrogram-image clips;20per tier; strict correct column; near misses excluded",
+        "tool_access": "Published source-native tools",
+        "budget": "Literal source reasoning effort: low"
+      },
+      "source_model_id": "GPT-6.3 Astra (low)",
+      "source_record": [
+        "GPT-6.3 Astra (low)",
+        "14",
+        "7",
+        "5",
+        "8",
+        "0",
+        "34",
+        "4",
+        "62",
+        "0",
+        "35",
+        "55%",
+        "87",
+        "9s",
+        "n/a"
+      ]
+    },
+    {
+      "model": {
+        "id": "hearingbench-62c29b314ae2",
+        "name": "Gemini 4 Hydrogen (high)",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "value": 34.0,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "HearingBench source-native CLI/product route",
+        "split": "Same100spectrogram-image clips;20per tier; strict correct column; near misses excluded",
+        "tool_access": "Published source-native tools",
+        "budget": "Literal source reasoning effort: high"
+      },
+      "source_model_id": "Gemini 4 Hydrogen (high)",
+      "source_record": [
+        "Gemini 4 Hydrogen (high)",
+        "15",
+        "6",
+        "6",
+        "7",
+        "0",
+        "34",
+        "2",
+        "64",
+        "29",
+        "36",
+        "70%",
+        "15,576",
+        "82s",
+        "$13.59"
+      ]
+    },
+    {
+      "model": {
+        "id": "hearingbench-fdc7d4543fa1",
+        "name": "Claude Opus 5.5 (low)",
+        "provider": "Anthropic",
+        "reasoning_effort": "low"
+      },
+      "value": 31.0,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "HearingBench source-native CLI/product route",
+        "split": "Same100spectrogram-image clips;20per tier; strict correct column; near misses excluded",
+        "tool_access": "Published source-native tools",
+        "budget": "Literal source reasoning effort: low"
+      },
+      "source_model_id": "Claude Opus 5.5 (low)",
+      "source_record": [
+        "Claude Opus 5.5 (low)",
+        "10",
+        "7",
+        "4",
+        "10",
+        "0",
+        "31",
+        "7",
+        "62",
+        "77",
+        "42",
+        "59%",
+        "815",
+        "11s",
+        "$3.86"
+      ]
+    },
+    {
+      "model": {
+        "id": "hearingbench-079ff2a08d5b",
+        "name": "Gemini 4 Carbon (low)",
+        "provider": "Google",
+        "reasoning_effort": "low"
+      },
+      "value": 31.0,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "HearingBench source-native CLI/product route",
+        "split": "Same100spectrogram-image clips;20per tier; strict correct column; near misses excluded",
+        "tool_access": "Published source-native tools",
+        "budget": "Literal source reasoning effort: low"
+      },
+      "source_model_id": "Gemini 4 Carbon (low)",
+      "source_record": [
+        "Gemini 4 Carbon (low)",
+        "12",
+        "7",
+        "6",
+        "6",
+        "0",
+        "31",
+        "3",
+        "66",
+        "39",
+        "33",
+        "48%",
+        "441",
+        "20s",
+        "$2.88"
+      ]
+    },
+    {
+      "model": {
+        "id": "hearingbench-2732cde0dc82",
+        "name": "Gemini 4 Argon (low)",
+        "provider": "Google",
+        "reasoning_effort": "low"
+      },
+      "value": 30.0,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "HearingBench source-native CLI/product route",
+        "split": "Same100spectrogram-image clips;20per tier; strict correct column; near misses excluded",
+        "tool_access": "Published source-native tools",
+        "budget": "Literal source reasoning effort: low"
+      },
+      "source_model_id": "Gemini 4 Argon (low)",
+      "source_record": [
+        "Gemini 4 Argon (low)",
+        "12",
+        "6",
+        "5",
+        "7",
+        "0",
+        "30",
+        "4",
+        "66",
+        "66",
+        "43",
+        "48%",
+        "498",
+        "14s",
+        "$3.02"
+      ]
+    },
+    {
+      "model": {
+        "id": "hearingbench-a7793878a232",
+        "name": "GPT-6.2 Sol (xhigh)",
+        "provider": "OpenAI",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 30.0,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "HearingBench source-native CLI/product route",
+        "split": "Same100spectrogram-image clips;20per tier; strict correct column; near misses excluded",
+        "tool_access": "Published source-native tools",
+        "budget": "Literal source reasoning effort: xhigh"
+      },
+      "source_model_id": "GPT-6.2 Sol (xhigh)",
+      "source_record": [
+        "GPT-6.2 Sol (xhigh)",
+        "12",
+        "6",
+        "4",
+        "8",
+        "0",
+        "30",
+        "1",
+        "69",
+        "0",
+        "30",
+        "48%",
+        "1,003",
+        "25s",
+        "$2.17"
+      ]
+    },
+    {
+      "model": {
+        "id": "hearingbench-67bf06b319eb",
+        "name": "Gemini 3.8 Flash (high)",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "value": 29.0,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "HearingBench source-native CLI/product route",
+        "split": "Same100spectrogram-image clips;20per tier; strict correct column; near misses excluded",
+        "tool_access": "Published source-native tools",
+        "budget": "Literal source reasoning effort: high"
+      },
+      "source_model_id": "Gemini 3.8 Flash (high)",
+      "source_record": [
+        "Gemini 3.8 Flash (high)",
+        "11",
+        "7",
+        "5",
+        "6",
+        "0",
+        "29",
+        "0",
+        "71",
+        "1",
+        "30",
+        "93%",
+        "16,220",
+        "142s",
+        "$8.78"
+      ]
+    },
+    {
+      "model": {
+        "id": "hearingbench-6eead702fbfe",
+        "name": "GPT-6.2 Astra (medium)",
+        "provider": "OpenAI",
+        "reasoning_effort": "medium"
+      },
+      "value": 28.0,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "HearingBench source-native CLI/product route",
+        "split": "Same100spectrogram-image clips;20per tier; strict correct column; near misses excluded",
+        "tool_access": "Published source-native tools",
+        "budget": "Literal source reasoning effort: medium"
+      },
+      "source_model_id": "GPT-6.2 Astra (medium)",
+      "source_record": [
+        "GPT-6.2 Astra (medium)",
+        "11",
+        "8",
+        "5",
+        "4",
+        "0",
+        "28",
+        "2",
+        "70",
+        "0",
+        "28",
+        "43%",
+        "99",
+        "15s",
+        "$4.30"
+      ]
+    },
+    {
+      "model": {
+        "id": "hearingbench-b6a95ab624b3",
+        "name": "GPT-6.3 Astra (medium)",
+        "provider": "OpenAI",
+        "reasoning_effort": "medium"
+      },
+      "value": 27.0,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "HearingBench source-native CLI/product route",
+        "split": "Same100spectrogram-image clips;20per tier; strict correct column; near misses excluded",
+        "tool_access": "Published source-native tools",
+        "budget": "Literal source reasoning effort: medium"
+      },
+      "source_model_id": "GPT-6.3 Astra (medium)",
+      "source_record": [
+        "GPT-6.3 Astra (medium)",
+        "12",
+        "6",
+        "4",
+        "5",
+        "0",
+        "27",
+        "3",
+        "70",
+        "2",
+        "27",
+        "52%",
+        "136",
+        "12s",
+        "n/a"
+      ]
+    },
+    {
+      "model": {
+        "id": "hearingbench-b7e41711cff2",
+        "name": "GPT-6.2 Astra (high)",
+        "provider": "OpenAI",
+        "reasoning_effort": "high"
+      },
+      "value": 27.0,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "HearingBench source-native CLI/product route",
+        "split": "Same100spectrogram-image clips;20per tier; strict correct column; near misses excluded",
+        "tool_access": "Published source-native tools",
+        "budget": "Literal source reasoning effort: high"
+      },
+      "source_model_id": "GPT-6.2 Astra (high)",
+      "source_record": [
+        "GPT-6.2 Astra (high)",
+        "12",
+        "6",
+        "5",
+        "4",
+        "0",
+        "27",
+        "2",
+        "71",
+        "0",
+        "28",
+        "44%",
+        "342",
+        "44s",
+        "$4.80"
+      ]
+    },
+    {
+      "model": {
+        "id": "hearingbench-6d73c2381e09",
+        "name": "Gemini 3.8 Flash (medium)",
+        "provider": "Google",
+        "reasoning_effort": "medium"
+      },
+      "value": 27.0,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "HearingBench source-native CLI/product route",
+        "split": "Same100spectrogram-image clips;20per tier; strict correct column; near misses excluded",
+        "tool_access": "Published source-native tools",
+        "budget": "Literal source reasoning effort: medium"
+      },
+      "source_model_id": "Gemini 3.8 Flash (medium)",
+      "source_record": [
+        "Gemini 3.8 Flash (medium)",
+        "9",
+        "6",
+        "5",
+        "7",
+        "0",
+        "27",
+        "1",
+        "72",
+        "5",
+        "29",
+        "92%",
+        "7,624",
+        "68s",
+        "$5.20"
+      ]
+    },
+    {
+      "model": {
+        "id": "hearingbench-b0d424a33359",
+        "name": "GPT-6.2 Sol (high)",
+        "provider": "OpenAI",
+        "reasoning_effort": "high"
+      },
+      "value": 25.0,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "HearingBench source-native CLI/product route",
+        "split": "Same100spectrogram-image clips;20per tier; strict correct column; near misses excluded",
+        "tool_access": "Published source-native tools",
+        "budget": "Literal source reasoning effort: high"
+      },
+      "source_model_id": "GPT-6.2 Sol (high)",
+      "source_record": [
+        "GPT-6.2 Sol (high)",
+        "9",
+        "7",
+        "5",
+        "4",
+        "0",
+        "25",
+        "0",
+        "75",
+        "0",
+        "25",
+        "51%",
+        "636",
+        "18s",
+        "$1.75"
+      ]
+    },
+    {
+      "model": {
+        "id": "hearingbench-134015ec0b00",
+        "name": "DeepSeek V4.1 Flash 1214 (low)",
+        "provider": "DeepSeek",
+        "reasoning_effort": "low"
+      },
+      "value": 24.0,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "HearingBench source-native CLI/product route",
+        "split": "Same100spectrogram-image clips;20per tier; strict correct column; near misses excluded",
+        "tool_access": "Published source-native tools",
+        "budget": "Literal source reasoning effort: low"
+      },
+      "source_model_id": "DeepSeek V4.1 Flash 1214 (low)",
+      "source_record": [
+        "DeepSeek V4.1 Flash 1214 (low)",
+        "8",
+        "6",
+        "4",
+        "6",
+        "0",
+        "24",
+        "5",
+        "71",
+        "32",
+        "25",
+        "48%",
+        "19,329",
+        "197s",
+        "n/a"
+      ]
+    },
+    {
+      "model": {
+        "id": "hearingbench-5a1bd59fa78a",
+        "name": "GPT-6.2 Sol (medium)",
+        "provider": "OpenAI",
+        "reasoning_effort": "medium"
+      },
+      "value": 24.0,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "HearingBench source-native CLI/product route",
+        "split": "Same100spectrogram-image clips;20per tier; strict correct column; near misses excluded",
+        "tool_access": "Published source-native tools",
+        "budget": "Literal source reasoning effort: medium"
+      },
+      "source_model_id": "GPT-6.2 Sol (medium)",
+      "source_record": [
+        "GPT-6.2 Sol (medium)",
+        "11",
+        "4",
+        "4",
+        "5",
+        "0",
+        "24",
+        "1",
+        "75",
+        "1",
+        "25",
+        "45%",
+        "282",
+        "12s",
+        "$1.45"
+      ]
+    },
+    {
+      "model": {
+        "id": "hearingbench-6aea79f7af2a",
+        "name": "Gemini 4 Hydrogen (low)",
+        "provider": "Google",
+        "reasoning_effort": "low"
+      },
+      "value": 22.0,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "HearingBench source-native CLI/product route",
+        "split": "Same100spectrogram-image clips;20per tier; strict correct column; near misses excluded",
+        "tool_access": "Published source-native tools",
+        "budget": "Literal source reasoning effort: low"
+      },
+      "source_model_id": "Gemini 4 Hydrogen (low)",
+      "source_record": [
+        "Gemini 4 Hydrogen (low)",
+        "12",
+        "2",
+        "5",
+        "3",
+        "0",
+        "22",
+        "1",
+        "77",
+        "7",
+        "23",
+        "69%",
+        "920",
+        "10s",
+        "$2.62"
+      ]
+    },
+    {
+      "model": {
+        "id": "hearingbench-35d0e28b15cb",
+        "name": "Claude Sonnet 5.5 (xhigh)",
+        "provider": "Anthropic",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 20.0,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "HearingBench source-native CLI/product route",
+        "split": "Same100spectrogram-image clips;20per tier; strict correct column; near misses excluded",
+        "tool_access": "Published source-native tools",
+        "budget": "Literal source reasoning effort: xhigh"
+      },
+      "source_model_id": "Claude Sonnet 5.5 (xhigh)",
+      "source_record": [
+        "Claude Sonnet 5.5 (xhigh)",
+        "9",
+        "5",
+        "4",
+        "2",
+        "0",
+        "20",
+        "4",
+        "76",
+        "68",
+        "30",
+        "29%",
+        "1,017",
+        "11s",
+        "$1.90"
+      ]
+    },
+    {
+      "model": {
+        "id": "hearingbench-77153e4dd14b",
+        "name": "GPT-6.2 Astra (low)",
+        "provider": "OpenAI",
+        "reasoning_effort": "low"
+      },
+      "value": 20.0,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "HearingBench source-native CLI/product route",
+        "split": "Same100spectrogram-image clips;20per tier; strict correct column; near misses excluded",
+        "tool_access": "Published source-native tools",
+        "budget": "Literal source reasoning effort: low"
+      },
+      "source_model_id": "GPT-6.2 Astra (low)",
+      "source_record": [
+        "GPT-6.2 Astra (low)",
+        "9",
+        "5",
+        "4",
+        "2",
+        "0",
+        "20",
+        "2",
+        "78",
+        "0",
+        "20",
+        "44%",
+        "48",
+        "11s",
+        "$3.71"
+      ]
+    },
+    {
+      "model": {
+        "id": "hearingbench-f8cbc33eaabd",
+        "name": "GPT-6.1 Terra (high)",
+        "provider": "OpenAI",
+        "reasoning_effort": "high"
+      },
+      "value": 18.0,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "HearingBench source-native CLI/product route",
+        "split": "Same100spectrogram-image clips;20per tier; strict correct column; near misses excluded",
+        "tool_access": "Published source-native tools",
+        "budget": "Literal source reasoning effort: high"
+      },
+      "source_model_id": "GPT-6.1 Terra (high)",
+      "source_record": [
+        "GPT-6.1 Terra (high)",
+        "6",
+        "5",
+        "5",
+        "2",
+        "0",
+        "18",
+        "2",
+        "80",
+        "0",
+        "18",
+        "33%",
+        "169",
+        "7s",
+        "$0.46"
+      ]
+    },
+    {
+      "model": {
+        "id": "hearingbench-06221116dd97",
+        "name": "Grok 4.7 (high)",
+        "provider": "xAI",
+        "reasoning_effort": "high"
+      },
+      "value": 17.0,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "HearingBench source-native CLI/product route",
+        "split": "Same100spectrogram-image clips;20per tier; strict correct column; near misses excluded",
+        "tool_access": "Published source-native tools",
+        "budget": "Literal source reasoning effort: high"
+      },
+      "source_model_id": "Grok 4.7 (high)",
+      "source_record": [
+        "Grok 4.7 (high)",
+        "6",
+        "4",
+        "5",
+        "2",
+        "0",
+        "17",
+        "2",
+        "81",
+        "4",
+        "17",
+        "57%",
+        "17,095",
+        "356s",
+        "$13.50"
+      ]
+    },
+    {
+      "model": {
+        "id": "hearingbench-b9027b1c0690",
+        "name": "GPT-6.2 Sol (low)",
+        "provider": "OpenAI",
+        "reasoning_effort": "low"
+      },
+      "value": 17.0,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "HearingBench source-native CLI/product route",
+        "split": "Same100spectrogram-image clips;20per tier; strict correct column; near misses excluded",
+        "tool_access": "Published source-native tools",
+        "budget": "Literal source reasoning effort: low"
+      },
+      "source_model_id": "GPT-6.2 Sol (low)",
+      "source_record": [
+        "GPT-6.2 Sol (low)",
+        "8",
+        "4",
+        "2",
+        "3",
+        "0",
+        "17",
+        "1",
+        "82",
+        "0",
+        "18",
+        "47%",
+        "87",
+        "8s",
+        "$1.23"
+      ]
+    },
+    {
+      "model": {
+        "id": "hearingbench-e0df81a183d7",
+        "name": "GPT-6.1 Terra (medium)",
+        "provider": "OpenAI",
+        "reasoning_effort": "medium"
+      },
+      "value": 16.0,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "HearingBench source-native CLI/product route",
+        "split": "Same100spectrogram-image clips;20per tier; strict correct column; near misses excluded",
+        "tool_access": "Published source-native tools",
+        "budget": "Literal source reasoning effort: medium"
+      },
+      "source_model_id": "GPT-6.1 Terra (medium)",
+      "source_record": [
+        "GPT-6.1 Terra (medium)",
+        "6",
+        "5",
+        "4",
+        "1",
+        "0",
+        "16",
+        "1",
+        "83",
+        "0",
+        "16",
+        "33%",
+        "135",
+        "7s",
+        "$0.51"
+      ]
+    },
+    {
+      "model": {
+        "id": "hearingbench-05d935d1144b",
+        "name": "Claude Sonnet 5.5 (high)",
+        "provider": "Anthropic",
+        "reasoning_effort": "high"
+      },
+      "value": 15.0,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "HearingBench source-native CLI/product route",
+        "split": "Same100spectrogram-image clips;20per tier; strict correct column; near misses excluded",
+        "tool_access": "Published source-native tools",
+        "budget": "Literal source reasoning effort: high"
+      },
+      "source_model_id": "Claude Sonnet 5.5 (high)",
+      "source_record": [
+        "Claude Sonnet 5.5 (high)",
+        "7",
+        "4",
+        "3",
+        "1",
+        "0",
+        "15",
+        "4",
+        "81",
+        "67",
+        "23",
+        "34%",
+        "725",
+        "9s",
+        "$1.61"
+      ]
+    },
+    {
+      "model": {
+        "id": "hearingbench-5537fab53fc2",
+        "name": "Grok 4.7 (medium)",
+        "provider": "xAI",
+        "reasoning_effort": "medium"
+      },
+      "value": 15.0,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "HearingBench source-native CLI/product route",
+        "split": "Same100spectrogram-image clips;20per tier; strict correct column; near misses excluded",
+        "tool_access": "Published source-native tools",
+        "budget": "Literal source reasoning effort: medium"
+      },
+      "source_model_id": "Grok 4.7 (medium)",
+      "source_record": [
+        "Grok 4.7 (medium)",
+        "6",
+        "2",
+        "3",
+        "4",
+        "0",
+        "15",
+        "2",
+        "83",
+        "0",
+        "15",
+        "56%",
+        "11,163",
+        "226s",
+        "$9.71"
+      ]
+    },
+    {
+      "model": {
+        "id": "hearingbench-ee67e0b9b6ef",
+        "name": "GPT-6.1 Terra (xhigh)",
+        "provider": "OpenAI",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 15.0,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "HearingBench source-native CLI/product route",
+        "split": "Same100spectrogram-image clips;20per tier; strict correct column; near misses excluded",
+        "tool_access": "Published source-native tools",
+        "budget": "Literal source reasoning effort: xhigh"
+      },
+      "source_model_id": "GPT-6.1 Terra (xhigh)",
+      "source_record": [
+        "GPT-6.1 Terra (xhigh)",
+        "6",
+        "4",
+        "3",
+        "2",
+        "0",
+        "15",
+        "1",
+        "84",
+        "0",
+        "15",
+        "35%",
+        "273",
+        "9s",
+        "$0.57"
+      ]
+    },
+    {
+      "model": {
+        "id": "hearingbench-9776cffaf74a",
+        "name": "Gemini 3.8 Flash (low)",
+        "provider": "Google",
+        "reasoning_effort": "low"
+      },
+      "value": 15.0,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "HearingBench source-native CLI/product route",
+        "split": "Same100spectrogram-image clips;20per tier; strict correct column; near misses excluded",
+        "tool_access": "Published source-native tools",
+        "budget": "Literal source reasoning effort: low"
+      },
+      "source_model_id": "Gemini 3.8 Flash (low)",
+      "source_record": [
+        "Gemini 3.8 Flash (low)",
+        "8",
+        "2",
+        "2",
+        "3",
+        "0",
+        "15",
+        "1",
+        "84",
+        "11",
+        "16",
+        "87%",
+        "1,118",
+        "20s",
+        "$2.52"
+      ]
+    },
+    {
+      "model": {
+        "id": "hearingbench-be2d37af6f34",
+        "name": "Grok 4.7 (xhigh)",
+        "provider": "xAI",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 13.0,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "HearingBench source-native CLI/product route",
+        "split": "Same100spectrogram-image clips;20per tier; strict correct column; near misses excluded",
+        "tool_access": "Published source-native tools",
+        "budget": "Literal source reasoning effort: xhigh"
+      },
+      "source_model_id": "Grok 4.7 (xhigh)",
+      "source_record": [
+        "Grok 4.7 (xhigh)",
+        "4",
+        "2",
+        "5",
+        "2",
+        "0",
+        "13",
+        "1",
+        "86",
+        "3",
+        "13",
+        "57%",
+        "21,535",
+        "418s",
+        "$16.95"
+      ]
+    },
+    {
+      "model": {
+        "id": "hearingbench-78d97bff4d76",
+        "name": "Claude Sonnet 5.5 (low)",
+        "provider": "Anthropic",
+        "reasoning_effort": "low"
+      },
+      "value": 11.0,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "HearingBench source-native CLI/product route",
+        "split": "Same100spectrogram-image clips;20per tier; strict correct column; near misses excluded",
+        "tool_access": "Published source-native tools",
+        "budget": "Literal source reasoning effort: low"
+      },
+      "source_model_id": "Claude Sonnet 5.5 (low)",
+      "source_record": [
+        "Claude Sonnet 5.5 (low)",
+        "3",
+        "4",
+        "3",
+        "1",
+        "0",
+        "11",
+        "4",
+        "85",
+        "65",
+        "22",
+        "47%",
+        "331",
+        "6s",
+        "$1.22"
+      ]
+    },
+    {
+      "model": {
+        "id": "hearingbench-92f29844b45a",
+        "name": "Claude Sonnet 5.5 (medium)",
+        "provider": "Anthropic",
+        "reasoning_effort": "medium"
+      },
+      "value": 10.0,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "HearingBench source-native CLI/product route",
+        "split": "Same100spectrogram-image clips;20per tier; strict correct column; near misses excluded",
+        "tool_access": "Published source-native tools",
+        "budget": "Literal source reasoning effort: medium"
+      },
+      "source_model_id": "Claude Sonnet 5.5 (medium)",
+      "source_record": [
+        "Claude Sonnet 5.5 (medium)",
+        "3",
+        "3",
+        "2",
+        "2",
+        "0",
+        "10",
+        "6",
+        "84",
+        "62",
+        "15",
+        "36%",
+        "455",
+        "7s",
+        "$1.34"
+      ]
+    },
+    {
+      "model": {
+        "id": "hearingbench-34c613820220",
+        "name": "Grok 4.7 (low)",
+        "provider": "xAI",
+        "reasoning_effort": "low"
+      },
+      "value": 10.0,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "HearingBench source-native CLI/product route",
+        "split": "Same100spectrogram-image clips;20per tier; strict correct column; near misses excluded",
+        "tool_access": "Published source-native tools",
+        "budget": "Literal source reasoning effort: low"
+      },
+      "source_model_id": "Grok 4.7 (low)",
+      "source_record": [
+        "Grok 4.7 (low)",
+        "3",
+        "3",
+        "3",
+        "1",
+        "0",
+        "10",
+        "3",
+        "87",
+        "1",
+        "11",
+        "56%",
+        "3,225",
+        "79s",
+        "$4.86"
+      ]
+    },
+    {
+      "model": {
+        "id": "hearingbench-fc398de82b2f",
+        "name": "Claude Haiku 5.5 (medium)",
+        "provider": "Anthropic",
+        "reasoning_effort": "medium"
+      },
+      "value": 9.0,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "HearingBench source-native CLI/product route",
+        "split": "Same100spectrogram-image clips;20per tier; strict correct column; near misses excluded",
+        "tool_access": "Published source-native tools",
+        "budget": "Literal source reasoning effort: medium"
+      },
+      "source_model_id": "Claude Haiku 5.5 (medium)",
+      "source_record": [
+        "Claude Haiku 5.5 (medium)",
+        "3",
+        "6",
+        "0",
+        "0",
+        "0",
+        "9",
+        "2",
+        "89",
+        "56",
+        "13",
+        "52%",
+        "892",
+        "7s",
+        "$0.10"
+      ]
+    },
+    {
+      "model": {
+        "id": "hearingbench-4176e478fee4",
+        "name": "GPT-6 Luna (xhigh)",
+        "provider": "OpenAI",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 9.0,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "HearingBench source-native CLI/product route",
+        "split": "Same100spectrogram-image clips;20per tier; strict correct column; near misses excluded",
+        "tool_access": "Published source-native tools",
+        "budget": "Literal source reasoning effort: xhigh"
+      },
+      "source_model_id": "GPT-6 Luna (xhigh)",
+      "source_record": [
+        "GPT-6 Luna (xhigh)",
+        "3",
+        "4",
+        "2",
+        "0",
+        "0",
+        "9",
+        "1",
+        "90",
+        "4",
+        "9",
+        "50%",
+        "1,458",
+        "25s",
+        "$0.13"
+      ]
+    },
+    {
+      "model": {
+        "id": "hearingbench-0c06a146ae8b",
+        "name": "Claude Haiku 5.5 (low)",
+        "provider": "Anthropic",
+        "reasoning_effort": "low"
+      },
+      "value": 7.0,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "HearingBench source-native CLI/product route",
+        "split": "Same100spectrogram-image clips;20per tier; strict correct column; near misses excluded",
+        "tool_access": "Published source-native tools",
+        "budget": "Literal source reasoning effort: low"
+      },
+      "source_model_id": "Claude Haiku 5.5 (low)",
+      "source_record": [
+        "Claude Haiku 5.5 (low)",
+        "4",
+        "3",
+        "0",
+        "0",
+        "0",
+        "7",
+        "2",
+        "91",
+        "55",
+        "12",
+        "49%",
+        "738",
+        "7s",
+        "$0.09"
+      ]
+    },
+    {
+      "model": {
+        "id": "hearingbench-c063ede758b2",
+        "name": "Claude Haiku 5.5 (high)",
+        "provider": "Anthropic",
+        "reasoning_effort": "high"
+      },
+      "value": 7.0,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "HearingBench source-native CLI/product route",
+        "split": "Same100spectrogram-image clips;20per tier; strict correct column; near misses excluded",
+        "tool_access": "Published source-native tools",
+        "budget": "Literal source reasoning effort: high"
+      },
+      "source_model_id": "Claude Haiku 5.5 (high)",
+      "source_record": [
+        "Claude Haiku 5.5 (high)",
+        "3",
+        "3",
+        "0",
+        "1",
+        "0",
+        "7",
+        "2",
+        "91",
+        "55",
+        "15",
+        "53%",
+        "1,316",
+        "9s",
+        "$0.12"
+      ]
+    },
+    {
+      "model": {
+        "id": "hearingbench-59da1c51ea66",
+        "name": "Claude Haiku 5.5 (xhigh)",
+        "provider": "Anthropic",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 7.0,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "HearingBench source-native CLI/product route",
+        "split": "Same100spectrogram-image clips;20per tier; strict correct column; near misses excluded",
+        "tool_access": "Published source-native tools",
+        "budget": "Literal source reasoning effort: xhigh"
+      },
+      "source_model_id": "Claude Haiku 5.5 (xhigh)",
+      "source_record": [
+        "Claude Haiku 5.5 (xhigh)",
+        "3",
+        "3",
+        "1",
+        "0",
+        "0",
+        "7",
+        "1",
+        "92",
+        "59",
+        "16",
+        "53%",
+        "3,020",
+        "17s",
+        "$0.21"
+      ]
+    },
+    {
+      "model": {
+        "id": "hearingbench-fb59cced6e90",
+        "name": "GPT-6 Luna (high)",
+        "provider": "OpenAI",
+        "reasoning_effort": "high"
+      },
+      "value": 7.0,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "HearingBench source-native CLI/product route",
+        "split": "Same100spectrogram-image clips;20per tier; strict correct column; near misses excluded",
+        "tool_access": "Published source-native tools",
+        "budget": "Literal source reasoning effort: high"
+      },
+      "source_model_id": "GPT-6 Luna (high)",
+      "source_record": [
+        "GPT-6 Luna (high)",
+        "1",
+        "5",
+        "1",
+        "0",
+        "0",
+        "7",
+        "1",
+        "92",
+        "2",
+        "7",
+        "46%",
+        "818",
+        "16s",
+        "$0.09"
+      ]
+    },
+    {
+      "model": {
+        "id": "hearingbench-d904c055a894",
+        "name": "GPT-6.1 Terra (low)",
+        "provider": "OpenAI",
+        "reasoning_effort": "low"
+      },
+      "value": 6.0,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "HearingBench source-native CLI/product route",
+        "split": "Same100spectrogram-image clips;20per tier; strict correct column; near misses excluded",
+        "tool_access": "Published source-native tools",
+        "budget": "Literal source reasoning effort: low"
+      },
+      "source_model_id": "GPT-6.1 Terra (low)",
+      "source_record": [
+        "GPT-6.1 Terra (low)",
+        "3",
+        "3",
+        "0",
+        "0",
+        "0",
+        "6",
+        "2",
+        "92",
+        "0",
+        "6",
+        "27%",
+        "20",
+        "5s",
+        "$0.45"
+      ]
+    },
+    {
+      "model": {
+        "id": "hearingbench-42d65d69f7df",
+        "name": "GPT-6 Luna (low)",
+        "provider": "OpenAI",
+        "reasoning_effort": "low"
+      },
+      "value": 3.0,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "HearingBench source-native CLI/product route",
+        "split": "Same100spectrogram-image clips;20per tier; strict correct column; near misses excluded",
+        "tool_access": "Published source-native tools",
+        "budget": "Literal source reasoning effort: low"
+      },
+      "source_model_id": "GPT-6 Luna (low)",
+      "source_record": [
+        "GPT-6 Luna (low)",
+        "0",
+        "3",
+        "0",
+        "0",
+        "0",
+        "3",
+        "3",
+        "94",
+        "3",
+        "3",
+        "40%",
+        "25",
+        "8s",
+        "$0.04"
+      ]
+    },
+    {
+      "model": {
+        "id": "hearingbench-510dd38052f4",
+        "name": "GPT-6 Luna (medium)",
+        "provider": "OpenAI",
+        "reasoning_effort": "medium"
+      },
+      "value": 2.0,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "HearingBench source-native CLI/product route",
+        "split": "Same100spectrogram-image clips;20per tier; strict correct column; near misses excluded",
+        "tool_access": "Published source-native tools",
+        "budget": "Literal source reasoning effort: medium"
+      },
+      "source_model_id": "GPT-6 Luna (medium)",
+      "source_record": [
+        "GPT-6 Luna (medium)",
+        "0",
+        "2",
+        "0",
+        "0",
+        "0",
+        "2",
+        "1",
+        "97",
+        "1",
+        "2",
+        "39%",
+        "29",
+        "5s",
+        "$0.05"
+      ]
+    }
+  ],
+  "source_timestamp_caveat": "Page says run13October2026 but contains later exact releases includingDeepSeek1214; that stale run label is not used as activity/evaluation evidence.",
+  "excluded_ambiguous_source_names": []
+}

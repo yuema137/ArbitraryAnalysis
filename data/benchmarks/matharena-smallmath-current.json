@@ -1,0 +1,378 @@
+{
+  "schema_version": 1,
+  "id": "matharena-smallmath-current",
+  "family_id": "smallmath",
+  "name": "SmallMath",
+  "version": "Current six-level, 600-question board",
+  "category": "Mathematics",
+  "description": "Published observed accuracy on the six SmallMath difficulty levels. This is the measured benchmark table, not MathArena expected performance with missing-result estimates.",
+  "homepage": "https://matharena.ai/competition_tables/overall--smallmath",
+  "status": "collected",
+  "metric": {
+    "name": "Observed accuracy (%)",
+    "unit": "points",
+    "higher_is_better": true,
+    "min": 0,
+    "max": 100
+  },
+  "metric_scope": "whole-benchmark",
+  "release_date": null,
+  "maintenance_status": "not_reviewed",
+  "activity": {
+    "date": null,
+    "evidence_url": null,
+    "kind": "current_official_board_no_dated_activity_found"
+  },
+  "sources": [
+    {
+      "id": "matharena-smallmath-current-primary",
+      "url": "https://matharena.ai/competition_tables/overall--smallmath",
+      "retrieved_at": "2026-12-19T06:03:00.913595+00:00",
+      "license": "unknown",
+      "source_sha256": "bf8084e28cf43874d9393ada709c9aed3ad53c1517334b9e9f30541c23245a0d",
+      "retrieved_bytes": 398597,
+      "attribution": "Source: matharena.ai"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "published-489d2c880acc4ec917012e78",
+        "name": "Gemini 4 Carbon",
+        "provider": "Google",
+        "reasoning_effort": "low"
+      },
+      "value": 99.25,
+      "source_id": "matharena-smallmath-current-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "MathArena SmallMath official evaluation",
+        "split": "Current six-level, 600-question board",
+        "tool_access": "undisclosed",
+        "budget": "600 integer-answer questions across six levels; published attempts only"
+      },
+      "lineage": {
+        "source_model_name": "Gemini 4 Carbon (low)",
+        "source_locator": "Official SmallMath overall table rank 2",
+        "source_url": "https://matharena.ai/competition_tables/overall--smallmath"
+      }
+    },
+    {
+      "model": {
+        "id": "published-e9184399dfe99810139bdec5",
+        "name": "DeepSeek V4.1 Flash 1214",
+        "provider": "DeepSeek",
+        "reasoning_effort": "low"
+      },
+      "value": 98.25,
+      "source_id": "matharena-smallmath-current-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "MathArena SmallMath official evaluation",
+        "split": "Current six-level, 600-question board",
+        "tool_access": "undisclosed",
+        "budget": "600 integer-answer questions across six levels; published attempts only"
+      },
+      "lineage": {
+        "source_model_name": "DeepSeek-V4.1-Flash-1214 (low)",
+        "source_locator": "Official SmallMath overall table rank 3",
+        "source_url": "https://matharena.ai/competition_tables/overall--smallmath"
+      }
+    },
+    {
+      "model": {
+        "id": "published-b6200bd335abb46e72f5861d",
+        "name": "GPT-6.2 Sol",
+        "provider": "OpenAI",
+        "reasoning_effort": "low"
+      },
+      "value": 97.5,
+      "source_id": "matharena-smallmath-current-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "MathArena SmallMath official evaluation",
+        "split": "Current six-level, 600-question board",
+        "tool_access": "undisclosed",
+        "budget": "600 integer-answer questions across six levels; published attempts only"
+      },
+      "lineage": {
+        "source_model_name": "GPT-6.2 Sol (low)",
+        "source_locator": "Official SmallMath overall table rank 4",
+        "source_url": "https://matharena.ai/competition_tables/overall--smallmath"
+      }
+    },
+    {
+      "model": {
+        "id": "published-c49e9bc7973750e729feb1f6",
+        "name": "GPT-6.2 Astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "low"
+      },
+      "value": 96.0,
+      "source_id": "matharena-smallmath-current-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "MathArena SmallMath official evaluation",
+        "split": "Current six-level, 600-question board",
+        "tool_access": "undisclosed",
+        "budget": "600 integer-answer questions across six levels; published attempts only"
+      },
+      "lineage": {
+        "source_model_name": "GPT-6.2 Astra (low)",
+        "source_locator": "Official SmallMath overall table rank 6",
+        "source_url": "https://matharena.ai/competition_tables/overall--smallmath"
+      }
+    },
+    {
+      "model": {
+        "id": "published-08158b110d0860b7f82a228b",
+        "name": "GPT-6.3 Astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "low"
+      },
+      "value": 95.58,
+      "source_id": "matharena-smallmath-current-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "MathArena SmallMath official evaluation",
+        "split": "Current six-level, 600-question board",
+        "tool_access": "undisclosed",
+        "budget": "600 integer-answer questions across six levels; published attempts only"
+      },
+      "lineage": {
+        "source_model_name": "GPT-6.3 Astra (low)",
+        "source_locator": "Official SmallMath overall table rank 7",
+        "source_url": "https://matharena.ai/competition_tables/overall--smallmath"
+      }
+    },
+    {
+      "model": {
+        "id": "published-fb27b0b73aed9291230109df",
+        "name": "Gemini 4 Hydrogen",
+        "provider": "Google",
+        "reasoning_effort": "low"
+      },
+      "value": 94.08,
+      "source_id": "matharena-smallmath-current-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "MathArena SmallMath official evaluation",
+        "split": "Current six-level, 600-question board",
+        "tool_access": "undisclosed",
+        "budget": "600 integer-answer questions across six levels; published attempts only"
+      },
+      "lineage": {
+        "source_model_name": "Gemini 4 Hydrogen (low)",
+        "source_locator": "Official SmallMath overall table rank 8",
+        "source_url": "https://matharena.ai/competition_tables/overall--smallmath"
+      }
+    },
+    {
+      "model": {
+        "id": "published-155c8786ef03cd72218819e5",
+        "name": "Claude Opus 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "low"
+      },
+      "value": 91.58,
+      "source_id": "matharena-smallmath-current-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "MathArena SmallMath official evaluation",
+        "split": "Current six-level, 600-question board",
+        "tool_access": "undisclosed",
+        "budget": "600 integer-answer questions across six levels; published attempts only"
+      },
+      "lineage": {
+        "source_model_name": "Claude-Opus-5.5 (low)",
+        "source_locator": "Official SmallMath overall table rank 10",
+        "source_url": "https://matharena.ai/competition_tables/overall--smallmath"
+      }
+    },
+    {
+      "model": {
+        "id": "published-8c18dc5da71d727270037f26",
+        "name": "Qwen4 35B A3B",
+        "provider": "Qwen",
+        "reasoning_effort": "low"
+      },
+      "value": 84.81,
+      "source_id": "matharena-smallmath-current-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "MathArena SmallMath official evaluation",
+        "split": "Current six-level, 600-question board",
+        "tool_access": "undisclosed",
+        "budget": "600 integer-answer questions across six levels; published attempts only"
+      },
+      "lineage": {
+        "source_model_name": "Qwen4 35B A3B (low)",
+        "source_locator": "Official SmallMath overall table rank 12",
+        "source_url": "https://matharena.ai/competition_tables/overall--smallmath"
+      }
+    },
+    {
+      "model": {
+        "id": "published-0b21ac7afdb1d059fade88db",
+        "name": "GPT-6.1 Terra",
+        "provider": "OpenAI",
+        "reasoning_effort": "medium"
+      },
+      "value": 81.5,
+      "source_id": "matharena-smallmath-current-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "MathArena SmallMath official evaluation",
+        "split": "Current six-level, 600-question board",
+        "tool_access": "undisclosed",
+        "budget": "600 integer-answer questions across six levels; published attempts only"
+      },
+      "lineage": {
+        "source_model_name": "GPT-6.1 Terra (medium)",
+        "source_locator": "Official SmallMath overall table rank 14",
+        "source_url": "https://matharena.ai/competition_tables/overall--smallmath"
+      }
+    },
+    {
+      "model": {
+        "id": "published-0d077a0b13466b3f8881a6aa",
+        "name": "Claude-Sonnet-5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "low"
+      },
+      "value": 80.17,
+      "source_id": "matharena-smallmath-current-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "MathArena SmallMath official evaluation",
+        "split": "Current six-level, 600-question board",
+        "tool_access": "undisclosed",
+        "budget": "600 integer-answer questions across six levels; published attempts only"
+      },
+      "lineage": {
+        "source_model_name": "Claude-Sonnet-5.5 (low)",
+        "source_locator": "Official SmallMath overall table rank 15",
+        "source_url": "https://matharena.ai/competition_tables/overall--smallmath"
+      }
+    },
+    {
+      "model": {
+        "id": "published-297eb3fed7bf83c0af28ebb8",
+        "name": "Kimi K3.1 Pro",
+        "provider": "Moonshot AI",
+        "reasoning_effort": "low"
+      },
+      "value": 79.42,
+      "source_id": "matharena-smallmath-current-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "MathArena SmallMath official evaluation",
+        "split": "Current six-level, 600-question board",
+        "tool_access": "undisclosed",
+        "budget": "600 integer-answer questions across six levels; published attempts only"
+      },
+      "lineage": {
+        "source_model_name": "Kimi K3.1 Pro (low)",
+        "source_locator": "Official SmallMath overall table rank 16",
+        "source_url": "https://matharena.ai/competition_tables/overall--smallmath"
+      }
+    },
+    {
+      "model": {
+        "id": "published-f603f8e06527cddbe47d457f",
+        "name": "GPT-6.1 Terra",
+        "provider": "OpenAI",
+        "reasoning_effort": "low"
+      },
+      "value": 77.33,
+      "source_id": "matharena-smallmath-current-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "MathArena SmallMath official evaluation",
+        "split": "Current six-level, 600-question board",
+        "tool_access": "undisclosed",
+        "budget": "600 integer-answer questions across six levels; published attempts only"
+      },
+      "lineage": {
+        "source_model_name": "GPT-6.1 Terra (low)",
+        "source_locator": "Official SmallMath overall table rank 19",
+        "source_url": "https://matharena.ai/competition_tables/overall--smallmath"
+      }
+    },
+    {
+      "model": {
+        "id": "published-6672dda393337931f2b97c7c",
+        "name": "Claude-Haiku-5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "low"
+      },
+      "value": 72.42,
+      "source_id": "matharena-smallmath-current-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "MathArena SmallMath official evaluation",
+        "split": "Current six-level, 600-question board",
+        "tool_access": "undisclosed",
+        "budget": "600 integer-answer questions across six levels; published attempts only"
+      },
+      "lineage": {
+        "source_model_name": "Claude-Haiku-5.5 (low)",
+        "source_locator": "Official SmallMath overall table rank 21",
+        "source_url": "https://matharena.ai/competition_tables/overall--smallmath"
+      }
+    },
+    {
+      "model": {
+        "id": "published-1979262ff8e8220ddf1cae5f",
+        "name": "GPT-6 Luna",
+        "provider": "OpenAI",
+        "reasoning_effort": "medium"
+      },
+      "value": 61.08,
+      "source_id": "matharena-smallmath-current-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "MathArena SmallMath official evaluation",
+        "split": "Current six-level, 600-question board",
+        "tool_access": "undisclosed",
+        "budget": "600 integer-answer questions across six levels; published attempts only"
+      },
+      "lineage": {
+        "source_model_name": "GPT-6 Luna (medium)",
+        "source_locator": "Official SmallMath overall table rank 25",
+        "source_url": "https://matharena.ai/competition_tables/overall--smallmath"
+      }
+    },
+    {
+      "model": {
+        "id": "published-135ecb37bf7faab8ff08e195",
+        "name": "GPT-6 Luna",
+        "provider": "OpenAI",
+        "reasoning_effort": "low"
+      },
+      "value": 55.75,
+      "source_id": "matharena-smallmath-current-primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "MathArena SmallMath official evaluation",
+        "split": "Current six-level, 600-question board",
+        "tool_access": "undisclosed",
+        "budget": "600 integer-answer questions across six levels; published attempts only"
+      },
+      "lineage": {
+        "source_model_name": "GPT-6 Luna (low)",
+        "source_locator": "Official SmallMath overall table rank 27",
+        "source_url": "https://matharena.ai/competition_tables/overall--smallmath"
+      }
+    }
+  ],
+  "collection_notes": {
+    "no_imputation": true,
+    "settings_policy": "Source-published effort and harness retained; undisclosed is not max. Exact release/checkpoint identity remains mandatory.",
+    "coverage_policy": "Partial coverage is reported explicitly. Source variants and task subsets do not create independent benchmark families.",
+    "details": [
+      "Six exact current defaults are present with published low effort; Fable5.2 and Neon4 are absent.",
+      "Each level contains100 problems. Do not count the six levels as independent families."
+    ]
+  }
+}

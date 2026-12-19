@@ -1,0 +1,511 @@
+{
+  "schema_version": 1,
+  "id": "spectrobench-v1-overall",
+  "family_id": "spectrobench",
+  "name": "SpectroBench v1 overall",
+  "version": "2026-12-19 published-score snapshot",
+  "description": "Official32-slot speech-spectrogram synthesis benchmark. The source frontend averages published per-clip overall values. All36reported models contain32/32slots, including8held-out numeric-only slots. Raw score bounds are unknown; fixed logistic50/25 is a declared utility mapping, not an empirical or model-implied probability. No model calls or audio reconstruction were executed.",
+  "category": "Audio synthesis",
+  "homepage": "https://spectrobench.ssh.codes/",
+  "status": "collected",
+  "activity": {
+    "date": null,
+    "evidence_url": null,
+    "kind": "Individual score publication date undisclosed; collection and model release dates are not activity evidence"
+  },
+  "sources": [
+    {
+      "id": "score-data",
+      "url": "https://spectrobench.ssh.codes/data.json",
+      "retrieved_at": "2026-12-19T06:58:00.487696+00:00",
+      "license": "unknown",
+      "source_sha256": "ee32aea9a6122d0b8eb1fd2ba8c8196184eb6888f4ac58791a8046f1713689ad",
+      "snapshot_kind": "All model identities and complete numeric clip metrics; prompt text, transcriptions and media URLs omitted. Original export SHA256 retained in snapshot.",
+      "retrieved_bytes": 715566,
+      "attribution": "Source: spectrobench.ssh.codes"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "spectrobench-e1b48f117b39",
+        "name": "Claude Fable 5.2",
+        "provider": "Anthropic",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 69.153125,
+      "source_id": "score-data",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "SpectroBench zero-cheat spectrogram-painting protocol with fixedblindGriffinLim inverter",
+        "split": "All32fixedslots:24public+8held-out; same benchmark version",
+        "tool_access": "Standalone Python numeric painting; source bans audio/TTS/pretrainedaudio and FFT/STFT libraries",
+        "budget": "Source does not disclose per-model reasoning effort or output budget"
+      },
+      "source_model_id": "claude-fable-5-2",
+      "reported_clip_count": 32,
+      "missing_clip_count": 0,
+      "source_aggregation": "Arithmetic mean of32published clip.overall values",
+      "source_generated_at_stale": "2026-12-05"
+    },
+    {
+      "model": {
+        "id": "spectrobench-005912bee6ee",
+        "name": "Claude Opus 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 61.7125,
+      "source_id": "score-data",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "SpectroBench zero-cheat spectrogram-painting protocol with fixedblindGriffinLim inverter",
+        "split": "All32fixedslots:24public+8held-out; same benchmark version",
+        "tool_access": "Standalone Python numeric painting; source bans audio/TTS/pretrainedaudio and FFT/STFT libraries",
+        "budget": "Source does not disclose per-model reasoning effort or output budget"
+      },
+      "source_model_id": "claude-opus-5-5",
+      "reported_clip_count": 32,
+      "missing_clip_count": 0,
+      "source_aggregation": "Arithmetic mean of32published clip.overall values",
+      "source_generated_at_stale": "2026-12-05"
+    },
+    {
+      "model": {
+        "id": "spectrobench-b5f21e2ae81a",
+        "name": "Gemini 4 Hydrogen",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 63.515625000000014,
+      "source_id": "score-data",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "SpectroBench zero-cheat spectrogram-painting protocol with fixedblindGriffinLim inverter",
+        "split": "All32fixedslots:24public+8held-out; same benchmark version",
+        "tool_access": "Standalone Python numeric painting; source bans audio/TTS/pretrainedaudio and FFT/STFT libraries",
+        "budget": "Source does not disclose per-model reasoning effort or output budget"
+      },
+      "source_model_id": "gemini-4-hydrogen",
+      "reported_clip_count": 32,
+      "missing_clip_count": 0,
+      "source_aggregation": "Arithmetic mean of32published clip.overall values",
+      "source_generated_at_stale": "2026-12-05"
+    },
+    {
+      "model": {
+        "id": "spectrobench-4e194029696a",
+        "name": "Gemini 4 Neon",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 64.95,
+      "source_id": "score-data",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "SpectroBench zero-cheat spectrogram-painting protocol with fixedblindGriffinLim inverter",
+        "split": "All32fixedslots:24public+8held-out; same benchmark version",
+        "tool_access": "Standalone Python numeric painting; source bans audio/TTS/pretrainedaudio and FFT/STFT libraries",
+        "budget": "Source does not disclose per-model reasoning effort or output budget"
+      },
+      "source_model_id": "gemini-4-neon",
+      "reported_clip_count": 32,
+      "missing_clip_count": 0,
+      "source_aggregation": "Arithmetic mean of32published clip.overall values",
+      "source_generated_at_stale": "2026-12-05"
+    },
+    {
+      "model": {
+        "id": "spectrobench-901b67697666",
+        "name": "GPT-6.1 Terra",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 41.675,
+      "source_id": "score-data",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "SpectroBench zero-cheat spectrogram-painting protocol with fixedblindGriffinLim inverter",
+        "split": "All32fixedslots:24public+8held-out; same benchmark version",
+        "tool_access": "Standalone Python numeric painting; source bans audio/TTS/pretrainedaudio and FFT/STFT libraries",
+        "budget": "Source does not disclose per-model reasoning effort or output budget"
+      },
+      "source_model_id": "gpt-6.1-terra",
+      "reported_clip_count": 32,
+      "missing_clip_count": 0,
+      "source_aggregation": "Arithmetic mean of32published clip.overall values",
+      "source_generated_at_stale": "2026-12-05"
+    },
+    {
+      "model": {
+        "id": "spectrobench-f12816529a07",
+        "name": "GPT-6.2 Astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 60.89374999999999,
+      "source_id": "score-data",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "SpectroBench zero-cheat spectrogram-painting protocol with fixedblindGriffinLim inverter",
+        "split": "All32fixedslots:24public+8held-out; same benchmark version",
+        "tool_access": "Standalone Python numeric painting; source bans audio/TTS/pretrainedaudio and FFT/STFT libraries",
+        "budget": "Source does not disclose per-model reasoning effort or output budget"
+      },
+      "source_model_id": "gpt-6.2-astra",
+      "reported_clip_count": 32,
+      "missing_clip_count": 0,
+      "source_aggregation": "Arithmetic mean of32published clip.overall values",
+      "source_generated_at_stale": "2026-12-05"
+    },
+    {
+      "model": {
+        "id": "spectrobench-495a09eb2ce4",
+        "name": "GPT-6.2 Sol",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 54.94687500000001,
+      "source_id": "score-data",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "SpectroBench zero-cheat spectrogram-painting protocol with fixedblindGriffinLim inverter",
+        "split": "All32fixedslots:24public+8held-out; same benchmark version",
+        "tool_access": "Standalone Python numeric painting; source bans audio/TTS/pretrainedaudio and FFT/STFT libraries",
+        "budget": "Source does not disclose per-model reasoning effort or output budget"
+      },
+      "source_model_id": "gpt-6.2-sol",
+      "reported_clip_count": 32,
+      "missing_clip_count": 0,
+      "source_aggregation": "Arithmetic mean of32published clip.overall values",
+      "source_generated_at_stale": "2026-12-05"
+    },
+    {
+      "model": {
+        "id": "spectrobench-459415a966d8",
+        "name": "Grok 4.7",
+        "provider": "xAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 46.928124999999994,
+      "source_id": "score-data",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "SpectroBench zero-cheat spectrogram-painting protocol with fixedblindGriffinLim inverter",
+        "split": "All32fixedslots:24public+8held-out; same benchmark version",
+        "tool_access": "Standalone Python numeric painting; source bans audio/TTS/pretrainedaudio and FFT/STFT libraries",
+        "budget": "Source does not disclose per-model reasoning effort or output budget"
+      },
+      "source_model_id": "grok-4.7",
+      "reported_clip_count": 32,
+      "missing_clip_count": 0,
+      "source_aggregation": "Arithmetic mean of32published clip.overall values",
+      "source_generated_at_stale": "2026-12-05"
+    },
+    {
+      "model": {
+        "id": "spectrobench-06dfe89ec35c",
+        "name": "Gemini 4 Carbon",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 67.82500000000003,
+      "source_id": "score-data",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "SpectroBench zero-cheat spectrogram-painting protocol with fixedblindGriffinLim inverter",
+        "split": "All32fixedslots:24public+8held-out; same benchmark version",
+        "tool_access": "Standalone Python numeric painting; source bans audio/TTS/pretrainedaudio and FFT/STFT libraries",
+        "budget": "Source does not disclose per-model reasoning effort or output budget"
+      },
+      "source_model_id": "gemini-4-carbon",
+      "reported_clip_count": 32,
+      "missing_clip_count": 0,
+      "source_aggregation": "Arithmetic mean of32published clip.overall values",
+      "source_generated_at_stale": "2026-12-05"
+    },
+    {
+      "model": {
+        "id": "spectrobench-f0bb7edc86af",
+        "name": "Kimi K3.1 Pro",
+        "provider": "Moonshot",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 39.915625000000006,
+      "source_id": "score-data",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "SpectroBench zero-cheat spectrogram-painting protocol with fixedblindGriffinLim inverter",
+        "split": "All32fixedslots:24public+8held-out; same benchmark version",
+        "tool_access": "Standalone Python numeric painting; source bans audio/TTS/pretrainedaudio and FFT/STFT libraries",
+        "budget": "Source does not disclose per-model reasoning effort or output budget"
+      },
+      "source_model_id": "kimi-k3.1-pro",
+      "reported_clip_count": 32,
+      "missing_clip_count": 0,
+      "source_aggregation": "Arithmetic mean of32published clip.overall values",
+      "source_generated_at_stale": "2026-12-05"
+    },
+    {
+      "model": {
+        "id": "spectrobench-9a7e60cd1c7b",
+        "name": "GPT-6 Luna",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 28.6375,
+      "source_id": "score-data",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "SpectroBench zero-cheat spectrogram-painting protocol with fixedblindGriffinLim inverter",
+        "split": "All32fixedslots:24public+8held-out; same benchmark version",
+        "tool_access": "Standalone Python numeric painting; source bans audio/TTS/pretrainedaudio and FFT/STFT libraries",
+        "budget": "Source does not disclose per-model reasoning effort or output budget"
+      },
+      "source_model_id": "gpt-6-luna",
+      "reported_clip_count": 32,
+      "missing_clip_count": 0,
+      "source_aggregation": "Arithmetic mean of32published clip.overall values",
+      "source_generated_at_stale": "2026-12-05"
+    },
+    {
+      "model": {
+        "id": "spectrobench-26f6cf65acbd",
+        "name": "Claude Haiku 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 34.278125,
+      "source_id": "score-data",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "SpectroBench zero-cheat spectrogram-painting protocol with fixedblindGriffinLim inverter",
+        "split": "All32fixedslots:24public+8held-out; same benchmark version",
+        "tool_access": "Standalone Python numeric painting; source bans audio/TTS/pretrainedaudio and FFT/STFT libraries",
+        "budget": "Source does not disclose per-model reasoning effort or output budget"
+      },
+      "source_model_id": "claude-haiku-5-5",
+      "reported_clip_count": 32,
+      "missing_clip_count": 0,
+      "source_aggregation": "Arithmetic mean of32published clip.overall values",
+      "source_generated_at_stale": "2026-12-05"
+    },
+    {
+      "model": {
+        "id": "spectrobench-0975dc3a8128",
+        "name": "Qwen4 Max",
+        "provider": "Alibaba",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 43.928124999999994,
+      "source_id": "score-data",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "SpectroBench zero-cheat spectrogram-painting protocol with fixedblindGriffinLim inverter",
+        "split": "All32fixedslots:24public+8held-out; same benchmark version",
+        "tool_access": "Standalone Python numeric painting; source bans audio/TTS/pretrainedaudio and FFT/STFT libraries",
+        "budget": "Source does not disclose per-model reasoning effort or output budget"
+      },
+      "source_model_id": "qwen4-max",
+      "reported_clip_count": 32,
+      "missing_clip_count": 0,
+      "source_aggregation": "Arithmetic mean of32published clip.overall values",
+      "source_generated_at_stale": "2026-12-05"
+    },
+    {
+      "model": {
+        "id": "spectrobench-c13e66682022",
+        "name": "Claude Sonnet 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 57.30625,
+      "source_id": "score-data",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "SpectroBench zero-cheat spectrogram-painting protocol with fixedblindGriffinLim inverter",
+        "split": "All32fixedslots:24public+8held-out; same benchmark version",
+        "tool_access": "Standalone Python numeric painting; source bans audio/TTS/pretrainedaudio and FFT/STFT libraries",
+        "budget": "Source does not disclose per-model reasoning effort or output budget"
+      },
+      "source_model_id": "claude-sonnet-5-5",
+      "reported_clip_count": 32,
+      "missing_clip_count": 0,
+      "source_aggregation": "Arithmetic mean of32published clip.overall values",
+      "source_generated_at_stale": "2026-12-05"
+    },
+    {
+      "model": {
+        "id": "spectrobench-fedcf0678c6c",
+        "name": "Gemini 4 Argon",
+        "provider": "Google",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 56.42500000000001,
+      "source_id": "score-data",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "SpectroBench zero-cheat spectrogram-painting protocol with fixedblindGriffinLim inverter",
+        "split": "All32fixedslots:24public+8held-out; same benchmark version",
+        "tool_access": "Standalone Python numeric painting; source bans audio/TTS/pretrainedaudio and FFT/STFT libraries",
+        "budget": "Source does not disclose per-model reasoning effort or output budget"
+      },
+      "source_model_id": "gemini-4-argon",
+      "reported_clip_count": 32,
+      "missing_clip_count": 0,
+      "source_aggregation": "Arithmetic mean of32published clip.overall values",
+      "source_generated_at_stale": "2026-12-05"
+    },
+    {
+      "model": {
+        "id": "spectrobench-ff98e28b4484",
+        "name": "GLM-5.4",
+        "provider": "Z.ai",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 43.875,
+      "source_id": "score-data",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "SpectroBench zero-cheat spectrogram-painting protocol with fixedblindGriffinLim inverter",
+        "split": "All32fixedslots:24public+8held-out; same benchmark version",
+        "tool_access": "Standalone Python numeric painting; source bans audio/TTS/pretrainedaudio and FFT/STFT libraries",
+        "budget": "Source does not disclose per-model reasoning effort or output budget"
+      },
+      "source_model_id": "glm-5.4",
+      "reported_clip_count": 32,
+      "missing_clip_count": 0,
+      "source_aggregation": "Arithmetic mean of32published clip.overall values",
+      "source_generated_at_stale": "2026-12-05"
+    },
+    {
+      "model": {
+        "id": "spectrobench-99b084e26abd",
+        "name": "MiniMax M4",
+        "provider": "MiniMax",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 50.184375,
+      "source_id": "score-data",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "SpectroBench zero-cheat spectrogram-painting protocol with fixedblindGriffinLim inverter",
+        "split": "All32fixedslots:24public+8held-out; same benchmark version",
+        "tool_access": "Standalone Python numeric painting; source bans audio/TTS/pretrainedaudio and FFT/STFT libraries",
+        "budget": "Source does not disclose per-model reasoning effort or output budget"
+      },
+      "source_model_id": "minimax-m4",
+      "reported_clip_count": 32,
+      "missing_clip_count": 0,
+      "source_aggregation": "Arithmetic mean of32published clip.overall values",
+      "source_generated_at_stale": "2026-12-05"
+    },
+    {
+      "model": {
+        "id": "spectrobench-00fe3633a3b5",
+        "name": "GPT-6.3 Astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 56.29999999999999,
+      "source_id": "score-data",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "SpectroBench zero-cheat spectrogram-painting protocol with fixedblindGriffinLim inverter",
+        "split": "All32fixedslots:24public+8held-out; same benchmark version",
+        "tool_access": "Standalone Python numeric painting; source bans audio/TTS/pretrainedaudio and FFT/STFT libraries",
+        "budget": "Source does not disclose per-model reasoning effort or output budget"
+      },
+      "source_model_id": "gpt-6.3-astra",
+      "reported_clip_count": 32,
+      "missing_clip_count": 0,
+      "source_aggregation": "Arithmetic mean of32published clip.overall values",
+      "source_generated_at_stale": "2026-12-05"
+    },
+    {
+      "model": {
+        "id": "spectrobench-34511351b032",
+        "name": "DeepSeek V4.1 Flash 1214",
+        "provider": "DeepSeek",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 49.534375,
+      "source_id": "score-data",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "SpectroBench zero-cheat spectrogram-painting protocol with fixedblindGriffinLim inverter",
+        "split": "All32fixedslots:24public+8held-out; same benchmark version",
+        "tool_access": "Standalone Python numeric painting; source bans audio/TTS/pretrainedaudio and FFT/STFT libraries",
+        "budget": "Source does not disclose per-model reasoning effort or output budget"
+      },
+      "source_model_id": "deepseek-v4.1-flash-1214",
+      "reported_clip_count": 32,
+      "missing_clip_count": 0,
+      "source_aggregation": "Arithmetic mean of32published clip.overall values",
+      "source_generated_at_stale": "2026-12-05"
+    },
+    {
+      "model": {
+        "id": "spectrobench-1382198253aa",
+        "name": "Mistral Large 4",
+        "provider": "Mistral",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 33.043749999999996,
+      "source_id": "score-data",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "SpectroBench zero-cheat spectrogram-painting protocol with fixedblindGriffinLim inverter",
+        "split": "All32fixedslots:24public+8held-out; same benchmark version",
+        "tool_access": "Standalone Python numeric painting; source bans audio/TTS/pretrainedaudio and FFT/STFT libraries",
+        "budget": "Source does not disclose per-model reasoning effort or output budget"
+      },
+      "source_model_id": "mistral-large-4",
+      "reported_clip_count": 32,
+      "missing_clip_count": 0,
+      "source_aggregation": "Arithmetic mean of32published clip.overall values",
+      "source_generated_at_stale": "2026-12-05"
+    },
+    {
+      "model": {
+        "id": "spectrobench-b516e40a8f3d",
+        "name": "Mistral 5 Flash",
+        "provider": "Mistral",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 39.334374999999994,
+      "source_id": "score-data",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "SpectroBench zero-cheat spectrogram-painting protocol with fixedblindGriffinLim inverter",
+        "split": "All32fixedslots:24public+8held-out; same benchmark version",
+        "tool_access": "Standalone Python numeric painting; source bans audio/TTS/pretrainedaudio and FFT/STFT libraries",
+        "budget": "Source does not disclose per-model reasoning effort or output budget"
+      },
+      "source_model_id": "mistral-5-flash",
+      "reported_clip_count": 32,
+      "missing_clip_count": 0,
+      "source_aggregation": "Arithmetic mean of32published clip.overall values",
+      "source_generated_at_stale": "2026-12-05"
+    }
+  ],
+  "metric": {
+    "name": "Mean source overall score across32clips",
+    "unit": "points",
+    "higher_is_better": true,
+    "min": null,
+    "max": null,
+    "normalization": {
+      "kind": "fixed_logistic",
+      "center": 50,
+      "scale": 25
+    }
+  },
+  "source_timestamp_caveat": "generated_at=2026-12-05 is stale and predates included exactAstra6.3 andDeepSeek1214 records. It is retained as a stale label, not used as publication/activity evidence.",
+  "normalization_evidence": {
+    "kind": "declared utility, not probability",
+    "calibration": "Source displays real-human ceiling100; midpoint50 and quarter-human-reference scale25 are fixed application constants approved before optimization, not parameters fitted to observed model ranges. No finite raw bounds are asserted.",
+    "aggregation": "Source app summarizeModels uses mean(Object.values(model.clips).map(clip=>clip.overall)) for all-round view.",
+    "score_contract": "BlindGriffinLim128iterations at16kHz;32common slots,24public+8private; no pretrainedaudio/TTS/DSPfilterlibraries."
+  }
+}

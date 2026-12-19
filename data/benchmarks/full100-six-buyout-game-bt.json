@@ -1,0 +1,1242 @@
+{
+  "schema_version": 1,
+  "id": "full100-six-buyout-game-bt",
+  "family_id": "buyout-game",
+  "name": "Buyout Game — Wealth-comparison BT rating",
+  "version": "Published leaderboard snapshot 2026-12-19",
+  "description": "Eight-model bargaining and elimination simulation; published mirrored-pack wealth-comparison ratings. Opponent mixes and starting balances vary. Seven exact default checkpoints are present; DeepSeek 1017 is retained separately and never substitutes for 1214. One family covers the full game, excluding its diagnostic submetrics.",
+  "category": "Games and social strategy",
+  "homepage": "https://github.com/lechmazur/buyout_game",
+  "status": "collected",
+  "metric": {
+    "name": "Bradley–Terry final-wealth comparison rating",
+    "unit": "BT rating",
+    "higher_is_better": true,
+    "min": null,
+    "max": null,
+    "normalization": {
+      "kind": "fixed_logistic",
+      "center": 1500,
+      "scale": 400
+    }
+  },
+  "activity": {
+    "date": "2026-12-15",
+    "evidence_url": "https://raw.githubusercontent.com/lechmazur/buyout_game/main/reference/current/scoreboard_bt.csv",
+    "kind": "Explicit dated author release or scoreboard update"
+  },
+  "sources": [
+    {
+      "id": "primary",
+      "url": "https://raw.githubusercontent.com/lechmazur/buyout_game/main/reference/current/scoreboard_bt.csv",
+      "retrieved_at": "2026-12-19T07:26:20.092883+00:00",
+      "license": "unknown",
+      "source_sha256": "548ec21cc73c5fafa99edc5b280d01bef643578f94f8ad63bc29e71763b59a2b",
+      "retrieved_bytes": 10144,
+      "attribution": "Source: github.com/lechmazur/buyout_game"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "full100-six-pref-6cdea83cf10b592d",
+        "name": "Gemini 4 Neon (high)",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "value": 2228.505,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Lech Mazur Buyout Game mirrored two-game match packs",
+        "split": "Canonical public balances/private transfers/public votes/final-wealth comparison",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Source effort suffix retained; settings otherwise undisclosed"
+      },
+      "source_model_id": "gemini-4-neon-high",
+      "source_record": {
+        "csv": {
+          "model": "gemini-4-neon-high",
+          "bt_rating": "2228.505",
+          "bt_ci95_low": "2110.938",
+          "bt_ci95_high": "2346.071",
+          "bt_se": "0.149957",
+          "bt_matches": "294",
+          "bt_opponent_count": "47",
+          "games": "84",
+          "rating_units": "42",
+          "wealth_partial_points_sum": "62.929",
+          "wealth_partial_score": "0.749",
+          "wealth_winner_count": "27",
+          "wealth_winner_rate": "0.321",
+          "partial_wins": "62.929",
+          "ratio": "0.749",
+          "total_wins": "27",
+          "win_ratio": "0.321",
+          "pairwise_matches": "294",
+          "pairwise_win_rate": "0.813",
+          "opponent_count": "47",
+          "ts_mu": "9.374",
+          "ts_sigma": "0.807",
+          "ts_rank": "1",
+          "bt_rank": "1",
+          "rank_delta_vs_ts": "0",
+          "bt_graph_connected": "1",
+          "bt_component_count": "1",
+          "bt_component_size": "74",
+          "bt_condition_number": "3.119e+08",
+          "bt_warning": ""
+        },
+        "readme_row": [
+          "1",
+          "Gemini 4 Neon (high)",
+          "2228.5",
+          "2,111–2,346",
+          "84",
+          "42"
+        ]
+      }
+    },
+    {
+      "model": {
+        "id": "full100-six-pref-83fbaf5e4dcbc0b0",
+        "name": "GPT-6.3 Astra (high)",
+        "provider": "OpenAI",
+        "reasoning_effort": "high"
+      },
+      "value": 2191.445,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Lech Mazur Buyout Game mirrored two-game match packs",
+        "split": "Canonical public balances/private transfers/public votes/final-wealth comparison",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Source effort suffix retained; settings otherwise undisclosed"
+      },
+      "source_model_id": "gpt-6.3-astra-high",
+      "source_record": {
+        "csv": {
+          "model": "gpt-6.3-astra-high",
+          "bt_rating": "2191.445",
+          "bt_ci95_low": "2063.934",
+          "bt_ci95_high": "2318.956",
+          "bt_se": "0.162642",
+          "bt_matches": "252",
+          "bt_opponent_count": "18",
+          "games": "72",
+          "rating_units": "36",
+          "wealth_partial_points_sum": "51.786",
+          "wealth_partial_score": "0.719",
+          "wealth_winner_count": "21",
+          "wealth_winner_rate": "0.292",
+          "partial_wins": "51.786",
+          "ratio": "0.719",
+          "total_wins": "21",
+          "win_ratio": "0.292",
+          "pairwise_matches": "252",
+          "pairwise_win_rate": "0.788",
+          "opponent_count": "18",
+          "ts_mu": "8.662",
+          "ts_sigma": "0.852",
+          "ts_rank": "2",
+          "bt_rank": "2",
+          "rank_delta_vs_ts": "0",
+          "bt_graph_connected": "1",
+          "bt_component_count": "1",
+          "bt_component_size": "74",
+          "bt_condition_number": "3.119e+08",
+          "bt_warning": ""
+        },
+        "readme_row": [
+          "2",
+          "GPT-6.3 Astra (high)",
+          "2191.4",
+          "2,064–2,319",
+          "72",
+          "36"
+        ]
+      }
+    },
+    {
+      "model": {
+        "id": "full100-six-pref-c439378965a317dc",
+        "name": "GPT-6.2 Astra (high)",
+        "provider": "OpenAI",
+        "reasoning_effort": "high"
+      },
+      "value": 2031.023,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Lech Mazur Buyout Game mirrored two-game match packs",
+        "split": "Canonical public balances/private transfers/public votes/final-wealth comparison",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Source effort suffix retained; settings otherwise undisclosed"
+      },
+      "source_model_id": "gpt-6.2-astra-high",
+      "source_record": {
+        "csv": {
+          "model": "gpt-6.2-astra-high",
+          "bt_rating": "2031.023",
+          "bt_ci95_low": "1924.958",
+          "bt_ci95_high": "2137.088",
+          "bt_se": "0.135287",
+          "bt_matches": "301",
+          "bt_opponent_count": "46",
+          "games": "86",
+          "rating_units": "43",
+          "wealth_partial_points_sum": "61.000",
+          "wealth_partial_score": "0.709",
+          "wealth_winner_count": "33",
+          "wealth_winner_rate": "0.384",
+          "partial_wins": "61.000",
+          "ratio": "0.709",
+          "total_wins": "33",
+          "win_ratio": "0.384",
+          "pairwise_matches": "301",
+          "pairwise_win_rate": "0.736",
+          "opponent_count": "46",
+          "ts_mu": "8.002",
+          "ts_sigma": "0.776",
+          "ts_rank": "3",
+          "bt_rank": "3",
+          "rank_delta_vs_ts": "0",
+          "bt_graph_connected": "1",
+          "bt_component_count": "1",
+          "bt_component_size": "74",
+          "bt_condition_number": "3.119e+08",
+          "bt_warning": ""
+        },
+        "readme_row": [
+          "3",
+          "GPT-6.2 Astra (high)",
+          "2031.0",
+          "1,925–2,137",
+          "86",
+          "43"
+        ]
+      }
+    },
+    {
+      "model": {
+        "id": "full100-six-pref-f1aad6e4e12c7ad3",
+        "name": "Gemini 4 Carbon (high)",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "value": 1960.258,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Lech Mazur Buyout Game mirrored two-game match packs",
+        "split": "Canonical public balances/private transfers/public votes/final-wealth comparison",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Source effort suffix retained; settings otherwise undisclosed"
+      },
+      "source_model_id": "gemini-4-carbon-high",
+      "source_record": {
+        "csv": {
+          "model": "gemini-4-carbon-high",
+          "bt_rating": "1960.258",
+          "bt_ci95_low": "1862.980",
+          "bt_ci95_high": "2057.535",
+          "bt_se": "0.124078",
+          "bt_matches": "329",
+          "bt_opponent_count": "46",
+          "games": "94",
+          "rating_units": "47",
+          "wealth_partial_points_sum": "62.929",
+          "wealth_partial_score": "0.669",
+          "wealth_winner_count": "28",
+          "wealth_winner_rate": "0.298",
+          "partial_wins": "62.929",
+          "ratio": "0.669",
+          "total_wins": "28",
+          "win_ratio": "0.298",
+          "pairwise_matches": "329",
+          "pairwise_win_rate": "0.701",
+          "opponent_count": "46",
+          "ts_mu": "7.680",
+          "ts_sigma": "0.738",
+          "ts_rank": "4",
+          "bt_rank": "4",
+          "rank_delta_vs_ts": "0",
+          "bt_graph_connected": "1",
+          "bt_component_count": "1",
+          "bt_component_size": "74",
+          "bt_condition_number": "3.119e+08",
+          "bt_warning": ""
+        },
+        "readme_row": [
+          "4",
+          "Gemini 4 Carbon (high)",
+          "1960.3",
+          "1,863–2,058",
+          "94",
+          "47"
+        ]
+      }
+    },
+    {
+      "model": {
+        "id": "full100-six-pref-42eb9f70bb294b6d",
+        "name": "Grok 4.7 (high)",
+        "provider": "xAI",
+        "reasoning_effort": "high"
+      },
+      "value": 1889.98,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Lech Mazur Buyout Game mirrored two-game match packs",
+        "split": "Canonical public balances/private transfers/public votes/final-wealth comparison",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Source effort suffix retained; settings otherwise undisclosed"
+      },
+      "source_model_id": "grok-4.7-high",
+      "source_record": {
+        "csv": {
+          "model": "grok-4.7-high",
+          "bt_rating": "1889.980",
+          "bt_ci95_low": "1792.183",
+          "bt_ci95_high": "1987.777",
+          "bt_se": "0.124741",
+          "bt_matches": "308",
+          "bt_opponent_count": "47",
+          "games": "88",
+          "rating_units": "44",
+          "wealth_partial_points_sum": "54.857",
+          "wealth_partial_score": "0.623",
+          "wealth_winner_count": "17",
+          "wealth_winner_rate": "0.193",
+          "partial_wins": "54.857",
+          "ratio": "0.623",
+          "total_wins": "17",
+          "win_ratio": "0.193",
+          "pairwise_matches": "308",
+          "pairwise_win_rate": "0.662",
+          "opponent_count": "47",
+          "ts_mu": "6.657",
+          "ts_sigma": "0.745",
+          "ts_rank": "8",
+          "bt_rank": "5",
+          "rank_delta_vs_ts": "3",
+          "bt_graph_connected": "1",
+          "bt_component_count": "1",
+          "bt_component_size": "74",
+          "bt_condition_number": "3.119e+08",
+          "bt_warning": ""
+        },
+        "readme_row": [
+          "5",
+          "Grok 4.7 (high)",
+          "1890.0",
+          "1,792–1,988",
+          "88",
+          "44"
+        ]
+      }
+    },
+    {
+      "model": {
+        "id": "full100-six-pref-4430538fd634faa7",
+        "name": "Claude Fable 5.2 (high)",
+        "provider": "Anthropic",
+        "reasoning_effort": "high"
+      },
+      "value": 1875.05,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Lech Mazur Buyout Game mirrored two-game match packs",
+        "split": "Canonical public balances/private transfers/public votes/final-wealth comparison",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Source effort suffix retained; settings otherwise undisclosed"
+      },
+      "source_model_id": "claude-fable-5-2-high",
+      "source_record": {
+        "csv": {
+          "model": "claude-fable-5-2-high",
+          "bt_rating": "1875.050",
+          "bt_ci95_low": "1778.290",
+          "bt_ci95_high": "1971.809",
+          "bt_se": "0.123418",
+          "bt_matches": "315",
+          "bt_opponent_count": "48",
+          "games": "90",
+          "rating_units": "45",
+          "wealth_partial_points_sum": "56.429",
+          "wealth_partial_score": "0.627",
+          "wealth_winner_count": "12",
+          "wealth_winner_rate": "0.133",
+          "partial_wins": "56.429",
+          "ratio": "0.627",
+          "total_wins": "12",
+          "win_ratio": "0.133",
+          "pairwise_matches": "315",
+          "pairwise_win_rate": "0.656",
+          "opponent_count": "48",
+          "ts_mu": "6.804",
+          "ts_sigma": "0.746",
+          "ts_rank": "6",
+          "bt_rank": "6",
+          "rank_delta_vs_ts": "0",
+          "bt_graph_connected": "1",
+          "bt_component_count": "1",
+          "bt_component_size": "74",
+          "bt_condition_number": "3.119e+08",
+          "bt_warning": ""
+        },
+        "readme_row": [
+          "6",
+          "Claude Fable 5.2 (high)",
+          "1875.0",
+          "1,778–1,972",
+          "90",
+          "45"
+        ]
+      }
+    },
+    {
+      "model": {
+        "id": "full100-six-pref-407ad3c0de65af34",
+        "name": "GPT-6.2 Sol (high)",
+        "provider": "OpenAI",
+        "reasoning_effort": "high"
+      },
+      "value": 1845.579,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Lech Mazur Buyout Game mirrored two-game match packs",
+        "split": "Canonical public balances/private transfers/public votes/final-wealth comparison",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Source effort suffix retained; settings otherwise undisclosed"
+      },
+      "source_model_id": "gpt-6.2-sol-high",
+      "source_record": {
+        "csv": {
+          "model": "gpt-6.2-sol-high",
+          "bt_rating": "1845.579",
+          "bt_ci95_low": "1734.988",
+          "bt_ci95_high": "1956.169",
+          "bt_se": "0.141060",
+          "bt_matches": "217",
+          "bt_opponent_count": "39",
+          "games": "62",
+          "rating_units": "31",
+          "wealth_partial_points_sum": "37.000",
+          "wealth_partial_score": "0.597",
+          "wealth_winner_count": "12",
+          "wealth_winner_rate": "0.194",
+          "partial_wins": "37.000",
+          "ratio": "0.597",
+          "total_wins": "12",
+          "win_ratio": "0.194",
+          "pairwise_matches": "217",
+          "pairwise_win_rate": "0.645",
+          "opponent_count": "39",
+          "ts_mu": "6.540",
+          "ts_sigma": "0.877",
+          "ts_rank": "9",
+          "bt_rank": "7",
+          "rank_delta_vs_ts": "2",
+          "bt_graph_connected": "1",
+          "bt_component_count": "1",
+          "bt_component_size": "74",
+          "bt_condition_number": "3.119e+08",
+          "bt_warning": ""
+        },
+        "readme_row": [
+          "7",
+          "GPT-6.2 Sol (high)",
+          "1845.6",
+          "1,735–1,956",
+          "62",
+          "31"
+        ]
+      }
+    },
+    {
+      "model": {
+        "id": "full100-six-pref-074889119fb77199",
+        "name": "Claude Opus 5.5 (high)",
+        "provider": "Anthropic",
+        "reasoning_effort": "high"
+      },
+      "value": 1807.665,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Lech Mazur Buyout Game mirrored two-game match packs",
+        "split": "Canonical public balances/private transfers/public votes/final-wealth comparison",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Source effort suffix retained; settings otherwise undisclosed"
+      },
+      "source_model_id": "claude-opus-5-5-high",
+      "source_record": {
+        "csv": {
+          "model": "claude-opus-5-5-high",
+          "bt_rating": "1807.665",
+          "bt_ci95_low": "1702.985",
+          "bt_ci95_high": "1912.345",
+          "bt_se": "0.133520",
+          "bt_matches": "238",
+          "bt_opponent_count": "40",
+          "games": "68",
+          "rating_units": "34",
+          "wealth_partial_points_sum": "40.000",
+          "wealth_partial_score": "0.588",
+          "wealth_winner_count": "10",
+          "wealth_winner_rate": "0.147",
+          "partial_wins": "40.000",
+          "ratio": "0.588",
+          "total_wins": "10",
+          "win_ratio": "0.147",
+          "pairwise_matches": "238",
+          "pairwise_win_rate": "0.624",
+          "opponent_count": "40",
+          "ts_mu": "5.943",
+          "ts_sigma": "0.828",
+          "ts_rank": "12",
+          "bt_rank": "8",
+          "rank_delta_vs_ts": "4",
+          "bt_graph_connected": "1",
+          "bt_component_count": "1",
+          "bt_component_size": "74",
+          "bt_condition_number": "3.119e+08",
+          "bt_warning": ""
+        },
+        "readme_row": [
+          "8",
+          "Claude Opus 5.5 (high)",
+          "1807.7",
+          "1,703–1,912",
+          "68",
+          "34"
+        ]
+      }
+    },
+    {
+      "model": {
+        "id": "full100-six-pref-af5ae99112aef007",
+        "name": "Gemini 3.8 Flash (high)",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "value": 1776.257,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Lech Mazur Buyout Game mirrored two-game match packs",
+        "split": "Canonical public balances/private transfers/public votes/final-wealth comparison",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Source effort suffix retained; settings otherwise undisclosed"
+      },
+      "source_model_id": "gemini-3.8-flash-high",
+      "source_record": {
+        "csv": {
+          "model": "gemini-3.8-flash-high",
+          "bt_rating": "1776.257",
+          "bt_ci95_low": "1666.364",
+          "bt_ci95_high": "1886.149",
+          "bt_se": "0.140169",
+          "bt_matches": "210",
+          "bt_opponent_count": "39",
+          "games": "60",
+          "rating_units": "30",
+          "wealth_partial_points_sum": "34.357",
+          "wealth_partial_score": "0.573",
+          "wealth_winner_count": "5",
+          "wealth_winner_rate": "0.083",
+          "partial_wins": "34.357",
+          "ratio": "0.573",
+          "total_wins": "5",
+          "win_ratio": "0.083",
+          "pairwise_matches": "210",
+          "pairwise_win_rate": "0.612",
+          "opponent_count": "39",
+          "ts_mu": "6.030",
+          "ts_sigma": "0.876",
+          "ts_rank": "11",
+          "bt_rank": "11",
+          "rank_delta_vs_ts": "0",
+          "bt_graph_connected": "1",
+          "bt_component_count": "1",
+          "bt_component_size": "74",
+          "bt_condition_number": "3.119e+08",
+          "bt_warning": ""
+        },
+        "readme_row": [
+          "11",
+          "Gemini 3.8 Flash (high)",
+          "1776.3",
+          "1,666–1,886",
+          "60",
+          "30"
+        ]
+      }
+    },
+    {
+      "model": {
+        "id": "full100-six-pref-1622bc26e5f74a67",
+        "name": "GLM-5.4 (high)",
+        "provider": "Z.ai",
+        "reasoning_effort": "high"
+      },
+      "value": 1726.483,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Lech Mazur Buyout Game mirrored two-game match packs",
+        "split": "Canonical public balances/private transfers/public votes/final-wealth comparison",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Source effort suffix retained; settings otherwise undisclosed"
+      },
+      "source_model_id": "glm-5.4-high",
+      "source_record": {
+        "csv": {
+          "model": "glm-5.4-high",
+          "bt_rating": "1726.483",
+          "bt_ci95_low": "1601.122",
+          "bt_ci95_high": "1851.845",
+          "bt_se": "0.159900",
+          "bt_matches": "210",
+          "bt_opponent_count": "18",
+          "games": "60",
+          "rating_units": "30",
+          "wealth_partial_points_sum": "29.571",
+          "wealth_partial_score": "0.493",
+          "wealth_winner_count": "7",
+          "wealth_winner_rate": "0.117",
+          "partial_wins": "29.571",
+          "ratio": "0.493",
+          "total_wins": "7",
+          "win_ratio": "0.117",
+          "pairwise_matches": "210",
+          "pairwise_win_rate": "0.533",
+          "opponent_count": "18",
+          "ts_mu": "5.141",
+          "ts_sigma": "0.895",
+          "ts_rank": "15",
+          "bt_rank": "14",
+          "rank_delta_vs_ts": "1",
+          "bt_graph_connected": "1",
+          "bt_component_count": "1",
+          "bt_component_size": "74",
+          "bt_condition_number": "3.119e+08",
+          "bt_warning": ""
+        },
+        "readme_row": [
+          "14",
+          "GLM-5.4 (high)",
+          "1726.5",
+          "1,601–1,852",
+          "60",
+          "30"
+        ]
+      }
+    },
+    {
+      "model": {
+        "id": "full100-six-pref-6c2d04ec3c2c176c",
+        "name": "Kimi K3.1 Pro (high)",
+        "provider": "Moonshot",
+        "reasoning_effort": "high"
+      },
+      "value": 1676.756,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Lech Mazur Buyout Game mirrored two-game match packs",
+        "split": "Canonical public balances/private transfers/public votes/final-wealth comparison",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Source effort suffix retained; settings otherwise undisclosed"
+      },
+      "source_model_id": "kimi-k3.1-pro-high",
+      "source_record": {
+        "csv": {
+          "model": "kimi-k3.1-pro-high",
+          "bt_rating": "1676.756",
+          "bt_ci95_low": "1564.297",
+          "bt_ci95_high": "1789.215",
+          "bt_se": "0.143443",
+          "bt_matches": "210",
+          "bt_opponent_count": "47",
+          "games": "60",
+          "rating_units": "30",
+          "wealth_partial_points_sum": "33.214",
+          "wealth_partial_score": "0.554",
+          "wealth_winner_count": "13",
+          "wealth_winner_rate": "0.217",
+          "partial_wins": "33.214",
+          "ratio": "0.554",
+          "total_wins": "13",
+          "win_ratio": "0.217",
+          "pairwise_matches": "210",
+          "pairwise_win_rate": "0.548",
+          "opponent_count": "47",
+          "ts_mu": "5.242",
+          "ts_sigma": "0.897",
+          "ts_rank": "14",
+          "bt_rank": "15",
+          "rank_delta_vs_ts": "-1",
+          "bt_graph_connected": "1",
+          "bt_component_count": "1",
+          "bt_component_size": "74",
+          "bt_condition_number": "3.119e+08",
+          "bt_warning": ""
+        },
+        "readme_row": [
+          "15",
+          "Kimi K3.1 Pro (high)",
+          "1676.8",
+          "1,564–1,789",
+          "60",
+          "30"
+        ]
+      }
+    },
+    {
+      "model": {
+        "id": "full100-six-pref-efd6fc85d3d479b8",
+        "name": "GPT-6 Luna (high)",
+        "provider": "OpenAI",
+        "reasoning_effort": "high"
+      },
+      "value": 1628.286,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Lech Mazur Buyout Game mirrored two-game match packs",
+        "split": "Canonical public balances/private transfers/public votes/final-wealth comparison",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Source effort suffix retained; settings otherwise undisclosed"
+      },
+      "source_model_id": "gpt-6-luna-high",
+      "source_record": {
+        "csv": {
+          "model": "gpt-6-luna-high",
+          "bt_rating": "1628.286",
+          "bt_ci95_low": "1530.990",
+          "bt_ci95_high": "1725.581",
+          "bt_se": "0.124102",
+          "bt_matches": "280",
+          "bt_opponent_count": "41",
+          "games": "80",
+          "rating_units": "40",
+          "wealth_partial_points_sum": "42.714",
+          "wealth_partial_score": "0.534",
+          "wealth_winner_count": "12",
+          "wealth_winner_rate": "0.150",
+          "partial_wins": "42.714",
+          "ratio": "0.534",
+          "total_wins": "12",
+          "win_ratio": "0.150",
+          "pairwise_matches": "280",
+          "pairwise_win_rate": "0.530",
+          "opponent_count": "41",
+          "ts_mu": "4.887",
+          "ts_sigma": "0.772",
+          "ts_rank": "17",
+          "bt_rank": "16",
+          "rank_delta_vs_ts": "1",
+          "bt_graph_connected": "1",
+          "bt_component_count": "1",
+          "bt_component_size": "74",
+          "bt_condition_number": "3.119e+08",
+          "bt_warning": ""
+        },
+        "readme_row": [
+          "16",
+          "GPT-6 Luna (high)",
+          "1628.3",
+          "1,531–1,726",
+          "80",
+          "40"
+        ]
+      }
+    },
+    {
+      "model": {
+        "id": "full100-six-pref-8add3656fc743a1f",
+        "name": "Claude Sonnet 5.5 (high)",
+        "provider": "Anthropic",
+        "reasoning_effort": "high"
+      },
+      "value": 1607.428,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Lech Mazur Buyout Game mirrored two-game match packs",
+        "split": "Canonical public balances/private transfers/public votes/final-wealth comparison",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Source effort suffix retained; settings otherwise undisclosed"
+      },
+      "source_model_id": "claude-sonnet-5-5-high",
+      "source_record": {
+        "csv": {
+          "model": "claude-sonnet-5-5-high",
+          "bt_rating": "1607.428",
+          "bt_ci95_low": "1503.851",
+          "bt_ci95_high": "1711.005",
+          "bt_se": "0.132113",
+          "bt_matches": "238",
+          "bt_opponent_count": "38",
+          "games": "68",
+          "rating_units": "34",
+          "wealth_partial_points_sum": "34.500",
+          "wealth_partial_score": "0.507",
+          "wealth_winner_count": "3",
+          "wealth_winner_rate": "0.044",
+          "partial_wins": "34.500",
+          "ratio": "0.507",
+          "total_wins": "3",
+          "win_ratio": "0.044",
+          "pairwise_matches": "238",
+          "pairwise_win_rate": "0.508",
+          "opponent_count": "38",
+          "ts_mu": "4.607",
+          "ts_sigma": "0.828",
+          "ts_rank": "19",
+          "bt_rank": "17",
+          "rank_delta_vs_ts": "2",
+          "bt_graph_connected": "1",
+          "bt_component_count": "1",
+          "bt_component_size": "74",
+          "bt_condition_number": "3.119e+08",
+          "bt_warning": ""
+        },
+        "readme_row": [
+          "17",
+          "Claude Sonnet 5.5 (high)",
+          "1607.4",
+          "1,504–1,711",
+          "68",
+          "34"
+        ]
+      }
+    },
+    {
+      "model": {
+        "id": "full100-six-pref-8aaf3cfff2c8fd51",
+        "name": "Tencent Hy4 (high)",
+        "provider": "Tencent",
+        "reasoning_effort": "high"
+      },
+      "value": 1567.263,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Lech Mazur Buyout Game mirrored two-game match packs",
+        "split": "Canonical public balances/private transfers/public votes/final-wealth comparison",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Source effort suffix retained; settings otherwise undisclosed"
+      },
+      "source_model_id": "hy4-high",
+      "source_record": {
+        "csv": {
+          "model": "hy4-high",
+          "bt_rating": "1567.263",
+          "bt_ci95_low": "1465.098",
+          "bt_ci95_high": "1669.427",
+          "bt_se": "0.130312",
+          "bt_matches": "224",
+          "bt_opponent_count": "41",
+          "games": "64",
+          "rating_units": "32",
+          "wealth_partial_points_sum": "32.643",
+          "wealth_partial_score": "0.510",
+          "wealth_winner_count": "9",
+          "wealth_winner_rate": "0.141",
+          "partial_wins": "32.643",
+          "ratio": "0.510",
+          "total_wins": "9",
+          "win_ratio": "0.141",
+          "pairwise_matches": "224",
+          "pairwise_win_rate": "0.487",
+          "opponent_count": "41",
+          "ts_mu": "4.441",
+          "ts_sigma": "0.844",
+          "ts_rank": "25",
+          "bt_rank": "23",
+          "rank_delta_vs_ts": "2",
+          "bt_graph_connected": "1",
+          "bt_component_count": "1",
+          "bt_component_size": "74",
+          "bt_condition_number": "3.119e+08",
+          "bt_warning": ""
+        },
+        "readme_row": [
+          "23",
+          "Tencent Hy4 (high)",
+          "1567.3",
+          "1,465–1,669",
+          "64",
+          "32"
+        ]
+      }
+    },
+    {
+      "model": {
+        "id": "full100-six-pref-f71c9db1bc196ceb",
+        "name": "MiniMax M4 (high)",
+        "provider": "MiniMax",
+        "reasoning_effort": "high"
+      },
+      "value": 1512.813,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Lech Mazur Buyout Game mirrored two-game match packs",
+        "split": "Canonical public balances/private transfers/public votes/final-wealth comparison",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Source effort suffix retained; settings otherwise undisclosed"
+      },
+      "source_model_id": "minimax-m4-high",
+      "source_record": {
+        "csv": {
+          "model": "minimax-m4-high",
+          "bt_rating": "1512.813",
+          "bt_ci95_low": "1389.165",
+          "bt_ci95_high": "1636.461",
+          "bt_se": "0.157714",
+          "bt_matches": "210",
+          "bt_opponent_count": "18",
+          "games": "60",
+          "rating_units": "30",
+          "wealth_partial_points_sum": "25.571",
+          "wealth_partial_score": "0.426",
+          "wealth_winner_count": "5",
+          "wealth_winner_rate": "0.083",
+          "partial_wins": "25.571",
+          "ratio": "0.426",
+          "total_wins": "5",
+          "win_ratio": "0.083",
+          "pairwise_matches": "210",
+          "pairwise_win_rate": "0.407",
+          "opponent_count": "18",
+          "ts_mu": "3.315",
+          "ts_sigma": "0.907",
+          "ts_rank": "42",
+          "bt_rank": "25",
+          "rank_delta_vs_ts": "17",
+          "bt_graph_connected": "1",
+          "bt_component_count": "1",
+          "bt_component_size": "74",
+          "bt_condition_number": "3.119e+08",
+          "bt_warning": ""
+        },
+        "readme_row": [
+          "25",
+          "MiniMax M4 (high)",
+          "1512.8",
+          "1,389–1,636",
+          "60",
+          "30"
+        ]
+      }
+    },
+    {
+      "model": {
+        "id": "full100-six-pref-172fa390e26abf73",
+        "name": "Qwen 4 Max (high)",
+        "provider": "Alibaba",
+        "reasoning_effort": "high"
+      },
+      "value": 1507.666,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Lech Mazur Buyout Game mirrored two-game match packs",
+        "split": "Canonical public balances/private transfers/public votes/final-wealth comparison",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Source effort suffix retained; settings otherwise undisclosed"
+      },
+      "source_model_id": "qwen4-max-high",
+      "source_record": {
+        "csv": {
+          "model": "qwen4-max-high",
+          "bt_rating": "1507.666",
+          "bt_ci95_low": "1411.644",
+          "bt_ci95_high": "1603.688",
+          "bt_se": "0.122477",
+          "bt_matches": "301",
+          "bt_opponent_count": "46",
+          "games": "86",
+          "rating_units": "43",
+          "wealth_partial_points_sum": "37.500",
+          "wealth_partial_score": "0.436",
+          "wealth_winner_count": "6",
+          "wealth_winner_rate": "0.070",
+          "partial_wins": "37.500",
+          "ratio": "0.436",
+          "total_wins": "6",
+          "win_ratio": "0.070",
+          "pairwise_matches": "301",
+          "pairwise_win_rate": "0.430",
+          "opponent_count": "46",
+          "ts_mu": "3.788",
+          "ts_sigma": "0.748",
+          "ts_rank": "34",
+          "bt_rank": "26",
+          "rank_delta_vs_ts": "8",
+          "bt_graph_connected": "1",
+          "bt_component_count": "1",
+          "bt_component_size": "74",
+          "bt_condition_number": "3.119e+08",
+          "bt_warning": ""
+        },
+        "readme_row": [
+          "26",
+          "Qwen 4 Max (high)",
+          "1507.7",
+          "1,412–1,604",
+          "86",
+          "43"
+        ]
+      }
+    },
+    {
+      "model": {
+        "id": "full100-six-pref-cc88e2fd9dce80cf",
+        "name": "Claude Haiku 5.5 (high)",
+        "provider": "Anthropic",
+        "reasoning_effort": "high"
+      },
+      "value": 1358.861,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Lech Mazur Buyout Game mirrored two-game match packs",
+        "split": "Canonical public balances/private transfers/public votes/final-wealth comparison",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Source effort suffix retained; settings otherwise undisclosed"
+      },
+      "source_model_id": "claude-haiku-5-5-high",
+      "source_record": {
+        "csv": {
+          "model": "claude-haiku-5-5-high",
+          "bt_rating": "1358.861",
+          "bt_ci95_low": "1247.605",
+          "bt_ci95_high": "1470.117",
+          "bt_se": "0.141908",
+          "bt_matches": "210",
+          "bt_opponent_count": "40",
+          "games": "60",
+          "rating_units": "30",
+          "wealth_partial_points_sum": "23.643",
+          "wealth_partial_score": "0.394",
+          "wealth_winner_count": "0",
+          "wealth_winner_rate": "0.000",
+          "partial_wins": "23.643",
+          "ratio": "0.394",
+          "total_wins": "0",
+          "win_ratio": "0.000",
+          "pairwise_matches": "210",
+          "pairwise_win_rate": "0.360",
+          "opponent_count": "40",
+          "ts_mu": "2.951",
+          "ts_sigma": "0.875",
+          "ts_rank": "45",
+          "bt_rank": "43",
+          "rank_delta_vs_ts": "2",
+          "bt_graph_connected": "1",
+          "bt_component_count": "1",
+          "bt_component_size": "74",
+          "bt_condition_number": "3.119e+08",
+          "bt_warning": ""
+        },
+        "readme_row": [
+          "43",
+          "Claude Haiku 5.5 (high)",
+          "1358.9",
+          "1,248–1,470",
+          "60",
+          "30"
+        ]
+      }
+    },
+    {
+      "model": {
+        "id": "full100-six-pref-26ca4fd8c5e0ebea",
+        "name": "Muse Ember 1.1 (high)",
+        "provider": "Meta",
+        "reasoning_effort": "high"
+      },
+      "value": 1339.664,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Lech Mazur Buyout Game mirrored two-game match packs",
+        "split": "Canonical public balances/private transfers/public votes/final-wealth comparison",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Source effort suffix retained; settings otherwise undisclosed"
+      },
+      "source_model_id": "muse-ember-1.1-high",
+      "source_record": {
+        "csv": {
+          "model": "muse-ember-1.1-high",
+          "bt_rating": "1339.664",
+          "bt_ci95_low": "1207.993",
+          "bt_ci95_high": "1471.336",
+          "bt_se": "0.167948",
+          "bt_matches": "210",
+          "bt_opponent_count": "18",
+          "games": "60",
+          "rating_units": "30",
+          "wealth_partial_points_sum": "21.571",
+          "wealth_partial_score": "0.360",
+          "wealth_winner_count": "2",
+          "wealth_winner_rate": "0.033",
+          "partial_wins": "21.571",
+          "ratio": "0.360",
+          "total_wins": "2",
+          "win_ratio": "0.033",
+          "pairwise_matches": "210",
+          "pairwise_win_rate": "0.310",
+          "opponent_count": "18",
+          "ts_mu": "2.173",
+          "ts_sigma": "0.921",
+          "ts_rank": "51",
+          "bt_rank": "46",
+          "rank_delta_vs_ts": "5",
+          "bt_graph_connected": "1",
+          "bt_component_count": "1",
+          "bt_component_size": "74",
+          "bt_condition_number": "3.119e+08",
+          "bt_warning": ""
+        },
+        "readme_row": [
+          "46",
+          "Muse Ember 1.1 (high)",
+          "1339.7",
+          "1,208–1,471",
+          "60",
+          "30"
+        ]
+      }
+    },
+    {
+      "model": {
+        "id": "full100-six-pref-dc92d7c77315cee6",
+        "name": "Qwen4-35B-A3B (high)",
+        "provider": "Alibaba",
+        "reasoning_effort": "high"
+      },
+      "value": 1271.47,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Lech Mazur Buyout Game mirrored two-game match packs",
+        "split": "Canonical public balances/private transfers/public votes/final-wealth comparison",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Source effort suffix retained; settings otherwise undisclosed"
+      },
+      "source_model_id": "qwen4-35b-a3b-high",
+      "source_record": {
+        "csv": {
+          "model": "qwen4-35b-a3b-high",
+          "bt_rating": "1271.470",
+          "bt_ci95_low": "1141.570",
+          "bt_ci95_high": "1401.370",
+          "bt_se": "0.165689",
+          "bt_matches": "210",
+          "bt_opponent_count": "18",
+          "games": "60",
+          "rating_units": "30",
+          "wealth_partial_points_sum": "19.786",
+          "wealth_partial_score": "0.330",
+          "wealth_winner_count": "4",
+          "wealth_winner_rate": "0.067",
+          "partial_wins": "19.786",
+          "ratio": "0.330",
+          "total_wins": "4",
+          "win_ratio": "0.067",
+          "pairwise_matches": "210",
+          "pairwise_win_rate": "0.274",
+          "opponent_count": "18",
+          "ts_mu": "1.717",
+          "ts_sigma": "0.915",
+          "ts_rank": "55",
+          "bt_rank": "50",
+          "rank_delta_vs_ts": "5",
+          "bt_graph_connected": "1",
+          "bt_component_count": "1",
+          "bt_component_size": "74",
+          "bt_condition_number": "3.119e+08",
+          "bt_warning": ""
+        },
+        "readme_row": [
+          "50",
+          "Qwen4-35B-A3B (high)",
+          "1271.5",
+          "1,142–1,401",
+          "60",
+          "30"
+        ]
+      }
+    },
+    {
+      "model": {
+        "id": "full100-six-pref-9ccb824f44656c47",
+        "name": "Mistral Large 4 (high)",
+        "provider": "Mistral",
+        "reasoning_effort": "high"
+      },
+      "value": 1265.708,
+      "source_id": "primary",
+      "evaluation_date": null,
+      "protocol": {
+        "harness": "Lech Mazur Buyout Game mirrored two-game match packs",
+        "split": "Canonical public balances/private transfers/public votes/final-wealth comparison",
+        "tool_access": "Source-native published protocol; no evaluations executed during collection",
+        "budget": "Source effort suffix retained; settings otherwise undisclosed"
+      },
+      "source_model_id": "mistral-large-4-high",
+      "source_record": {
+        "csv": {
+          "model": "mistral-large-4-high",
+          "bt_rating": "1265.708",
+          "bt_ci95_low": "1154.930",
+          "bt_ci95_high": "1376.486",
+          "bt_se": "0.141299",
+          "bt_matches": "231",
+          "bt_opponent_count": "40",
+          "games": "66",
+          "rating_units": "33",
+          "wealth_partial_points_sum": "22.786",
+          "wealth_partial_score": "0.345",
+          "wealth_winner_count": "1",
+          "wealth_winner_rate": "0.015",
+          "partial_wins": "22.786",
+          "ratio": "0.345",
+          "total_wins": "1",
+          "win_ratio": "0.015",
+          "pairwise_matches": "231",
+          "pairwise_win_rate": "0.314",
+          "opponent_count": "40",
+          "ts_mu": "2.129",
+          "ts_sigma": "0.861",
+          "ts_rank": "52",
+          "bt_rank": "51",
+          "rank_delta_vs_ts": "1",
+          "bt_graph_connected": "1",
+          "bt_component_count": "1",
+          "bt_component_size": "74",
+          "bt_condition_number": "3.119e+08",
+          "bt_warning": ""
+        },
+        "readme_row": [
+          "51",
+          "Mistral Large 4 (high)",
+          "1265.7",
+          "1,155–1,376",
+          "66",
+          "33"
+        ]
+      }
+    }
+  ],
+  "normalization_evidence": "A fixed logistic utility transform uses the declared source baseline as center and a fixed scale of 400 rating units. It is not an empirical win probability, is not fit to observed score ranges, and never depends on requested model order. Original native ratings remain unchanged."
+}

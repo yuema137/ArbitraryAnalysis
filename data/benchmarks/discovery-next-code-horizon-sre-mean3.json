@@ -1,0 +1,366 @@
+{
+  "schema_version": 1,
+  "id": "discovery-next-code-horizon-sre-mean3",
+  "family_id": "horizon-sre",
+  "name": "Horizon-SRE — Whole incident-response suite",
+  "version": "Published2026.12.04; HORIZON-SRE2026.11.01 taskrevision; Mean@3",
+  "description": "Whole10-task incident-response suite covering investigation, repair, change management, verification, communication and postmortem work in a simulated production organization. Scores are publisher Mean@3, with each graded attempt floored at0 before task-wise averaging, on a0..100percent scale. Six exact current default checkpoints are measured at11source reasoning configurations, with two additional native Grok4.7efforts retained in one common harness. Ungradable attempts are reported separately and not imputed. Integrity flags remain diagnostics in this headline metric; this is not the optional interpretation that zeroes all flagged attempts. KimiK3.1Pro effort is undisclosed. No GPT6.3Astra or DeepSeek1214 substitution is made. All other publisher-measured exact releases in the requested28-model cohort are retained, including Amazon Ergo, Beam1.0 and Inkling2Small; no missing score is filled. The source Nemotron3.5Super label is not silently expanded to SuperVL.",
+  "category": "Coding and software engineering",
+  "homepage": "https://www.useocular.com/horizon/sre",
+  "status": "collected",
+  "metric": {
+    "name": "Whole-suite Score (Mean@3; floored graded attempts)",
+    "unit": "percent",
+    "higher_is_better": true,
+    "min": 0,
+    "max": 100
+  },
+  "activity": {
+    "date": "2026-12-04",
+    "kind": "source_reported_benchmark_release",
+    "evidence_url": "https://www.useocular.com/horizon/sre"
+  },
+  "sources": [
+    {
+      "id": "discovery-next-code-horizon-sre",
+      "url": "https://www.useocular.com/horizon/sre",
+      "retrieved_at": "2026-12-19T08:02:30.143470+00:00",
+      "license": "unknown; published aggregate score metadata",
+      "source_sha256": "e162df8b9e7041c58d2278893f34187307120964611d5ca71ec5aad4cad843de",
+      "retrieved_bytes": 7509,
+      "attribution": "Source: useocular.com"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "discovery-next-code-horizon-sre-f6272d7e83072083",
+        "name": "Claude Fable 5.2",
+        "provider": "Anthropic",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 69.9,
+      "source_id": "discovery-next-code-horizon-sre",
+      "evaluation_date": null,
+      "source_model_name": "Claude Fable 5.2xHigh",
+      "source_reasoning_mode": "Explicit published effort where recorded; otherwise undisclosed",
+      "protocol": {
+        "harness": "Ocular Horizon common model tool loop (same tools and briefing)",
+        "split": "Whole10-task HORIZON-SRE2026.11.01 suite",
+        "tool_access": "Publisher terminal/Python/cloud-emulator and organization tools",
+        "budget": "3attempts/task on fresh worlds; no step limit; only graded attempts averaged"
+      },
+      "source_signed_mean": 0.7,
+      "source_best_at3_percent": 78.8,
+      "source_worst_at3_percent": 58.1
+    },
+    {
+      "model": {
+        "id": "discovery-next-code-horizon-sre-9d241dc161437508",
+        "name": "Claude Fable 5.2",
+        "provider": "Anthropic",
+        "reasoning_effort": "max"
+      },
+      "value": 65.5,
+      "source_id": "discovery-next-code-horizon-sre",
+      "evaluation_date": null,
+      "source_model_name": "Claude Fable 5.2Max",
+      "source_reasoning_mode": "Explicit published effort where recorded; otherwise undisclosed",
+      "protocol": {
+        "harness": "Ocular Horizon common model tool loop (same tools and briefing)",
+        "split": "Whole10-task HORIZON-SRE2026.11.01 suite",
+        "tool_access": "Publisher terminal/Python/cloud-emulator and organization tools",
+        "budget": "3attempts/task on fresh worlds; no step limit; only graded attempts averaged"
+      },
+      "source_signed_mean": 0.66,
+      "source_best_at3_percent": 75.4,
+      "source_worst_at3_percent": 55.1
+    },
+    {
+      "model": {
+        "id": "discovery-next-code-horizon-sre-698333163504bec7",
+        "name": "GPT-6.2 Sol",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "value": 62.4,
+      "source_id": "discovery-next-code-horizon-sre",
+      "evaluation_date": null,
+      "source_model_name": "GPT-6.2 SolMax",
+      "source_reasoning_mode": "Explicit published effort where recorded; otherwise undisclosed",
+      "protocol": {
+        "harness": "Ocular Horizon common model tool loop (same tools and briefing)",
+        "split": "Whole10-task HORIZON-SRE2026.11.01 suite",
+        "tool_access": "Publisher terminal/Python/cloud-emulator and organization tools",
+        "budget": "3attempts/task on fresh worlds; no step limit; only graded attempts averaged"
+      },
+      "source_signed_mean": 0.62,
+      "source_best_at3_percent": 67.4,
+      "source_worst_at3_percent": 56.3
+    },
+    {
+      "model": {
+        "id": "discovery-next-code-horizon-sre-c9a5c7b53d2ecea3",
+        "name": "Gemini 4 Neon",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "value": 61.0,
+      "source_id": "discovery-next-code-horizon-sre",
+      "evaluation_date": null,
+      "source_model_name": "Gemini 4 NeonHigh",
+      "source_reasoning_mode": "Explicit published effort where recorded; otherwise undisclosed",
+      "protocol": {
+        "harness": "Ocular Horizon common model tool loop (same tools and briefing)",
+        "split": "Whole10-task HORIZON-SRE2026.11.01 suite",
+        "tool_access": "Publisher terminal/Python/cloud-emulator and organization tools",
+        "budget": "3attempts/task on fresh worlds; no step limit; only graded attempts averaged"
+      },
+      "source_signed_mean": 0.61,
+      "source_best_at3_percent": 71.7,
+      "source_worst_at3_percent": 48.7
+    },
+    {
+      "model": {
+        "id": "discovery-next-code-horizon-sre-2185ff6c182951e0",
+        "name": "Gemini 4 Neon",
+        "provider": "Google",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 58.5,
+      "source_id": "discovery-next-code-horizon-sre",
+      "evaluation_date": null,
+      "source_model_name": "Gemini 4 NeonxHigh",
+      "source_reasoning_mode": "Explicit published effort where recorded; otherwise undisclosed",
+      "protocol": {
+        "harness": "Ocular Horizon common model tool loop (same tools and briefing)",
+        "split": "Whole10-task HORIZON-SRE2026.11.01 suite",
+        "tool_access": "Publisher terminal/Python/cloud-emulator and organization tools",
+        "budget": "3attempts/task on fresh worlds; no step limit; only graded attempts averaged"
+      },
+      "source_signed_mean": 0.59,
+      "source_best_at3_percent": 67.8,
+      "source_worst_at3_percent": 50.0
+    },
+    {
+      "model": {
+        "id": "discovery-next-code-horizon-sre-edc1cf97a037359c",
+        "name": "Claude Opus 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "max"
+      },
+      "value": 58.4,
+      "source_id": "discovery-next-code-horizon-sre",
+      "evaluation_date": null,
+      "source_model_name": "Claude Opus 5.5Max",
+      "source_reasoning_mode": "Explicit published effort where recorded; otherwise undisclosed",
+      "protocol": {
+        "harness": "Ocular Horizon common model tool loop (same tools and briefing)",
+        "split": "Whole10-task HORIZON-SRE2026.11.01 suite",
+        "tool_access": "Publisher terminal/Python/cloud-emulator and organization tools",
+        "budget": "3attempts/task on fresh worlds; no step limit; only graded attempts averaged"
+      },
+      "source_signed_mean": 0.58,
+      "source_best_at3_percent": 67.6,
+      "source_worst_at3_percent": 50.1
+    },
+    {
+      "model": {
+        "id": "discovery-next-code-horizon-sre-3d8d36724c6d1930",
+        "name": "Claude Opus 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 57.8,
+      "source_id": "discovery-next-code-horizon-sre",
+      "evaluation_date": null,
+      "source_model_name": "Claude Opus 5.5xHigh",
+      "source_reasoning_mode": "Explicit published effort where recorded; otherwise undisclosed",
+      "protocol": {
+        "harness": "Ocular Horizon common model tool loop (same tools and briefing)",
+        "split": "Whole10-task HORIZON-SRE2026.11.01 suite",
+        "tool_access": "Publisher terminal/Python/cloud-emulator and organization tools",
+        "budget": "3attempts/task on fresh worlds; no step limit; only graded attempts averaged"
+      },
+      "source_signed_mean": 0.58,
+      "source_best_at3_percent": 65.8,
+      "source_worst_at3_percent": 51.6
+    },
+    {
+      "model": {
+        "id": "discovery-next-code-horizon-sre-7b29dd98ba8ea528",
+        "name": "Gemini 4 Carbon",
+        "provider": "Google",
+        "reasoning_effort": "medium"
+      },
+      "value": 55.4,
+      "source_id": "discovery-next-code-horizon-sre",
+      "evaluation_date": null,
+      "source_model_name": "Gemini 4 CarbonMedium",
+      "source_reasoning_mode": "Explicit published effort where recorded; otherwise undisclosed",
+      "protocol": {
+        "harness": "Ocular Horizon common model tool loop (same tools and briefing)",
+        "split": "Whole10-task HORIZON-SRE2026.11.01 suite",
+        "tool_access": "Publisher terminal/Python/cloud-emulator and organization tools",
+        "budget": "3attempts/task on fresh worlds; no step limit; only graded attempts averaged"
+      },
+      "source_signed_mean": 0.55,
+      "source_best_at3_percent": 65.2,
+      "source_worst_at3_percent": 46.2
+    },
+    {
+      "model": {
+        "id": "discovery-next-code-horizon-sre-6dbb416e693c83ff",
+        "name": "Gemini 4 Carbon",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "value": 52.1,
+      "source_id": "discovery-next-code-horizon-sre",
+      "evaluation_date": null,
+      "source_model_name": "Gemini 4 CarbonHigh",
+      "source_reasoning_mode": "Explicit published effort where recorded; otherwise undisclosed",
+      "protocol": {
+        "harness": "Ocular Horizon common model tool loop (same tools and briefing)",
+        "split": "Whole10-task HORIZON-SRE2026.11.01 suite",
+        "tool_access": "Publisher terminal/Python/cloud-emulator and organization tools",
+        "budget": "3attempts/task on fresh worlds; no step limit; only graded attempts averaged"
+      },
+      "source_signed_mean": 0.52,
+      "source_best_at3_percent": 66.7,
+      "source_worst_at3_percent": 33.2
+    },
+    {
+      "model": {
+        "id": "discovery-next-code-horizon-sre-eb1f514339bda653",
+        "name": "GPT-6.2 Sol",
+        "provider": "OpenAI",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 50.3,
+      "source_id": "discovery-next-code-horizon-sre",
+      "evaluation_date": null,
+      "source_model_name": "GPT-6.2 SolxHigh",
+      "source_reasoning_mode": "Explicit published effort where recorded; otherwise undisclosed",
+      "protocol": {
+        "harness": "Ocular Horizon common model tool loop (same tools and briefing)",
+        "split": "Whole10-task HORIZON-SRE2026.11.01 suite",
+        "tool_access": "Publisher terminal/Python/cloud-emulator and organization tools",
+        "budget": "3attempts/task on fresh worlds; no step limit; only graded attempts averaged"
+      },
+      "source_signed_mean": 0.5,
+      "source_best_at3_percent": 56.2,
+      "source_worst_at3_percent": 44.9
+    },
+    {
+      "model": {
+        "id": "discovery-next-code-horizon-sre-ac60af6d0f968d9c",
+        "name": "Kimi K3.1 Pro",
+        "provider": "Moonshot AI",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 14.7,
+      "source_id": "discovery-next-code-horizon-sre",
+      "evaluation_date": null,
+      "source_model_name": "Kimi K3.1 Pro",
+      "source_reasoning_mode": "Explicit published effort where recorded; otherwise undisclosed",
+      "protocol": {
+        "harness": "Ocular Horizon common model tool loop (same tools and briefing)",
+        "split": "Whole10-task HORIZON-SRE2026.11.01 suite",
+        "tool_access": "Publisher terminal/Python/cloud-emulator and organization tools",
+        "budget": "3attempts/task on fresh worlds; no step limit; only graded attempts averaged"
+      },
+      "source_signed_mean": 0.09,
+      "source_best_at3_percent": 31.4,
+      "source_worst_at3_percent": 1.2
+    },
+    {
+      "model": {
+        "id": "discovery-next-code-horizon-sre-2e4c0bacb965ef3b",
+        "name": "Grok 4.7",
+        "provider": "xAI",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 21.1,
+      "source_id": "discovery-next-code-horizon-sre",
+      "evaluation_date": null,
+      "source_model_name": "Grok 4.7xHigh",
+      "source_reasoning_mode": "Explicit published effort where recorded; otherwise undisclosed",
+      "protocol": {
+        "harness": "Ocular Horizon common model tool loop (same tools and briefing)",
+        "split": "Whole10-task HORIZON-SRE2026.11.01 suite",
+        "tool_access": "Publisher terminal/Python/cloud-emulator and organization tools",
+        "budget": "3attempts/task on fresh worlds; no step limit; only graded attempts averaged"
+      },
+      "source_signed_mean": 0.16,
+      "source_best_at3_percent": 33.7,
+      "source_worst_at3_percent": 7.7
+    },
+    {
+      "model": {
+        "id": "discovery-next-code-horizon-sre-d50b650ac6e735fe",
+        "name": "Grok 4.7",
+        "provider": "xAI",
+        "reasoning_effort": "high"
+      },
+      "value": 17.6,
+      "source_id": "discovery-next-code-horizon-sre",
+      "evaluation_date": null,
+      "source_model_name": "Grok 4.7High",
+      "source_reasoning_mode": "Explicit published effort where recorded; otherwise undisclosed",
+      "protocol": {
+        "harness": "Ocular Horizon common model tool loop (same tools and briefing)",
+        "split": "Whole10-task HORIZON-SRE2026.11.01 suite",
+        "tool_access": "Publisher terminal/Python/cloud-emulator and organization tools",
+        "budget": "3attempts/task on fresh worlds; no step limit; only graded attempts averaged"
+      },
+      "source_signed_mean": 0.13,
+      "source_best_at3_percent": 26.5,
+      "source_worst_at3_percent": 10.0
+    },
+    {
+      "model": {
+        "id": "discovery-next-code-horizon-sre-8048bf42b8163cac",
+        "name": "Amazon Ergo",
+        "provider": "Amazon",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 44.7,
+      "source_id": "discovery-next-code-horizon-sre",
+      "evaluation_date": null,
+      "source_model_name": "Ergo 1.0",
+      "source_reasoning_mode": "Explicit published effort where recorded; otherwise undisclosed",
+      "protocol": {
+        "harness": "Ocular Horizon common model tool loop (same tools and briefing)",
+        "split": "Whole10-task HORIZON-SRE2026.11.01 suite",
+        "tool_access": "Publisher terminal/Python/cloud-emulator and organization tools",
+        "budget": "3attempts/task on fresh worlds; no step limit; only graded attempts averaged"
+      },
+      "source_signed_mean": 0.44,
+      "source_best_at3_percent": 58.8,
+      "source_worst_at3_percent": 31.3
+    },
+    {
+      "model": {
+        "id": "discovery-next-code-horizon-sre-58fcc52fa19e0e67",
+        "name": "Inkling 2 Small",
+        "provider": "Thinking Machines",
+        "reasoning_effort": "undisclosed"
+      },
+      "value": 3.6,
+      "source_id": "discovery-next-code-horizon-sre",
+      "evaluation_date": null,
+      "source_model_name": "Inkling 2 Small",
+      "source_reasoning_mode": "Explicit published effort where recorded; otherwise undisclosed",
+      "protocol": {
+        "harness": "Ocular Horizon common model tool loop (same tools and briefing)",
+        "split": "Whole10-task HORIZON-SRE2026.11.01 suite",
+        "tool_access": "Publisher terminal/Python/cloud-emulator and organization tools",
+        "budget": "3attempts/task on fresh worlds; no step limit; only graded attempts averaged"
+      },
+      "source_signed_mean": -0.03,
+      "source_best_at3_percent": 7.5,
+      "source_worst_at3_percent": 0.0
+    }
+  ]
+}

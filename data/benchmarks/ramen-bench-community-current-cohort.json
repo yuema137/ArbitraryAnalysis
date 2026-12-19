@@ -1,0 +1,1072 @@
+{
+  "schema_version": 1,
+  "id": "ramen-bench-community-current-cohort",
+  "family_id": "ramen-bench",
+  "name": "Ramen Bench — Community build ratings",
+  "version": "Live public 1–5 star votes on explicit model/effort build IDs",
+  "description": "Human community ratings of the Ramen Bench code-drawn standalone HTML task. This is a subjective one-task build-quality measure, not a pass rate or broad coding ability score. Each model/effort build is a separate published observation; all rated current-checkpoint variants are retained, with no best-effort selection. Ratings are bounded 1–5 stars. Vote counts are often only one or two, making differences highly uncertain. Build timestamps describe generation, not vote-publication dates; the live ratings API provides no timestamp for individual votes. Static-check rewards are not substituted for these ratings. All exact requested28-cohort releases with nonzero published community-vote counts are retained; absent votes are not filled.",
+  "category": "Coding and software engineering",
+  "homepage": "https://bitbin.de/ramen-bench/",
+  "status": "collected",
+  "metric": {
+    "name": "Mean community star rating",
+    "unit": "stars",
+    "higher_is_better": true,
+    "min": 1,
+    "max": 5
+  },
+  "activity": {
+    "date": null,
+    "evidence_url": "https://bitbin.de/ramen-bench/",
+    "kind": "live_score_table_without_dated_update"
+  },
+  "sources": [
+    {
+      "id": "ramen-live-community-votes",
+      "url": "https://ramen-bench-api.stephen-dda.workers.dev/votes",
+      "retrieved_at": "2026-12-19T06:57:50.615424+00:00",
+      "license": "unknown; published aggregate score metadata",
+      "source_sha256": "35000585f83ca01767324755c91d97b692e189b89ec2b076932d5c4f89cd1bd0",
+      "retrieved_bytes": 6613,
+      "attribution": "Source: ramen-bench-api.stephen-dda.workers.dev"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "full50-code-c6e6af6ed8cb5bc8f616",
+        "name": "GPT 6.3 Astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "value": 4.67,
+      "source_id": "ramen-live-community-votes",
+      "evaluation_date": null,
+      "source_preferred": true,
+      "protocol": {
+        "harness": "Codex 0.177.1; Harbor",
+        "split": "Ramen Bench standalone code-drawn HTML build; public community votes",
+        "tool_access": "Source-published benchmark protocol",
+        "budget": "undisclosed unless stated in source metadata"
+      },
+      "source_run_id": "openai/gpt-6.3-astra/max",
+      "source_model_key": "openai/gpt-6.3-astra",
+      "vote_count": 12,
+      "vote_scale": {
+        "min": 1,
+        "max": 5
+      },
+      "build_metadata_source_id": "ramen-build-51e289fdbbc83062",
+      "build_started_at": "2026-12-11T19:17:14.013952Z",
+      "build_completed_at": "2026-12-11T19:50:57.491683Z"
+    },
+    {
+      "model": {
+        "id": "full50-code-ee99e23c9412a5ea6998",
+        "name": "GPT 6.3 Astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "high"
+      },
+      "value": 4.67,
+      "source_id": "ramen-live-community-votes",
+      "evaluation_date": null,
+      "source_preferred": true,
+      "protocol": {
+        "harness": "Codex 0.177.1; Harbor",
+        "split": "Ramen Bench standalone code-drawn HTML build; public community votes",
+        "tool_access": "Source-published benchmark protocol",
+        "budget": "undisclosed unless stated in source metadata"
+      },
+      "source_run_id": "openai/gpt-6.3-astra/high",
+      "source_model_key": "openai/gpt-6.3-astra",
+      "vote_count": 3,
+      "vote_scale": {
+        "min": 1,
+        "max": 5
+      },
+      "build_metadata_source_id": "ramen-build-31ff5f135124f0da",
+      "build_started_at": "2026-12-11T19:16:59.098894Z",
+      "build_completed_at": "2026-12-11T19:23:42.067317Z"
+    },
+    {
+      "model": {
+        "id": "full50-code-8fd0c148b7f7abac19c8",
+        "name": "Opus 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "max"
+      },
+      "value": 4.57,
+      "source_id": "ramen-live-community-votes",
+      "evaluation_date": null,
+      "source_preferred": true,
+      "protocol": {
+        "harness": "Claude Code 2.1.280; Anthropic Claude Code CLI",
+        "split": "Ramen Bench standalone code-drawn HTML build; public community votes",
+        "tool_access": "Source-published benchmark protocol",
+        "budget": "undisclosed unless stated in source metadata"
+      },
+      "source_run_id": "anthropic/opus-5.5/max",
+      "source_model_key": "claude-opus-5-5",
+      "vote_count": 14,
+      "vote_scale": {
+        "min": 1,
+        "max": 5
+      },
+      "build_metadata_source_id": "ramen-build-8a8d2fae8563be74",
+      "build_started_at": "2026-09-22T23:16:45.659Z",
+      "build_completed_at": "2026-09-23T00:48:18.552Z"
+    },
+    {
+      "model": {
+        "id": "full50-code-a3f1a6d7e98b329da728",
+        "name": "Fable 5.2",
+        "provider": "Anthropic",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 4.29,
+      "source_id": "ramen-live-community-votes",
+      "evaluation_date": null,
+      "source_preferred": true,
+      "protocol": {
+        "harness": "Claude Code 2.1.322; Harbor",
+        "split": "Ramen Bench standalone code-drawn HTML build; public community votes",
+        "tool_access": "Source-published benchmark protocol",
+        "budget": "undisclosed unless stated in source metadata"
+      },
+      "source_run_id": "anthropic/fable-5.2/xhigh",
+      "source_model_key": "claude-fable-5-2",
+      "vote_count": 7,
+      "vote_scale": {
+        "min": 1,
+        "max": 5
+      },
+      "build_metadata_source_id": "ramen-build-67e16a58ce5f3d39",
+      "build_started_at": "2026-11-11T02:23:39.419610Z",
+      "build_completed_at": "2026-11-11T03:17:48.990783Z"
+    },
+    {
+      "model": {
+        "id": "full50-code-f3ef50e2bd20c05de768",
+        "name": "Fable 5.2",
+        "provider": "Anthropic",
+        "reasoning_effort": "max"
+      },
+      "value": 4.25,
+      "source_id": "ramen-live-community-votes",
+      "evaluation_date": null,
+      "source_preferred": true,
+      "protocol": {
+        "harness": "Claude Code 2.1.322; Harbor",
+        "split": "Ramen Bench standalone code-drawn HTML build; public community votes",
+        "tool_access": "Source-published benchmark protocol",
+        "budget": "undisclosed unless stated in source metadata"
+      },
+      "source_run_id": "anthropic/fable-5.2/max",
+      "source_model_key": "claude-fable-5-2",
+      "vote_count": 8,
+      "vote_scale": {
+        "min": 1,
+        "max": 5
+      },
+      "build_metadata_source_id": "ramen-build-c40d9863daf7daf7",
+      "build_started_at": "2026-11-11T10:37:24.394767Z",
+      "build_completed_at": "2026-11-11T12:19:46.987144Z"
+    },
+    {
+      "model": {
+        "id": "full50-code-0e280ab0b4fd34cf7d07",
+        "name": "Gemini 4 Neon",
+        "provider": "Google",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 4.2,
+      "source_id": "ramen-live-community-votes",
+      "evaluation_date": null,
+      "source_preferred": true,
+      "protocol": {
+        "harness": "Antigravity CLI 1.5.11; Harbor",
+        "split": "Ramen Bench standalone code-drawn HTML build; public community votes",
+        "tool_access": "Source-published benchmark protocol",
+        "budget": "undisclosed unless stated in source metadata"
+      },
+      "source_run_id": "google/gemini-4-neon/xhigh",
+      "source_model_key": "gemini-4-neon",
+      "vote_count": 5,
+      "vote_scale": {
+        "min": 1,
+        "max": 5
+      },
+      "build_metadata_source_id": "ramen-build-ec479bb6d24e2270",
+      "build_started_at": "2026-11-18T23:49:55.849942Z",
+      "build_completed_at": "2026-11-19T00:16:05.810738Z"
+    },
+    {
+      "model": {
+        "id": "full50-code-4e45298261beb8a8adb1",
+        "name": "GPT 6.2 Sol",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "value": 4.2,
+      "source_id": "ramen-live-community-votes",
+      "evaluation_date": null,
+      "source_preferred": true,
+      "protocol": {
+        "harness": "Codex 0.169.0; Harbor",
+        "split": "Ramen Bench standalone code-drawn HTML build; public community votes",
+        "tool_access": "Source-published benchmark protocol",
+        "budget": "undisclosed unless stated in source metadata"
+      },
+      "source_run_id": "openai/gpt-6.2-sol/max",
+      "source_model_key": "gpt-6.2-sol",
+      "vote_count": 5,
+      "vote_scale": {
+        "min": 1,
+        "max": 5
+      },
+      "build_metadata_source_id": "ramen-build-e65f80e64d19650a",
+      "build_started_at": "2026-11-17T18:39:32.809077Z",
+      "build_completed_at": "2026-11-17T18:55:32.619201Z"
+    },
+    {
+      "model": {
+        "id": "full50-code-4a77ece7a7131bcb6bfc",
+        "name": "Fable 5.2",
+        "provider": "Anthropic",
+        "reasoning_effort": "high"
+      },
+      "value": 4,
+      "source_id": "ramen-live-community-votes",
+      "evaluation_date": null,
+      "source_preferred": true,
+      "protocol": {
+        "harness": "Claude Code 2.1.319; Harbor",
+        "split": "Ramen Bench standalone code-drawn HTML build; public community votes",
+        "tool_access": "Source-published benchmark protocol",
+        "budget": "undisclosed unless stated in source metadata"
+      },
+      "source_run_id": "anthropic/fable-5.2/high",
+      "source_model_key": "claude-fable-5-2",
+      "vote_count": 5,
+      "vote_scale": {
+        "min": 1,
+        "max": 5
+      },
+      "build_metadata_source_id": "ramen-build-7f45a4c0e6783ca7",
+      "build_started_at": "2026-11-10T01:30:56.047992Z",
+      "build_completed_at": "2026-11-10T01:59:09.918730Z"
+    },
+    {
+      "model": {
+        "id": "full50-code-5bc5a915422a32f5c749",
+        "name": "GPT 6.2 Sol",
+        "provider": "OpenAI",
+        "reasoning_effort": "medium"
+      },
+      "value": 4,
+      "source_id": "ramen-live-community-votes",
+      "evaluation_date": null,
+      "source_preferred": true,
+      "protocol": {
+        "harness": "Codex 0.169.0; Harbor",
+        "split": "Ramen Bench standalone code-drawn HTML build; public community votes",
+        "tool_access": "Source-published benchmark protocol",
+        "budget": "undisclosed unless stated in source metadata"
+      },
+      "source_run_id": "openai/gpt-6.2-sol/medium",
+      "source_model_key": "gpt-6.2-sol",
+      "vote_count": 2,
+      "vote_scale": {
+        "min": 1,
+        "max": 5
+      },
+      "build_metadata_source_id": "ramen-build-2e42c25991ee1d32",
+      "build_started_at": "2026-11-17T18:39:33.104659Z",
+      "build_completed_at": "2026-11-17T18:44:41.479087Z"
+    },
+    {
+      "model": {
+        "id": "full50-code-1e33817da43f5e3c53ef",
+        "name": "GPT 6.3 Astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "medium"
+      },
+      "value": 4,
+      "source_id": "ramen-live-community-votes",
+      "evaluation_date": null,
+      "source_preferred": true,
+      "protocol": {
+        "harness": "Codex 0.177.1; Harbor",
+        "split": "Ramen Bench standalone code-drawn HTML build; public community votes",
+        "tool_access": "Source-published benchmark protocol",
+        "budget": "undisclosed unless stated in source metadata"
+      },
+      "source_run_id": "openai/gpt-6.3-astra/medium",
+      "source_model_key": "openai/gpt-6.3-astra",
+      "vote_count": 1,
+      "vote_scale": {
+        "min": 1,
+        "max": 5
+      },
+      "build_metadata_source_id": "ramen-build-266a65197280eae3",
+      "build_started_at": "2026-12-11T19:16:03.818154Z",
+      "build_completed_at": "2026-12-11T19:18:25.219699Z"
+    },
+    {
+      "model": {
+        "id": "full50-code-4ebaf7bee457d02de6d5",
+        "name": "Opus 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 3.75,
+      "source_id": "ramen-live-community-votes",
+      "evaluation_date": null,
+      "source_preferred": true,
+      "protocol": {
+        "harness": "Claude Code 2.1.280; Anthropic Claude Code CLI",
+        "split": "Ramen Bench standalone code-drawn HTML build; public community votes",
+        "tool_access": "Source-published benchmark protocol",
+        "budget": "undisclosed unless stated in source metadata"
+      },
+      "source_run_id": "anthropic/opus-5.5/xhigh",
+      "source_model_key": "claude-opus-5-5",
+      "vote_count": 4,
+      "vote_scale": {
+        "min": 1,
+        "max": 5
+      },
+      "build_metadata_source_id": "ramen-build-b7ea127265b1b6f0",
+      "build_started_at": "2026-09-22T23:39:16.192Z",
+      "build_completed_at": "2026-09-23T00:12:40.037Z"
+    },
+    {
+      "model": {
+        "id": "full50-code-9933c4fcfb7c808f9d01",
+        "name": "GPT 6.3 Astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 3.71,
+      "source_id": "ramen-live-community-votes",
+      "evaluation_date": null,
+      "source_preferred": true,
+      "protocol": {
+        "harness": "Codex 0.177.1; Harbor",
+        "split": "Ramen Bench standalone code-drawn HTML build; public community votes",
+        "tool_access": "Source-published benchmark protocol",
+        "budget": "undisclosed unless stated in source metadata"
+      },
+      "source_run_id": "openai/gpt-6.3-astra/xhigh",
+      "source_model_key": "openai/gpt-6.3-astra",
+      "vote_count": 7,
+      "vote_scale": {
+        "min": 1,
+        "max": 5
+      },
+      "build_metadata_source_id": "ramen-build-7002464865149397",
+      "build_started_at": "2026-12-11T19:16:47.915029Z",
+      "build_completed_at": "2026-12-11T19:28:03.751027Z"
+    },
+    {
+      "model": {
+        "id": "full50-code-d8d4fc6bb90ae93f6442",
+        "name": "GPT 6.2 Sol",
+        "provider": "OpenAI",
+        "reasoning_effort": "low"
+      },
+      "value": 3.5,
+      "source_id": "ramen-live-community-votes",
+      "evaluation_date": null,
+      "source_preferred": true,
+      "protocol": {
+        "harness": "Codex 0.169.0; Harbor",
+        "split": "Ramen Bench standalone code-drawn HTML build; public community votes",
+        "tool_access": "Source-published benchmark protocol",
+        "budget": "undisclosed unless stated in source metadata"
+      },
+      "source_run_id": "openai/gpt-6.2-sol/low",
+      "source_model_key": "gpt-6.2-sol",
+      "vote_count": 2,
+      "vote_scale": {
+        "min": 1,
+        "max": 5
+      },
+      "build_metadata_source_id": "ramen-build-980a50d4fb41923f",
+      "build_started_at": "2026-11-17T18:39:19.237388Z",
+      "build_completed_at": "2026-11-17T18:42:08.266941Z"
+    },
+    {
+      "model": {
+        "id": "full50-code-6152511816bb271a6c5c",
+        "name": "GPT 6.2 Sol",
+        "provider": "OpenAI",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 3.33,
+      "source_id": "ramen-live-community-votes",
+      "evaluation_date": null,
+      "source_preferred": true,
+      "protocol": {
+        "harness": "Codex 0.169.0; Harbor",
+        "split": "Ramen Bench standalone code-drawn HTML build; public community votes",
+        "tool_access": "Source-published benchmark protocol",
+        "budget": "undisclosed unless stated in source metadata"
+      },
+      "source_run_id": "openai/gpt-6.2-sol/xhigh",
+      "source_model_key": "gpt-6.2-sol",
+      "vote_count": 3,
+      "vote_scale": {
+        "min": 1,
+        "max": 5
+      },
+      "build_metadata_source_id": "ramen-build-c3c3756ab3227dc6",
+      "build_started_at": "2026-11-17T18:39:33.365020Z",
+      "build_completed_at": "2026-11-17T18:49:49.536864Z"
+    },
+    {
+      "model": {
+        "id": "full50-code-1ade4b352201774f49bd",
+        "name": "DeepSeek V4.1 Flash 1214",
+        "provider": "DeepSeek",
+        "reasoning_effort": "max"
+      },
+      "value": 3,
+      "source_id": "ramen-live-community-votes",
+      "evaluation_date": null,
+      "source_preferred": true,
+      "protocol": {
+        "harness": "Mini SWE Agent 2.4.6; Harbor",
+        "split": "Ramen Bench standalone code-drawn HTML build; public community votes",
+        "tool_access": "Source-published benchmark protocol",
+        "budget": "undisclosed unless stated in source metadata"
+      },
+      "source_run_id": "deepseek/deepseek-v4.1-flash-1214/max",
+      "source_model_key": "deepseek/deepseek-v4.1-flash-1214",
+      "vote_count": 2,
+      "vote_scale": {
+        "min": 1,
+        "max": 5
+      },
+      "build_metadata_source_id": "ramen-build-25d38b9ef9758b8c",
+      "build_started_at": "2026-12-14T15:22:14.270613Z",
+      "build_completed_at": "2026-12-14T15:33:21.178097Z"
+    },
+    {
+      "model": {
+        "id": "full50-code-bd8a6be44ee574b20976",
+        "name": "Gemini 4 Carbon",
+        "provider": "Google",
+        "reasoning_effort": "low"
+      },
+      "value": 3,
+      "source_id": "ramen-live-community-votes",
+      "evaluation_date": null,
+      "source_preferred": true,
+      "protocol": {
+        "harness": "Antigravity CLI 1.5.5; Harbor",
+        "split": "Ramen Bench standalone code-drawn HTML build; public community votes",
+        "tool_access": "Source-published benchmark protocol",
+        "budget": "undisclosed unless stated in source metadata"
+      },
+      "source_run_id": "google/gemini-4-carbon/low",
+      "source_model_key": "google/gemini-4-carbon",
+      "vote_count": 2,
+      "vote_scale": {
+        "min": 1,
+        "max": 5
+      },
+      "build_metadata_source_id": "ramen-build-070fda1cbc201170",
+      "build_started_at": "2026-11-11T17:41:40.757321Z",
+      "build_completed_at": "2026-11-11T17:51:57.246287Z"
+    },
+    {
+      "model": {
+        "id": "full50-code-60face5b33931f052d1a",
+        "name": "Gemini 4 Carbon",
+        "provider": "Google",
+        "reasoning_effort": "medium"
+      },
+      "value": 3,
+      "source_id": "ramen-live-community-votes",
+      "evaluation_date": null,
+      "source_preferred": true,
+      "protocol": {
+        "harness": "Antigravity CLI 1.5.5; Harbor",
+        "split": "Ramen Bench standalone code-drawn HTML build; public community votes",
+        "tool_access": "Source-published benchmark protocol",
+        "budget": "undisclosed unless stated in source metadata"
+      },
+      "source_run_id": "google/gemini-4-carbon/medium",
+      "source_model_key": "google/gemini-4-carbon",
+      "vote_count": 2,
+      "vote_scale": {
+        "min": 1,
+        "max": 5
+      },
+      "build_metadata_source_id": "ramen-build-1db0f01c261efb71",
+      "build_started_at": "2026-11-11T17:41:42.747580Z",
+      "build_completed_at": "2026-11-11T18:59:08.981273Z"
+    },
+    {
+      "model": {
+        "id": "full50-code-39213c2d63a40aa44a45",
+        "name": "GPT 6.2 Sol",
+        "provider": "OpenAI",
+        "reasoning_effort": "high"
+      },
+      "value": 3,
+      "source_id": "ramen-live-community-votes",
+      "evaluation_date": null,
+      "source_preferred": true,
+      "protocol": {
+        "harness": "Codex 0.169.0; Harbor",
+        "split": "Ramen Bench standalone code-drawn HTML build; public community votes",
+        "tool_access": "Source-published benchmark protocol",
+        "budget": "undisclosed unless stated in source metadata"
+      },
+      "source_run_id": "openai/gpt-6.2-sol/high",
+      "source_model_key": "gpt-6.2-sol",
+      "vote_count": 2,
+      "vote_scale": {
+        "min": 1,
+        "max": 5
+      },
+      "build_metadata_source_id": "ramen-build-f4d18219c53ca401",
+      "build_started_at": "2026-11-17T18:39:31.375723Z",
+      "build_completed_at": "2026-11-17T18:47:34.731025Z"
+    },
+    {
+      "model": {
+        "id": "full50-code-7261393f9408cb6e4281",
+        "name": "Gemini 4 Carbon",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "value": 3,
+      "source_id": "ramen-live-community-votes",
+      "evaluation_date": null,
+      "source_preferred": true,
+      "protocol": {
+        "harness": "Antigravity CLI 1.5.5; Harbor",
+        "split": "Ramen Bench standalone code-drawn HTML build; public community votes",
+        "tool_access": "Source-published benchmark protocol",
+        "budget": "undisclosed unless stated in source metadata"
+      },
+      "source_run_id": "google/gemini-4-carbon/high",
+      "source_model_key": "google/gemini-4-carbon",
+      "vote_count": 1,
+      "vote_scale": {
+        "min": 1,
+        "max": 5
+      },
+      "build_metadata_source_id": "ramen-build-1af4498631f4ae58",
+      "build_started_at": "2026-11-11T15:01:50.081669Z",
+      "build_completed_at": "2026-11-11T16:36:29.535631Z"
+    },
+    {
+      "model": {
+        "id": "full50-code-866d8b966022df942fdf",
+        "name": "Gemini 4 Neon",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "value": 3,
+      "source_id": "ramen-live-community-votes",
+      "evaluation_date": null,
+      "source_preferred": true,
+      "protocol": {
+        "harness": "Antigravity CLI 1.5.11; Harbor",
+        "split": "Ramen Bench standalone code-drawn HTML build; public community votes",
+        "tool_access": "Source-published benchmark protocol",
+        "budget": "undisclosed unless stated in source metadata"
+      },
+      "source_run_id": "google/gemini-4-neon/high",
+      "source_model_key": "google/gemini-4-neon",
+      "vote_count": 1,
+      "vote_scale": {
+        "min": 1,
+        "max": 5
+      },
+      "build_metadata_source_id": "ramen-build-087e5f18baffa09c",
+      "build_started_at": "2026-11-18T23:27:46.376620Z",
+      "build_completed_at": "2026-11-18T23:37:19.070709Z"
+    },
+    {
+      "model": {
+        "id": "full50-code-d93330e88de79a49c511",
+        "name": "Kimi K3.1 Pro",
+        "provider": "Moonshot AI",
+        "reasoning_effort": "max"
+      },
+      "value": 3,
+      "source_id": "ramen-live-community-votes",
+      "evaluation_date": null,
+      "source_preferred": true,
+      "protocol": {
+        "harness": "Pi 1.6.0; Harbor",
+        "split": "Ramen Bench standalone code-drawn HTML build; public community votes",
+        "tool_access": "Source-published benchmark protocol",
+        "budget": "undisclosed unless stated in source metadata"
+      },
+      "source_run_id": "moonshotai/kimi-k3.1-pro/max",
+      "source_model_key": "moonshotai/kimi-k3.1-pro",
+      "vote_count": 1,
+      "vote_scale": {
+        "min": 1,
+        "max": 5
+      },
+      "build_metadata_source_id": "ramen-build-252eb1a8b38348c3",
+      "build_started_at": "2026-11-21T16:36:56.286964Z",
+      "build_completed_at": "2026-11-21T16:42:01.175063Z"
+    },
+    {
+      "model": {
+        "id": "full50-code-9964c285b59861f8adc7",
+        "name": "Fable 5.2",
+        "provider": "Anthropic",
+        "reasoning_effort": "medium"
+      },
+      "value": 2.6,
+      "source_id": "ramen-live-community-votes",
+      "evaluation_date": null,
+      "source_preferred": true,
+      "protocol": {
+        "harness": "Claude Code 2.1.319; Harbor",
+        "split": "Ramen Bench standalone code-drawn HTML build; public community votes",
+        "tool_access": "Source-published benchmark protocol",
+        "budget": "undisclosed unless stated in source metadata"
+      },
+      "source_run_id": "anthropic/fable-5.2/medium",
+      "source_model_key": "claude-fable-5-2",
+      "vote_count": 5,
+      "vote_scale": {
+        "min": 1,
+        "max": 5
+      },
+      "build_metadata_source_id": "ramen-build-3b1d0ad86aa4d4f2",
+      "build_started_at": "2026-11-10T01:30:57.859525Z",
+      "build_completed_at": "2026-11-10T01:36:22.010938Z"
+    },
+    {
+      "model": {
+        "id": "full50-code-b52f5e0d1336f5eff429",
+        "name": "Fable 5.2",
+        "provider": "Anthropic",
+        "reasoning_effort": "low"
+      },
+      "value": 2.5,
+      "source_id": "ramen-live-community-votes",
+      "evaluation_date": null,
+      "source_preferred": true,
+      "protocol": {
+        "harness": "Claude Code 2.1.319; Harbor",
+        "split": "Ramen Bench standalone code-drawn HTML build; public community votes",
+        "tool_access": "Source-published benchmark protocol",
+        "budget": "undisclosed unless stated in source metadata"
+      },
+      "source_run_id": "anthropic/fable-5.2/low",
+      "source_model_key": "claude-fable-5-2",
+      "vote_count": 4,
+      "vote_scale": {
+        "min": 1,
+        "max": 5
+      },
+      "build_metadata_source_id": "ramen-build-89012162f0d2f7f2",
+      "build_started_at": "2026-11-10T01:30:59.325889Z",
+      "build_completed_at": "2026-11-10T01:35:43.939678Z"
+    },
+    {
+      "model": {
+        "id": "full50-code-20a2139eb095c079e1df",
+        "name": "Opus 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "high"
+      },
+      "value": 2.5,
+      "source_id": "ramen-live-community-votes",
+      "evaluation_date": null,
+      "source_preferred": true,
+      "protocol": {
+        "harness": "Claude Code 2.1.280; Anthropic Claude Code CLI",
+        "split": "Ramen Bench standalone code-drawn HTML build; public community votes",
+        "tool_access": "Source-published benchmark protocol",
+        "budget": "undisclosed unless stated in source metadata"
+      },
+      "source_run_id": "anthropic/opus-5.5/high",
+      "source_model_key": "claude-opus-5-5",
+      "vote_count": 2,
+      "vote_scale": {
+        "min": 1,
+        "max": 5
+      },
+      "build_metadata_source_id": "ramen-build-1ce1c3afcc78e1f3",
+      "build_started_at": "2026-09-22T23:16:45.482Z",
+      "build_completed_at": "2026-09-22T23:31:56.009Z"
+    },
+    {
+      "model": {
+        "id": "full50-code-aca2cedcc97f25f19f00",
+        "name": "Opus 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "medium"
+      },
+      "value": 2,
+      "source_id": "ramen-live-community-votes",
+      "evaluation_date": null,
+      "source_preferred": true,
+      "protocol": {
+        "harness": "Claude Code 2.1.280; Anthropic Claude Code CLI",
+        "split": "Ramen Bench standalone code-drawn HTML build; public community votes",
+        "tool_access": "Source-published benchmark protocol",
+        "budget": "undisclosed unless stated in source metadata"
+      },
+      "source_run_id": "anthropic/opus-5.5/medium",
+      "source_model_key": "claude-opus-5-5",
+      "vote_count": 2,
+      "vote_scale": {
+        "min": 1,
+        "max": 5
+      },
+      "build_metadata_source_id": "ramen-build-1b46c8e2b7ba5a60",
+      "build_started_at": "2026-09-22T23:16:45.278Z",
+      "build_completed_at": "2026-09-22T23:25:46.723Z"
+    },
+    {
+      "model": {
+        "id": "full50-code-693ba2f2805de5f0cc92",
+        "name": "Opus 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "low"
+      },
+      "value": 1.5,
+      "source_id": "ramen-live-community-votes",
+      "evaluation_date": null,
+      "source_preferred": true,
+      "protocol": {
+        "harness": "Claude Code 2.1.280; Anthropic Claude Code CLI",
+        "split": "Ramen Bench standalone code-drawn HTML build; public community votes",
+        "tool_access": "Source-published benchmark protocol",
+        "budget": "undisclosed unless stated in source metadata"
+      },
+      "source_run_id": "anthropic/opus-5.5/low",
+      "source_model_key": "claude-opus-5-5",
+      "vote_count": 2,
+      "vote_scale": {
+        "min": 1,
+        "max": 5
+      },
+      "build_metadata_source_id": "ramen-build-30d29a5a20be3a50",
+      "build_started_at": "2026-09-22T23:16:44.770Z",
+      "build_completed_at": "2026-09-22T23:18:07.389Z"
+    },
+    {
+      "model": {
+        "id": "full50-cohort28-6f2b3d331daba0f6411e",
+        "name": "Sonnet 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "max"
+      },
+      "value": 4.5,
+      "source_id": "ramen-live-community-votes",
+      "evaluation_date": null,
+      "source_preferred": true,
+      "protocol": {
+        "harness": "Claude Code 2.1.283; Anthropic Claude Code CLI",
+        "split": "Ramen Bench standalone code-drawn HTML build; public community votes",
+        "tool_access": "Source-published benchmark protocol",
+        "budget": "undisclosed unless stated in source metadata"
+      },
+      "source_run_id": "anthropic/sonnet-5.5/max",
+      "source_model_key": "claude-sonnet-5-5",
+      "vote_count": 2,
+      "vote_scale": {
+        "min": 1,
+        "max": 5
+      },
+      "build_metadata_source_id": "ramen-build-aa96f7078b8f0f01",
+      "build_started_at": "2026-09-28T19:05:06.971Z",
+      "build_completed_at": "2026-09-28T20:24:33.581Z"
+    },
+    {
+      "model": {
+        "id": "full50-cohort28-26638670cfce713ae4d0",
+        "name": "Gemini 4 Hydrogen",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "value": 2.25,
+      "source_id": "ramen-live-community-votes",
+      "evaluation_date": null,
+      "source_preferred": true,
+      "protocol": {
+        "harness": "Antigravity CLI 1.5.5; Harbor",
+        "split": "Ramen Bench standalone code-drawn HTML build; public community votes",
+        "tool_access": "Source-published benchmark protocol",
+        "budget": "undisclosed unless stated in source metadata"
+      },
+      "source_run_id": "google/gemini-4-hydrogen/high",
+      "source_model_key": "google/gemini-4-hydrogen",
+      "vote_count": 4,
+      "vote_scale": {
+        "min": 1,
+        "max": 5
+      },
+      "build_metadata_source_id": "ramen-build-a2590983adaa4946",
+      "build_started_at": "2026-11-12T19:23:40.881195Z",
+      "build_completed_at": "2026-11-12T19:28:17.880212Z"
+    },
+    {
+      "model": {
+        "id": "full50-cohort28-9b7ae3214979188a75c6",
+        "name": "Haiku 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "max"
+      },
+      "value": 2,
+      "source_id": "ramen-live-community-votes",
+      "evaluation_date": null,
+      "source_preferred": true,
+      "protocol": {
+        "harness": "Claude Code 2.1.295; Harbor",
+        "split": "Ramen Bench standalone code-drawn HTML build; public community votes",
+        "tool_access": "Source-published benchmark protocol",
+        "budget": "undisclosed unless stated in source metadata"
+      },
+      "source_run_id": "anthropic/haiku-5.5/max",
+      "source_model_key": "claude-haiku-5-5",
+      "vote_count": 1,
+      "vote_scale": {
+        "min": 1,
+        "max": 5
+      },
+      "build_metadata_source_id": "ramen-build-ee9157b01be59a33",
+      "build_started_at": "2026-10-08T21:22:16.776096Z",
+      "build_completed_at": "2026-10-08T21:41:43.305579Z"
+    },
+    {
+      "model": {
+        "id": "full50-cohort28-30fde1005cd721dd5e52",
+        "name": "Sonnet 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "low"
+      },
+      "value": 2,
+      "source_id": "ramen-live-community-votes",
+      "evaluation_date": null,
+      "source_preferred": true,
+      "protocol": {
+        "harness": "Claude Code 2.1.283; Anthropic Claude Code CLI",
+        "split": "Ramen Bench standalone code-drawn HTML build; public community votes",
+        "tool_access": "Source-published benchmark protocol",
+        "budget": "undisclosed unless stated in source metadata"
+      },
+      "source_run_id": "anthropic/sonnet-5.5/low",
+      "source_model_key": "claude-sonnet-5-5",
+      "vote_count": 1,
+      "vote_scale": {
+        "min": 1,
+        "max": 5
+      },
+      "build_metadata_source_id": "ramen-build-8f43cf3707dd94c8",
+      "build_started_at": "2026-09-28T19:04:47.137Z",
+      "build_completed_at": "2026-09-28T19:06:02.539Z"
+    },
+    {
+      "model": {
+        "id": "full50-cohort28-89ba29fcbd9472e142b9",
+        "name": "GLM-5.4",
+        "provider": "Z.ai",
+        "reasoning_effort": "max"
+      },
+      "value": 2,
+      "source_id": "ramen-live-community-votes",
+      "evaluation_date": null,
+      "source_preferred": true,
+      "protocol": {
+        "harness": "Pi 1.8.0; Harbor",
+        "split": "Ramen Bench standalone code-drawn HTML build; public community votes",
+        "tool_access": "Source-published benchmark protocol",
+        "budget": "undisclosed unless stated in source metadata"
+      },
+      "source_run_id": "z.ai/glm-5.4/max",
+      "source_model_key": "z-ai/glm-5.4",
+      "vote_count": 1,
+      "vote_scale": {
+        "min": 1,
+        "max": 5
+      },
+      "build_metadata_source_id": "ramen-build-6d39ad2974da0ce5",
+      "build_started_at": "2026-12-04T19:54:56.099402Z",
+      "build_completed_at": "2026-12-04T20:03:00.950725Z"
+    },
+    {
+      "model": {
+        "id": "full50-cohort28-29beecc5047aae2f4f45",
+        "name": "GLM-5.4",
+        "provider": "Z.ai",
+        "reasoning_effort": "medium"
+      },
+      "value": 2,
+      "source_id": "ramen-live-community-votes",
+      "evaluation_date": null,
+      "source_preferred": true,
+      "protocol": {
+        "harness": "Pi 1.8.0; Harbor",
+        "split": "Ramen Bench standalone code-drawn HTML build; public community votes",
+        "tool_access": "Source-published benchmark protocol",
+        "budget": "undisclosed unless stated in source metadata"
+      },
+      "source_run_id": "z.ai/glm-5.4/medium",
+      "source_model_key": "z-ai/glm-5.4",
+      "vote_count": 1,
+      "vote_scale": {
+        "min": 1,
+        "max": 5
+      },
+      "build_metadata_source_id": "ramen-build-50c152bb8922b8cb",
+      "build_started_at": "2026-12-04T19:55:05.003143Z",
+      "build_completed_at": "2026-12-04T20:04:26.149178Z"
+    },
+    {
+      "model": {
+        "id": "full50-cohort28-b0440f3f4fc4732b6047",
+        "name": "Gemini 4 Hydrogen",
+        "provider": "Google",
+        "reasoning_effort": "low"
+      },
+      "value": 1.5,
+      "source_id": "ramen-live-community-votes",
+      "evaluation_date": null,
+      "source_preferred": true,
+      "protocol": {
+        "harness": "Antigravity CLI 1.5.5; Harbor",
+        "split": "Ramen Bench standalone code-drawn HTML build; public community votes",
+        "tool_access": "Source-published benchmark protocol",
+        "budget": "undisclosed unless stated in source metadata"
+      },
+      "source_run_id": "google/gemini-4-hydrogen/low",
+      "source_model_key": "google/gemini-4-hydrogen",
+      "vote_count": 2,
+      "vote_scale": {
+        "min": 1,
+        "max": 5
+      },
+      "build_metadata_source_id": "ramen-build-6e548d2be98eac19",
+      "build_started_at": "2026-11-12T19:23:34.934058Z",
+      "build_completed_at": "2026-11-12T19:24:50.316460Z"
+    },
+    {
+      "model": {
+        "id": "full50-cohort28-a4b2ee7052244ffa0436",
+        "name": "Gemini 4 Hydrogen",
+        "provider": "Google",
+        "reasoning_effort": "medium"
+      },
+      "value": 1.33,
+      "source_id": "ramen-live-community-votes",
+      "evaluation_date": null,
+      "source_preferred": true,
+      "protocol": {
+        "harness": "Antigravity CLI 1.5.5; Harbor",
+        "split": "Ramen Bench standalone code-drawn HTML build; public community votes",
+        "tool_access": "Source-published benchmark protocol",
+        "budget": "undisclosed unless stated in source metadata"
+      },
+      "source_run_id": "google/gemini-4-hydrogen/medium",
+      "source_model_key": "google/gemini-4-hydrogen",
+      "vote_count": 3,
+      "vote_scale": {
+        "min": 1,
+        "max": 5
+      },
+      "build_metadata_source_id": "ramen-build-f6d0f4874363f4a0",
+      "build_started_at": "2026-11-12T19:23:37.877615Z",
+      "build_completed_at": "2026-11-12T19:25:48.399010Z"
+    },
+    {
+      "model": {
+        "id": "full50-cohort28-519b6c6c49a170b53c86",
+        "name": "Haiku 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "low"
+      },
+      "value": 1,
+      "source_id": "ramen-live-community-votes",
+      "evaluation_date": null,
+      "source_preferred": true,
+      "protocol": {
+        "harness": "Claude Code 2.1.295; Harbor",
+        "split": "Ramen Bench standalone code-drawn HTML build; public community votes",
+        "tool_access": "Source-published benchmark protocol",
+        "budget": "undisclosed unless stated in source metadata"
+      },
+      "source_run_id": "anthropic/haiku-5.5/low",
+      "source_model_key": "claude-haiku-5-5",
+      "vote_count": 1,
+      "vote_scale": {
+        "min": 1,
+        "max": 5
+      },
+      "build_metadata_source_id": "ramen-build-a9ad737b5554cfc1",
+      "build_started_at": "2026-10-08T21:03:22.053695Z",
+      "build_completed_at": "2026-10-08T21:04:51.145585Z"
+    },
+    {
+      "model": {
+        "id": "full50-cohort28-e04ab5e9c1b532d252cc",
+        "name": "GLM-5.4",
+        "provider": "Z.ai",
+        "reasoning_effort": "low"
+      },
+      "value": 1,
+      "source_id": "ramen-live-community-votes",
+      "evaluation_date": null,
+      "source_preferred": true,
+      "protocol": {
+        "harness": "Pi 1.8.0; Harbor",
+        "split": "Ramen Bench standalone code-drawn HTML build; public community votes",
+        "tool_access": "Source-published benchmark protocol",
+        "budget": "undisclosed unless stated in source metadata"
+      },
+      "source_run_id": "z.ai/glm-5.4/low",
+      "source_model_key": "z-ai/glm-5.4",
+      "vote_count": 1,
+      "vote_scale": {
+        "min": 1,
+        "max": 5
+      },
+      "build_metadata_source_id": "ramen-build-dbb897a315719332",
+      "build_started_at": "2026-12-04T19:54:57.922272Z",
+      "build_completed_at": "2026-12-04T19:55:10.514380Z"
+    },
+    {
+      "model": {
+        "id": "full50-cohort28-5081d0b2dd6e71fc738a",
+        "name": "GLM-5.4",
+        "provider": "Z.ai",
+        "reasoning_effort": "minimal"
+      },
+      "value": 1,
+      "source_id": "ramen-live-community-votes",
+      "evaluation_date": null,
+      "source_preferred": true,
+      "protocol": {
+        "harness": "Pi 1.8.0; Harbor",
+        "split": "Ramen Bench standalone code-drawn HTML build; public community votes",
+        "tool_access": "Source-published benchmark protocol",
+        "budget": "undisclosed unless stated in source metadata"
+      },
+      "source_run_id": "z.ai/glm-5.4/minimal",
+      "source_model_key": "z-ai/glm-5.4",
+      "vote_count": 1,
+      "vote_scale": {
+        "min": 1,
+        "max": 5
+      },
+      "build_metadata_source_id": "ramen-build-56545a82585fec0a",
+      "build_started_at": "2026-12-04T19:55:02.906462Z",
+      "build_completed_at": "2026-12-04T19:55:23.378738Z"
+    }
+  ]
+}

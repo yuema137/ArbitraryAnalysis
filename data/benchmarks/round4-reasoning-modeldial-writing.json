@@ -1,0 +1,657 @@
+{
+  "schema_version": 1,
+  "id": "round4-reasoning-modeldial-writing",
+  "family_id": "modeldial-chinese-writing",
+  "name": "ModelDial Chinese Text and Writing",
+  "version": "zh-writing-22-v1-api-v1-action-feedback-50-50-v3; publication 2026-12-18T17:07:59.504Z",
+  "description": "Independent original Chinese comprehension and practical/long-form writing evaluation. Publisher-native whole score weights comprehension and written output equally; eight subaxes belong to one task family.",
+  "category": "Writing and language",
+  "homepage": "https://modeldial.com/en/leaderboard/writing",
+  "status": "collected",
+  "metric": {
+    "name": "ModelDial native 50/50 comprehension and written-output total",
+    "unit": "points",
+    "higher_is_better": true,
+    "min": 0,
+    "max": 100
+  },
+  "activity": {
+    "date": "2026-12-18",
+    "evidence_url": "https://reference.modeldial.com/writing-snapshots/current.json",
+    "kind": "current_primary_aggregate_verified"
+  },
+  "sources": [
+    {
+      "id": "writing-native",
+      "url": "https://reference.modeldial.com/writing-snapshots/current.json",
+      "retrieved_at": "2026-12-19T08:38:18.891297+00:00",
+      "license": "CC BY 4.0 (ModelDial public radar dataset)",
+      "source_sha256": "309e32c806f04d94d85a036b0e58700e6bbf81d24c9c30f04d09e7e87d4c16e4",
+      "retrieved_bytes": 44972,
+      "attribution": "Source: ModelDial (https://modeldial.com), CC BY 4.0"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "round4-reasoning-modeldial-writing-gemini-4-carbon-high",
+        "name": "Gemini 4 Carbon",
+        "provider": "Google",
+        "reasoning_effort": "high"
+      },
+      "value": 94.0909090909091,
+      "source_id": "writing-native",
+      "evaluation_date": null,
+      "source_model_name": "Gemini 4 Carbon",
+      "source_model_id": "gemini-4-carbon",
+      "source_configuration_id": "sha256:79debd7fd28424b893a0f1d3a67d6253337cd48fcb49e873d63d51db8cd8af32",
+      "source_profile_id": "sha256:cf901d011a2f117db8f6beb12ce4b41ae8496ac91e13244cc46884635408ade9",
+      "source_result_id": "result-7d44d897-61a0-557b-b7be-56d3b12c9aad",
+      "source_operation_sequence": 0,
+      "source_cycle_id": "zh-writing-22-v1-api-v1-action-feedback-50-50-v3",
+      "source_published_at": "2026-12-18T17:07:59.504Z",
+      "native_understanding_score": 99.0909090909091,
+      "native_written_output_score": 89.0909090909091,
+      "protocol": {
+        "harness": "ModelDial native API writing evaluation; action-feedback cycle v3",
+        "split": "Same publisher-controlled Chinese comprehension and practical/long-form writing task set; zh-writing-22-v1-api-v1-action-feedback-50-50-v3",
+        "tool_access": "Undisclosed writing-native settings",
+        "budget": "Undisclosed source-native budget; literal source reasoning_effort retained",
+        "serving_fallback": "undisclosed"
+      },
+      "source_configuration": {
+        "checkpoint": "Gemini 4 Carbon",
+        "effort": "high",
+        "origin": "Native benchmark publisher",
+        "source_native_protocol": true
+      }
+    },
+    {
+      "model": {
+        "id": "round4-reasoning-modeldial-writing-claude-opus-5-5-max",
+        "name": "Claude Opus 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "max"
+      },
+      "value": 86.16714015151516,
+      "source_id": "writing-native",
+      "evaluation_date": null,
+      "source_model_name": "Claude Opus 5.5",
+      "source_model_id": "claude-opus-5-5",
+      "source_configuration_id": "sha256:97ef72d14acbfa14be9243e0680745d30c938e08dd917d3143e1746888e3071c",
+      "source_profile_id": "sha256:a2fcb5b4e7ffc2cdee755b638dd42b781f72558d35306259763614b8b944912e",
+      "source_result_id": "result-1c0cdd4b-c7b7-5109-ae34-30cd9da71841",
+      "source_operation_sequence": 0,
+      "source_cycle_id": "zh-writing-22-v1-api-v1-action-feedback-50-50-v3",
+      "source_published_at": "2026-12-18T17:07:59.504Z",
+      "native_understanding_score": 85.53030303030303,
+      "native_written_output_score": 86.80397727272727,
+      "protocol": {
+        "harness": "ModelDial native API writing evaluation; action-feedback cycle v3",
+        "split": "Same publisher-controlled Chinese comprehension and practical/long-form writing task set; zh-writing-22-v1-api-v1-action-feedback-50-50-v3",
+        "tool_access": "Undisclosed writing-native settings",
+        "budget": "Undisclosed source-native budget; literal source reasoning_effort retained",
+        "serving_fallback": "undisclosed"
+      },
+      "source_configuration": {
+        "checkpoint": "Claude Opus 5.5",
+        "effort": "max",
+        "origin": "Native benchmark publisher",
+        "source_native_protocol": true
+      }
+    },
+    {
+      "model": {
+        "id": "round4-reasoning-modeldial-writing-muse-wonder-max",
+        "name": "Muse Wonder",
+        "provider": "Meta",
+        "reasoning_effort": "max"
+      },
+      "value": 83.87689393939394,
+      "source_id": "writing-native",
+      "evaluation_date": null,
+      "source_model_name": "Muse Wonder",
+      "source_model_id": "muse-wonder",
+      "source_configuration_id": "sha256:2f0439e461db4f5341c3034b2aa451bdc6ac2f436c9bd74b5f24087673eeeacc",
+      "source_profile_id": "sha256:a2fcb5b4e7ffc2cdee755b638dd42b781f72558d35306259763614b8b944912e",
+      "source_result_id": "result-f79b3006-ca90-5f94-ba2d-75ce5ea06402",
+      "source_operation_sequence": 0,
+      "source_cycle_id": "zh-writing-22-v1-api-v1-action-feedback-50-50-v3",
+      "source_published_at": "2026-12-18T17:07:59.504Z",
+      "native_understanding_score": 91.51515151515152,
+      "native_written_output_score": 76.23863636363636,
+      "protocol": {
+        "harness": "ModelDial native API writing evaluation; action-feedback cycle v3",
+        "split": "Same publisher-controlled Chinese comprehension and practical/long-form writing task set; zh-writing-22-v1-api-v1-action-feedback-50-50-v3",
+        "tool_access": "Undisclosed writing-native settings",
+        "budget": "Undisclosed source-native budget; literal source reasoning_effort retained",
+        "serving_fallback": "undisclosed"
+      },
+      "source_configuration": {
+        "checkpoint": "Muse Wonder",
+        "effort": "max",
+        "origin": "Native benchmark publisher",
+        "source_native_protocol": true
+      }
+    },
+    {
+      "model": {
+        "id": "round4-reasoning-modeldial-writing-claude-sonnet-5-5-max-high",
+        "name": "Claude Sonnet 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "max+high"
+      },
+      "value": 82.12689393939394,
+      "source_id": "writing-native",
+      "evaluation_date": null,
+      "source_model_name": "Claude Sonnet 5.5",
+      "source_model_id": "claude-sonnet-5-5",
+      "source_configuration_id": "sha256:4eebee3197ce8b0a06383e144f6bd090d37f8b4c1d2e08626378b5f0ed29f7f0",
+      "source_profile_id": "sha256:a2fcb5b4e7ffc2cdee755b638dd42b781f72558d35306259763614b8b944912e",
+      "source_result_id": "result-c9f9429d-100d-5047-a4e7-4ce080b9bc87",
+      "source_operation_sequence": 0,
+      "source_cycle_id": "zh-writing-22-v1-api-v1-action-feedback-50-50-v3",
+      "source_published_at": "2026-12-18T17:07:59.504Z",
+      "native_understanding_score": 84.92424242424242,
+      "native_written_output_score": 79.32954545454545,
+      "protocol": {
+        "harness": "ModelDial native API writing evaluation; action-feedback cycle v3",
+        "split": "Same publisher-controlled Chinese comprehension and practical/long-form writing task set; zh-writing-22-v1-api-v1-action-feedback-50-50-v3",
+        "tool_access": "Undisclosed writing-native settings",
+        "budget": "Undisclosed source-native budget; literal source reasoning_effort retained",
+        "serving_fallback": "undisclosed"
+      },
+      "source_configuration": {
+        "checkpoint": "Claude Sonnet 5.5",
+        "effort": "max+high",
+        "origin": "Native benchmark publisher",
+        "source_native_protocol": true
+      }
+    },
+    {
+      "model": {
+        "id": "round4-reasoning-modeldial-writing-gpt-6-1-terra-max",
+        "name": "GPT-6.1 Terra",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "value": 79.64914772727273,
+      "source_id": "writing-native",
+      "evaluation_date": null,
+      "source_model_name": "GPT-6.1 Terra",
+      "source_model_id": "gpt-6.1-terra",
+      "source_configuration_id": "sha256:f0b2e04ecf9ee031cd50fbed533cc21e24d09912216c135c33fcbf28845957a2",
+      "source_profile_id": "sha256:a2fcb5b4e7ffc2cdee755b638dd42b781f72558d35306259763614b8b944912e",
+      "source_result_id": "result-d407f01d-80c4-56ae-83d5-9a1f67497fc8",
+      "source_operation_sequence": 0,
+      "source_cycle_id": "zh-writing-22-v1-api-v1-action-feedback-50-50-v3",
+      "source_published_at": "2026-12-18T17:07:59.504Z",
+      "native_understanding_score": 74.31818181818181,
+      "native_written_output_score": 84.98011363636364,
+      "protocol": {
+        "harness": "ModelDial native API writing evaluation; action-feedback cycle v3",
+        "split": "Same publisher-controlled Chinese comprehension and practical/long-form writing task set; zh-writing-22-v1-api-v1-action-feedback-50-50-v3",
+        "tool_access": "Undisclosed writing-native settings",
+        "budget": "Undisclosed source-native budget; literal source reasoning_effort retained",
+        "serving_fallback": "undisclosed"
+      },
+      "source_configuration": {
+        "checkpoint": "GPT-6.1 Terra",
+        "effort": "max",
+        "origin": "Native benchmark publisher",
+        "source_native_protocol": true
+      }
+    },
+    {
+      "model": {
+        "id": "round4-reasoning-modeldial-writing-grok-4-7-xhigh",
+        "name": "Grok 4.7",
+        "provider": "SpaceXAI",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 78.3342803030303,
+      "source_id": "writing-native",
+      "evaluation_date": null,
+      "source_model_name": "Grok 4.7",
+      "source_model_id": "grok-4.7",
+      "source_configuration_id": "sha256:1c27ea31d9a019aaf4c9a8e381693c6f7b43ae51232483b475c3f9c2a115ab1e",
+      "source_profile_id": "sha256:a2fcb5b4e7ffc2cdee755b638dd42b781f72558d35306259763614b8b944912e",
+      "source_result_id": "result-d7e146ba-2352-54d0-a090-488de10b3498",
+      "source_operation_sequence": 0,
+      "source_cycle_id": "zh-writing-22-v1-api-v1-action-feedback-50-50-v3",
+      "source_published_at": "2026-12-18T17:07:59.504Z",
+      "native_understanding_score": 79.6969696969697,
+      "native_written_output_score": 76.9715909090909,
+      "protocol": {
+        "harness": "ModelDial native API writing evaluation; action-feedback cycle v3",
+        "split": "Same publisher-controlled Chinese comprehension and practical/long-form writing task set; zh-writing-22-v1-api-v1-action-feedback-50-50-v3",
+        "tool_access": "Undisclosed writing-native settings",
+        "budget": "Undisclosed source-native budget; literal source reasoning_effort retained",
+        "serving_fallback": "undisclosed"
+      },
+      "source_configuration": {
+        "checkpoint": "Grok 4.7",
+        "effort": "xhigh",
+        "origin": "Native benchmark publisher",
+        "source_native_protocol": true
+      }
+    },
+    {
+      "model": {
+        "id": "round4-reasoning-modeldial-writing-kimi-k3-1-pro-max",
+        "name": "Kimi K3.1 Pro",
+        "provider": "Kimi",
+        "reasoning_effort": "max"
+      },
+      "value": 77.00852272727273,
+      "source_id": "writing-native",
+      "evaluation_date": null,
+      "source_model_name": "Kimi K3.1 Pro",
+      "source_model_id": "k3.1-pro",
+      "source_configuration_id": "sha256:efa30f1d07c3c55767655bcd8a228d8d6263fa175a8122b828dea7a97ad576cd",
+      "source_profile_id": "sha256:a2fcb5b4e7ffc2cdee755b638dd42b781f72558d35306259763614b8b944912e",
+      "source_result_id": "result-550eb1bb-0cd0-5939-af4c-3f1f9ca6310e",
+      "source_operation_sequence": 0,
+      "source_cycle_id": "zh-writing-22-v1-api-v1-action-feedback-50-50-v3",
+      "source_published_at": "2026-12-18T17:07:59.504Z",
+      "native_understanding_score": 74.77272727272727,
+      "native_written_output_score": 79.24431818181819,
+      "protocol": {
+        "harness": "ModelDial native API writing evaluation; action-feedback cycle v3",
+        "split": "Same publisher-controlled Chinese comprehension and practical/long-form writing task set; zh-writing-22-v1-api-v1-action-feedback-50-50-v3",
+        "tool_access": "Undisclosed writing-native settings",
+        "budget": "Undisclosed source-native budget; literal source reasoning_effort retained",
+        "serving_fallback": "undisclosed"
+      },
+      "source_configuration": {
+        "checkpoint": "Kimi K3.1 Pro",
+        "effort": "max",
+        "origin": "Native benchmark publisher",
+        "source_native_protocol": true
+      }
+    },
+    {
+      "model": {
+        "id": "round4-reasoning-modeldial-writing-gpt-6-luna-max",
+        "name": "GPT-6 Luna",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "value": 60.604166666666664,
+      "source_id": "writing-native",
+      "evaluation_date": null,
+      "source_model_name": "GPT-6 Luna",
+      "source_model_id": "gpt-6-luna",
+      "source_configuration_id": "sha256:6ca4390682d617dd6768d465d0fdb78734c77578ad36193fb273ad0361adcf1a",
+      "source_profile_id": "sha256:a2fcb5b4e7ffc2cdee755b638dd42b781f72558d35306259763614b8b944912e",
+      "source_result_id": "result-028d650a-b58d-513e-bade-e28a93c8c1a5",
+      "source_operation_sequence": 0,
+      "source_cycle_id": "zh-writing-22-v1-api-v1-action-feedback-50-50-v3",
+      "source_published_at": "2026-12-18T17:07:59.504Z",
+      "native_understanding_score": 52.65151515151515,
+      "native_written_output_score": 68.55681818181819,
+      "protocol": {
+        "harness": "ModelDial native API writing evaluation; action-feedback cycle v3",
+        "split": "Same publisher-controlled Chinese comprehension and practical/long-form writing task set; zh-writing-22-v1-api-v1-action-feedback-50-50-v3",
+        "tool_access": "Undisclosed writing-native settings",
+        "budget": "Undisclosed source-native budget; literal source reasoning_effort retained",
+        "serving_fallback": "undisclosed"
+      },
+      "source_configuration": {
+        "checkpoint": "GPT-6 Luna",
+        "effort": "max",
+        "origin": "Native benchmark publisher",
+        "source_native_protocol": true
+      }
+    },
+    {
+      "model": {
+        "id": "round4-reasoning-modeldial-writing-claude-fable-5-2-max",
+        "name": "Claude Fable 5.2",
+        "provider": "Anthropic",
+        "reasoning_effort": "max"
+      },
+      "value": 93.83901515151516,
+      "source_id": "writing-native",
+      "evaluation_date": null,
+      "source_model_name": "Claude Fable 5.2",
+      "source_model_id": "claude-fable-5-2",
+      "source_configuration_id": "sha256:77838b7ac103c659c63947b2d7f038ec36997c46186076f6544373f59636c590",
+      "source_profile_id": "sha256:a2fcb5b4e7ffc2cdee755b638dd42b781f72558d35306259763614b8b944912e",
+      "source_result_id": "result-eaf68d02-5d86-5e20-b932-cfe89d2db943",
+      "source_operation_sequence": 0,
+      "source_cycle_id": "zh-writing-22-v1-api-v1-action-feedback-50-50-v3",
+      "source_published_at": "2026-12-18T17:07:59.504Z",
+      "native_understanding_score": 97.57575757575759,
+      "native_written_output_score": 90.10227272727273,
+      "protocol": {
+        "harness": "ModelDial native API writing evaluation; action-feedback cycle v3",
+        "split": "Same publisher-controlled Chinese comprehension and practical/long-form writing task set; zh-writing-22-v1-api-v1-action-feedback-50-50-v3",
+        "tool_access": "Undisclosed writing-native settings",
+        "budget": "Undisclosed source-native budget; literal source reasoning_effort retained",
+        "serving_fallback": "undisclosed"
+      },
+      "source_configuration": {
+        "checkpoint": "Claude Fable 5.2",
+        "effort": "max",
+        "origin": "Native benchmark publisher",
+        "source_native_protocol": true
+      }
+    },
+    {
+      "model": {
+        "id": "round4-reasoning-modeldial-writing-gemini-4-hydrogen-default",
+        "name": "Gemini 4 Hydrogen",
+        "provider": "Google",
+        "reasoning_effort": "default"
+      },
+      "value": 78.7561553030303,
+      "source_id": "writing-native",
+      "evaluation_date": null,
+      "source_model_name": "Gemini 4 Hydrogen",
+      "source_model_id": "gemini-4-hydrogen",
+      "source_configuration_id": "sha256:cf4ce10a5a16ff54db4ac8b1feba73bc06cc184784b32813f6d2cb1e6bf9e15a",
+      "source_profile_id": "sha256:b5f2153914ccdb8673473ca6e510a08ecc7ebb0afc71158c1edac691232b009c",
+      "source_result_id": "result-5ab72062-aab1-50e2-9077-4d42245220d2",
+      "source_operation_sequence": 0,
+      "source_cycle_id": "zh-writing-22-v1-api-v1-action-feedback-50-50-v3",
+      "source_published_at": "2026-12-18T17:07:59.504Z",
+      "native_understanding_score": 84.24242424242425,
+      "native_written_output_score": 73.26988636363636,
+      "protocol": {
+        "harness": "ModelDial native API writing evaluation; action-feedback cycle v3",
+        "split": "Same publisher-controlled Chinese comprehension and practical/long-form writing task set; zh-writing-22-v1-api-v1-action-feedback-50-50-v3",
+        "tool_access": "Undisclosed writing-native settings",
+        "budget": "Undisclosed source-native budget; literal source reasoning_effort retained",
+        "serving_fallback": "undisclosed"
+      },
+      "source_configuration": {
+        "checkpoint": "Gemini 4 Hydrogen",
+        "effort": "default",
+        "origin": "Native benchmark publisher",
+        "source_native_protocol": true
+      }
+    },
+    {
+      "model": {
+        "id": "round4-reasoning-modeldial-writing-qwen4-max-default",
+        "name": "Qwen4 Max",
+        "provider": "Alibaba",
+        "reasoning_effort": "default"
+      },
+      "value": 77.73200757575758,
+      "source_id": "writing-native",
+      "evaluation_date": null,
+      "source_model_name": "Qwen4-Max",
+      "source_model_id": "qwen4-max",
+      "source_configuration_id": "sha256:53a4e8b54c325bf319d06a7fb8c45e78ad88eec81ac1df9790f57f1c8265357a",
+      "source_profile_id": "sha256:975a33c7791fd2f3429391f5c5689dda5444e9c86011c51d702337d7b8b67367",
+      "source_result_id": "result-f83f0126-49f1-5890-9d62-25b91f65d74a",
+      "source_operation_sequence": 0,
+      "source_cycle_id": "zh-writing-22-v1-api-v1-action-feedback-50-50-v3",
+      "source_published_at": "2026-12-18T17:07:59.504Z",
+      "native_understanding_score": 84.24242424242424,
+      "native_written_output_score": 71.2215909090909,
+      "protocol": {
+        "harness": "ModelDial native API writing evaluation; action-feedback cycle v3",
+        "split": "Same publisher-controlled Chinese comprehension and practical/long-form writing task set; zh-writing-22-v1-api-v1-action-feedback-50-50-v3",
+        "tool_access": "Undisclosed writing-native settings",
+        "budget": "Undisclosed source-native budget; literal source reasoning_effort retained",
+        "serving_fallback": "undisclosed"
+      },
+      "source_configuration": {
+        "checkpoint": "Qwen4 Max",
+        "effort": "default",
+        "origin": "Native benchmark publisher",
+        "source_native_protocol": true
+      }
+    },
+    {
+      "model": {
+        "id": "round4-reasoning-modeldial-writing-gemini-4-neon-xhigh",
+        "name": "Gemini 4 Neon",
+        "provider": "Google",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 91.52935606060608,
+      "source_id": "writing-native",
+      "evaluation_date": null,
+      "source_model_name": "Gemini 4 Neon",
+      "source_model_id": "gemini-4-neon",
+      "source_configuration_id": "sha256:84948aa294e1788bb087e8efb02a6cb7e2d9d2294428c56f4375e0347a703a16",
+      "source_profile_id": "sha256:ee390a09ca0c4139009da320d33a261fc75c6dcad02014cbe6be54720323692f",
+      "source_result_id": "result-170c91c5-900e-5af4-84b7-91ad9bfcadeb",
+      "source_operation_sequence": 0,
+      "source_cycle_id": "zh-writing-22-v1-api-v1-action-feedback-50-50-v3",
+      "source_published_at": "2026-12-18T17:07:59.504Z",
+      "native_understanding_score": 96.66666666666669,
+      "native_written_output_score": 86.39204545454545,
+      "protocol": {
+        "harness": "ModelDial native API writing evaluation; action-feedback cycle v3",
+        "split": "Same publisher-controlled Chinese comprehension and practical/long-form writing task set; zh-writing-22-v1-api-v1-action-feedback-50-50-v3",
+        "tool_access": "Undisclosed writing-native settings",
+        "budget": "Undisclosed source-native budget; literal source reasoning_effort retained",
+        "serving_fallback": "undisclosed"
+      },
+      "source_configuration": {
+        "checkpoint": "Gemini 4 Neon",
+        "effort": "xhigh",
+        "origin": "Native benchmark publisher",
+        "source_native_protocol": true
+      }
+    },
+    {
+      "model": {
+        "id": "round4-reasoning-modeldial-writing-glm-5-4-max",
+        "name": "GLM-5.4",
+        "provider": "Z.ai",
+        "reasoning_effort": "max"
+      },
+      "value": 71.32618181818182,
+      "source_id": "writing-native",
+      "evaluation_date": null,
+      "source_model_name": "GLM-5.4",
+      "source_model_id": "glm-5.4",
+      "source_configuration_id": "sha256:a1ad7ec90aa3d7373dd9c982813058a82cd5605fe1a5698de03daa32002225d5",
+      "source_profile_id": "sha256:1267fb79fe916a3d88a39e2704285066f33eaedad0c499e66d8b29e4bdd2314d",
+      "source_result_id": "result-fd6eabf2-578c-57ab-92b1-7bc02d1876e7",
+      "source_operation_sequence": 1168,
+      "source_cycle_id": "zh-writing-22-v1-api-v1-action-feedback-50-50-v3",
+      "source_published_at": "2026-12-18T17:07:59.504Z",
+      "native_understanding_score": 70.9849090909091,
+      "native_written_output_score": 71.66745454545455,
+      "protocol": {
+        "harness": "ModelDial native API writing evaluation; action-feedback cycle v3",
+        "split": "Same publisher-controlled Chinese comprehension and practical/long-form writing task set; zh-writing-22-v1-api-v1-action-feedback-50-50-v3",
+        "tool_access": "Undisclosed writing-native settings",
+        "budget": "Undisclosed source-native budget; literal source reasoning_effort retained",
+        "serving_fallback": "undisclosed"
+      },
+      "source_configuration": {
+        "checkpoint": "GLM-5.4",
+        "effort": "max",
+        "origin": "Native benchmark publisher",
+        "source_native_protocol": true
+      }
+    },
+    {
+      "model": {
+        "id": "round4-reasoning-modeldial-writing-gpt-6-2-sol-high",
+        "name": "GPT-6.2 Sol",
+        "provider": "OpenAI",
+        "reasoning_effort": "high"
+      },
+      "value": 84.21922348484848,
+      "source_id": "writing-native",
+      "evaluation_date": null,
+      "source_model_name": "GPT-6.2 Sol",
+      "source_model_id": "gpt-6.2-sol",
+      "source_configuration_id": "sha256:7a52411457e835c712bc943f24c773d8b7b346ccb468fc349df05dd54d051df1",
+      "source_profile_id": "sha256:7d574af05449ce68ddbc164bf503b685176a57479f59456c1f0eb8a8bd9ea8e8",
+      "source_result_id": "result-32097b4a-e83e-5034-b53c-808da8fbe903",
+      "source_operation_sequence": 1204,
+      "source_cycle_id": "zh-writing-22-v1-api-v1-action-feedback-50-50-v3",
+      "source_published_at": "2026-12-18T17:07:59.504Z",
+      "native_understanding_score": 77.87878787878788,
+      "native_written_output_score": 90.5596590909091,
+      "protocol": {
+        "harness": "ModelDial native API writing evaluation; action-feedback cycle v3",
+        "split": "Same publisher-controlled Chinese comprehension and practical/long-form writing task set; zh-writing-22-v1-api-v1-action-feedback-50-50-v3",
+        "tool_access": "Undisclosed writing-native settings",
+        "budget": "Undisclosed source-native budget; literal source reasoning_effort retained",
+        "serving_fallback": "undisclosed"
+      },
+      "source_configuration": {
+        "checkpoint": "GPT-6.2 Sol",
+        "effort": "high",
+        "origin": "Native benchmark publisher",
+        "source_native_protocol": true
+      }
+    },
+    {
+      "model": {
+        "id": "round4-reasoning-modeldial-writing-minimax-m4-max",
+        "name": "MiniMax-M4",
+        "provider": "MiniMax",
+        "reasoning_effort": "max"
+      },
+      "value": 79.67992424242424,
+      "source_id": "writing-native",
+      "evaluation_date": null,
+      "source_model_name": "MiniMax M4",
+      "source_model_id": "MiniMax-M78",
+      "source_configuration_id": "sha256:ad8107ff5bc63b8aafa2486d3fc708a150e3e8277bb94800cd615e2b5e4eec47",
+      "source_profile_id": "sha256:5eb439733ea5a6ce8200fed1b9da12d2e4ad7c0b7bc3f94a0d1e264b78706c5f",
+      "source_result_id": "result-093216a7-c8f3-40e9-a53d-04cb763658c0",
+      "source_operation_sequence": 1265,
+      "source_cycle_id": "zh-writing-22-v1-api-v1-action-feedback-50-50-v3",
+      "source_published_at": "2026-12-18T17:07:59.504Z",
+      "native_understanding_score": 78.48484848484848,
+      "native_written_output_score": 80.875,
+      "protocol": {
+        "harness": "ModelDial native API writing evaluation; action-feedback cycle v3",
+        "split": "Same publisher-controlled Chinese comprehension and practical/long-form writing task set; zh-writing-22-v1-api-v1-action-feedback-50-50-v3",
+        "tool_access": "Undisclosed writing-native settings",
+        "budget": "Undisclosed source-native budget; literal source reasoning_effort retained",
+        "serving_fallback": "undisclosed"
+      },
+      "source_configuration": {
+        "checkpoint": "MiniMax-M4",
+        "effort": "max",
+        "origin": "Native benchmark publisher",
+        "source_native_protocol": true
+      }
+    },
+    {
+      "model": {
+        "id": "round4-reasoning-modeldial-writing-qwen4-35b-a3b-max",
+        "name": "Qwen4 35B A3B",
+        "provider": "Alibaba",
+        "reasoning_effort": "max"
+      },
+      "value": 72.19460227272728,
+      "source_id": "writing-native",
+      "evaluation_date": null,
+      "source_model_name": "Qwen4-35B-A3B",
+      "source_model_id": "qwen/qwen4-35b-a3b",
+      "source_configuration_id": "sha256:6736905f481eae3074b7e015a356e55ba535f14803da2d0bd0172ac80d6e64b2",
+      "source_profile_id": "sha256:5eb439733ea5a6ce8200fed1b9da12d2e4ad7c0b7bc3f94a0d1e264b78706c5f",
+      "source_result_id": "result-2f05d33c-d815-442e-91f0-9fef17484207",
+      "source_operation_sequence": 1305,
+      "source_cycle_id": "zh-writing-22-v1-api-v1-action-feedback-50-50-v3",
+      "source_published_at": "2026-12-18T17:07:59.504Z",
+      "native_understanding_score": 77.5,
+      "native_written_output_score": 66.88920454545455,
+      "protocol": {
+        "harness": "ModelDial native API writing evaluation; action-feedback cycle v3",
+        "split": "Same publisher-controlled Chinese comprehension and practical/long-form writing task set; zh-writing-22-v1-api-v1-action-feedback-50-50-v3",
+        "tool_access": "Undisclosed writing-native settings",
+        "budget": "Undisclosed source-native budget; literal source reasoning_effort retained",
+        "serving_fallback": "undisclosed"
+      },
+      "source_configuration": {
+        "checkpoint": "Qwen4 35B A3B",
+        "effort": "max",
+        "origin": "Native benchmark publisher",
+        "source_native_protocol": true
+      }
+    },
+    {
+      "model": {
+        "id": "round4-reasoning-modeldial-writing-gpt-6-3-astra-max",
+        "name": "GPT-6.3 Astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "value": 88.23058712121212,
+      "source_id": "writing-native",
+      "evaluation_date": null,
+      "source_model_name": "GPT-6.3 Astra",
+      "source_model_id": "gpt-6.3-astra",
+      "source_configuration_id": "sha256:038bcecd7d026e4d74bc6dd56fc8d89384547138d2580b75ae9f65d18dfc0aa0",
+      "source_profile_id": "sha256:672e5e16cf053dc69579b22a0cad972f9bac08523ebf00a6b23d8ad1be86793a",
+      "source_result_id": "result-ec9dbae8-4ecc-4816-9940-a721fe3184fc",
+      "source_operation_sequence": 0,
+      "source_cycle_id": "zh-writing-22-v1-api-v1-action-feedback-50-50-v3",
+      "source_published_at": "2026-12-18T17:07:59.504Z",
+      "native_understanding_score": 84.24242424242425,
+      "native_written_output_score": 92.21875,
+      "protocol": {
+        "harness": "ModelDial native API writing evaluation; action-feedback cycle v3",
+        "split": "Same publisher-controlled Chinese comprehension and practical/long-form writing task set; zh-writing-22-v1-api-v1-action-feedback-50-50-v3",
+        "tool_access": "Undisclosed writing-native settings",
+        "budget": "Undisclosed source-native budget; literal source reasoning_effort retained",
+        "serving_fallback": "undisclosed"
+      },
+      "source_configuration": {
+        "checkpoint": "GPT-6.3 Astra",
+        "effort": "max",
+        "origin": "Native benchmark publisher",
+        "source_native_protocol": true
+      }
+    },
+    {
+      "model": {
+        "id": "round4-reasoning-modeldial-writing-deepseek-v4-1-flash-max",
+        "name": "DeepSeek V4.1 Flash 1214",
+        "provider": "DeepSeek",
+        "reasoning_effort": "max"
+      },
+      "value": 77.58380681818183,
+      "source_id": "writing-native",
+      "evaluation_date": null,
+      "source_model_name": "DeepSeek V4.1 Flash (1214)",
+      "source_model_id": "deepseek-v4.1-flash-1214",
+      "source_configuration_id": "sha256:ffcb01c766bbde71ec8fa3c0ce8ec9a8c028eaa2e3d1c95b4011750e7e668498",
+      "source_profile_id": "sha256:fedc299253afd3924991b8d7f46610fd2ec42341b5c1001d5522244a493755fe",
+      "source_result_id": "result-54ae73f5-d71e-5471-8b18-9cfdba510015",
+      "source_operation_sequence": 1379,
+      "source_cycle_id": "zh-writing-22-v1-api-v1-action-feedback-50-50-v3",
+      "source_published_at": "2026-12-18T17:07:59.504Z",
+      "native_understanding_score": 77.95454545454547,
+      "native_written_output_score": 77.21306818181819,
+      "protocol": {
+        "harness": "ModelDial native API writing evaluation; action-feedback cycle v3",
+        "split": "Same publisher-controlled Chinese comprehension and practical/long-form writing task set; zh-writing-22-v1-api-v1-action-feedback-50-50-v3",
+        "tool_access": "Undisclosed writing-native settings",
+        "budget": "Undisclosed source-native budget; literal source reasoning_effort retained",
+        "serving_fallback": "undisclosed"
+      },
+      "source_configuration": {
+        "checkpoint": "DeepSeek V4.1 Flash 1214",
+        "effort": "max",
+        "origin": "Native benchmark publisher",
+        "source_native_protocol": true
+      }
+    }
+  ],
+  "coverage_notes": [
+    "One independent writing family, separate from ModelDial engineering/coding. No individual writing axis is counted as another benchmark.",
+    "All imported configurations use exactly the same source cycle; each native total equals the mean of comprehension and written-output axes.",
+    "Literal source efforts are retained, including max+high and default; no effort substitution or score-maximizing configuration selection.",
+    "Publication time is not evaluation time; individual evaluation dates and budgets are undisclosed.",
+    "The source page describes eight subaxes/tests, while cycle identity contains writing-22. No exact item count is inferred from this naming discrepancy.",
+    "Only exact AA28 release identities are imported. HY4 Dev is not assumed to be Tencent Hy4; old DeepSeek 1017 and 0910 remain excluded.",
+    "Publisher frontend validates native scores within 0 to 100. These are rubric scores rather than accuracy percentages."
+  ]
+}

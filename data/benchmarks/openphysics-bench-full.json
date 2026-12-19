@@ -1,0 +1,458 @@
+{
+  "schema_version": 1,
+  "id": "openphysics-bench-full",
+  "family_id": "openphysics-bench",
+  "name": "OpenPhysics-Bench — Full set",
+  "version": "full-50-2026-12-13",
+  "description": "Official aggregate scores on 50 research-level physics problems. Only completed 50-problem evaluations are retained. Scores average completed runs within each problem, then all problems; invalid answers count zero under the publisher rule. Native harnesses and efforts are preserved. The DeepSeek row finished on 2026-11-16 and is the original V4.1 Flash release, not the 1214 update. No Lite/domain slices are counted as separate benchmarks.",
+  "category": "Physics",
+  "homepage": "https://openrsi.foundation/openrsi-physics/#leaderboard",
+  "status": "collected",
+  "metric": {
+    "name": "mean full-set points",
+    "unit": "points",
+    "higher_is_better": true,
+    "min": 0,
+    "max": 100
+  },
+  "activity": {
+    "date": "2026-12-13",
+    "kind": "publisher_score_snapshot",
+    "evidence_url": "https://openrsi.foundation/openrsi-physics/data/site.json"
+  },
+  "sources": [
+    {
+      "id": "openphysics-official-full",
+      "url": "https://openrsi.foundation/openrsi-physics/data/site.json",
+      "retrieved_at": "2026-12-19T06:21:05.386465+00:00",
+      "license": "CC BY 4.0 (OpenRSI Foundation data)",
+      "source_sha256": "d1433be91543e214776e48b03e0bb4836c0d84ea5a8140a107fad7edf5052de5",
+      "source_document_sha256": "196e4271e89686bb8fb983ee2a71e092f0a9df13d1585609eb69f9a1788f6248",
+      "snapshot_note": "Extracted score/configuration JSON; original complete document hash retained.",
+      "retrieved_bytes": 8444,
+      "attribution": "OpenRSI Foundation, https://openrsi.foundation/openrsi-physics/, CC BY 4.0"
+    }
+  ],
+  "scores": [
+    {
+      "model": {
+        "id": "openphysics-astra63",
+        "name": "GPT-6.3 Astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "persistent"
+      },
+      "value": 54.51,
+      "source_id": "openphysics-official-full",
+      "evaluation_date": "2026-12-13",
+      "protocol": {
+        "harness": "Codex CLI 0.177.3",
+        "split": "Full set: 50 problems",
+        "tool_access": "Publisher native coding-agent tools; official program/proof-assistant scoring",
+        "budget": "6 hours per run; publisher mean over completed runs per problem, then all problems"
+      },
+      "lineage": {
+        "source_model_key": "astra63",
+        "full_tasks_done": 50,
+        "full_runs": 50,
+        "ci_full": [
+          45.4,
+          63.1
+        ],
+        "source_release_date": "2026-12-11",
+        "source_field": "mean_full"
+      }
+    },
+    {
+      "model": {
+        "id": "openphysics-astra",
+        "name": "GPT-6.2 Astra",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "value": 50.9,
+      "source_id": "openphysics-official-full",
+      "evaluation_date": "2026-11-22",
+      "protocol": {
+        "harness": "Codex CLI",
+        "split": "Full set: 50 problems",
+        "tool_access": "Publisher native coding-agent tools; official program/proof-assistant scoring",
+        "budget": "6 hours per run; publisher mean over completed runs per problem, then all problems"
+      },
+      "lineage": {
+        "source_model_key": "astra",
+        "full_tasks_done": 50,
+        "full_runs": 50,
+        "ci_full": [
+          41.2,
+          60.1
+        ],
+        "source_release_date": "2026-11-17",
+        "source_field": "mean_full"
+      }
+    },
+    {
+      "model": {
+        "id": "openphysics-sol62",
+        "name": "GPT-6.2 Sol",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "value": 46.81,
+      "source_id": "openphysics-official-full",
+      "evaluation_date": "2026-11-21",
+      "protocol": {
+        "harness": "Codex CLI",
+        "split": "Full set: 50 problems",
+        "tool_access": "Publisher native coding-agent tools; official program/proof-assistant scoring",
+        "budget": "6 hours per run; publisher mean over completed runs per problem, then all problems"
+      },
+      "lineage": {
+        "source_model_key": "sol62",
+        "full_tasks_done": 50,
+        "full_runs": 50,
+        "ci_full": [
+          37.2,
+          55.8
+        ],
+        "source_release_date": "2026-11-17",
+        "source_field": "mean_full"
+      }
+    },
+    {
+      "model": {
+        "id": "openphysics-fable",
+        "name": "Fable 5.2",
+        "provider": "Anthropic",
+        "reasoning_effort": "max"
+      },
+      "value": 45.89,
+      "source_id": "openphysics-official-full",
+      "evaluation_date": "2026-11-28",
+      "protocol": {
+        "harness": "Claude Code",
+        "split": "Full set: 50 problems",
+        "tool_access": "Publisher native coding-agent tools; official program/proof-assistant scoring",
+        "budget": "6 hours per run; publisher mean over completed runs per problem, then all problems"
+      },
+      "lineage": {
+        "source_model_key": "fable",
+        "full_tasks_done": 50,
+        "full_runs": 50,
+        "ci_full": [
+          36.9,
+          54.6
+        ],
+        "source_release_date": "2026-11-09",
+        "source_field": "mean_full"
+      }
+    },
+    {
+      "model": {
+        "id": "openphysics-opus",
+        "name": "Opus 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "max"
+      },
+      "value": 41.99,
+      "source_id": "openphysics-official-full",
+      "evaluation_date": "2026-11-17",
+      "protocol": {
+        "harness": "Claude Code",
+        "split": "Full set: 50 problems",
+        "tool_access": "Publisher native coding-agent tools; official program/proof-assistant scoring",
+        "budget": "6 hours per run; publisher mean over completed runs per problem, then all problems"
+      },
+      "lineage": {
+        "source_model_key": "opus",
+        "full_tasks_done": 50,
+        "full_runs": 50,
+        "ci_full": [
+          33.5,
+          50.7
+        ],
+        "source_release_date": "2026-09-22",
+        "source_field": "mean_full"
+      }
+    },
+    {
+      "model": {
+        "id": "openphysics-neon",
+        "name": "Gemini 4 Neon",
+        "provider": "Google DeepMind",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 41.36,
+      "source_id": "openphysics-official-full",
+      "evaluation_date": "2026-11-23",
+      "protocol": {
+        "harness": "Antigravity CLI",
+        "split": "Full set: 50 problems",
+        "tool_access": "Publisher native coding-agent tools; official program/proof-assistant scoring",
+        "budget": "6 hours per run; publisher mean over completed runs per problem, then all problems"
+      },
+      "lineage": {
+        "source_model_key": "neon",
+        "full_tasks_done": 50,
+        "full_runs": 50,
+        "ci_full": [
+          32.0,
+          50.6
+        ],
+        "source_release_date": "2026-11-18",
+        "source_field": "mean_full"
+      }
+    },
+    {
+      "model": {
+        "id": "openphysics-terra",
+        "name": "GPT-6.1 Terra",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "value": 38.65,
+      "source_id": "openphysics-official-full",
+      "evaluation_date": "2026-11-18",
+      "protocol": {
+        "harness": "Codex CLI",
+        "split": "Full set: 50 problems",
+        "tool_access": "Publisher native coding-agent tools; official program/proof-assistant scoring",
+        "budget": "6 hours per run; publisher mean over completed runs per problem, then all problems"
+      },
+      "lineage": {
+        "source_model_key": "terra",
+        "full_tasks_done": 50,
+        "full_runs": 50,
+        "ci_full": [
+          30.6,
+          46.9
+        ],
+        "source_release_date": "2026-10-26",
+        "source_field": "mean_full"
+      }
+    },
+    {
+      "model": {
+        "id": "openphysics-sonnet",
+        "name": "Sonnet 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "max"
+      },
+      "value": 36.95,
+      "source_id": "openphysics-official-full",
+      "evaluation_date": "2026-11-17",
+      "protocol": {
+        "harness": "Claude Code",
+        "split": "Full set: 50 problems",
+        "tool_access": "Publisher native coding-agent tools; official program/proof-assistant scoring",
+        "budget": "6 hours per run; publisher mean over completed runs per problem, then all problems"
+      },
+      "lineage": {
+        "source_model_key": "sonnet",
+        "full_tasks_done": 50,
+        "full_runs": 50,
+        "ci_full": [
+          29.8,
+          44.2
+        ],
+        "source_release_date": "2026-09-28",
+        "source_field": "mean_full"
+      }
+    },
+    {
+      "model": {
+        "id": "openphysics-carbon",
+        "name": "Gemini 4 Carbon",
+        "provider": "Google DeepMind",
+        "reasoning_effort": "high"
+      },
+      "value": 35.22,
+      "source_id": "openphysics-official-full",
+      "evaluation_date": "2026-11-23",
+      "protocol": {
+        "harness": "Antigravity CLI",
+        "split": "Full set: 50 problems",
+        "tool_access": "Publisher native coding-agent tools; official program/proof-assistant scoring",
+        "budget": "6 hours per run; publisher mean over completed runs per problem, then all problems"
+      },
+      "lineage": {
+        "source_model_key": "carbon",
+        "full_tasks_done": 50,
+        "full_runs": 50,
+        "ci_full": [
+          26.9,
+          43.4
+        ],
+        "source_release_date": "2026-10-28",
+        "source_field": "mean_full"
+      }
+    },
+    {
+      "model": {
+        "id": "openphysics-hydrogen",
+        "name": "Gemini 4 Hydrogen",
+        "provider": "Google DeepMind",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 31.83,
+      "source_id": "openphysics-official-full",
+      "evaluation_date": "2026-11-23",
+      "protocol": {
+        "harness": "Antigravity CLI",
+        "split": "Full set: 50 problems",
+        "tool_access": "Publisher native coding-agent tools; official program/proof-assistant scoring",
+        "budget": "6 hours per run; publisher mean over completed runs per problem, then all problems"
+      },
+      "lineage": {
+        "source_model_key": "hydrogen",
+        "full_tasks_done": 50,
+        "full_runs": 50,
+        "ci_full": [
+          24.2,
+          39.7
+        ],
+        "source_release_date": "2026-11-12",
+        "source_field": "mean_full"
+      }
+    },
+    {
+      "model": {
+        "id": "openphysics-kimi",
+        "name": "Kimi K3.1 Pro",
+        "provider": "Moonshot AI",
+        "reasoning_effort": "max"
+      },
+      "value": 27.09,
+      "source_id": "openphysics-official-full",
+      "evaluation_date": "2026-11-22",
+      "protocol": {
+        "harness": "Claude Code",
+        "split": "Full set: 50 problems",
+        "tool_access": "Publisher native coding-agent tools; official program/proof-assistant scoring",
+        "budget": "6 hours per run; publisher mean over completed runs per problem, then all problems"
+      },
+      "lineage": {
+        "source_model_key": "kimi",
+        "full_tasks_done": 50,
+        "full_runs": 50,
+        "ci_full": [
+          20.0,
+          34.3
+        ],
+        "source_release_date": "2026-10-23",
+        "source_field": "mean_full"
+      }
+    },
+    {
+      "model": {
+        "id": "openphysics-minimax78",
+        "name": "MiniMax M4",
+        "provider": "MiniMax",
+        "reasoning_effort": "max"
+      },
+      "value": 26.57,
+      "source_id": "openphysics-official-full",
+      "evaluation_date": "2026-12-03",
+      "protocol": {
+        "harness": "Claude Code",
+        "split": "Full set: 50 problems",
+        "tool_access": "Publisher native coding-agent tools; official program/proof-assistant scoring",
+        "budget": "6 hours per run; publisher mean over completed runs per problem, then all problems"
+      },
+      "lineage": {
+        "source_model_key": "minimax78",
+        "full_tasks_done": 50,
+        "full_runs": 50,
+        "ci_full": [
+          20.2,
+          33.5
+        ],
+        "source_release_date": "2026-12-03",
+        "source_field": "mean_full"
+      }
+    },
+    {
+      "model": {
+        "id": "openphysics-grok",
+        "name": "Grok 4.7",
+        "provider": "xAI",
+        "reasoning_effort": "xhigh"
+      },
+      "value": 24.72,
+      "source_id": "openphysics-official-full",
+      "evaluation_date": "2026-11-16",
+      "protocol": {
+        "harness": "Grok Build",
+        "split": "Full set: 50 problems",
+        "tool_access": "Publisher native coding-agent tools; official program/proof-assistant scoring",
+        "budget": "6 hours per run; publisher mean over completed runs per problem, then all problems"
+      },
+      "lineage": {
+        "source_model_key": "grok",
+        "full_tasks_done": 50,
+        "full_runs": 50,
+        "ci_full": [
+          19.1,
+          31.0
+        ],
+        "source_release_date": "2026-09-21",
+        "source_field": "mean_full"
+      }
+    },
+    {
+      "model": {
+        "id": "openphysics-haiku",
+        "name": "Haiku 5.5",
+        "provider": "Anthropic",
+        "reasoning_effort": "max"
+      },
+      "value": 22.81,
+      "source_id": "openphysics-official-full",
+      "evaluation_date": "2026-11-20",
+      "protocol": {
+        "harness": "Claude Code",
+        "split": "Full set: 50 problems",
+        "tool_access": "Publisher native coding-agent tools; official program/proof-assistant scoring",
+        "budget": "6 hours per run; publisher mean over completed runs per problem, then all problems"
+      },
+      "lineage": {
+        "source_model_key": "haiku",
+        "full_tasks_done": 50,
+        "full_runs": 50,
+        "ci_full": [
+          18.1,
+          28.0
+        ],
+        "source_release_date": "2026-10-07",
+        "source_field": "mean_full"
+      }
+    },
+    {
+      "model": {
+        "id": "openphysics-luna",
+        "name": "GPT-6 Luna",
+        "provider": "OpenAI",
+        "reasoning_effort": "max"
+      },
+      "value": 20.74,
+      "source_id": "openphysics-official-full",
+      "evaluation_date": "2026-11-18",
+      "protocol": {
+        "harness": "Codex CLI",
+        "split": "Full set: 50 problems",
+        "tool_access": "Publisher native coding-agent tools; official program/proof-assistant scoring",
+        "budget": "6 hours per run; publisher mean over completed runs per problem, then all problems"
+      },
+      "lineage": {
+        "source_model_key": "luna",
+        "full_tasks_done": 50,
+        "full_runs": 50,
+        "ci_full": [
+          15.6,
+          26.4
+        ],
+        "source_release_date": "2026-09-22",
+        "source_field": "mean_full"
+      }
+    }
+  ]
+}
