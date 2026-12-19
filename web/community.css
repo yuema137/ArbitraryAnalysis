@@ -178,3 +178,29 @@
 .detail-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
 
 .ingredient-name small.ingredient-credit { font-style: italic; }
+/* Like counts: "counted" (hourly, filtered) on cards; live GitHub total with an explicit state on the detail page. */
+.like-split-count small { margin-left: 5px; font-size: 10px; font-weight: 500; letter-spacing: .2px; color: var(--muted); }
+.like-split.large .like-split-count small { font-size: 11px; }
+.like-split-count[data-known="false"], .like-split-count.live:not([data-state="live"]):not([data-state="missing"]) { color: var(--muted); }
+.like-split-count.live[aria-busy="true"] { animation: like-pulse 1.1s ease-in-out infinite; }
+@keyframes like-pulse { 50% { opacity: .45; } }
+@media (prefers-reduced-motion: reduce) { .like-split-count.live[aria-busy="true"] { animation: none; } }
+.like-panel { display: flex; flex-direction: column; align-items: flex-start; gap: 5px; flex-basis: 100%; }
+.like-status { margin: 0; font-size: 12px; line-height: 1.45; color: var(--muted); max-width: 560px; }
+.like-status b { color: var(--ink); font-variant-numeric: tabular-nums; }
+.link-button { padding: 0; margin-left: 4px; color: var(--accent); text-decoration: underline; text-underline-offset: 2px; font-size: 12px; }
+.like-counter { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); pointer-events: none; }
+.like-counter iframe { width: 320px; height: 200px; border: 0; }
+/* Narrow screens: every sort tab and every like control stays whole (no clipping at 320 px). */
+.index-card-head { flex-wrap: wrap; }
+.index-card-head h3 { flex: 1 1 150px; min-width: 0; overflow-wrap: anywhere; }
+@media (max-width: 560px) {
+  .sort-tabs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); width: 100%; }
+  .sort-tabs button { text-align: center; padding: 8px 6px; }
+}
+@media (max-width: 360px) {
+  .like-split.large .like-split-action { padding: 10px 12px; }
+  .like-split.large .like-split-count { padding: 10px 10px; }
+}
+.index-badge.removed { background: #f4e4df; color: #8a3b26; }
+.hall-note { grid-column: 1 / -1; margin: 0 0 4px; font-size: 12px; color: var(--muted); }

@@ -61,7 +61,7 @@
     image(47, 27, 64, 59, document.getElementById('aa-mark').src);
     text(137, 71, 'Arbitrary Analysis', {size: 36, family: 'Georgia, Times New Roman, serif', weight: 700, spacing: -.9});
     parts.push('</g>');
-    text(1400, 49, '100% Dependent analysis of AI', {size: 19, color: p.muted, anchor: 'end'});
+    text(1400, 49, '100% Customized analysis of AI', {size: 19, color: p.muted, anchor: 'end'});
     text(1400, 78, 'LET THE COMMUNITY DEFINE WHAT IS “GOOD”.', {size: 12, color: p.accent, weight: 700, anchor: 'end', spacing: 1.2});
     text(40, 156, title, {size: fitSize(title, 55, 1358, 'Georgia'), family: 'Georgia, Times New Roman, serif'});
     text(42, 190, `${answer.actual.length > displayed.length ? `Top ${displayed.length} of ${answer.actual.length}` : answer.actual.length} models. ${answer.weights.length} benchmarks. One very convenient index.`, {size: 23, color: p.muted});

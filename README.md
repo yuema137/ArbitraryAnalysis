@@ -1,6 +1,6 @@
 # Arbitrary Analysis (AA)
 
-**100% Dependent analysis of AI**
+**100% Customized analysis of AI**
 
 **[Open the index builder →](https://yuema137.github.io/arbitraryanalysis/)**
 

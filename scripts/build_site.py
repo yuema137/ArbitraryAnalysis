@@ -11,6 +11,9 @@ dist/.nojekyll
 """
 
 import argparse
+import urllib.request
+import re
+import os
 import contextlib
 import io
 import json
@@ -66,6 +69,68 @@ def report_data(catalog, benchmarks, models, index):
                        for card in (benchmarks[entry["benchmark_id"]] for entry in index["weights"])]}
 
 
+# Same rule as slugFromTitle in scripts/github_graphql.cjs, so links and like counts agree on which discussions count.
+INDEX_TERM = re.compile(r"aa-index:([a-z0-9][a-z0-9-]{2,62}[a-z0-9])(?=\s|$)")
+
+
+def map_discussions(nodes):
+    """slug -> discussion URL for titles that start with the term "aa-index:<slug>".
+
+    A slug with two or more matching discussions is ambiguous: it gets no direct link, so the site falls
+    back to a discussion search that lists all of them (giscus and the like counter both still handle it).
+    """
+    found = {}
+    for node in nodes:
+        match = INDEX_TERM.match(str(node.get("title") or ""))
+        url = node.get("url") or ""
+        if match and url.startswith("https://github.com/"):
+            found.setdefault(match.group(1), set()).add(url)
+    for slug, urls in sorted(found.items()):
+        if len(urls) > 1:
+            print(f"WARNING: {len(urls)} discussions are titled aa-index:{slug}; linking to a search instead", file=sys.stderr)
+    return {slug: next(iter(urls)) for slug, urls in found.items() if len(urls) == 1}
+
+
+def discussion_urls(fetch=None):
+    """slug -> URL of its "aa-index:<slug>" discussion in the giscus category, via the GitHub API.
+
+    Needs GITHUB_TOKEN. Without one (local builds), or when the API fails, this returns {} and every index
+    links to a discussion search instead, so a build never depends on the API.
+    """
+    token = os.environ.get("GITHUB_TOKEN")
+    if not token and fetch is None:
+        return {}
+    config = json.loads((ROOT / "web/site-config.json").read_text())
+    owner, name = config["repository"].split("/")
+    category = config.get("giscus", {}).get("category_id", "")
+    if not category or category.startswith("TODO"):
+        return {}
+    query = """query($owner: String!, $name: String!, $category: ID!, $cursor: String) { repository(owner: $owner, name: $name) {
+      discussions(first: 100, after: $cursor, categoryId: $category) { pageInfo { hasNextPage endCursor } nodes { title url } } } }"""
+
+    def fetch_page(variables):
+        request = urllib.request.Request("https://api.github.com/graphql", method="POST",
+                                         data=json.dumps({"query": query, "variables": variables}).encode(),
+                                         headers={"Authorization": f"Bearer {token}", "Content-Type": "application/json"})
+        with urllib.request.urlopen(request, timeout=30) as response:
+            return json.load(response)
+
+    fetch = fetch or fetch_page
+    nodes, cursor = [], None
+    try:
+        for _ in range(100):  # 10,000 discussions is far beyond any real use; stop rather than loop forever
+            payload = fetch({"owner": owner, "name": name, "category": category, "cursor": cursor})
+            page = payload["data"]["repository"]["discussions"]
+            nodes += page["nodes"]
+            if not page["pageInfo"]["hasNextPage"]:
+                break
+            cursor = page["pageInfo"]["endCursor"]
+    except Exception as error:  # incomplete pages could hide a duplicate, so use none of them
+        print(f"WARNING: could not list discussions ({error}); linking every index to a search", file=sys.stderr)
+        return {}
+    return map_discussions(nodes)
+
+
 def index_summary(catalog, indices_dir=None):
     """Run the repository validator and enrich its summary with display names for the gallery."""
     with tempfile.TemporaryDirectory() as tmp:
@@ -95,6 +160,10 @@ def index_summary(catalog, indices_dir=None):
         index["created_at"], index["updated_at"] = git_dates(Path(indices_dir or ROOT / "indices") / f"{index['slug']}.json")
     summary["indices"].sort(key=lambda index: index["slug"])
     summary["as_of_date"] = catalog.get("as_of_date")
+    links = discussion_urls()
+    for index in summary["indices"]:
+        if index["slug"] in links:
+            index["discussion_url"] = links[index["slug"]]
     return summary
 
 

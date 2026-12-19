@@ -5,14 +5,14 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="color-scheme" content="light">
   <meta name="description" content="Choose your ranking. Explore how benchmark choices change model rankings.">
-  <title>Arbitrary Analysis — 100% Dependent analysis of AI</title>
+  <title>Arbitrary Analysis — 100% Customized analysis of AI</title>
   <style>/* STYLES */</style>
 </head>
 <body>
   <!-- SITE HEADER -->
   <main class="wrap">
     <section class="hero compact-hero" aria-labelledby="page-title">
-      <div><h1 id="page-title">100% Dependent analysis of AI</h1><p class="hero-copy">Choose the ranking. Set the constraints. Let the program find the benchmarks and weights.</p></div>
+      <div><h1 id="page-title">100% Customized analysis of AI</h1><p class="hero-copy">Choose the ranking. Set the constraints. Let the program find the benchmarks and weights.</p></div>
       <span class="hero-label"><span class="status-dot"></span> REAL SCORES. YOUR CONCLUSION.</span>
     </section>
     <div class="data-banner"><span><span class="status-dot"></span> <strong>Real scores. Repository-backed.</strong> <span id="data-summary">Loading repository catalog…</span></span><button type="button" id="coverage-button">Explore the data <span aria-hidden="true">↗</span></button></div>
@@ -70,7 +70,7 @@
     </section>
     <section class="method-note"><p class="eyebrow">THE WHOLE POINT</p><p>One global index fits no one.<br><span>Let the community define what is “good”.</span></p><span class="method-mark" aria-hidden="true">a<span>a</span>.</span></section>
   </main>
-  <footer class="wrap"><span>Arbitrary Analysis (AA) <span class="muted">/ 100% dependent analysis of AI</span></span><span>Every score links to its published source · Weights chosen by you or the optimizer</span></footer>
+  <footer class="wrap"><span>Arbitrary Analysis (AA) <span class="muted">/ 100% customized analysis of AI</span></span><span>Every score links to its published source · Weights chosen by you or the optimizer · <a href="https://github.com/yuema137/ArbitraryAnalysis/blob/main/NOTICE.md" target="_blank" rel="noopener noreferrer">Notice &amp; privacy <span aria-hidden="true">↗</span></a></span></footer>
   <dialog id="model-dialog" aria-labelledby="model-dialog-title"><div class="dialog-heading"><div><p class="eyebrow">EXPAND YOUR LINEUP</p><h2 id="model-dialog-title">Add a model</h2></div><button type="button" class="icon-button close-dialog" aria-label="Close model library">×</button></div><label class="search-box"><span aria-hidden="true">⌕</span><input id="model-search" type="search" placeholder="Search models or labs…" autocomplete="off" aria-label="Search model library"></label><div class="library-caption"><span>MODEL / CONFIGURATION</span><span id="library-count"></span></div><div id="model-library"></div><div class="dialog-foot">Published model configurations from repository sources. Each result retains its effort and evaluation setting.</div></dialog>
   <dialog id="allocation-dialog" aria-labelledby="allocation-title"><div class="dialog-heading"><div><p class="eyebrow">ALLOCATE YOUR INDEX</p><h2 id="allocation-title">Add a benchmark</h2></div><button type="button" class="icon-button close-dialog" aria-label="Close allocation chooser">×</button></div><div class="allocation-body"><h3 id="allocation-name"></h3><p id="allocation-budget"></p><label for="allocation-percent">Allocate weight (%)</label><input id="allocation-percent" type="number" min="1" max="100" step="1" inputmode="numeric"><div class="allocation-quick" role="group" aria-label="Quick weight allocation"><button type="button" data-allocation-quick="5">5%</button><button type="button" data-allocation-quick="10">10%</button><button type="button" data-allocation-quick="20">20%</button><button type="button" data-allocation-quick="25">25%</button></div><p id="allocation-error" class="form-error" role="alert" hidden></p><button type="button" id="allocation-confirm" class="primary-button">Add to index cart</button></div></dialog>
   <dialog id="fixed-model-dialog" aria-labelledby="fixed-model-title"><div class="dialog-heading"><div><p class="eyebrow">KEEP THE INDEX FIXED</p><h2 id="fixed-model-title">Add models to this result</h2></div><button type="button" class="icon-button close-dialog" aria-label="Close result model library">×</button></div><p class="fixed-library-intro">Only configurations with every weighted benchmark can be added. Weights and the original target stay unchanged.</p><label class="search-box"><span aria-hidden="true">⌕</span><input id="fixed-model-search" type="search" placeholder="Search models, efforts, or labs…" aria-label="Search result model configurations"></label><div class="library-caption"><span>EXACT SOURCE CONFIGURATIONS</span><span id="fixed-model-count"></span></div><div id="fixed-model-library"></div><div class="dialog-foot">Coverage counts refer to this index’s exact source cards. Partial configurations receive no score or rank.</div></dialog>

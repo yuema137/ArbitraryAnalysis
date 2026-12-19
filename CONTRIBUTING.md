@@ -82,9 +82,14 @@ A published index is a small JSON file in `indices/` recording a lineup of model
 **Review and after merge**
 
 - Maintainers check that the title and description are civil and that the index isn't a duplicate. Satire is welcome; harassment and spam are not. The ranking itself is never judged.
-- Once merged, the index appears under **Popular Indices** on the site, with its own GitHub Discussion. A 👍 on that discussion counts as a like; liking requires a GitHub account. Popular Indices ranks indices by likes this week, this month or all time (equal likes: newest first), or simply by newest, and its hall of fame archives the top five of each week and each month.
+- Once merged, the index appears under **Popular Indices** on the site, with its own GitHub Discussion. To like an index, open its discussion from **👍 Like on GitHub** and give the first post a 👍 (a GitHub account is required). Likes are recounted every hour: one per account; an author's like on their own index and likes from deleted accounts never count; a like from an account younger than 30 days starts counting on the day the account turns 30 days old. The index page also shows GitHub's raw 👍 total, which can be higher. Popular Indices ranks indices by likes this week, this month or all time (equal likes: newest first), or simply by newest, and its hall of fame archives the top five of each week and each month. Weeks run Monday to Sunday and months are calendar months, both in California time (Pacific Time).
 - Slugs are permanent. To change your index later, edit your file in a new PR; only its author may do so.
 - If benchmark data is corrected after you publish, Popular Indices shows the updated ranking and marks that it changed since submission.
+
+### Like review and moderation (maintainers)
+
+- The hourly stats job writes `community/review.json` and a job summary that flag sudden bursts of likes for a person to look at. A flag never changes counts or rankings. Thresholds live in `scripts/community_policy.json`: an index is flagged when, within 24 hours (by when the 👍 were given), it receives at least 10 likes and more than 5× its usual rate over the previous 28 days; with under 7 days of history it is flagged as a cold start, and below 10 likes it is reported as "below floor" rather than checked.
+- To take an index out of rankings, add an entry to `community/moderation.json` in a PR, after explaining the decision in a public issue or discussion: `{"slug", "action": "remove_from_rankings", "reason", "by", "at", "record"}` (reason of 10–500 characters, your GitHub login, a UTC timestamp, the link to the public record). The index stays listed with its likes and is marked "Removed from rankings"; it is left out of rankings, the hall of fame and archives written from then on. Undo it by appending a `"restore"` entry. Never edit or delete earlier entries; finished archives are not rewritten. An invalid log makes the stats job fail without writing anything.
 
 ## 3. Features and fixes
 

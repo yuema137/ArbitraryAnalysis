@@ -1,6 +1,6 @@
 # Preview, Solver, and Chart Exports
 
-**Arbitrary Analysis (AA)** · **100% Dependent analysis of AI**
+**Arbitrary Analysis (AA)** · **100% Customized analysis of AI**
 
 **One global index fits no one. / Let the community define what is “good”.**
 

@@ -49,7 +49,7 @@ async function findCategory(graphql, {owner, name}, categoryName) {
 
 /* Every discussion in the category, each with all THUMBS_UP reactions (both levels paginated). */
 async function fetchIndexDiscussions(graphql, {owner, name}, categoryId, {reactions = true} = {}) {
-  const reactionFields = reactions ? 'reactions(content: THUMBS_UP, first: 100) { pageInfo { hasNextPage endCursor } nodes { createdAt user { login } } }' : '';
+  const reactionFields = reactions ? 'reactions(content: THUMBS_UP, first: 100) { pageInfo { hasNextPage endCursor } nodes { createdAt user { login createdAt } } }' : '';
   const discussions = [];
   let cursor = null;
   do {
@@ -65,7 +65,7 @@ async function fetchIndexDiscussions(graphql, {owner, name}, categoryId, {reacti
         let info = node.reactions.pageInfo;
         while (info.hasNextPage) {
           const more = await graphql(`query($id: ID!, $cursor: String) { node(id: $id) { ... on Discussion {
-            reactions(content: THUMBS_UP, first: 100, after: $cursor) { pageInfo { hasNextPage endCursor } nodes { createdAt user { login } } } } } }`,
+            reactions(content: THUMBS_UP, first: 100, after: $cursor) { pageInfo { hasNextPage endCursor } nodes { createdAt user { login createdAt } } } } } }`,
           {id: node.id, cursor: info.endCursor});
           discussion.reactions.push(...more.node.reactions.nodes);
           info = more.node.reactions.pageInfo;

@@ -45,7 +45,7 @@ Browser tests resolve Playwright from `PLAYWRIGHT_MODULE` or `node_modules`.
 - **Normalization** uses documented bounds or fixed declared transforms, never parameters fitted to observed scores. See [data rules](docs/BENCHMARK_DATA_RULES.md#normalization-and-optimization).
 - **Published indices** contain no scores. `scripts/validate_indices.cjs` recomputes them with `web/custom-index.js`; a new or edited index must reproduce its `ranking` exactly (`--strict`). An older `catalog_sha256` is acceptable when the ranking still reproduces. Slugs are permanent.
 - **One kind of change per PR** (data, index, or code), enforced by `scripts/classify_pr.cjs` in CI. Index PRs may only add or modify the author's own `indices/*.json`.
-- **Identity.** Product name "Arbitrary Analysis (AA)", tagline "100% Dependent analysis of AI". Keep the AA rheostat mark and the shared page header identical across tabs and pages.
+- **Identity.** Product name "Arbitrary Analysis (AA)", tagline "100% Customized analysis of AI". Keep the AA rheostat mark and the shared page header identical across tabs and pages.
 - All code, UI text, docs, commits and PR text are in English.
 
 ## Definition of done

@@ -1,0 +1,12 @@
+{
+  "_comment": "Like counting and review thresholds used by scripts/community_stats.cjs. Changing a value changes counts at the next hourly run; finished weekly/monthly archives are never rewritten.",
+  "min_account_age_days": 30,
+  "burst_review": {
+    "_comment": "Flag an index for human review (never an automatic penalty) when, inside any window_hours window, it gets at least min_likes counted likes AND more than multiplier times its usual rate over the previous baseline_days. With less than min_baseline_days of history there is no usual rate yet (cold start), so reaching min_likes alone flags it, labelled as such.",
+    "window_hours": 24,
+    "min_likes": 10,
+    "multiplier": 5,
+    "baseline_days": 28,
+    "min_baseline_days": 7
+  }
+}

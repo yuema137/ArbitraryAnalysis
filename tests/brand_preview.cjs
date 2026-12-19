@@ -28,7 +28,7 @@ const path = require('node:path');
         };
         return {brand:box('.brand'),mark:box('.site-header .aa-mark'),wordmark:box('.brand-copy strong'),generate:box('#generate-button'),row:box('.model-row'),pageWidth:document.documentElement.scrollWidth};
       });
-      assert.equal(await page.locator('#page-title').textContent(), '100% Dependent analysis of AI');
+      assert.equal(await page.locator('#page-title').textContent(), '100% Customized analysis of AI');
       assert.equal(await page.locator('.brand-copy strong').textContent(), 'Arbitrary Analysis');
       assert.equal(await page.locator('.brand-copy small').count(), 0, 'no subtitle under the wordmark');
       assert.ok(geometry.pageWidth <= viewport.width + 1, 'Branding must not create horizontal page overflow');

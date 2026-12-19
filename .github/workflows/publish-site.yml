@@ -30,6 +30,7 @@ on:
 
 permissions:
   contents: read
+  discussions: read  # the build links each index to its discussion
 
 concurrency:
   group: publish-site
@@ -62,6 +63,8 @@ jobs:
           node tests/community_stats.cjs
 
       - name: Build the static site
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
           python3 scripts/build_site.py
