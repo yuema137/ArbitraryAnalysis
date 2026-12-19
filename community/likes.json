@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-19T23:56:37.719Z",
+  "rules": {
+    "min_account_age_days": 30,
+    "young_accounts": "count from the day the account reaches the minimum age"
+  },
+  "windows": {
+    "week": {
+      "key": "2026-W51",
+      "start": "2026-12-14T08:00:00.000Z",
+      "end": "2026-12-21T08:00:00.000Z"
+    },
+    "month": {
+      "key": "2026-12",
+      "start": "2026-12-01T08:00:00.000Z",
+      "end": "2027-01-01T08:00:00.000Z"
+    }
+  },
+  "indices": {
+    "anthropic-didnt-pay-me": {
+      "all_time": 0,
+      "week": 0,
+      "month": 0,
+      "first_like_at": null,
+      "discussion_url": "https://github.com/yuema137/ArbitraryAnalysis/discussions/1",
+      "pending": 0
+    },
+    "deepseek-cooks": {
+      "all_time": 0,
+      "week": 0,
+      "month": 0,
+      "first_like_at": null,
+      "discussion_url": "https://github.com/yuema137/ArbitraryAnalysis/discussions/2",
+      "pending": 0
+    },
+    "i-love-gpt": {
+      "all_time": 0,
+      "week": 0,
+      "month": 0,
+      "first_like_at": null,
+      "discussion_url": "https://github.com/yuema137/ArbitraryAnalysis/discussions/3",
+      "pending": 0
+    },
+    "neon-is-the-best": {
+      "all_time": 0,
+      "week": 0,
+      "month": 0,
+      "first_like_at": null,
+      "discussion_url": "https://github.com/yuema137/ArbitraryAnalysis/discussions/4",
+      "pending": 0
+    }
+  },
+  "top": {
+    "week": [],
+    "month": [],
+    "all_time": []
+  }
+}

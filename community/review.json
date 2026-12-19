@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-19T23:56:37.719Z",
+  "note": "Flags for human review only. A flag never changes counts or rankings; maintainers decide and record any action in moderation.json.",
+  "policy": {
+    "_comment": "Flag an index for human review (never an automatic penalty) when, inside any window_hours window, it gets at least min_likes counted likes AND more than multiplier times its usual rate over the previous baseline_days. With less than min_baseline_days of history there is no usual rate yet (cold start), so reaching min_likes alone flags it, labelled as such.",
+    "window_hours": 24,
+    "min_likes": 10,
+    "multiplier": 5,
+    "baseline_days": 28,
+    "min_baseline_days": 7
+  },
+  "indices": {
+    "anthropic-didnt-pay-me": {
+      "status": "below_floor",
+      "peak_likes_in_window": 0
+    },
+    "deepseek-cooks": {
+      "status": "below_floor",
+      "peak_likes_in_window": 0
+    },
+    "i-love-gpt": {
+      "status": "below_floor",
+      "peak_likes_in_window": 0
+    },
+    "neon-is-the-best": {
+      "status": "below_floor",
+      "peak_likes_in_window": 0
+    }
+  }
+}
