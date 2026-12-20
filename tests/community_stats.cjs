@@ -133,6 +133,7 @@ assert.match(discussions.discussionBody(example, 'https://site.test/aa/'), /<!--
 assert.ok(discussions.discussionBody(example, 'https://site.test/aa/').includes('https://site.test/aa/community/#index=fixture-mix'));
 const hash = require('node:crypto').createHash('sha1').update('aa-index:fixture-mix').digest('hex');
 assert.ok(discussions.discussionBody(example, 'x/').includes(`<!-- sha1: ${hash} -->`));
+assert.match(discussions.discussionBody(example, 'x/'), /add a 👍 reaction to this post.*smiley button.*The ▲ upvote arrow on the left is not counted/, 'the body says how to like (and that upvotes do not count)');
 const planned = [{slug: 'alpha'}, {slug: 'beta'}, {slug: 'alpha-two'}];
 assert.deepEqual(discussions.missingDiscussions(planned, ['aa-index:alpha · Alpha', 'aa-index:beta']).map(i => i.slug), ['alpha-two']);
 assert.deepEqual(discussions.missingDiscussions(planned, []).map(i => i.slug), ['alpha', 'alpha-two', 'beta']);

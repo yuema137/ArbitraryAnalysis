@@ -70,6 +70,8 @@ function checkUrl(href, submission) {
   assert.equal(await page.locator('#publish-error').isVisible(), true);
   assert.match(await page.locator('#publish-error').textContent(), /GitHub username/);
   assert.equal((await dialogState(page)).disabled, 'true');
+  assert.equal(await page.locator('#publish-copy-prompt').isDisabled(), true, 'no agent prompt without a valid username');
+  assert.equal(await page.locator('#publish-agent-prompt').inputValue(), '');
   await page.locator('#publish-author').fill('@octocat');
   await page.locator('#publish-description').fill('Rewards frontier coding agents.');
   assert.equal(await page.locator('#publish-description-count').textContent(), '31/280');
@@ -91,6 +93,18 @@ function checkUrl(href, submission) {
   checkUrl(ranking.href, ranking.json);
   await page.locator('#publish-copy').click();
   assert.equal(await page.evaluate(() => navigator.clipboard.readText()), await page.locator('#publish-json').inputValue());
+  // Agent prompt: the author's coding agent opens the index pull request (the CONTRIBUTING "By pull request" route).
+  await page.locator('#publish-copy-prompt').click();
+  const prompt = await page.evaluate(() => navigator.clipboard.readText());
+  assert.equal(prompt, await page.locator('#publish-agent-prompt').inputValue());
+  const promptJson = JSON.parse(prompt.match(/```json\n([\s\S]*?)\n```/)[1]);
+  assert.deepEqual(promptJson, ranking.json, 'the prompt carries exactly the submission');
+  assert.equal(validateStrict(promptJson), '', 'the file the agent writes passes strict validation');
+  for (const expected of [`https://github.com/${site.repository}`, '@octocat', 'gh repo fork', 'index/cafe-frontier-order', 'indices/cafe-frontier-order.json',
+    'node scripts/validate_indices.cjs --strict cafe-frontier-order', 'Never edit the weights, models or ranking', '[Index] Café Frontier Order', 'publish-index', 'Reply with the pull request link']) {
+    assert.ok(prompt.includes(expected), `prompt mentions ${expected}`);
+  }
+  assert.match(await page.locator('#toast').textContent(), /Agent prompt copied/);
   await page.locator('#publish-dialog .close-dialog').click();
 
   // Invalidating the result disables publishing again.

@@ -1072,6 +1072,7 @@
       $('publish-summary').innerHTML = `<div><strong>${built.submission.built_with === 'weight' ? 'Built by weight' : 'Built by ranking'}</strong><span>${built.submission.weights.length} benchmarks · ${built.submission.models.length} models${built.truncatedFrom ? ` (top ${built.submission.models.length} of ${built.truncatedFrom} ranked)` : ''}</span></div><ol>${top}</ol>`;
     } else $('publish-summary').innerHTML = '';
     $('publish-json').value = built ? JSON.stringify(built.submission, null, 2) + '\n' : '';
+    $('publish-agent-prompt').value = built && ready ? publish.agentPrompt(SITE.repository, built.submission) : '';
     let url = '';
     if (ready) {
       url = publish.issueUrl(SITE.repository, built.submission, SITE.publish_issue_template);
@@ -1086,6 +1087,7 @@
     $('publish-github').setAttribute('aria-disabled', String(!ready));
     $('publish-github').classList.toggle('is-disabled', !ready);
     $('publish-copy').disabled = !built || !ready;
+    $('publish-copy-prompt').disabled = !built || !ready;
     return {built, ready, url};
   }
   $('publish-button').addEventListener('click', () => {
@@ -1113,6 +1115,16 @@
     try { await navigator.clipboard.writeText(text); }
     catch (_) { $('publish-json').closest('details').open = true; $('publish-json').select(); document.execCommand('copy'); }
     toast('Submission JSON copied.');
+  });
+
+  $('publish-copy-prompt').addEventListener('click', async () => {
+    for (const key of ['title', 'author', 'description']) publishTouched.add(key);
+    const {ready} = refreshPublish();
+    if (!ready) return;
+    const text = $('publish-agent-prompt').value;
+    try { await navigator.clipboard.writeText(text); }
+    catch (_) { $('publish-agent-prompt').closest('details').open = true; $('publish-agent-prompt').select(); document.execCommand('copy'); }
+    toast('Agent prompt copied. Paste it into your coding agent.');
   });
 
   // Links from Popular Indices (community/): #weights=<benchmark-id>:<percent>,...&title=<name>

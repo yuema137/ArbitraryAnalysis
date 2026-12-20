@@ -922,3 +922,5 @@ nav a, nav button { border-bottom: 1px solid transparent; }
 
 .source-contact{margin:14px 0 6px;padding:12px 14px;border-left:3px solid var(--accent);background:var(--accent-pale);border-radius:3px;color:var(--ink)}
 .source-contact a{font-weight:600}
+.publish-actions { flex-wrap: wrap; }
+.publish-agent .publish-hint { margin: 8px 0 0; }

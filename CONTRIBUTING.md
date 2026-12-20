@@ -71,6 +71,8 @@ A published index is a small JSON file in `indices/` recording a lineup of model
 
 **By pull request**
 
+Using a coding agent (for example Claude Code or Codex)? Click **Publish index → Copy agent prompt** and paste it into the agent: it runs the steps below from your GitHub account and replies with the PR link.
+
 1. Use **Publish index → Copy JSON** on the site and save it as `indices/<slug>.json` (the `slug` field must match the filename). [`indices/deepseek-cooks.json`](indices/deepseek-cooks.json) shows the format, and [the schema](schemas/index-submission.schema.json) defines it.
 2. Check it:
    ```sh
@@ -82,7 +84,7 @@ A published index is a small JSON file in `indices/` recording a lineup of model
 **Review and after merge**
 
 - Maintainers check that the title and description are civil and that the index isn't a duplicate. Satire is welcome; harassment and spam are not. The ranking itself is never judged.
-- Once merged, the index appears under **Popular Indices** on the site, with its own GitHub Discussion. To like an index, open its discussion from **👍 Like on GitHub** and give the first post a 👍 (a GitHub account is required). Likes are recounted every hour: one per account; an author's like on their own index and likes from deleted accounts never count; a like from an account younger than 30 days starts counting on the day the account turns 30 days old. The index page also shows GitHub's raw 👍 total, which can be higher. Popular Indices ranks indices by likes this week, this month or all time (equal likes: newest first), or simply by newest, and its hall of fame archives the top five of each week and each month. Weeks run Monday to Sunday and months are calendar months, both in California time (Pacific Time).
+- Once merged, the index appears under **Popular Indices** on the site, with its own GitHub Discussion. To like an index, open its discussion from **👍 Like on GitHub** and add a 👍 reaction to the first post with the smiley button under it (a GitHub account is required). The ▲ upvote arrow is not counted: GitHub does not say who upvoted, so upvotes cannot be checked against the rules below. Likes are recounted every hour: one per account; an author's like on their own index and likes from deleted accounts never count; a like from an account younger than 30 days starts counting on the day the account turns 30 days old. The index page also shows GitHub's raw 👍 total, which can be higher. Popular Indices ranks indices by likes this week, this month or all time (equal likes: newest first), or simply by newest, and its hall of fame archives the top five of each week and each month. Weeks run Monday to Sunday and months are calendar months, both in California time (Pacific Time).
 - Slugs are permanent. To change your index later, edit your file in a new PR; only its author may do so.
 - If benchmark data is corrected after you publish, Popular Indices shows the updated ranking and marks that it changed since submission.
 

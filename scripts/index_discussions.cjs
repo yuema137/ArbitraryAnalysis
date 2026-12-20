@@ -32,7 +32,7 @@ function discussionBody(index, siteUrl) {
     index.description ? `> ${index.description.replace(/\n+/g, ' ')}\n` : '',
     `Open the index with its live ranking: ${siteUrl}community/#index=${index.slug}`,
     '',
-    'React with 👍 to like this index. Likes feed the weekly, monthly and all-time Popular Indices rankings.',
+    '**To like this index, add a 👍 reaction to this post:** click the smiley button below this post and choose 👍. The ▲ upvote arrow on the left is not counted. Likes feed the weekly, monthly and all-time Popular Indices rankings.',
     '',
     `<!-- sha1: ${hash} -->`,
   ].filter((line, i, all) => line !== '' || all[i - 1] !== '').join('\n');

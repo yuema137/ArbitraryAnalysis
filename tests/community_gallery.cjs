@@ -180,6 +180,7 @@ async function headerGeometry(page) {
   assert.equal(await liveCount.getAttribute('aria-busy'), 'true');
   assert.match(await liveLine.textContent(), /Loading the raw 👍 total from GitHub/);
   assert.match(await page.locator('#index-detail [data-counted-line]').textContent(), /Counted for rankings: 5 · counted Dec 18, 4:17 PM PST · one per GitHub account.* · 2 more likes will count when their accounts turn 30 days old$/);
+  assert.equal(await page.locator('#index-detail [data-like-howto]').textContent(), 'On GitHub, click the smiley button under the first post and choose 👍. The ▲ upvote arrow is not counted.');
   const detailLike = page.locator('#index-detail .like-split.large .like-split-action');
   assert.equal(await detailLike.getAttribute('href'), 'https://github.com/o/r/discussions/1', 'Like opens the index discussion');
   assert.equal(await detailLike.getAttribute('target'), '_blank');

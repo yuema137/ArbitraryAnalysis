@@ -59,7 +59,37 @@
     return `https://github.com/${repository}/issues/new?${query}`;
   }
 
-  const api = Object.freeze({slugify, fieldErrors, buildSubmission, issueUrl, MAX_MODELS, MAX_URL_LENGTH});
+  // A prompt the author can paste into their own coding agent, which then opens the index pull request
+  // from the author's account (the "By pull request" route in CONTRIBUTING.md). CI enforces the same rules.
+  function agentPrompt(repository, submission) {
+    const json = JSON.stringify(submission, null, 2);
+    const file = `indices/${submission.slug}.json`;
+    return [
+      `Please publish my index to Arbitrary Analysis (https://github.com/${repository}) by opening a pull request from my GitHub account, @${submission.author}.`,
+      '',
+      `1. Fork and clone the repository (for example: gh repo fork ${repository} --clone), then create a branch named index/${submission.slug}.`,
+      `2. Create ${file} with exactly this content. Do not change any value:`,
+      '',
+      '```json',
+      json,
+      '```',
+      '',
+      '3. Validate it. This needs only Python 3.9+ and Node.js 18+; do not install anything:',
+      '',
+      '```sh',
+      'python3 scripts/benchmark_cards.py > /dev/null',
+      `node scripts/validate_indices.cjs --strict ${submission.slug}`,
+      '```',
+      '',
+      '   If validation fails, stop and show me the error. Never edit the weights, models or ranking to make it pass; if the benchmark data changed since I built this index, I will rebuild it on the site.',
+      `4. Commit only ${file} with the message "Publish index: ${submission.title}", push the branch to my fork, and open a pull request to ${repository} (base: main) titled "[Index] ${submission.title}" using the publish-index template (for example: gh pr create --template publish-index.md).`,
+      '5. Reply with the pull request link.',
+      '',
+      `Rules (checked by CI): the pull request adds only this one file, and its "author" field (${submission.author}) must be the GitHub account that opens the pull request. Details: CONTRIBUTING.md, section "Published index".`,
+    ].join('\n');
+  }
+
+  const api = Object.freeze({slugify, fieldErrors, buildSubmission, issueUrl, agentPrompt, MAX_MODELS, MAX_URL_LENGTH});
   if (typeof module === 'object' && module.exports) module.exports = api;
   if (root) root.AAPublish = api;
 })(typeof window === 'object' ? window : null);
