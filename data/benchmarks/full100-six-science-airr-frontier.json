@@ -6,7 +6,7 @@
   "version": "v2.3 /200sealed tasks",
   "description": "Author-published deterministic scientific evaluation covering formal proofs, scientific audits and exact certificates. Import only the full200-task current cycle and its total pass percentage as one independent family. Earlier84/170-task rotations, historical1.0 ratings, and partial Kimi/DeepSeek runs are excluded. The author current-cycle JSON leaves reasoning effort undisclosed.",
   "category": "Mathematics / science",
-  "homepage": "https://airr.science/registry/frontier-benchmark-v2.json",
+  "homepage": "https://airr.science/benchmark/",
   "status": "collected",
   "metric": {
     "name": "complete-cycle task pass rate",

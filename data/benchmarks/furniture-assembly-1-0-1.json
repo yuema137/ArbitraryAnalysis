@@ -6,7 +6,7 @@
   "version": "1.0.1",
   "description": "Official Epoch raw accuracy on120 IKEA assembly questions. ECI-rescaled performance is not used. Task revisions remain separate.",
   "category": "General and multimodal reasoning",
-  "homepage": "https://epoch.ai/data/benchmark_runs/furniture-assembly.csv",
+  "homepage": "https://epoch.ai/benchmarks/furniture-assembly",
   "status": "collected",
   "metric": {
     "name": "Best score (across scorers)",

@@ -97,6 +97,26 @@ def normalization_metadata(metric):
     return spec
 
 
+# Links shown to visitors must be pages people can read: a benchmark's site, leaderboard or paper.
+# Raw data files and API endpoints stay in each source's `url` for provenance and are never linked on the site.
+RAW_DATA_URL = re.compile(r"raw\.githubusercontent\.com|\.(json|jsonl|csv|tsv|js|parquet)(\?|#|$)|/api/|/_next/static/|/resolve/", re.I)
+PAPER_URL = re.compile(r"^https://(arxiv\.org/(abs|html|pdf)/|openreview\.net/|aclanthology\.org/|doi\.org/)", re.I)
+
+
+def paper_url(card):
+    """The card's paper: an explicit `paper`, else the first source that is a paper (arXiv links point to the abstract page)."""
+    for url in [card.get("paper")] + [s.get("url") for s in card.get("sources", [])]:
+        if url and PAPER_URL.match(url):
+            match = re.match(r"https://arxiv\.org/(?:abs|html|pdf)/([0-9]{4}\.[0-9]{4,5}(?:v[0-9]+)?)", url, re.I)
+            return f"https://arxiv.org/abs/{match.group(1)}" if match else url
+    return None
+
+
+def public_url(card):
+    """Where a visitor should go to see a benchmark's published results: its paper if it has one, else its site."""
+    return paper_url(card) or card["homepage"]
+
+
 def validate_card(card):
     require(card.get("schema_version") == 1, "schema_version must be 1")
     for key in ("id", "family_id"):
@@ -104,6 +124,9 @@ def validate_card(card):
     for key in ("name", "version", "category", "description"):
         require(isinstance(card.get(key), str) and card[key].strip(), f"Missing {key}")
     require(valid_url(card.get("homepage")), "Invalid homepage")
+    require(not RAW_DATA_URL.search(card["homepage"]), "homepage must be a page people can read (site, leaderboard or repository), not a data file")
+    if card.get("paper") is not None:
+        require(valid_url(card["paper"]) and PAPER_URL.match(card["paper"]), "paper must be an arXiv, OpenReview, ACL Anthology or DOI link")
     require(card.get("status") in {"candidate", "collected", "blocked"}, "Invalid status")
     metric = card.get("metric", {})
     validate_metric(metric)
@@ -239,6 +262,7 @@ def build_catalog(root=ROOT, _admitted_ids=None, _admission=None):
         benchmark = {"id": card["id"], "family_id": card["family_id"], "name": card["name"], "version": card["version"],
                      "tags": benchmark_tags_for_card(card, tag_spec),
                      "category": card["category"], "protocol": card["description"], "source_url": next(iter(sources.values()))["url"],
+                     "homepage": card["homepage"], "paper_url": paper_url(card), "public_url": public_url(card),
                      "card_path": f"data/benchmarks/{card['id']}.json", "metric": card["metric"]["name"],
                      "score_unit": "normalized fraction", "higher_is_better": True, "scores": {},
                      "metric_normalization": normalization_metadata(card["metric"]),

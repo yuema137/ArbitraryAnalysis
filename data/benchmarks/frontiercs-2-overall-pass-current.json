@@ -6,7 +6,7 @@
   "version": "Live official board updated2026-12-16",
   "description": "Overall share of research-code tasks beating the reference on every required metric and hidden workload.",
   "category": "Coding / agents",
-  "homepage": "https://frontier-cs.org/assets/js/fcs2-data.js?v=1797411728",
+  "homepage": "https://frontier-cs.org/",
   "status": "collected",
   "metric": {
     "name": "task_pass_rate",

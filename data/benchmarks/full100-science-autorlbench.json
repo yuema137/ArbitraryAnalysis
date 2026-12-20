@@ -6,7 +6,7 @@
   "version": "Current strict leaderboard /2026-12-18",
   "description": "Fraction of issue-diagnosis and solution-repair tasks passed on reinforcement-learning systems. The seven selected numeric rows all report53 issue and20 solution tasks. The actual denominator comes from current rows, not stale prose describing older task counts. Carbon is unpublished. All source reasoning efforts are undisclosed.",
   "category": "Science / research",
-  "homepage": "https://raw.githubusercontent.com/Thinking-Space/AutoRLBench/main/page/results-data.js",
+  "homepage": "https://thinking-space.ai/AutoRLBench/",
   "status": "collected",
   "metric": {
     "name": "overall strict task pass rate",

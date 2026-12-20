@@ -25,7 +25,7 @@ A known family can still gain a better table, for example one covering more defa
 
 Copy [the template](../templates/benchmark-card.json) into `data/benchmarks/`; the filename must match its `id`. Follow [the schema](../schemas/benchmark-card.schema.json). A card records one benchmark version, metric, and evaluation protocol:
 
-- Stable card and family IDs, name, version, category, description, and official homepage.
+- Stable card and family IDs, name, version, category, description, and official homepage: a page people can read (the benchmark's site, leaderboard or repository), never a data file or API endpoint. Optionally `paper`: the benchmark's paper (arXiv, OpenReview, ACL Anthology or DOI). The site's Source link goes to the paper when there is one, otherwise to the homepage; each source's `url` (often a raw data file) is kept for provenance and is not linked on the site.
 - Metric units, direction, and documented hard bounds or supported fixed normalization.
 - Dated substantive activity evidence when available; unknown dates remain unknown.
 - Primary source URLs, retrieval timestamps, the SHA-256 and byte size of each document as retrieved (`source_sha256`, `retrieved_bytes`), and results licenses or explicit `unknown` terms. Do not commit copies of source pages; record only the scores the card uses.

@@ -7,7 +7,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
-from benchmark_cards import build_catalog, validate_card
+from benchmark_cards import build_catalog, paper_url, public_url, validate_card
 from model_configurations import compile_configurations
 
 
@@ -30,6 +30,44 @@ class CardValidationTests(unittest.TestCase):
         self.card["scores"][0]["source_id"] = "unrecorded-source"
         with self.assertRaises(ValueError):
             validate_card(self.card)
+
+    def test_homepage_must_be_a_readable_page(self):
+        for url in ["https://raw.githubusercontent.com/o/r/main/results.json", "https://site.test/data/board.csv",
+                    "https://site.test/assets/leaderboard-data.js?v=2", "https://site.test/api/v1/leaderboard",
+                    "https://site.test/_next/static/chunks/page.js", "https://huggingface.co/datasets/o/d/resolve/main/x.json"]:
+            with self.subTest(url=url):
+                card = copy.deepcopy(self.card)
+                card["homepage"] = url
+                with self.assertRaisesRegex(ValueError, "page people can read"):
+                    validate_card(card)
+        for url in ["https://site.test/", "https://github.com/o/r", "https://huggingface.co/datasets/o/d", "https://epoch.ai/benchmarks/x"]:
+            card = copy.deepcopy(self.card)
+            card["homepage"] = url
+            validate_card(card)
+
+    def test_public_link_prefers_the_paper(self):
+        card = copy.deepcopy(self.card)
+        card["homepage"] = "https://bench.test/"
+        card["sources"] = [{"url": "https://raw.githubusercontent.com/o/r/main/x.json"}]
+        self.assertIsNone(paper_url(card))
+        self.assertEqual(public_url(card), "https://bench.test/", "no paper: the benchmark's site")
+        card["sources"].append({"url": "https://arxiv.org/html/2612.27214v1"})
+        self.assertEqual(public_url(card), "https://arxiv.org/abs/2612.27214v1", "an arXiv source links its abstract page")
+        card["paper"] = "https://openreview.net/forum?id=abc"
+        self.assertEqual(public_url(card), "https://openreview.net/forum?id=abc", "an explicit paper wins")
+        card["paper"] = "https://bench.test/paper.pdf"
+        with self.assertRaisesRegex(ValueError, "paper must be"):
+            validate_card({**self.card, "paper": card["paper"]})
+
+    def test_every_collected_card_links_a_readable_page(self):
+        import re
+        raw = re.compile(r"raw\.githubusercontent|\.(json|jsonl|csv|js)(\?|#|$)|/api/|/_next/static/|/resolve/")
+        catalog = json.loads((ROOT / "data/catalog.json").read_text()) if (ROOT / "data/catalog.json").exists() else None
+        if catalog is None:
+            self.skipTest("catalog not built")
+        for benchmark in catalog["benchmarks"]:
+            self.assertTrue(benchmark["public_url"].startswith("https://") or benchmark["public_url"].startswith("http://"), benchmark["id"])
+            self.assertIsNone(raw.search(benchmark["public_url"]), f'{benchmark["id"]}: {benchmark["public_url"]}')
 
     def test_duplicate_configuration_is_rejected(self):
         self.card["scores"].append(copy.deepcopy(self.card["scores"][0]))

@@ -6,7 +6,7 @@
   "version": "V1 / eebench-v1-core / December 14, 2026",
   "description": "Original electrical-engineering agent evaluation from atopile. The published EEBench percentage blends technical engineering result at 65% with bill-of-materials cost efficiency at 35%, with cost credit requiring a working design. All selected configurations complete the same 13 held-out original tasks and 39 attempts. Layout and fabricated-board validation are outside V1 scope. Preserve source efforts, including xhigh for Fable and Opus, rather than replacing them with max.",
   "category": "Engineering / science",
-  "homepage": "https://eebench.org/src/leaderboard-data.js?v=argon-high-20261014",
+  "homepage": "https://eebench.org/",
   "status": "collected",
   "metric": {
     "name": "native engineering and BOM-efficiency score",

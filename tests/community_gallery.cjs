@@ -169,6 +169,9 @@ async function headerGeometry(page) {
     assert.ok(Math.abs(total - 100) < 0.01, `composition bar sums to 100% (${total})`);
   }
   assert.match(await page.locator('#index-detail').textContent(), /Recalculated automatically/);
+  const recipeLinks = await page.locator('#index-detail .ingredient-source a').evaluateAll(links => links.map(link => link.href));
+  assert.ok(recipeLinks.length >= example.weights.length);
+  assert.deepEqual(recipeLinks.filter(href => /raw\.githubusercontent|\.(json|jsonl|csv|js)(\?|#|$)|\/api\/|\/_next\/static\/|\/resolve\//.test(href)), [], 'no raw data links in the recipe');
   // Detail: the live GitHub total starts as "loading" (never the counted 5 or a 0), and the counted number has its own line.
   const liveCount = page.locator('#index-detail .like-split.large .like-split-count');
   const liveLine = page.locator('#index-detail [data-live-line]');
@@ -320,6 +323,11 @@ async function headerGeometry(page) {
   assert.equal(await page.locator('#chart-title').inputValue(), example.title.slice(0, 72));
   const ranked = await page.locator('#manual-outcome-rows .actual-rank .configuration-name').allTextContents();
   assert.deepEqual(ranked.filter(name => example.live_ranking.some(row => row.name === name)), example.live_ranking.map(row => row.name), 'builder ranks the lineup in the same order as the gallery');
+  // Source links go to readable pages (paper or benchmark site); raw data files and API endpoints are never linked.
+  const RAW = /raw\.githubusercontent|\.(json|jsonl|csv|js)(\?|#|$)|\/api\/|\/_next\/static\/|\/resolve\//;
+  const builderLinks = await page.locator('.manual-card-source, #source-list a, .measurement-row a').evaluateAll(links => links.map(link => link.href));
+  assert.ok(builderLinks.length >= 10, 'builder shows source links');
+  assert.deepEqual(builderLinks.filter(href => RAW.test(href)), [], 'no raw data links in the builder');
   await page.locator('#publish-button').click();
   await page.locator('#publish-author').fill('round-trip');
   assert.deepEqual(JSON.parse(await page.locator('#publish-json').inputValue()).weights, example.weights.map(({benchmark_id, weight_percent}) => ({benchmark_id, weight_percent})), 'round trip keeps the weights');

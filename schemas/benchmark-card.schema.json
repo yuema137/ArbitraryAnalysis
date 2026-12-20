@@ -48,7 +48,8 @@
     },
     "homepage": {
       "type": "string",
-      "pattern": "^https?://[^/ ]+"
+      "pattern": "^https?://[^/ ]+",
+      "description": "A page people can read: the benchmark's site, leaderboard or repository. Not a data file or API endpoint."
     },
     "status": {
       "enum": [
@@ -322,6 +323,11 @@
           }
         }
       }
+    },
+    "paper": {
+      "type": "string",
+      "pattern": "^https://(arxiv\\.org/(abs|html|pdf)/|openreview\\.net/|aclanthology\\.org/|doi\\.org/)",
+      "description": "Optional: the benchmark's paper (arXiv, OpenReview, ACL Anthology or DOI). When present, the site's Source link points here."
     }
   },
   "allOf": [

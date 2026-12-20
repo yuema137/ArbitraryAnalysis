@@ -49,8 +49,9 @@ def benchmark_info(entry, card):
         card_file = json.loads(card_path.read_text())
         sources = card_file.get("sources", [])
         source, homepage = (sources[0] if sources else {}), card_file.get("homepage") or ""
-    return {**entry, "name": card["name"], "source_url": card.get("source_url", ""),
-            "homepage": homepage, "license": source.get("license") or "unknown",
+    # Visitors get the paper and the benchmark's site; raw data URLs are not passed to the page.
+    return {**entry, "name": card["name"], "public_url": card.get("public_url") or homepage, "paper_url": card.get("paper_url"),
+            "homepage": card.get("homepage") or homepage, "license": source.get("license") or "unknown",
             "models_scored": len(card.get("scores", {})),
             "attributions": sorted({s["attribution"] for s in card.get("sources", []) if s.get("attribution")}),
             "tags": [{"id": tag_id, "label": tags[tag_id]["label"], "dimension": tags[tag_id]["dimension"]}
