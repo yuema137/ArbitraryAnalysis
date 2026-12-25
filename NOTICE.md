@@ -2,17 +2,17 @@
 
 ## What this project is
 
-Arbitrary Analysis is a non-profit, open-source project. It is a friendly parody of single, all-purpose AI leaderboards: one global index can never fit everyone's needs, and progress comes from many perspectives, not one. We respect the benchmark authors and leaderboard maintainers whose work makes this possible, and we invite everyone to build their own index and to improve the data together.
+Arbitrary Analysis is a non-profit, source-available project. It is a friendly parody of single, all-purpose AI leaderboards: one global index can never fit everyone's needs, and progress comes from many perspectives, not one. We respect the benchmark authors and leaderboard maintainers whose work makes this possible, and we invite everyone to build their own index and to improve the data together.
 
 ## Code
 
-The source code in this repository is released under the [MIT License](LICENSE).
+The source code in this repository is released under the [MITNC-1.0 License](LICENSE).
 
 The vendored solver in `web/vendor/` is javascript-lp-solver, released into the public domain under the Unlicense (`web/vendor/solver-LICENSE.txt`).
 
 ## Benchmark scores
 
-The MIT License does **not** cover benchmark scores. Every score in `data/benchmarks/` was published by a third party and remains under that publisher's own license or terms:
+The MITNC-1.0 License does **not** cover benchmark scores. Every score in `data/benchmarks/` was published by a third party and remains under that publisher's own license or terms:
 
 - Each card lists its sources with the URL, retrieval time, the license or terms we found, and, where the source requires or requests it, an `attribution` line.
 - The website shows these credits under every benchmark it uses (in Methodology and on each published index).

@@ -52,4 +52,4 @@ Then open <http://localhost:8765>. Building needs only Python 3.9+; the browser 
 
 Arbitrary Analysis is a non-profit, friendly parody, and an invitation: progress needs many perspectives, so build your own index and help improve the data.
 
-Code is released under the [MIT License](LICENSE). Benchmark scores are **not** covered by it: they belong to their original publishers and remain under each source's terms. Every card records its source, license and required credit line, and the site shows those credits wherever the scores are used. See [NOTICE](NOTICE.md) for details, including trademarks.
+Code is released under the [MITNC-1.0 License](LICENSE). Benchmark scores are **not** covered by it: they belong to their original publishers and remain under each source's terms. Every card records its source, license and required credit line, and the site shows those credits wherever the scores are used. See [NOTICE](NOTICE.md) for details, including trademarks.
